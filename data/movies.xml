@@ -3,13 +3,13 @@
   <introduction>A list of movies I've seen.</introduction>
   <!-- Add rating to IMDb -->
   <movie>
-    <date></date>
+    <date>2026-11-20</date>
     <theater home="true"/>
     <director>Woody Allen</director>
     <title>Hannah and Her Sisters</title>
     <url>https://www.imdb.com/title/tt0091167/</url>
-    <rating></rating>
-    <comments></comments>
+    <rating>5.0</rating>
+    <comments>I feel like I could just repeat what I wrote about <i>Crimes and Misdemeanors</i> here, minus the themes of guilt and suicide. In short, I really liked it.</comments>
     <image>Hannah and Her Sisters.jpg</image>
   </movie>
   <movie>
