@@ -10,6 +10,27 @@
     var input = document.getElementById("list-filter");
     if (!input) return;
 
+    // Our own button to empty the field: Safari on iOS does not show the native one of search fields
+    var field = document.createElement("span");
+    field.className = "filter-field";
+    input.parentNode.insertBefore(field, input);
+    field.appendChild(input);
+    var clear = document.createElement("button");
+    clear.type = "button";
+    clear.className = "filter-clear";
+    clear.setAttribute("aria-label", "Clear the filter");
+    clear.textContent = "\u00d7";
+    clear.hidden = true;
+    field.appendChild(clear);
+    clear.addEventListener("click", function () {
+      input.value = "";
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+      input.focus();
+    });
+    input.addEventListener("input", function () {
+      clear.hidden = input.value === "";
+    });
+
     var groups = Array.prototype.map.call(document.querySelectorAll(".year-group"), function (group) {
       return {
         element: group,
@@ -91,7 +112,10 @@
 
     // A link can come with a filter: /blog?q=music
     var query = parameters.get("q");
-    if (query) input.value = query;
+    if (query) {
+      input.value = query;
+      clear.hidden = false;
+    }
     if (query || label) apply();
   }
 

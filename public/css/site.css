@@ -523,6 +523,41 @@ blockquote {
   font-size: 0.95rem;
 }
 
+/* The button that empties the filter replaces the native one, which Safari on iOS does not show */
+.filter-field {
+  position: relative;
+  display: block;
+  max-width: 22rem;
+}
+
+.filter-field .list-filter {
+  padding-right: 2.5rem;
+}
+
+.list-filter::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  display: none;
+}
+
+.filter-clear {
+  position: absolute;
+  top: 0;
+  right: 0.2rem;
+  width: 2.4rem;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.filter-clear:hover {
+  color: var(--ink);
+}
+
 .list-filter::placeholder {
   color: var(--muted);
 }
