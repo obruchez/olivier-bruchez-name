@@ -1,4 +1,4 @@
-@(item: ListItem, rating: Option[Double] = None, comments: Option[HtmlContent] = None)(title: Html)(details: Html)
+@(item: ListItem, rating: Option[Double] = None, comments: Option[HtmlContent] = None, description: Option[HtmlContent] = None)(title: Html)(details: Html)
 
 @import util.Date._
 
@@ -35,6 +35,8 @@
     <h3 class="entry-title">@title</h3>
     @if(details.body.trim.nonEmpty) { <div class="entry-details">@details</div> }
     @comments.map { comments => <div class="entry-notes">@comments.html</div> }
+    @* The publisher's description of the item, set apart from my own comments *@
+    @description.map { description => <div class="entry-notes entry-description">@description.html</div> }
   </div>
   <div class="entry-rating">@views.html.rating(rating)</div>
 </article>

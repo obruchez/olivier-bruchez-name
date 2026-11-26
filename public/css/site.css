@@ -839,6 +839,17 @@ blockquote {
   margin-top: 0.5rem;
 }
 
+/* The publisher's description of the item (e.g. of a podcast episode), next to my own comments */
+.entry-description {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.entry-description i,
+.entry-description em {
+  font-style: normal;
+}
+
 @media (max-width: 575.98px) {
   .entry {
     grid-template-columns: minmax(0, 1fr) auto;

@@ -3,7 +3,7 @@
 @(podcasts: Podcasts)
 
 @item(podcast: Podcast) = {
-  @entry(podcast, comments = podcast.comments) {
+  @entry(podcast, comments = podcast.comments, description = podcast.description) {
     @podcast.episodeUrl match {
       case Some(url) => { <a href="@url.toString">@podcast.episodeName</a> }
       case None => { @podcast.episodeName }

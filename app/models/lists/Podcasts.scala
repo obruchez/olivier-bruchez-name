@@ -16,6 +16,8 @@ case class Podcast(
     episodeUrl: Option[URL],
     episodeNumber: Option[Int],
     comments: Option[HtmlContent],
+    // What the podcast says about the episode, as opposed to what I think of it
+    description: Option[HtmlContent] = None,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
@@ -45,7 +47,8 @@ object Podcast {
       episodeName = episodeNode.text.trim,
       episodeUrl = Option((episodeNode \@ "url").trim).filter(_.nonEmpty).map(Url.parse),
       episodeNumber = Option((episodeNode \@ "number").trim).filter(_.nonEmpty).map(_.toInt),
-      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption)
+      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption),
+      description = Parsing.commentsFromNodeChildren((rootNode \\ "description").headOption)
     )
   }
 }
