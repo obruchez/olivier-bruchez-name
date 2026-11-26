@@ -51,7 +51,7 @@ object Movie {
 
     val mainTitle = titles.find(_._2.isEmpty).map(_._1).get
     val otherTitles = titles.filter(_._2.nonEmpty) map { case (titleString, languageOption) =>
-      Title(titleString, Locale.of(languageOption.get))
+      Title(titleString, Locale.forLanguageTag(languageOption.get))
     }
 
     Movie(
@@ -60,7 +60,8 @@ object Movie {
       director = (rootNode \\ "director").text.trim,
       title = mainTitle,
       otherTitles = otherTitles,
-      version = Option((rootNode \\ "version").text.trim).filter(_.nonEmpty).map(Locale.of(_)),
+      version =
+        Option((rootNode \\ "version").text.trim).filter(_.nonEmpty).map(Locale.forLanguageTag(_)),
       rating = Parsing.ratingFromString((rootNode \\ "rating").text),
       comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption),
       url = Option((rootNode \\ "url").text.trim).filter(_.nonEmpty).map(Url.parse)
