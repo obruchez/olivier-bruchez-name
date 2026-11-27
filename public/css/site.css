@@ -1364,10 +1364,31 @@ blockquote {
   color: var(--accent);
 }
 
-.post-labels::before {
+.post-labels::before,
+.post-ail::before {
   content: "/";
   margin: 0 0.5rem;
   color: var(--rule);
+}
+
+/* The AI influence level of the post: a small tag, then what it means */
+.post-ail a {
+  display: inline-block;
+  margin-right: 0.4rem;
+  padding: 0.05rem 0.45rem;
+  border: 1px solid currentColor;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+  white-space: nowrap;
+  text-decoration: none;
+  color: inherit;
+}
+
+.post-ail a:hover {
+  color: var(--accent);
 }
 
 .post .prose {

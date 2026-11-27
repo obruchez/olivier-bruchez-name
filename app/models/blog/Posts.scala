@@ -21,6 +21,8 @@ import scala.xml.{Node, XML}
   * @param feedId
   *   identifier of the post in the feed, when it is not its address: the one it had in Blogger's
   *   feed
+  * @param aiInfluenceLevel
+  *   how much an AI had to do with the post, from 0 (not at all) to 6
   */
 case class Post(
     override val date: Partial,
@@ -31,6 +33,7 @@ case class Post(
     cover: Option[String],
     originalUrl: Option[String],
     feedId: Option[String],
+    aiInfluenceLevel: Int = AiInfluenceLevel.Default,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false
@@ -62,6 +65,9 @@ object Post {
       cover = Option((node \ "image").text.trim).filter(_.nonEmpty),
       originalUrl = Option((node \ "original").text.trim).filter(_.nonEmpty),
       feedId = Option((node \ "id").text.trim).filter(_.nonEmpty),
+      aiInfluenceLevel = (node \ "ail").text.trim.toIntOption
+        .filter(AiInfluenceLevel.isValid)
+        .getOrElse(AiInfluenceLevel.Default),
       itemUrl = Some(routes.BlogPostsController.blogPost(path).url)
     )
   }

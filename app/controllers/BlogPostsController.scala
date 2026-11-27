@@ -37,10 +37,21 @@ class BlogPostsController @Inject() (implicit
                 // Disqus knows a post that came from Blogger by the address it had there
                 val canonicalUrl = s"https://${request.host}${post.url}"
                 val commentsUrl = post.originalUrl.getOrElse(canonicalUrl)
+                // The AI influence level is given in the reader's language rather than the post's
+                val french = request.acceptLanguages.headOption.exists(_.language == "fr")
                 Ok(
                   views.html
-                    .blogPost(post.page, post, html, newer, older, canonicalUrl, commentsUrl)
-                )
+                    .blogPost(
+                      post.page,
+                      post,
+                      html,
+                      newer,
+                      older,
+                      canonicalUrl,
+                      commentsUrl,
+                      french
+                    )
+                ).withHeaders(VARY -> ACCEPT_LANGUAGE)
               case None =>
                 InternalServerError(views.html.error(post.page))
             }
