@@ -26,7 +26,16 @@
     <actor>Marie-Evane Schallenberger</actor>
     <rating>5.0</rating>
     <comments>On est projeté dans un univers singulier, entre le burlesque et le côté inquiétant des masques. Il y a ce dilemme moral central à la pièce, jamais complètement résolu, l'argent, la corruption, la déresponsabilisation collective. C'est très prenant.</comments>
-    <image>La Visite de la vieille dame.jpg</image>
+    <image kind="poster" url="https://www.tkm.ch/le-tkm/archives/affiches-de-saison/">La Visite de la vieille dame.jpg</image>
+    <image kind="portrait-photo" url="https://www.tkm.ch/representation/la-visite-de-la-vieille-dame-2/">La Visite de la vieille dame 2.jpg</image>
+    <image>La Visite de la vieille dame 3.jpg</image>
+    <image kind="portrait-photo" url="https://www.tkm.ch/representation/la-visite-de-la-vieille-dame-2/">La Visite de la vieille dame 4.jpg</image>
+    <image kind="stage-photo" credit="David Arraez" url="https://www.tkm.ch/representation/la-visite-de-la-vieille-dame-2/">La Visite de la vieille dame 5.jpg</image>
+    <image kind="stage-photo" credit="David Arraez" url="https://www.tkm.ch/representation/la-visite-de-la-vieille-dame-2/">La Visite de la vieille dame 6.jpg</image>
+    <image kind="stage-photo" credit="David Arraez" url="https://www.tkm.ch/representation/la-visite-de-la-vieille-dame-2/">La Visite de la vieille dame 7.jpg</image>
+    <image kind="stage-photo" credit="David Arraez" url="https://www.tkm.ch/representation/la-visite-de-la-vieille-dame-2/">La Visite de la vieille dame 8.jpg</image>
+    <image kind="stage-photo" credit="Lauren Pasche" url="https://www.tkm.ch/representation/la-visite-de-la-vieille-dame-2/">La Visite de la vieille dame 9.jpg</image>
+    <image kind="stage-photo" credit="Lauren Pasche" url="https://www.tkm.ch/representation/la-visite-de-la-vieille-dame-2/">La Visite de la vieille dame 10.jpg</image>
     <!--
 	Recréation le 22 septembre 2026 au TKM (Teatro Malandro).
 	Assistante à la mise en scène :
@@ -64,7 +73,14 @@
     <actor>Federico Vanni</actor>
     <rating>4.75</rating>
     <comments>Une adaptation déjantée d'un classique du théâtre. Avec du Radiohead et du Starmania, entre autres.</comments>
-    <image>Histoire d'un Cid.jpg</image>
+    <image kind="portrait-photo" url="https://www.offi.fr/theatre/la-piscine-3005/histoire-dun-cid-97356.html">Histoire d'un Cid.jpg</image>
+    <image>Histoire d'un Cid 2.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://www.tnp-villeurbanne.com/spectacle/histoire-dun-cid-24-25/">Histoire d'un Cid 3.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://www.tnp-villeurbanne.com/spectacle/histoire-dun-cid-24-25/">Histoire d'un Cid 4.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://www.tnp-villeurbanne.com/spectacle/histoire-dun-cid-24-25/">Histoire d'un Cid 5.jpg</image>
+    <image kind="stage-photo" credit="Jacques Grison" url="https://www.tnp-villeurbanne.com/spectacle/histoire-dun-cid-23-24/">Histoire d'un Cid 6.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://www.tnp-villeurbanne.com/spectacle/histoire-dun-cid-24-25/">Histoire d'un Cid 7.jpg</image>
+    <image kind="stage-photo" credit="Jacques Grison" url="https://www.tnp-villeurbanne.com/spectacle/histoire-dun-cid-23-24/">Histoire d'un Cid 8.jpg</image>
     <!--
 	D'après Le Cid de Pierre Corneille, adaptation collective du texte, mise en scène Jean Bellorini.
 	Rôle en alternance : Federico Vanni / Luca Iervolino (je ne sais pas lequel jouait le 28.08.2026).
@@ -88,11 +104,17 @@
     <actor>Raphaël Pedroli</actor>
     <rating>4.25</rating>
     <comments>Un spectacle déjanté, entre théâtre et musique, avec quelques participations du public sur scène. Notre fils a beaucoup aimé.</comments>
-    <image>Dracula.jpg</image>
+    <image kind="poster" credit="Alex-B" url="https://batteursdepaves.com/spectacle/dracula/">Dracula.png</image>
+    <image credit="Vincent Guignet">Dracula 2.jpg</image>
+    <image kind="stage-photo" url="https://batteursdepaves.com/spectacle/dracula/">Dracula 3.jpg</image>
+    <image kind="stage-photo" url="https://batteursdepaves.com/spectacle/dracula/">Dracula 4.jpg</image>
+    <image kind="other" credit="Vincent Guignet" url="https://batteursdepaves.com/spectacle/dracula/">Dracula 5.jpg</image>
+    <image kind="other" url="https://batteursdepaves.com/spectacle/dracula/">Dracula 6.jpg</image>
+    <image kind="poster" url="https://www.batteursdepaves.com/dracula">Dracula 7.jpg</image>
     <!--
 	Adaptation libre du roman de Bram Stoker par les compagnies Les Batteurs de Pavés et Les Petits Chanteurs à la Gueule de Bois (création collective, sans metteur en scène unique crédité).
 	Écriture et jeu : Lionel Aebischer, Frédéric Erard, Laurent Lecoultre, Emmanuel Moser, Raphaël Pedroli.
-	Théâtre musical (contrebasse, guitare, clarinette, percussions). Photo © Vincent Guignet.
+	Théâtre musical (contrebasse, guitare, clarinette, percussions).
     -->
   </play>
   <play>
@@ -108,6 +130,12 @@
     <rating>4.5</rating>
     <comments>Une pièce touchante et drôle abordant le rôle de la transformation personnelle et de l'émancipation tardive.</comments>
     <image>La Colocataire.jpg</image>
+    <image kind="stage-photo" credit="Marija Mitrusic" url="https://www.pulloff.ch/la-colocataire/">La Colocataire 2.png</image>
+    <image kind="stage-photo" credit="Marija Mitrusic" url="https://www.pulloff.ch/la-colocataire/">La Colocataire 3.png</image>
+    <image kind="stage-photo" credit="Marija Mitrusic" url="https://www.pulloff.ch/la-colocataire/">La Colocataire 4.png</image>
+    <image kind="stage-photo" credit="Marija Mitrusic" url="https://www.pulloff.ch/la-colocataire/">La Colocataire 5.png</image>
+    <image kind="stage-photo" credit="Marija Mitrusic" url="https://www.pulloff.ch/la-colocataire/">La Colocataire 6.png</image>
+    <image kind="stage-photo" credit="Marija Mitrusic" url="https://www.pulloff.ch/la-colocataire/">La Colocataire 7.png</image>
   </play>
   <play>
     <date>2026-05-24</date>
@@ -121,7 +149,12 @@
     <actor>Jo Neyja</actor>
     <rating>5.25</rating>
     <comments>That was a lot of fun! My wife and I saw the <i>Lion King</i> musical in London in 2007. This French version is well done. The body puppets, masks, and costumes were impressive.</comments>
-    <image>Le Roi Lion.jpg</image>
+    <image kind="poster" url="https://www.offi.fr/theatre/theatre-mogador-2815/le-roi-lion-33928.html">Le Roi Lion.jpg</image>
+    <image kind="stage-photo" url="https://www.stage-entertainment.fr/musicals-shows/le-roi-lion-le-musical-site-officiel">Le Roi Lion 2.jpg</image>
+    <image kind="stage-photo" url="https://www.stage-entertainment.fr/musicals-shows/le-roi-lion-le-musical-site-officiel">Le Roi Lion 3.jpg</image>
+    <image kind="stage-photo" credit="Disney - Photo Brinkhoff and Mogenburg" url="https://www.offi.fr/theatre/theatre-mogador-2815/le-roi-lion-33928.html">Le Roi Lion 4.jpg</image>
+    <image kind="stage-photo" credit="Disney - Photo Brinkhoff and Mogenburg" url="https://www.offi.fr/theatre/theatre-mogador-2815/le-roi-lion-33928.html">Le Roi Lion 5.jpg</image>
+    <image kind="stage-photo" credit="Disney - Photo Brinkhoff and Mogenburg" url="https://www.offi.fr/theatre/theatre-mogador-2815/le-roi-lion-33928.html">Le Roi Lion 6.jpg</image>
   </play>
   <play>
     <date>2026-05-03</date>
@@ -136,7 +169,13 @@
     <actor>Mathilde Soutter</actor>
     <rating>4.5</rating>
     <comments>Une pièce abordant des idées plus difficiles, de manière parfois un peu "cash", tels que les relations difficiles entre parents et enfants, l'adolescence, l'homosexualité, la mort, etc.</comments>
-    <image>Moustique.jpg</image>
+    <image kind="poster" url="https://lepetittheatre.ch/spectacle/moustique/">Moustique.jpg</image>
+    <image credit="Philippe Pache">Moustique 2.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/moustique/">Moustique 3.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/moustique/">Moustique 4.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/moustique/">Moustique 5.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/moustique/">Moustique 6.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/moustique/">Moustique 7.jpg</image>
     <!--
 	Création–coproduction Cie Les Célébrants et Le Petit Théâtre de Lausanne
 	Texte Fabien Arca
@@ -151,7 +190,6 @@
 	Construction Christophe Reichel
 	Peinture Frédéric Baudoin
 	Régie Théo Serez
-	Photo © Philippe Pache
 	Spectacle pour enfants dès 7 ans, durée environ 60 min
     -->
   </play>
@@ -176,7 +214,13 @@
     <actor>Maxence Marmy</actor>
     <rating>4.5</rating>
     <comments>Pas toujours ma tasse de thé (les comédies musicales en général), mais il y avait vraiment de très bonnes choses.</comments>
-    <image>Le grand concert de Broadway.jpg</image>
+    <image kind="poster" url="https://barnabe.ch/cafe-theatre-barnabe/le-grand-concert-de-broadway/">Le grand concert de Broadway.jpg</image>
+    <image>Le grand concert de Broadway 2.jpg</image>
+    <image kind="poster" url="https://barnabe.ch/cafe-theatre-barnabe/le-grand-concert-de-broadway/">Le grand concert de Broadway 3.jpg</image>
+    <image kind="stage-photo" url="https://barnabe.ch/cafe-theatre-barnabe/le-grand-concert-de-broadway/">Le grand concert de Broadway 4.jpg</image>
+    <image kind="stage-photo" url="https://barnabe.ch/cafe-theatre-barnabe/le-grand-concert-de-broadway/">Le grand concert de Broadway 5.jpg</image>
+    <image kind="stage-photo" url="https://barnabe.ch/cafe-theatre-barnabe/le-grand-concert-de-broadway/">Le grand concert de Broadway 6.jpg</image>
+    <image kind="stage-photo" url="https://barnabe.ch/cafe-theatre-barnabe/le-grand-concert-de-broadway/">Le grand concert de Broadway 7.jpg</image>
     <!--
 	Direction Noam Perakis et Gilles Guenat
 	Direction des chœurs Céline Rey
@@ -199,7 +243,13 @@
     <actor>Pascale Vachoux</actor>
     <rating>4.75</rating>
     <comments>Notre première pièce au Pulloff depuis presque une année. Une pièce très prenante sur le couple, son usure, ce que nous cherchons chez notre partenaire, etc.</comments>
-    <image>Petits crimes conjugaux.jpg</image>
+    <image kind="poster" url="https://www.pulloff.ch/petits-crimes-conjugaux/">Petits crimes conjugaux.png</image>
+    <image kind="portrait-photo" url="https://www.pulloff.ch/petits-crimes-conjugaux/">Petits crimes conjugaux 2.jpg</image>
+    <image kind="poster" url="https://lecrevecoeur.ch/produit/petits-crimes-conjugaux-13-01-2026/">Petits crimes conjugaux 3.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.pulloff.ch/petits-crimes-conjugaux/">Petits crimes conjugaux 4.png</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.pulloff.ch/petits-crimes-conjugaux/">Petits crimes conjugaux 5.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://lecrevecoeur.ch/spectacle/petits-crimes-conjugaux/">Petits crimes conjugaux 6.jpg</image>
+    <image kind="other" credit="Carole Parodi" url="https://lecrevecoeur.ch/ (Petits crimes conjugaux show page, 2025-26 season)">Petits crimes conjugaux 7.jpg</image>
     <!--
 	Lumières : Jean-Michel Carrat
 Scénographie : Claire Peverelli
@@ -221,7 +271,15 @@ Administration : Beatrice Cazorla
     <actor>Solange Schifferdecker</actor>
     <rating>4.25</rating>
     <comments>Ma première fois au Petit Théâtre en 2025, alors que j'y étais allé 4 fois en 2024. Une pièce avec marionnettes et caméras. La vidéo est utilisée avec moins de parcimonie que dans une pièce telle que <i>Les Voyages de Gulliver</i>. C'est créatif/inventif et, en même temps, je regrette peut-être d'avoir encore affaire à un écran, alors qu'en général le théâtre est un lieu qui me permet justement d'échapper aux écrans, qui font partie de mon quotidien.</comments>
-    <image>Brocéliande.jpg</image>
+    <image kind="poster" url="https://lepetittheatre.ch/wp-json/wp/v2/media?search=LPT_25-26_3">Brocéliande.jpg</image>
+    <image>Brocéliande 2.jpg</image>
+    <image kind="portrait-photo" url="https://lepetittheatre.ch/wp-json/wp/v2/media?search=broceliande">Brocéliande 3.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/broceliande/">Brocéliande 4.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/broceliande/">Brocéliande 5.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/broceliande/">Brocéliande 6.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/broceliande/">Brocéliande 7.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/broceliande/">Brocéliande 8.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/broceliande/">Brocéliande 9.jpg</image>
     <!--
 	Création–coproduction
 
@@ -253,7 +311,14 @@ Administration : Beatrice Cazorla
     <actor>Gilles Privat</actor>
     <rating>5.0</rating>
     <comments>Une comédie d'après William Shakespeare. Enfin presque. C'était bien loufoque. Je m'aperçois que j'avais déjà vu Gilles Privat dans <i>Serial Lover</i> au cinéma en 1998.</comments>
-    <image>Presque Hamlet.jpg</image>
+    <image kind="poster" url="https://www.tkm.ch/le-tkm/archives/affiches-de-saison/">Presque Hamlet.jpg</image>
+    <image>Presque Hamlet 2.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://21-26.theatredecarouge.ch/spectacle/presque-hamlet/">Presque Hamlet 3.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://www.tkm.ch/representation/presque-hamlet/">Presque Hamlet 4.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://www.tkm.ch/representation/presque-hamlet/">Presque Hamlet 5.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://www.tkm.ch/representation/presque-hamlet/">Presque Hamlet 6.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://21-26.theatredecarouge.ch/spectacle/presque-hamlet/">Presque Hamlet 7.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://21-26.theatredecarouge.ch/spectacle/presque-hamlet/">Presque Hamlet 8.jpg</image>
     <!--
 	Univers sonore
 	Frank Frenzy
@@ -317,6 +382,12 @@ Administration : Beatrice Cazorla
     <rating>4.5</rating>
     <comments>Assez similaire à <i>Robin des Bois</i>, vu en début d'année, également avec notre fils. C'est définitivement divertissant.</comments>
     <image>Jules César.jpg</image>
+    <image kind="stage-photo" url="https://barnabe.ch/cafe-theatre-barnabe/julescesar/">Jules César 2.jpg</image>
+    <image kind="stage-photo" url="https://barnabe.ch/cafe-theatre-barnabe/julescesar/">Jules César 3.jpg</image>
+    <image kind="stage-photo" url="https://barnabe.ch/cafe-theatre-barnabe/julescesar/">Jules César 4.jpg</image>
+    <image kind="stage-photo" url="https://barnabe.ch/cafe-theatre-barnabe/julescesar/">Jules César 5.jpg</image>
+    <image kind="stage-photo" credit="Timothy Cuenat" url="https://barnabe.ch/cafe-theatre-barnabe/julescesar/">Jules César 6.jpg</image>
+    <image kind="stage-photo" credit="Timothy Cuenat" url="https://barnabe.ch/cafe-theatre-barnabe/julescesar/">Jules César 7.jpg</image>
     <!--
 	Direction vocale Céline Rey | Direction musicale Vincent Kessi et Olivier Kessi | Chorégraphies Gilles Guenat | Direction technique Florian Zaramella | Scénographie Noam Perakis et Corentin Meige | Construction et décors Corentin Meige, Gabriel Liechti, Michal Dráb, Gilles Meystre, Diane Muller, Linda Boschung, Charline Henry, Françoise Bach Barras, Sylvain Geinoz, Nicolas Geinoz, Florian Zaramella, Gabriel Liechti| Création lumières Philippe Schnider | Régie lumières Philippe Schnider et Sylvain Geinoz | Création son Benoît Boulian | Régie son Benoît Boulian et Yoan Motta | Création vidéos : Sylvain Geinoz et Hector Wilmot | Plateau Florian Zaramella, Gabriel Liechti, Lucile Brügger, Damien Garnerie et Corentin Scheoni  Vol Scène-Concept | Costumes Elodie Belin | Orchestre Direction musicale et trompette/bugle/trompette piccolo : Vincent Kessi / Saxophones/clarinette : Olivier Kessi et Joël Musy / Trombones : Cyprien Gruffel et Ross Butcher / Guitares : Stefano Rana / Claviers : Allan Broomfield et  Sidonie Cholat / Basse : Nick Ryckx et Sacha Dumais / Batterie : Vivien Hochstätter et Sébastien Chave Production Fondation Barnabé et Association Cotescene
     -->
@@ -331,7 +402,16 @@ Administration : Beatrice Cazorla
     <actor>Alison Dechamps</actor>
     <rating>5.25</rating>
     <comments>Une pièce très forte, des comédiens très présents, une mise en scène astucieuse, autour des thèmes de la crise climatique, de la colonisation spatiale, des relations intergénérationnelles, du rôle de la mémoire et de l'histoire, de l'oubli, etc. La fin était très émouvante.</comments>
-    <image>La Distance.jpg</image>
+    <image kind="programme" url="https://www.offi.fr/theatre/theatre-71-3268/la-distance-101801.html">La Distance.jpg</image>
+    <image>La Distance 2.jpg</image>
+    <image kind="portrait-photo" url="https://vidy.ch/fr/evenement/tiago-rodrigues-la-distance/">La Distance 3.jpg</image>
+    <image kind="portrait-photo" url="https://www.offi.fr/theatre/theatre-71-3268/la-distance-101801.html">La Distance 4.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage / Festival d'Avignon" url="https://festival-avignon.com/fr/edition-2025/programmation/la-distance-351241">La Distance 5.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage / Festival d'Avignon" url="https://festival-avignon.com/fr/edition-2025/programmation/la-distance-351241">La Distance 6.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage / Festival d'Avignon" url="https://festival-avignon.com/fr/edition-2025/programmation/la-distance-351241">La Distance 7.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage / Festival d'Avignon" url="https://festival-avignon.com/fr/edition-2025/programmation/la-distance-351241">La Distance 8.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage / Festival d'Avignon" url="https://festival-avignon.com/fr/edition-2025/programmation/la-distance-351241">La Distance 9.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage / Festival d'Avignon" url="https://festival-avignon.com/fr/edition-2025/programmation/la-distance-351241">La Distance 10.jpg</image>
     <!--
 	Traduction
 	Thomas Resendes
@@ -379,7 +459,14 @@ Administration : Beatrice Cazorla
     <actor>Maxime Tshibangu</actor>
     <rating>5.25</rating>
     <comments>Une excellente surprise. On nous avait avertit que c'était une pièce à propos de l'amour. Je m'attendais à quelque chose d'un peu mièvre. La pièce est au contraire très intense, à tour de rôle comique, sombre ou choquante. Vingt scène indépendantes, dont la première est un extrait de <i>Scènes de la vie conjugale</i> d'Ingmar Bergman, que j'avais vu en 2022.</comments>
-    <image>La réunification des deux Corées.jpg</image>
+    <image derived="cropped" from="La réunification des deux Corées.jpg" crop="84.3 50 1">La réunification des deux Corées (cropped).jpg</image>
+    <image kind="stage-photo" credit="Agathe Pommerat" url="https://theatredujorat.ch/fin-de-saison-2025-avec-la-reunification-des-deux-corees-de-joel-pommerat/">La réunification des deux Corées.jpg</image>
+    <image kind="stage-photo" credit="Elizabeth Carecchio" url="https://www.sortiraparis.com/scenes/theatre/articles/307204-la-reunification-des-deux-corees-la-piece-de-joel-pommerat-notre-critique">La réunification des deux Corées 2.jpg</image>
+    <image kind="stage-photo" credit="Agathe Pommerat" url="https://theatredujorat.ch/fin-de-saison-2025-avec-la-reunification-des-deux-corees-de-joel-pommerat/">La réunification des deux Corées 3.jpg</image>
+    <image kind="stage-photo" credit="Agathe Pommerat" url="https://theatredujorat.ch/fin-de-saison-2025-avec-la-reunification-des-deux-corees-de-joel-pommerat/">La réunification des deux Corées 4.jpg</image>
+    <image kind="stage-photo" credit="Agathe Pommerat" url="https://theatredujorat.ch/fin-de-saison-2025-avec-la-reunification-des-deux-corees-de-joel-pommerat/">La réunification des deux Corées 5.jpg</image>
+    <image kind="stage-photo" credit="Agathe Pommerat" url="https://theatredujorat.ch/fin-de-saison-2025-avec-la-reunification-des-deux-corees-de-joel-pommerat/">La réunification des deux Corées 6.jpg</image>
+    <image kind="other" credit="Agathe Pommerat" url="https://theatredujorat.ch/fin-de-saison-2025-avec-la-reunification-des-deux-corees-de-joel-pommerat/">La réunification des deux Corées 7.jpg</image>
     <!--
 	Scénographie et lumière Éric Soyer
 	Direction technique Emmanuel Abate
@@ -428,6 +515,8 @@ Administration : Beatrice Cazorla
     <rating>3.75</rating>
     <comments>Un théâtre immersif pour les enfants. Les comédiens étaient un peu inégaux, mais, globalement, c'était "pas mal". L'environnement, les jardins du Château de Vullierens, était très sympathique. Il faudra que nous y retournions.</comments>
     <image>Alice revient au Jardin des Merveilles.jpg</image>
+    <image kind="poster" url="https://lunidea.com/ (media library, uploaded 2025-04-13, file titled 'Little deer')">Alice revient au Jardin des Merveilles 2.jpg</image>
+    <image kind="stage-photo" production="other" credit="Christophe Cosset" url="http://web.archive.org/web/20250420110121/https://www.chateauvullierens.ch/alice/">Alice revient au Jardin des Merveilles 3.jpg</image>
   </play>
   <play>
     <date>2025-08-24</date>
@@ -440,6 +529,12 @@ Administration : Beatrice Cazorla
     <rating>4.5</rating>
     <comments>Nous avions préparé notre fils à cette comédie musicale avec le film de Tim Burton, vu quelques semaines plus tôt. C'était plaisant, quoique clairement plus ciblé pour un jeune public que d'autres productions du Théâtre Barnabé.</comments>
     <image>Charlie et la Chocolaterie.jpg</image>
+    <image kind="other" url="https://barnabe.ch/cafe-theatre-barnabe/charlie/">Charlie et la Chocolaterie 2.jpg</image>
+    <image kind="stage-photo" credit="T. Cuenat" url="https://barnabe.ch/cafe-theatre-barnabe/charlie/">Charlie et la Chocolaterie 3.jpg</image>
+    <image kind="stage-photo" credit="T. Cuenat" url="https://barnabe.ch/cafe-theatre-barnabe/charlie/">Charlie et la Chocolaterie 4.jpg</image>
+    <image kind="stage-photo" credit="T. Cuenat" url="https://barnabe.ch/cafe-theatre-barnabe/charlie/">Charlie et la Chocolaterie 5.jpg</image>
+    <image kind="stage-photo" credit="T. Cuenat" url="https://barnabe.ch/cafe-theatre-barnabe/charlie/">Charlie et la Chocolaterie 6.jpg</image>
+    <image kind="stage-photo" credit="T. Cuenat" url="https://barnabe.ch/cafe-theatre-barnabe/charlie/">Charlie et la Chocolaterie 7.jpg</image>
     <!--
 	Chansons du film écrites par Leslie Bricusse, Anthony Newlay | Musique : Marc Shaiman | Lyrics : Scott Wittman, Marc Shaiman | Chorégraphies : Cyril Tassi | Direction des choeurs : Lorie Guillod | Direction technique : Florian Zaramella et Philippe Schnider | Décors : Gilles Meystre, Michal Dráb, Diane Muller, Linda Boschung, Françoise Bach-Barras | Son : Benoît Boulian | Adaptation française : Ludovic-Alexandre Vidal et Philippe Hersen | Création et régies lumière : Philippe Schnider | Plateau : Florian Zaramella, Gilles Meystre et Sylvain Geinoz | Costumes : Elodie Belin, Oleksander Borodin et Céline Bovet | Production : Théâtre Barnabé, en accord avec l’Agence Drama – Paris (www.dramaparis.com) pour le compte de Music Theatre International (www.mtishows.eu). L’ensemble du matériel musical autorisé est également fourni par MTI – www.mtishows.eu
     -->
@@ -456,6 +551,11 @@ Administration : Beatrice Cazorla
     <rating>5.0</rating>
     <comments>On plonge dans la tête de Gustave Flaubert, en train d'écrire <i>Madame Bovary</i>, et dans sa relation avec Louise Colet, avec une Emma Bovary incarnée sur scène. C'est original et très bien joué.</comments>
     <image>Emma, c’est moi !.png</image>
+    <image kind="stage-photo" credit="Nicéphore" url="https://www.pulloff.ch/emma-cest-moi/">Emma, c’est moi ! 2.png</image>
+    <image kind="stage-photo" credit="Nicéphore" url="https://www.pulloff.ch/emma-cest-moi/">Emma, c’est moi ! 3.jpg</image>
+    <image kind="stage-photo" credit="Nicéphore" url="https://www.pulloff.ch/emma-cest-moi/">Emma, c’est moi ! 4.jpg</image>
+    <image kind="stage-photo" credit="Nicéphore" url="https://www.pulloff.ch/emma-cest-moi/">Emma, c’est moi ! 5.png</image>
+    <image kind="stage-photo" credit="Nicéphore" url="https://www.pulloff.ch/emma-cest-moi/">Emma, c’est moi ! 6.png</image>
     <!--
 	scénographie : Hervé Audibert
     -->
@@ -469,7 +569,17 @@ Administration : Beatrice Cazorla
     <actor>Marc Oosterhoff</actor>
     <rating>4.25</rating>
     <comments>Notre fils de 6 ans et demi a beaucoup aimé. Il y avait quelques longueurs. Sinon de l'humour absurde, de la magie, de l'acrobatie. C'était définitivement original.</comments>
-    <image>Préparation pour un miracle.jpg</image>
+    <image kind="programme" url="https://www.ciemoost.com/spectacle/preparation-pour-un-miracle-2023/">Préparation pour un miracle.jpg</image>
+    <image>Préparation pour un miracle 2.jpg</image>
+    <image kind="portrait-photo" url="https://vidy.ch/fr/evenement/preparation-pour-un-miracle-2/">Préparation pour un miracle 3.jpg</image>
+    <image kind="portrait-photo" url="https://vidy.ch/fr/evenement/preparation-pour-un-miracle-2/">Préparation pour un miracle 4.jpg</image>
+    <image kind="stage-photo" credit="Yuri Pires Tavares" url="https://vidy.ch/fr/evenement/preparation-pour-un-miracle-2/">Préparation pour un miracle 5.jpg</image>
+    <image kind="stage-photo" credit="Yuri Pires Tavares" url="https://vidy.ch/fr/evenement/preparation-pour-un-miracle-2/">Préparation pour un miracle 6.jpg</image>
+    <image kind="stage-photo" credit="Yuri Pires Tavares" url="https://vidy.ch/fr/evenement/preparation-pour-un-miracle-2/">Préparation pour un miracle 7.jpg</image>
+    <image kind="stage-photo" credit="Yuri Pires Tavares" url="https://vidy.ch/fr/evenement/preparation-pour-un-miracle-2/">Préparation pour un miracle 8.jpg</image>
+    <image kind="stage-photo" credit="Yuri Pires Tavares" url="https://vidy.ch/fr/evenement/preparation-pour-un-miracle-2/">Préparation pour un miracle 9.jpg</image>
+    <image kind="other" url="https://www.ciemoost.com/preparation-pour-un-miracle/">Préparation pour un miracle 10.jpg</image>
+    <image kind="other" credit="Yuri Pires Tavares" url="https://vidy.ch/fr/evenement/preparation-pour-un-miracle-2/">Préparation pour un miracle 11.jpg</image>
     <!--
 	Assistante et collaboration artistique
 	Latifeh Hadji
@@ -549,6 +659,8 @@ Administration : Beatrice Cazorla
     <rating>4.5</rating>
     <comments>Une comédie musicale très loufoque vue avec notre fils de 6 ans et demi. Il a aimé, mais le langage était probablement un peu trop fleuri pour son âge... J'adore cette salle atypique. Nous étions au balcon, sous le toit, près des poutres.</comments>
     <image>Robin des Bois.jpg</image>
+    <image kind="other" url="https://barnabe.ch/ (media library, uploaded 2024-11)">Robin des Bois 2.jpg</image>
+    <image kind="other" url="https://www.le-courrier.ch/60-ans-de-convergence-vers-barnabe/">Robin des Bois 3.jpg</image>
     <!--
 	Livret, scénographie et mise en scène Noam Perakis | Collaboration au livret et Assistanat à la mise en scène Nathan Pannatier et Giliane Béguin | Paroles et direction vocale Céline Rey | Direction musicale Julien Fontaine | Chorégraphies Gilles Guenat | Direction technique Florian Zaramella et Philippe Schnider | Décors et technique Corentin Meige, Michal Dráb, Gilles Meystre, Sarah Zubic, Françoise Bach, André Bernet, Maxime Rey, Irina De Faveri, Nicolas Geinoz, David Gorjao, Emmanuel Franz et Michel Conne | Vol Scène-Concept | Vidéo Sylvain Geinoz | Costumes Elodie Belin et Céline Bovet assistées de Léa Schrago | Perruques Maureen Béguin | Création et régie lumière Philippe Schnider | Création son Fabien Ayer et Benoît Boulian | Régie son Benoît Boulian et Yoan Motta | Plateau Florian Zaramella, Gabriel Liechti, Sylvain Geinoz, Arthur Pasquier, Valentin Savio, Elise Pelizzari | Orchestre Julien Fontaine, Sébastien Chave, Sidonie Cholat, Yves Leyvraz, Artur Papp, Nick Ryckx et Corentin Schoeni  | Production Association Cotescene et Fondation Barnabé
     -->
@@ -584,6 +696,7 @@ Administration : Beatrice Cazorla
     <rating>4.0</rating>
     <comments>Notre premier retour au théâtre 2.21 depuis... 2009 ! Cette fois-ci aussi pour une pièce décalée, si je me souviens bien. Difficile à suivre/comprendre.</comments>
     <image>Peut-être braconne-t-elle.jpg</image>
+    <image kind="other" url="http://web.archive.org/web/20241106041640/https://theatre221.ch/spectacle/609/peut-%C3%AAtre-braconne-t-elle">Peut-être braconne-t-elle 2.jpg</image>
   </play>
   <play>
     <date>2024-12-08</date>
@@ -600,7 +713,16 @@ Administration : Beatrice Cazorla
     <actor>Kim Sélamet</actor>
     <rating>4.5</rating>
     <comments>Un conte musical sur fond de cirque.</comments>
-    <image>Lala et le cirque du vent.jpg</image>
+    <image kind="poster" url="https://lepetittheatre.ch/wp-json/wp/v2/media?search=LPT_24-25">Lala et le cirque du vent.jpg</image>
+    <image>Lala et le cirque du vent 2.jpg</image>
+    <image kind="portrait-photo" url="https://lepetittheatre.ch/wp-json/wp/v2/media?search=cirque+du+vent">Lala et le cirque du vent 3.jpg</image>
+    <image kind="other" credit="DR" url="https://lepetittheatre.ch/lala-illustration_dr/">Lala et le cirque du vent 4.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/lala-et-le-cirque-du-vent/">Lala et le cirque du vent 5.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/lala-et-le-cirque-du-vent/">Lala et le cirque du vent 6.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/lala-et-le-cirque-du-vent/">Lala et le cirque du vent 7.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/lala-et-le-cirque-du-vent/">Lala et le cirque du vent 8.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/lala-et-le-cirque-du-vent/">Lala et le cirque du vent 9.jpg</image>
+    <image kind="programme" url="https://lepetittheatre.ch/wp-content/uploads/2024/11/LALA-ET-LE-CIRQUE-DU-VENT-dossier-de-presse.pdf">Lala et le cirque du vent 10.jpg</image>
     <!--
 	Scénographie
 	Neda Loncarevic
@@ -659,7 +781,15 @@ Administration : Beatrice Cazorla
     <actor>Dominique Reymond</actor>
     <rating>4.5</rating>
     <comments>Une mise en scène très dépouillée. Un peu trop, peut-être ? J'ai eu de la peine à suivre. Certains éléments étaient bien trouvés, pourtant (les comédiens dans et autour du public, etc.).</comments>
-    <image>L'Amante anglaise.jpg</image>
+    <image derived="cropped" from="L'Amante anglaise.jpg" crop="50 50 0.28">L'Amante anglaise (cropped).jpg</image>
+    <image kind="other" credit="Patrick Fouque" url="https://vidy.ch/fr/evenement/lamante-anglaise/">L'Amante anglaise.jpg</image>
+    <image kind="programme" url="https://www.vidy.ch/fr/evenement/lamante-anglaise/">L'Amante anglaise 2.jpg</image>
+    <image kind="stage-photo" credit="Sébastien Agnetti" url="https://vidy.ch/fr/evenement/lamante-anglaise/">L'Amante anglaise 3.jpg</image>
+    <image kind="stage-photo" credit="Sébastien Agnetti" url="https://vidy.ch/fr/evenement/lamante-anglaise/">L'Amante anglaise 4.jpg</image>
+    <image kind="stage-photo" url="https://admin.vidy.ch/ (media library, uploaded 2024-12-16)">L'Amante anglaise 5.jpg</image>
+    <image kind="stage-photo" url="https://admin.vidy.ch/ (media library, uploaded 2024-12-16)">L'Amante anglaise 6.jpg</image>
+    <image kind="stage-photo" url="https://admin.vidy.ch/ (media library, uploaded 2024-12-16)">L'Amante anglaise 7.jpg</image>
+    <image kind="stage-photo" url="https://admin.vidy.ch/ (media library, uploaded 2024-12-16)">L'Amante anglaise 8.jpg</image>
     <!--
 	Dramaturgie
 	Olivia Barron
@@ -693,6 +823,12 @@ Administration : Beatrice Cazorla
     <rating>4.75</rating>
     <comments>Une pièce sur les apparences, la différence, les stéréotypes, etc. Encore une belle création au Petit Théâtre.</comments>
     <image>Lavomatic.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/lavomatic/">Lavomatic 2.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/lavomatic/">Lavomatic 3.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/lavomatic/">Lavomatic 4.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/lavomatic/">Lavomatic 5.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/lavomatic/">Lavomatic 6.jpg</image>
+    <image kind="stage-photo" credit="Planfilms" url="https://lepetittheatre.ch/spectacle/lavomatic/">Lavomatic 7.jpg</image>
     <!--
     Création – compagnie
 	Cie Sandra Gaudin
@@ -744,7 +880,17 @@ Administration : Beatrice Cazorla
     <actor>Marie-Evane Schallenberger</actor>
     <rating>4.75</rating>
     <comments>Encore une adaptation déjantée. Peut-être un peu trop. Des explosions, des chansons, de l'humour absurde. En principe, j'aurais dû bien aimer. La fatigue, peut-être ? On était peut-être un peu trop constamment dans la démesure.</comments>
-    <image>Les Fourberies de Scapin.jpg</image>
+    <image kind="poster" url="https://www.tkm.ch/wp-json/wp/v2/media?search=scapin">Les Fourberies de Scapin.png</image>
+    <image kind="stage-photo" credit="Lauren Pasche" url="https://www.tkm.ch/pratique/espace-pro/diffusion-presse/">Les Fourberies de Scapin 2.jpg</image>
+    <image kind="stage-photo" credit="Lauren Pasche" url="https://www.tkm.ch/pratique/espace-pro/diffusion-presse/">Les Fourberies de Scapin 3.jpg</image>
+    <image kind="stage-photo" credit="Lauren Pasche" url="https://www.tkm.ch/pratique/espace-pro/diffusion-presse/">Les Fourberies de Scapin 4.jpg</image>
+    <image kind="stage-photo" credit="Lauren Pasche" url="https://www.tkm.ch/representation/les-fourberies-de-scapin-3/">Les Fourberies de Scapin 5.jpg</image>
+    <image kind="stage-photo" credit="Lauren Pasche" url="https://www.tkm.ch/representation/les-fourberies-de-scapin-3/">Les Fourberies de Scapin 6.jpg</image>
+    <image kind="stage-photo" credit="Lauren Pasche" url="https://www.tkm.ch/representation/les-fourberies-de-scapin-3/">Les Fourberies de Scapin 7.jpg</image>
+    <image kind="programme" url="https://www.tkm.ch/representation/les-fourberies-de-scapin-3/">Les Fourberies de Scapin 8.png</image>
+    <image kind="stage-photo" url="https://www.tkm.ch/representation/les-fourberies-de-scapin-3/">Les Fourberies de Scapin 9.jpg</image>
+    <image kind="stage-photo" credit="Lauren Pasche" url="https://www.tkm.ch/representation/les-fourberies-de-scapin-3/">Les Fourberies de Scapin 10.jpg</image>
+    <image>Les Fourberies de Scapin 11.jpg</image>
     <!--
 	Assistanat à la mise en scène :
 	Marie Robert
@@ -812,7 +958,12 @@ Administration : Beatrice Cazorla
     <actor>François Monteverde</actor>
     <rating>4.75</rating>
     <comments>Une comédie musicale à propos de la sorcellerie, dans un temple, un dimanche. L'histoire était un peu prévisible, mais très bien mise en scène, de manière spectaculaire.</comments>
+    <image derived="cropped" from="Sorciere.jpg" crop="45.5 50 1">Sorciere (cropped).jpg</image>
     <image>Sorciere.jpg</image>
+    <image kind="portrait-photo" url="https://sorciere-lemusical.ch/le-spectacle/en-images">Sorciere 2.jpg</image>
+    <image kind="portrait-photo" url="https://sorciere-lemusical.ch/le-spectacle/en-images">Sorciere 3.jpg</image>
+    <image kind="stage-photo" credit="Julie Masson" url="https://www.letemps.ch/articles/a-montreux-le-phenomene-sorciere-ensorcelle">Sorciere 4.jpg</image>
+    <image kind="stage-photo" url="https://www.sierretourisme.ch/en/P198884/events/witch-the-musical">Sorciere 5.jpg</image>
   </play>
   <play>
     <date>2024-08-23</date>
@@ -831,7 +982,14 @@ Administration : Beatrice Cazorla
     <actor>Simon Wauters</actor>
     <rating>5.0</rating>
     <comments>Une adaptation complètement loufoque de cette pièce de Shakespeare que je ne connaissais pas. L'utilisation des marionettes participe à introduire un côté humoristique, mais aussi très perturbant.</comments>
-    <image>Le Songe d'une nuit d'été.jpg</image>
+    <image kind="portrait-photo" url="https://pointzero.be/songe-d-une-nuit-d-ete/">Le Songe d'une nuit d'été.jpg</image>
+    <image>Le Songe d'une nuit d'été 2.jpg</image>
+    <image kind="portrait-photo" url="https://pointzero.be/songe-d-une-nuit-d-ete/">Le Songe d'une nuit d'été 3.jpg</image>
+    <image kind="stage-photo" url="https://pointzero.be/songe-d-une-nuit-d-ete/">Le Songe d'une nuit d'été 4.jpg</image>
+    <image kind="stage-photo" credit="Véronique Vercheval" url="https://pointzero.be/songe-d-une-nuit-d-ete/">Le Songe d'une nuit d'été 5.jpg</image>
+    <image kind="stage-photo" credit="Véronique Vercheval" url="https://pointzero.be/songe-d-une-nuit-d-ete/">Le Songe d'une nuit d'été 6.jpg</image>
+    <image kind="stage-photo" credit="Véronique Vercheval" url="https://pointzero.be/songe-d-une-nuit-d-ete/">Le Songe d'une nuit d'été 7.jpg</image>
+    <image kind="stage-photo" credit="Véronique Vercheval" url="https://pointzero.be/songe-d-une-nuit-d-ete/">Le Songe d'une nuit d'été 8.jpg</image>
     <!--
 	Assistanat à la mise en scène Lucile Vignolles
 	Musique Boris Gronemberger
@@ -865,7 +1023,13 @@ Administration : Beatrice Cazorla
     <actor>Cécile Brune</actor>
     <rating>5.25</rating>
     <comments>Une superbe adaptation déjantée de cette oeuvre de Jules Vernes, dans un théâtre que nous découvrions avec ma femme et mon fils.</comments>
-    <image>20’000 Lieues sous les mers.jpg</image>
+    <image kind="portrait-photo" url="https://www.offi.fr/theatre/theatre-de-la-porte-saint-martin-3023/20000-lieues-sous-les-mers-57685.html">20’000 Lieues sous les mers.jpg</image>
+    <image>20’000 Lieues sous les mers 2.jpg</image>
+    <image kind="stage-photo" credit="Fabrice Robin" url="https://www.mc2grenoble.fr/spectacle/20-000-lieues-sous-les-mers/2024-05-29/">20’000 Lieues sous les mers 3.jpg</image>
+    <image kind="stage-photo" credit="Brigitte Enguérand" url="https://points-communs.com/saison-2324/20-000-lieues-sous-les-mers">20’000 Lieues sous les mers 4.jpg</image>
+    <image kind="stage-photo" credit="Brigitte Enguérand" url="https://theatredujorat.ch/spectacle/20-000-lieues-sous-les-mers/">20’000 Lieues sous les mers 5.jpg</image>
+    <image kind="stage-photo" credit="Fabrice Robin" url="https://www.mc2grenoble.fr/spectacle/20-000-lieues-sous-les-mers/2024-05-29/">20’000 Lieues sous les mers 6.jpg</image>
+    <image kind="stage-photo" credit="Fabrice Robin" url="https://www.mc2grenoble.fr/spectacle/20-000-lieues-sous-les-mers/2024-05-29/">20’000 Lieues sous les mers 7.jpg</image>
     <!--
 	Scénographie et costumes Éric Ruf
 	Lumières Pascal Laajili
@@ -889,7 +1053,13 @@ Administration : Beatrice Cazorla
     <actor>Yvan Richardet</actor>
     <rating>5.25</rating>
     <comments>Encore un excellent spectacle, autant pour les enfants que pour les parents, au Petit Théâtre de Lausanne. La vidéo (en direct ou non) était bien intégrée au reste du spectacle, de manière inventive.</comments>
-    <image>Les Voyages de Gulliver.jpg</image>
+    <image kind="poster" url="https://lepetittheatre.ch/spectacle/les-voyages-de-gulliver/">Les Voyages de Gulliver.jpg</image>
+    <image>Les Voyages de Gulliver 2.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/les-voyages-de-gulliver/">Les Voyages de Gulliver 3.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/les-voyages-de-gulliver/">Les Voyages de Gulliver 4.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/les-voyages-de-gulliver/">Les Voyages de Gulliver 5.jpg</image>
+    <image kind="other" url="https://lepetittheatre.ch/spectacle/les-voyages-de-gulliver/">Les Voyages de Gulliver 6.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/les-voyages-de-gulliver/">Les Voyages de Gulliver 7.jpg</image>
     <!--
 	Musique
 	Joséphine Maillefer
@@ -933,7 +1103,14 @@ Administration : Beatrice Cazorla
     <actor>Nina Richard</actor>
     <rating>4.5</rating>
     <comments>Une "pièce" (danse, musique, ventriloquie) bien dans l'esprit de Vidy, vue avec notre fils de presque 6 ans. Un bon moment, bien décalé, suivi d'un échange très ludique avec le public.</comments>
-    <image>Sacs à Murmures.jpg</image>
+    <image kind="portrait-photo" url="https://yasminehugonnet.com/sacsamurmures2/">Sacs à Murmures.jpg</image>
+    <image>Sacs à Murmures 2.jpg</image>
+    <image kind="stage-photo" credit="Lechat" url="https://admin.vidy.ch/ (media library, uploaded 2024-04-17)">Sacs à Murmures 3.jpg</image>
+    <image kind="stage-photo" credit="Lechat" url="https://yasminehugonnet.com/sacsamurmures2/">Sacs à Murmures 4.jpg</image>
+    <image kind="stage-photo" credit="Lechat" url="https://yasminehugonnet.com/sacsamurmures2/">Sacs à Murmures 5.jpg</image>
+    <image kind="stage-photo" credit="Lechat" url="https://yasminehugonnet.com/sacsamurmures2/">Sacs à Murmures 6.jpg</image>
+    <image kind="stage-photo" credit="Anne-Laure Lechat" url="https://vidy.ch/fr/evenement/les-porte-voix-junior/">Sacs à Murmures 7.jpg</image>
+    <image kind="stage-photo" url="https://admin.vidy.ch/ (media library, uploaded 2024-03-12)">Sacs à Murmures 8.jpg</image>
     <!--
 	Collaboration artistique et composition musicale
 	Michael Nick
@@ -972,7 +1149,13 @@ Administration : Beatrice Cazorla
     <actor>Raphaël Tschudi</actor>
     <rating>4.25</rating>
     <comments>Pas une mauvaise pièce, mais un peu trop "linéaire" et factuel (?) à mon goût.</comments>
-    <image>Zürich - Petrograd.png</image>
+    <image kind="poster" url="https://www.pulloff.ch/eg-2023-2024-zurich/">Zürich - Petrograd.jpg</image>
+    <image kind="stage-photo" credit="Brigou" url="https://lepommier.ch/event/780">Zürich - Petrograd 2.jpg</image>
+    <image kind="stage-photo" credit="Brigou" url="https://lepommier.ch/event/780">Zürich - Petrograd 3.jpg</image>
+    <image kind="stage-photo" credit="Brigou" url="https://lepommier.ch/event/780">Zürich - Petrograd 4.jpg</image>
+    <image kind="stage-photo" credit="Brigou" url="https://lepommier.ch/event/780">Zürich - Petrograd 5.jpg</image>
+    <image kind="stage-photo" credit="Brigou" url="https://lepommier.ch/event/780">Zürich - Petrograd 6.jpg</image>
+    <image>Zürich - Petrograd 7.png</image>
     <!--
 	costumes : Hervé Broillet
 	décors : Yvan Schlatter
@@ -990,7 +1173,15 @@ Administration : Beatrice Cazorla
     <actor>Stéphane Rentznik</actor>
     <rating>4.75</rating>
     <comments>Une pièce très sympa et déjantée, vue avec mon fils.</comments>
-    <image>Track Attack.jpg</image>
+    <image kind="programme" url="https://lepetittheatre.ch/spectacle/track-attack/">Track Attack.png</image>
+    <image>Track Attack 2.jpg</image>
+    <image kind="portrait-photo" url="https://lepetittheatre.ch/spectacle/track-attack/">Track Attack 3.jpg</image>
+    <image kind="portrait-photo" url="https://lepetittheatre.ch/spectacle/track-attack/">Track Attack 4.jpg</image>
+    <image kind="other" credit="Pauline Kerleroux" url="https://lepetittheatre.ch/spectacle/track-attack/">Track Attack 5.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/track-attack/">Track Attack 6.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/track-attack/">Track Attack 7.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/track-attack/">Track Attack 8.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/track-attack/">Track Attack 9.jpg</image>
     <!--
 	Création
 	Elvett & Simon Aeschimann
@@ -1042,6 +1233,10 @@ Administration : Beatrice Cazorla
     <rating>4.75</rating>
     <comments>Notre premier retour au Théâtre Barnabé depuis 2006 ! Un spectacle de qualité et une ancienne salle qui a du caractère.</comments>
     <image>Viva Vegas.jpg</image>
+    <image kind="poster" url="https://barnabe.ch/ (media library, uploaded 2023-07)">Viva Vegas 2.jpg</image>
+    <image kind="stage-photo" url="https://www.le-courrier.ch/vous-ne-savez-pas-quoi-faire-durant-les-vacances/">Viva Vegas 3.jpg</image>
+    <image kind="other" url="https://www.le-courrier.ch/servion-les-ami%c2%b7e%c2%b7s-du-cafe-theatre-barnabe-se-portent-bien/">Viva Vegas 4.jpg</image>
+    <image kind="stage-photo" url="https://www.le-courrier.ch/breves-44/">Viva Vegas 5.jpg</image>
   </play>
   <play>
     <date>2023-12-17</date>
@@ -1057,7 +1252,15 @@ Administration : Beatrice Cazorla
     <actor>Salvatore Orlando</actor>
     <rating>5.25</rating>
     <comments>Une superbe pièce vue avec mon fils. Je ne m'attendais pas à quelque chose d'aussi bien fait. Une vraie réussite, pleine de poésie et d'imagination.</comments>
-    <image>Nils, le merveilleux voyage.jpg</image>
+    <image kind="poster" url="https://lepetittheatre.ch/produit/nils-le-merveilleux-voyage-31-12-2023-1700/">Nils, le merveilleux voyage.jpg</image>
+    <image>Nils, le merveilleux voyage 2.jpg</image>
+    <image kind="portrait-photo" url="https://lepetittheatre.ch/produit/nils-le-merveilleux-voyage-31-12-2023-1700/">Nils, le merveilleux voyage 3.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/nils-le-merveilleux-voyage-2/">Nils, le merveilleux voyage 4.jpg</image>
+    <image kind="stage-photo" url="https://lepetittheatre.ch/spectacle/nils-le-merveilleux-voyage-2/">Nils, le merveilleux voyage 5.jpg</image>
+    <image kind="stage-photo" url="https://lepetittheatre.ch/spectacle/nils-le-merveilleux-voyage-2/">Nils, le merveilleux voyage 6.jpg</image>
+    <image kind="stage-photo" url="https://lepetittheatre.ch/spectacle/nils-le-merveilleux-voyage-2/">Nils, le merveilleux voyage 7.jpg</image>
+    <image kind="stage-photo" url="https://lepetittheatre.ch/spectacle/nils-le-merveilleux-voyage-2/">Nils, le merveilleux voyage 8.jpg</image>
+    <image kind="stage-photo" url="https://lepetittheatre.ch/spectacle/nils-le-merveilleux-voyage-2/">Nils, le merveilleux voyage 9.jpg</image>
     <!--
 	Musique et son
 	Jean-Samuel Racine
@@ -1101,6 +1304,11 @@ Administration : Beatrice Cazorla
     <rating>4.5</rating>
     <comments>Une courte pièce assez intense à propos d'un couple qui s'aime, mais se déteste, tout cela sur fond d'alcool.</comments>
     <image>Occident.png</image>
+    <image kind="stage-photo" credit="Julien James Auzan" url="https://www.crochetan.ch/event/occident/">Occident 2.jpg</image>
+    <image kind="stage-photo" credit="Julien James Auzan" url="https://lesosses-archives.ch/2014-2023/archives/2022-2023/occident/index.html">Occident 3.jpg</image>
+    <image kind="stage-photo" credit="Julien James Auzan" url="https://lesosses-archives.ch/2014-2023/archives/2022-2023/occident/index.html">Occident 4.jpg</image>
+    <image kind="stage-photo" credit="Julien James Auzan" url="https://lesosses-archives.ch/2014-2023/archives/2022-2023/occident/index.html">Occident 5.jpg</image>
+    <image kind="stage-photo" credit="Julien James Auzan" url="https://lesosses-archives.ch/2014-2023/archives/2022-2023/occident/index.html">Occident 6.jpg</image>
     <!--
 	mise en scène : 
 	scénographie : Geneviève Pasquier
@@ -1133,6 +1341,8 @@ Administration : Beatrice Cazorla
     <rating>4.0</rating>
     <comments>Comédie musicale vue avec notre fils de 5 ans et demi.</comments>
     <image>La Petite Fille aux allumettes.jpg</image>
+    <image kind="poster" url="https://www.familinparis.fr/la-petite-fille-aux-allumettes/">La Petite Fille aux allumettes 2.jpg</image>
+    <image kind="stage-photo" url="https://www.lepingalant.com/evenement/la-petite-fille-aux-allumettes/">La Petite Fille aux allumettes 3.jpg</image>
   </play>
   <play>
     <date>2023-09-30</date>
@@ -1150,7 +1360,15 @@ Administration : Beatrice Cazorla
     <actor>Gaëtan Vourc'h</actor>
     <rating>4.75</rating>
     <comments>La première fois que nous retournons au Théâtre de Vidy depuis 2017 ! Nous étions avant cela des habitués. Nous avons profité cette fois-ci des "chouettes garderies créatives" proposées par Vidy, qui permettent aux parents de faire garder leurs enfants durant la pièce de théâtre. Très pratique ! Quant à la pièce, j'ai eu envie de la voir surtout parce qu'elle puise son inspiration dans l'oeuvre du même nom de Jérôme Bosch, que j'avais découverte au Prado en 2006. J'avais été complètement subjugué par elle et j'aime bien dire que je ne m'en suis jamais remis. C'est une oeuvre absolument extraordinaire, en avance sur son temps par certains aspects. La pièce, elle, est décalée, loufoque, absurde, parfois très dôle, invite à d'autres moments à la méditation.</comments>
-    <image>Le Jardin des délices.jpg</image>
+    <image kind="programme" url="https://admin.vidy.ch/wp-content/uploads/2023/09/dprod-quesne-jardin-des-delices-fr-230911-1.pdf">Le Jardin des délices.jpg</image>
+    <image kind="stage-photo" credit="Martin Argyroglo" url="https://www.berlinerfestspiele.de/en/performing-arts-season/programm/2024/spielplan/der-garten-der-lueste">Le Jardin des délices 2.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://festival-avignon.com/en/edition-2023/programme/le-jardin-des-delices-331864">Le Jardin des délices 3.jpg</image>
+    <image kind="stage-photo" credit="Martin Argyroglo" url="https://www.festival-automne.com/en/edition-2023/philippe-quesne-emle-jardin-des-delicesem">Le Jardin des délices 4.jpg</image>
+    <image kind="stage-photo" credit="Martin Argyroglo" url="https://www.berlinerfestspiele.de/en/performing-arts-season/programm/2024/spielplan/der-garten-der-lueste">Le Jardin des délices 5.jpg</image>
+    <image kind="stage-photo" credit="Martin Argyroglo" url="https://www.festival-automne.com/en/edition-2023/philippe-quesne-emle-jardin-des-delicesem">Le Jardin des délices 6.jpg</image>
+    <image kind="programme" url="https://admin.vidy.ch/wp-content/uploads/2025/11/dprod-quesne-jardin-des-delices-fr-251127.pdf">Le Jardin des délices 7.jpg</image>
+    <image>Le Jardin des délices 8.jpg</image>
+    <image kind="stage-photo" credit="Martin Argyroglo" url="https://www.berlinerfestspiele.de/en/performing-arts-season/programm/2024/spielplan/der-garten-der-lueste">Le Jardin des délices 9.jpg</image>
     <!--
 	Musiques de
 	Henri Purcell, José Mário Branco, Roy Orbison, Jérôme Bosch, Giacomo Meyerbeer, Areski Belkacem, Bernard Hermann…
@@ -1235,7 +1453,14 @@ Administration : Beatrice Cazorla
     <actor>Emma Lloyd</actor>
     <rating>5.5</rating>
     <comments>I was not prepared to be as impressed as I was. I'm not a fan of musicals in general, but it was excellent. The sets and special effects, in particular, were astounding.</comments>
-    <image>Back to the Future - The Musical.jpg</image>
+    <image kind="poster" url="https://www.londontheatre.co.uk/theatre-news/news/everything-you-need-to-know-about-back-to-the-future-the-musical-west-end">Back to the Future - The Musical.jpg</image>
+    <image>Back to the Future - The Musical 2.jpg</image>
+    <image kind="stage-photo" credit="Matt Crockett" url="https://www.whatsonstage.com/news/back-to-the-future-the-musical-releases-new-west-end-production-shots_1662503">Back to the Future - The Musical 3.jpg</image>
+    <image kind="stage-photo" url="https://lwtheatres.co.uk/whats-on/back-to-the-future-the-musical/">Back to the Future - The Musical 4.jpg</image>
+    <image kind="stage-photo" credit="Matt Crockett" url="https://www.whatsonstage.com/news/back-to-the-future-the-musical-releases-new-west-end-production-shots_1662503">Back to the Future - The Musical 5.jpg</image>
+    <image kind="stage-photo" credit="Matt Crockett" url="https://www.whatsonstage.com/news/back-to-the-future-the-musical-releases-new-west-end-production-shots_1662503">Back to the Future - The Musical 6.jpg</image>
+    <image kind="stage-photo" credit="Matt Crockett" url="https://www.whatsonstage.com/news/back-to-the-future-the-musical-releases-new-west-end-production-shots_1662503">Back to the Future - The Musical 7.jpg</image>
+    <image kind="stage-photo" url="https://lwtheatres.co.uk/whats-on/back-to-the-future-the-musical/">Back to the Future - The Musical 8.jpg</image>
   </play>
   <play>
     <date>2023-04-15</date>
@@ -1253,7 +1478,15 @@ Administration : Beatrice Cazorla
     <actor>George Jones (?)</actor>
     <rating>4.75</rating>
     <comments>"The world's longest running play." Definitely not bad, although I'm not a fan of Agatha Christie. Yes, you will suspect everybody at some point and, yes, you will be (kind of) surprised at the end.</comments>
-    <image>The Mousetrap.jpg</image>
+    <image kind="poster" url="http://www.1st4londontheatre.co.uk/">The Mousetrap.jpg</image>
+    <image>The Mousetrap 2.jpg</image>
+    <image kind="poster" url="https://uk.the-mousetrap.co.uk/">The Mousetrap 3.png</image>
+    <image kind="stage-photo" url="https://www.londontheatre.co.uk/show/333-mousetrap-tickets">The Mousetrap 4.jpg</image>
+    <image kind="stage-photo" url="https://www.londontheatre.co.uk/show/333-mousetrap-tickets">The Mousetrap 5.jpg</image>
+    <image kind="other" url="https://www.londontheatre.co.uk/theatre-news/news/go-behind-the-scenes-on-the-mousetrap">The Mousetrap 6.jpg</image>
+    <image kind="other" url="https://www.londontheatre.co.uk/theatre-news/news/go-behind-the-scenes-on-the-mousetrap">The Mousetrap 7.jpg</image>
+    <image kind="other" url="https://www.londontheatre.co.uk/theatre-news/news/go-behind-the-scenes-on-the-mousetrap">The Mousetrap 8.jpg</image>
+    <image kind="other" url="https://www.londontheatre.co.uk/show/333-mousetrap-tickets">The Mousetrap 9.jpg</image>
   </play>
   <play>
     <date>2023-03-07</date>
@@ -1271,6 +1504,12 @@ Administration : Beatrice Cazorla
     <rating>4.25</rating>
     <comments>Attiré par les mentions de David Lynch et autres, je me suis un peu ennuyé. Il y avait pourtant tous les éléments pour bien faire : de bons acteurs, de l'émotion, des rebondissements, de l'absurde, etc. La sauce n'a pas pris pour moi. Peut-être la fatigue ? Ou alors autre chose; je ne sais pas.</comments>
     <image>Circus.png</image>
+    <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/circus/">Circus 2.jpg</image>
+    <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/circus/">Circus 3.jpg</image>
+    <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/circus/">Circus 4.png</image>
+    <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/circus/">Circus 5.jpg</image>
+    <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/circus/">Circus 6.jpg</image>
+    <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/circus/">Circus 7.png</image>
     <!--
 assistante à la mise en scène : Véronique Montel
 chorégraphies : Marco Cantalupo
@@ -1302,6 +1541,12 @@ photographe : Valdemar Verissimo
     <rating>4.5</rating>
     <comments>"A mi-chemin entre le conte poétique et le bestiaire musical, Tout bêtement est un spectacle théâtral en musique et en chansons où l’on se rêve animal, avec une trompe ou un museau. Vous y croiserez un lapin curieux, un éléphanteau peureux et aussi une oie audacieuse, une baleine conteuse, un sanglier au grand cœur et des singes songeurs." Un spectacle plus décalé que prévu, vu avec notre fils, qui a bientôt 5 ans.</comments>
     <image>Tout bêtement.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/tout-betement/">Tout bêtement 2.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/tout-betement/">Tout bêtement 3.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/tout-betement/">Tout bêtement 4.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/tout-betement/">Tout bêtement 5.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/tout-betement/">Tout bêtement 6.jpg</image>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/tout-betement/">Tout bêtement 7.jpg</image>
     <!--
 Direction musicale Florence Renaut
 Scénographie Yangalie Kohlbrenner
@@ -1333,6 +1578,11 @@ Costumes Karine Dubois
     <rating>4.0</rating>
     <comments>Comédie musicale vue avec notre fils de 4 ans et demi. Liste des comédiens pas confirmée.</comments>
     <image>Pinocchio.jpg</image>
+    <image kind="stage-photo" credit="Fabienne Rappeneau" url="https://www.offi.fr/enfants/theatre-des-varietes-3361/pinocchio-76987.html">Pinocchio 2.jpg</image>
+    <image kind="stage-photo" credit="Fabienne Rappeneau" url="https://www.offi.fr/enfants/theatre-des-varietes-3361/pinocchio-76987.html">Pinocchio 3.jpg</image>
+    <image kind="stage-photo" credit="Fabienne Rappeneau" url="https://www.offi.fr/enfants/theatre-des-varietes-3361/pinocchio-76987.html">Pinocchio 4.jpg</image>
+    <image kind="stage-photo" credit="Fabienne Rappeneau" url="https://www.offi.fr/enfants/theatre-des-varietes-3361/pinocchio-76987.html">Pinocchio 5.jpg</image>
+    <image kind="stage-photo" credit="Fabienne Rappeneau" url="https://www.offi.fr/enfants/theatre-des-varietes-3361/pinocchio-76987.html">Pinocchio 6.jpg</image>
   </play>
   <play>
     <date>2022-12-10</date>
@@ -1357,6 +1607,11 @@ Costumes Karine Dubois
     <rating>4.0</rating>
     <comments>Comédie musicale vue avec notre fils de 4 ans et demi. Liste des comédiens pas confirmée.</comments>
     <image>Le Livre de la Jungle.jpg</image>
+    <image kind="stage-photo" url="https://www.offi.fr/enfants/theatre-de-paris-3269/le-livre-de-la-jungle-63857.html">Le Livre de la Jungle 2.jpg</image>
+    <image kind="stage-photo" url="https://www.offi.fr/enfants/theatre-de-paris-3269/le-livre-de-la-jungle-63857.html">Le Livre de la Jungle 3.jpg</image>
+    <image kind="stage-photo" url="https://www.offi.fr/enfants/theatre-de-paris-3269/le-livre-de-la-jungle-63857.html">Le Livre de la Jungle 4.jpg</image>
+    <image kind="stage-photo" url="https://www.offi.fr/enfants/theatre-de-paris-3269/le-livre-de-la-jungle-63857.html">Le Livre de la Jungle 5.jpg</image>
+    <image kind="stage-photo" url="https://www.offi.fr/enfants/theatre-de-paris-3269/le-livre-de-la-jungle-63857.html">Le Livre de la Jungle 6.jpg</image>
   </play>
   <play>
     <date>2022-11-18</date>
@@ -1377,7 +1632,12 @@ Costumes Karine Dubois
     <actor>Louise Knobil</actor>
     <rating>5.0</rating>
     <comments>Je ne sais pas s'il y a un message. Il s'agit plus d'un questionnement : l'intelligence fait-elle automatiquement le bonheur ? Pas forcément, j'imagine. Quoi qu'il en soit, l'intérêt de la pièce n'était pas forcément là. Il était dans la mise en scène, pleine d'énergie, d'enthousiasme et de surprises. Les comédiens étaient également excellents. Le public a adoré. C'est la magie du théâtre, quoi.</comments>
-    <image>Charlie.jpg</image>
+    <image kind="poster" url="https://www.tkm.ch/le-tkm/archives/affiches-de-saison/">Charlie.jpg</image>
+    <image>Charlie 2.jpg</image>
+    <image kind="stage-photo" credit="LaureN Pasche" url="https://www.tkm.ch/representation/charlie-2/">Charlie 3.jpg</image>
+    <image kind="stage-photo" credit="LaureN Pasche" url="https://www.tkm.ch/representation/charlie-2/">Charlie 4.jpg</image>
+    <image kind="stage-photo" credit="LaureN Pasche" url="https://www.tkm.ch/representation/charlie-2/">Charlie 5.jpg</image>
+    <image kind="stage-photo" credit="LaureN Pasche" url="https://www.tkm.ch/representation/charlie-2/">Charlie 6.jpg</image>
     <!--
 	Collaboration artistique :
 	Jos Houben
@@ -1450,7 +1710,11 @@ Costumes Karine Dubois
     <actor>Raphaël Bourdin</actor>
     <rating>4.5</rating>
     <comments>La première "pièce de théâtre" de notre fils.</comments>
-    <image>Chat Chat.jpg</image>
+    <image kind="programme" url="https://www.themaa-marionnettes.com/images/spectacles/files/d98dfa52aa83ed9392d7a6eeea83af90.pdf">Chat Chat.jpg</image>
+    <image kind="stage-photo" url="https://beausobre.ch/spectacles/chat-chat/">Chat Chat 2.jpg</image>
+    <image kind="stage-photo" credit="Didier Crasnault" url="https://compagniezapoi.com/chat-chat/">Chat Chat 3.jpg</image>
+    <image kind="stage-photo" credit="Didier Crasnault" url="https://compagniezapoi.com/chat-chat/">Chat Chat 4.png</image>
+    <image kind="stage-photo" credit="Didier Crasnault" url="https://compagniezapoi.com/chat-chat/">Chat Chat 5.png</image>
   </play>
   <play>
     <date>2022-01-21</date>
@@ -1463,7 +1727,8 @@ Costumes Karine Dubois
     <actor>Nicolas Ruegg</actor>
     <rating>4.75</rating>
     <comments>Notre premier retour au Pulloff depuis 2018. Ça fait du bien. Un questionnement intelligent - plus qu'une réponse - par rapport au deep learning, aux réseaux sociaux, à la réalité virtuelle, au transhumanisme, à notre dépendance croissante à internet et à l'électricité, etc. C'est la première fois que je vois une pièce de théâtre mentionnant le resvératrol. L'influence de Kurzweil, sans doute ? L'ambiance est celle d'une dystopie, mais les thèmes sont pourtant tous contemporains. Il ne s'agit pas de science-fiction. On en ressort donc un peu secoué.</comments>
-    <image>Lucrèce Borgia.png</image>
+    <image kind="poster" url="https://www.theatreactif.ch/2022/01/02/les-seigneurs-des-nanos/">Les Seigneurs des nanos.jpg</image>
+    <image kind="poster" url="https://www.pulloff.ch/seigneurs-des-nanos/">Les Seigneurs des nanos 2.jpg</image>
     <!--
 	scénographie et vidéos : Violaine Knecht
 	création lumière : Estelle Becker
@@ -1497,7 +1762,14 @@ Costumes Karine Dubois
     <actor>Diego Todeschini</actor>
     <actor>Gero Wachholz</actor>
     <rating>4.5</rating>
-    <image>Sektor1.jpg</image>
+    <image kind="poster" url="https://www.karlskuehnegassenschau.ch/fr/qui-sommes-nous">Sektor1.jpg</image>
+    <image>Sektor1 2.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/sektor-1-backstage-theater-sektor-1">Sektor1 3.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/sektor-1-backstage-theater-sektor-1">Sektor1 4.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/sektor-1-backstage-theater-sektor-1">Sektor1 5.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/sektor-1-backstage-theater-sektor-1">Sektor1 6.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/sektor-1-backstage-theater-sektor-1">Sektor1 7.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/sektor-1-backstage-theater-sektor-1">Sektor1 8.jpg</image>
     <comments>Un spectacle dans la lignée des spectacles précédents de Karl's Kühne Gassenschau. A voir plus pour le côté spectaculaire, justement, que les textes, par exemple.</comments>
   </play>
   <play>
@@ -1519,6 +1791,12 @@ Costumes Karine Dubois
     <rating>4.5</rating>
     <comments>Beaucoup d'acteurs que j'avais déjà vus. Globalement, une bonne prestation, avec peut-être quelques imprécisions au niveau du texte. Je n'ai par contre pas été très touché par le texte de Victor Hugo. Il s'agit d'un drame finalement assez classique, dont la révélation finale n'est pas une surprise (mais est-elle censée l'être ?).</comments>
     <image>Lucrèce Borgia.png</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/20190715204114/http://www.pulloff.ch/lucrece-borgia/">Lucrèce Borgia 2.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/20190715204114/http://www.pulloff.ch/lucrece-borgia/">Lucrèce Borgia 3.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/20190715204114/http://www.pulloff.ch/lucrece-borgia/">Lucrèce Borgia 4.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/20190715204114/http://www.pulloff.ch/lucrece-borgia/">Lucrèce Borgia 5.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/20190715204114/http://www.pulloff.ch/lucrece-borgia/">Lucrèce Borgia 6.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/20190715204114/http://www.pulloff.ch/lucrece-borgia/">Lucrèce Borgia 7.jpg</image>
     <!--
     chorégraphie : Marco Cantalupo
     musique et coaching : vocal Timothée Haller
@@ -1578,7 +1856,18 @@ Costumes Karine Dubois
     -->
     <rating>5.25</rating>
     <comments>Je n'y connais pas grand-chose en théâtre, mais je dirais qu'il est devenu presque rare que les "vieilles" pièces ne soient pas mises en scène dans un contexte contemporain. <i>L'Avare</i> n'échappe ici pas à cette règle. 349 ans plus tard, la mise en scène est résolument moderne : entrepôt d'import-export, téléviseur, caméra de surveillance, smartphones, etc. ; mais aussi la manière de parler, les attitudes, les tics de langage ; tout est là pour nous rappeler l'époque contemporaine. Pourtant, ce qui aurait pu n'être qu'un simple <i>gimmick</i> fonctionne étonnamment bien. Il y a un certain décalage comique entre le texte et le contexte, mais, en même temps, pas tant que cela, ce qui démontre du coup l'intemporalité de Molière. J'ai beaucoup aimé.</comments>
-    <image>L'Avare.jpg</image>
+    <image kind="portrait-photo" url="https://www.offi.fr/theatre/odeon-theatre-de-leurope-2866/lavare-32466.html">L'Avare.jpg</image>
+    <image>L'Avare 2.jpg</image>
+    <image kind="stage-photo" credit="Pascal Gély" url="https://vidy.ch/fr/production/ludovic-lagarde-lavare-de-moliere/">L'Avare 3.png</image>
+    <image kind="stage-photo" credit="Pascal Gély" url="https://vidy.ch/fr/production/ludovic-lagarde-lavare-de-moliere/">L'Avare 4.jpg</image>
+    <image kind="stage-photo" credit="Pascal Gély" url="https://vidy.ch/fr/production/ludovic-lagarde-lavare-de-moliere/">L'Avare 5.jpg</image>
+    <image kind="stage-photo" credit="Pascal Gély" url="https://vidy.ch/fr/production/ludovic-lagarde-lavare-de-moliere/">L'Avare 6.jpg</image>
+    <image kind="stage-photo" credit="Pascal Gély" url="https://vidy.ch/fr/production/ludovic-lagarde-lavare-de-moliere/">L'Avare 7.jpg</image>
+    <image kind="stage-photo" credit="Pascal Gély" url="https://vidy.ch/fr/production/ludovic-lagarde-lavare-de-moliere/">L'Avare 8.jpg</image>
+    <image kind="stage-photo" credit="Pascal Gély" url="https://vidy.ch/fr/production/ludovic-lagarde-lavare-de-moliere/">L'Avare 9.jpg</image>
+    <image kind="stage-photo" credit="Pascal Gély" url="https://vidy.ch/fr/production/ludovic-lagarde-lavare-de-moliere/">L'Avare 10.jpg</image>
+    <image kind="stage-photo" credit="Pascal Gély" url="https://vidy.ch/fr/production/ludovic-lagarde-lavare-de-moliere/">L'Avare 11.jpg</image>
+    <image kind="stage-photo" credit="Pascal Gély" url="https://vidy.ch/fr/production/ludovic-lagarde-lavare-de-moliere/">L'Avare 12.jpg</image>
   </play> 
   <play>
     <date>2017-11-11</date>
@@ -1630,7 +1919,14 @@ Costumes Karine Dubois
     -->
     <rating>4.5</rating>
     <comments>Je n'avais pas vu le film et je n'ai pas l'intention de le regarder, vu les critiques... J'aime beaucoup Lars von Trier, pourtant. L'adaptation est ici une interprétation absurde. Je ne sais pas si le film l'était autant. Il y avait de très bons moments. Certaines longueurs, aussi. La critique du monde du travail reste superficielle. La conclusion était très simpliste (le bien et le mal). Démarche volontaire ?</comments>
-    <image>Le Direktør.jpg</image>
+    <image derived="cropped" from="Le Direktør.jpg" crop="21.9 50 1">Le Direktør (cropped).jpg</image>
+    <image kind="other" url="https://alakran.ch/spectacle/le-direktor/">Le Direktør.jpg</image>
+    <image>Le Direktør 2.jpg</image>
+    <image kind="stage-photo" credit="Steeve Iuncker" url="https://alakran.ch/spectacle/le-direktor/">Le Direktør 3.jpg</image>
+    <image kind="stage-photo" credit="Steeve Iuncker" url="https://alakran.ch/spectacle/le-direktor/">Le Direktør 4.jpg</image>
+    <image kind="stage-photo" credit="Steeve Iuncker" url="https://alakran.ch/spectacle/le-direktor/">Le Direktør 5.jpg</image>
+    <image kind="stage-photo" credit="Steeve Iuncker" url="https://alakran.ch/spectacle/le-direktor/">Le Direktør 6.jpg</image>
+    <image kind="stage-photo" credit="Steeve Iuncker" url="https://alakran.ch/spectacle/le-direktor/">Le Direktør 7.jpg</image>
   </play> 
   <play>
     <date>2017-10-27</date>
@@ -1645,7 +1941,12 @@ Costumes Karine Dubois
     <actor>Marc Mayoraz</actor>
     <rating>4.5</rating>
     <comments>Un sujet étonnant et difficile (la schizophrénie), mais une belle prestation de la part des cinq comédiens. J'ai bien aimé la forme poétique du texte.</comments>
-    <image>En découdre.png</image>
+    <image kind="poster" url="https://web.archive.org/web/2018/http://www.compagniemarin.ch/site/">En découdre.jpg</image>
+    <image>En découdre 2.png</image>
+    <image kind="stage-photo" url="http://www.compagniemarin.ch/site/#en-decoudre">En découdre 3.jpg</image>
+    <image kind="stage-photo" url="http://www.compagniemarin.ch/site/#en-decoudre">En découdre 4.jpg</image>
+    <image kind="stage-photo" url="http://www.compagniemarin.ch/site/#en-decoudre">En découdre 5.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/2018/http://www.compagniemarin.ch/site/">En découdre 6.jpg</image>
     <!--
     scénographie : Elissa Bier
     création lumières : William Lambert
@@ -1675,6 +1976,11 @@ Costumes Karine Dubois
     <rating>4.5</rating>
     <comments>Musical. Music and lyrics by Stephen Schwartz. Book by Winnie Holzman. Based on the novel by Gregory Maguire. I had a good time. Some of the dialogues were a bit hard to understand (for my French-speaking ears). Also, we were a bit far from the stage.</comments>
     <image>Wicked.jpg</image>
+    <image kind="stage-photo" credit="Joan Marcus" url="https://playbill.com/gallery/weve-been-changed-for-good-by-these-breathtaking-former-stars-of-wicked-from-the-past-12-years-com-5213">Wicked 2.jpg</image>
+    <image kind="stage-photo" credit="Joan Marcus" url="https://playbill.com/gallery/weve-been-changed-for-good-by-these-breathtaking-former-stars-of-wicked-from-the-past-12-years-com-5213">Wicked 3.jpg</image>
+    <image kind="stage-photo" credit="Joan Marcus" url="https://playbill.com/gallery/weve-been-changed-for-good-by-these-breathtaking-former-stars-of-wicked-from-the-past-12-years-com-5213">Wicked 4.jpg</image>
+    <image kind="stage-photo" credit="Joan Marcus" url="https://playbill.com/gallery/weve-been-changed-for-good-by-these-breathtaking-former-stars-of-wicked-from-the-past-12-years-com-5213">Wicked 5.jpg</image>
+    <image kind="stage-photo" credit="Joan Marcus" url="https://playbill.com/gallery/weve-been-changed-for-good-by-these-breathtaking-former-stars-of-wicked-from-the-past-12-years-com-5213">Wicked 6.jpg</image>
   </play>
   <play>
     <date>2017-06-17</date>
@@ -1691,7 +1997,9 @@ Costumes Karine Dubois
     <actor>Gilles Stuby</actor>
     <rating>4.75</rating>
     <comments>Une comédie réussie. Comme on peut l'attendre de la part de Laurent Baffie, c'est un peu vulgaire, mais pas forcément gratuitement. Est-ce particulièrement moral ou intelligent de se moquer de gens ayant des troubles obsessionnels compulsifs (TOC) ou souffrant du syndrome de Gilles de La Tourette ? Si c'est fait avec tendresse et un message positif (presque sirupeux), de tolérance, comme c'est le cas ici, alors, oui, pourquoi pas ? L'utilisation d'un personnage souffrant du syndrome de Gilles de La Tourette me rappelle la série <a href="https://en.wikipedia.org/wiki/Horace_and_Pete"><i>Horace and Pete</i></a>, très touchante et nettement moins comique.</comments>
+    <image derived="blurred" from="Toc Toc.jpg">Toc Toc (blurred).jpg</image>
     <image>Toc Toc.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20170921222024/http://legar.ch/">Toc Toc 2.jpg</image>
   </play>
   <play>
     <date>2017-05-19</date>
@@ -1703,7 +2011,8 @@ Costumes Karine Dubois
     <actor>James Spencer</actor>
     <rating>4.75</rating>
     <comments>An unexpected play. I didn't even realize (or remember) that it was in English. The two actors were excellent. You could say it's science fiction, but it's more a play about the ethics of cloning and about the fact that individuals depend a lot on their environment, not only on their genes. I guess it's the positive conclusion of the play.</comments>
-    <image>A number.jpg</image>
+    <image kind="poster" url="https://www.pulloff.ch/a-number/">A number.jpg</image>
+    <image>A number 2.jpg</image>
   </play>
   <play>
     <date>2017-02-24</date>
@@ -1733,7 +2042,13 @@ Costumes Karine Dubois
     -->
     <rating>3.5</rating>
     <comments>Les comédiens, la mise en scène, etc. n'étaient pas forcément mauvais, mais ça n'est tout simplement pas mon genre de pièces (vaudeville). Je n'ai rien contre un peu de vulgarité, mais, là, c'était un peu trop (surtout la "présentation ex cathedra" avant la pièce elle-même).</comments>
-    <image>On purge bébé.jpg</image>
+    <image kind="poster" url="https://www.pulloff.ch/on-purge-bebe/">On purge bébé.jpg</image>
+    <image>On purge bébé 2.jpg</image>
+    <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/on-purge-bebe/">On purge bébé 3.jpg</image>
+    <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/on-purge-bebe/">On purge bébé 4.jpg</image>
+    <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/on-purge-bebe/">On purge bébé 5.jpg</image>
+    <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/on-purge-bebe/">On purge bébé 6.jpg</image>
+    <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/on-purge-bebe/">On purge bébé 7.jpg</image>
   </play>
   <play>
     <date>2017-01-13</date>
@@ -1755,7 +2070,7 @@ Costumes Karine Dubois
     -->
     <rating>4.25</rating>
     <comments>Pas une mauvaise pièce, mais je n'ai pas accroché. Je n'ai pas adhéré au ton volontairement vulgaire et violent. Le côté vaudeville ne m'a pas plu. Il y a aussi eu quelques imprécisions gênantes au niveau du texte.</comments>
-    <image>L'enculé au chapeau.jpg</image>
+    <image>L'enculé au chapeau.jpg</image>
   </play>
   <play>
     <date>2016-12-01</date>
@@ -1775,7 +2090,7 @@ Costumes Karine Dubois
     graphiste Victor Audétat
     -->
     <rating>4.5</rating>
-    <image>Une femme à Berlin.jpg</image>
+    <image>Une femme à Berlin.jpg</image>
   </play>
   <play>
     <date>2016-11-25</date>
@@ -1811,6 +2126,11 @@ Costumes Karine Dubois
     -->
     <rating>5.25</rating>
     <image>Dom Juan.jpg</image>
+    <image kind="stage-photo" credit="Jean-Louis Fernandez" url="https://www.theatre-odeon.eu/fr/saison-2016-2017/spectacles-2016-2017/dom-juan">Dom Juan 2.jpg</image>
+    <image kind="stage-photo" credit="Brigitte Enguerand" url="https://web.archive.org/web/2017/http://www.theatre-odeon.eu/fr/2016-2017/spectacles/dom-juan">Dom Juan 3.jpg</image>
+    <image kind="stage-photo" credit="Brigitte Enguerand" url="https://web.archive.org/web/2017/http://www.theatre-odeon.eu/fr/2016-2017/spectacles/dom-juan">Dom Juan 4.jpg</image>
+    <image kind="stage-photo" credit="Jean-Louis Fernandez" url="https://web.archive.org/web/2017/http://www.theatre-odeon.eu/fr/2016-2017/spectacles/dom-juan">Dom Juan 5.jpg</image>
+    <image kind="stage-photo" credit="Jean-Louis Fernandez" url="https://web.archive.org/web/2017/http://www.theatre-odeon.eu/fr/2016-2017/spectacles/dom-juan">Dom Juan 6.jpg</image>
   </play> 
   <play>
     <date>2016-11-11</date>
@@ -1830,6 +2150,7 @@ Costumes Karine Dubois
     -->
     <rating>4.5</rating>
     <image>Blanc.jpg</image>
+    <image kind="other" url="https://vimeo.com/189853236">Blanc 2.jpg</image>
   </play>
   <play>
     <date>2016-03-16</date>
@@ -1859,6 +2180,7 @@ Costumes Karine Dubois
     -->
     <rating>4.75</rating>
     <image>Caligula.png</image>
+    <image kind="stage-photo" url="https://vimeo.com/157521643">Caligula 2.jpg</image>
   </play>
   <play>
     <date>2016-01-29</date>
@@ -1868,7 +2190,13 @@ Costumes Karine Dubois
     <director>Jean-François Peyret</director>
     <actor>Jos Houben</actor>
     <rating>4.75</rating>
-    <image>Citizen Jobs.jpg</image>
+    <image derived="cropped" from="Citizen Jobs.jpg" crop="50 50 1">Citizen Jobs (cropped).jpg</image>
+    <image kind="stage-photo" credit="Maella Mickaelle Maréchal" url="https://web.archive.org/web/20160309164626/http://www.vidy.ch/citizen-jobs">Citizen Jobs.jpg</image>
+    <image>Citizen Jobs 2.jpg</image>
+    <image kind="stage-photo" credit="Maella Mickaelle Maréchal" url="https://web.archive.org/web/20160309164626/http://www.vidy.ch/citizen-jobs">Citizen Jobs 3.jpg</image>
+    <image kind="stage-photo" credit="Maella Mickaelle Maréchal" url="https://web.archive.org/web/20160309164626/http://www.vidy.ch/citizen-jobs">Citizen Jobs 4.jpg</image>
+    <image kind="other" credit="Maella Mickaelle Maréchal" url="https://web.archive.org/web/20160309164626/http://www.vidy.ch/citizen-jobs">Citizen Jobs 5.jpg</image>
+    <image kind="stage-photo" credit="Maella Mickaelle Maréchal" url="https://web.archive.org/web/20160309164626/http://www.vidy.ch/citizen-jobs">Citizen Jobs 6.jpg</image>
   </play> 
   <play>
     <date>2016-01-13</date>
@@ -1893,6 +2221,8 @@ Costumes Karine Dubois
     -->
     <rating>5.25</rating>
     <image>Le Cinoche.jpg</image>
+    <image kind="stage-photo" url="http://www.pulloff.ch/claque/Archives/Cinoche.html">Le Cinoche 2.jpg</image>
+    <image kind="other" url="https://vimeo.com/150616824">Le Cinoche 3.jpg</image>
   </play>
   <play>
     <date>2015-11-27</date>
@@ -1902,7 +2232,12 @@ Costumes Karine Dubois
     <director>Nicolas Stemann</director>
     <actor>Philipp Hochmair</actor>
     <rating>5.25</rating>
-    <image>Werther.jpg</image>
+    <image derived="cropped" from="Werther.jpg" crop="89.6 50 1">Werther (cropped).jpg</image>
+    <image kind="stage-photo" credit="Samuel Rubio" url="https://www.philipphochmair.com/theater/">Werther.jpg</image>
+    <image>Werther 2.jpg</image>
+    <image kind="stage-photo" credit="Krafft Angerer" url="https://www.schauspielhaus.ch/en/kalender/1569/werther">Werther 3.jpg</image>
+    <image kind="stage-photo" credit="Krafft Angerer" url="https://web.archive.org/web/20151123173919/http://www.vidy.ch/werther">Werther 4.jpg</image>
+    <image kind="stage-photo" url="https://www.philipphochmair.com/werther-2/">Werther 5.jpg</image>
   </play> 
   <play>
     <date>2015-11-21</date>
@@ -1927,7 +2262,8 @@ Decors :        Maryline Zimmermann
 Conception affiche :        Bram Dauw
     -->
     <rating>4.5</rating>
-    <image>Zorghol 707.jpg</image>
+    <image kind="poster" credit="Bram Dauw" url="https://web.archive.org/web/2016/http://www.ttt-theatre.ch/site/">Zorghol 707.png</image>
+    <image>Zorghol 707 2.jpg</image>
   </play>
   <play>
     <date>2015-08-22</date>
@@ -1948,6 +2284,12 @@ Conception affiche :        Bram Dauw
     <actor>Denise Wintsch</actor>
     <rating>4.5</rating>
     <image>Fabrikk.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/fabrikk">Fabrikk 2.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/fabrikk">Fabrikk 3.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/fabrikk">Fabrikk 4.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/fabrikk">Fabrikk 5.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/fabrikk">Fabrikk 6.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/fabrikk">Fabrikk 7.jpg</image>
   </play>
   <play>
     <date>2015-08-15</date>
@@ -2006,7 +2348,14 @@ Conception affiche :        Bram Dauw
     <actor>Sophia Curalli</actor>
     <rating>3.0</rating>
     <comments>Musical. Music by Marc Shaiman. Lyrics by Scott Wittman and Marc Shaiman.</comments>
+    <image derived="blurred" from="Hairspray.jpg">Hairspray (blurred).jpg</image>
     <image>Hairspray.jpg</image>
+    <image kind="stage-photo" credit="Tim Matheson" url="https://joledingham.ca/hairspray/">Hairspray 2.jpg</image>
+    <image kind="stage-photo" credit="Tim Matheson" url="https://joledingham.ca/hairspray/">Hairspray 3.jpg</image>
+    <image kind="stage-photo" credit="Tim Matheson" url="https://joledingham.ca/hairspray/">Hairspray 4.jpg</image>
+    <image kind="other" url="https://modernmixvancouver.com/2015/07/12/outdoor-theatre-under-the-stars-is-back-in-2015-with-hairspray-and-oliver-july-10-to-august-22/">Hairspray 5.jpg</image>
+    <image kind="other" url="https://modernmixvancouver.com/2015/07/12/outdoor-theatre-under-the-stars-is-back-in-2015-with-hairspray-and-oliver-july-10-to-august-22/">Hairspray 6.jpg</image>
+    <image kind="stage-photo" credit="Tim Matheson" url="https://myvancity.ca/?p=17572">Hairspray 7.jpg</image>
   </play>
   <play>
     <date>2015-06-19</date>
@@ -2065,7 +2414,13 @@ Conception affiche :        Bram Dauw
     Iris Aeschlimann
     -->
     <rating>4.5</rating>
-    <image>Derborence.jpg</image>
+    <image kind="stage-photo" credit="Samuel Rubio" url="https://vidy.ch/fr/evenement/mathieu-bertholet-derborence/">Derborence.jpg</image>
+    <image>Derborence 2.jpg</image>
+    <image kind="stage-photo" credit="Samuel Rubio" url="https://vidy.ch/fr/evenement/mathieu-bertholet-derborence/">Derborence 3.jpg</image>
+    <image kind="stage-photo" credit="Samuel Rubio" url="https://vidy.ch/fr/evenement/mathieu-bertholet-derborence/">Derborence 4.jpg</image>
+    <image kind="stage-photo" url="https://www.letemps.ch/culture/derborence-geste-eclaire-parole">Derborence 5.jpg</image>
+    <image kind="stage-photo" credit="Samuel Rubio" url="https://vidy.ch/fr/evenement/mathieu-bertholet-derborence/">Derborence 6.jpg</image>
+    <image kind="stage-photo" credit="Samuel Rubio" url="https://vidy.ch/fr/evenement/mathieu-bertholet-derborence/">Derborence 7.jpg</image>
   </play> 
   <play>
     <date>2015-05-01</date>
@@ -2106,7 +2461,12 @@ Conception affiche :        Bram Dauw
     Yann Lesvenan
     -->
     <rating>5.0</rating>
-    <image>Les particules élémentaires.jpg</image>
+    <image derived="cropped" from="Les particules élémentaires.jpg" crop="50 50 1">Les particules élémentaires (cropped).jpg</image>
+    <image kind="stage-photo" credit="Simon Gosselin" url="https://vidy.ch/fr/evenement/julien-gosselin-les-particules-elementaires/">Les particules élémentaires.jpg</image>
+    <image kind="stage-photo" credit="Simon Gosselin" url="https://vidy.ch/fr/evenement/julien-gosselin-les-particules-elementaires/">Les particules élémentaires 2.jpg</image>
+    <image kind="stage-photo" credit="Simon Gosselin" url="https://vidy.ch/fr/evenement/julien-gosselin-les-particules-elementaires/">Les particules élémentaires 3.jpg</image>
+    <image kind="stage-photo" credit="Simon Gosselin" url="https://vidy.ch/fr/evenement/julien-gosselin-les-particules-elementaires/">Les particules élémentaires 4.jpg</image>
+    <image kind="stage-photo" credit="Simon Gosselin" url="https://vidy.ch/fr/evenement/julien-gosselin-les-particules-elementaires/">Les particules élémentaires 5.jpg</image>
   </play> 
   <play>
     <date>2015-03-13</date>
@@ -2167,6 +2527,8 @@ Conception affiche :        Bram Dauw
     -->
     <rating>5.0</rating>
     <image>2h14.jpg</image>
+    <image kind="other" url="http://www.crochetan.ch (Théâtre du Crochetan 2014-2015 season, show folder 29_2H14; page itself not archived)">2h14 2.jpg</image>
+    <image kind="stage-photo" credit="Mercedes Riedy" url="https://web.archive.org/web/20161020232409/http://www.theatredupassage.ch/docs/saison16-17/tdp1617_programme_saison.pdf">2h14 3.jpg</image>
   </play>
   <play>
     <date>2015-01-16</date>
@@ -2196,6 +2558,12 @@ Conception affiche :        Bram Dauw
     -->
     <rating>4.75</rating>
     <image>Huit Femmes.jpg</image>
+    <image kind="stage-photo" url="https://www.pulloff.ch/huit-femmes/">Huit Femmes 2.jpg</image>
+    <image kind="stage-photo" url="https://www.pulloff.ch/huit-femmes/">Huit Femmes 3.jpg</image>
+    <image kind="stage-photo" url="https://www.pulloff.ch/huit-femmes/">Huit Femmes 4.jpg</image>
+    <image kind="stage-photo" url="https://www.pulloff.ch/huit-femmes/">Huit Femmes 5.jpg</image>
+    <image kind="stage-photo" url="https://www.pulloff.ch/huit-femmes/">Huit Femmes 6.jpg</image>
+    <image kind="stage-photo" url="https://www.pulloff.ch/huit-femmes/">Huit Femmes 7.jpg</image>
   </play>
   <play>
     <date>2014-12-16</date>
@@ -2222,7 +2590,11 @@ Conception affiche :        Bram Dauw
     Gerhard Alt
     -->
     <rating>4.75</rating>
-    <image>Das Weisse vom Ei.jpg</image>
+    <image derived="cropped" from="Das Weisse vom Ei.jpg" crop="24.1 50 1">Das Weisse vom Ei (cropped).jpg</image>
+    <image kind="stage-photo" credit="Simon Hallström" url="https://www.criticsatlarge.ca/2016/06/cracked-christoph-marthalers-une-ile.html">Das Weisse vom Ei.jpg</image>
+    <image>Das Weisse vom Ei 2.jpg</image>
+    <image kind="stage-photo" credit="Simon Hallström" url="https://vidy.ch/fr/evenement/christoph-marthaler-das-weisse-vom-ei-une-ile-flottante/">Das Weisse vom Ei 3.jpg</image>
+    <image kind="stage-photo" credit="Simon Hallström" url="https://vidy.ch/fr/evenement/christoph-marthaler-das-weisse-vom-ei-une-ile-flottante/">Das Weisse vom Ei 4.jpg</image>
   </play> 
   <play>
     <date>2014-12-05</date>
@@ -2241,7 +2613,8 @@ Conception affiche :        Bram Dauw
     <actor>Pierric Tenthorey</actor>
     <actor>Raoul Teuscher</actor>
     <rating>5.0</rating>
-    <image>Macbeth.jpg</image>
+    <image kind="poster" url="http://web.archive.org/web/20140924022335/http://www.pulloff.ch:80/claque/prochain.html">Macbeth.jpg</image>
+    <image kind="other" url="http://web.archive.org/web/20140924022335/http://www.pulloff.ch:80/claque/prochain.html">Macbeth 2.jpg</image>
   </play>
   <play>
     <date>2014-06-20</date>
@@ -2263,7 +2636,14 @@ Conception affiche :        Bram Dauw
     <director>Charles Tordjman</director>
     <translation>Daniela Almansi, Franceso Niccolini &amp; Marco Paolini</translation>
     <actor>Marco Paolini</actor>
-    <image>Galilée, le mécano.png</image>
+    <image kind="portrait-photo" url="https://www.jolefilm.com/spettacolo-teatrale/galilee-le-mecano/">Galilée, le mécano.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://vidy.ch/fr/evenement/charles-tordjman-galilee-le-mecano/">Galilée, le mécano 2.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://vidy.ch/fr/evenement/charles-tordjman-galilee-le-mecano/">Galilée, le mécano 3.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://vidy.ch/fr/evenement/charles-tordjman-galilee-le-mecano/">Galilée, le mécano 4.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://vidy.ch/fr/evenement/charles-tordjman-galilee-le-mecano/">Galilée, le mécano 5.jpg</image>
+    <image kind="other" credit="Mario Del Curto" url="https://vidy.ch/fr/evenement/charles-tordjman-galilee-le-mecano/">Galilée, le mécano 6.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://vidy.ch/fr/evenement/charles-tordjman-galilee-le-mecano/">Galilée, le mécano 7.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://vidy.ch/fr/evenement/charles-tordjman-galilee-le-mecano/">Galilée, le mécano 8.jpg</image>
     <!--
 	Collaboration artistique : 
 	Gabriela Ossola
@@ -2302,7 +2682,9 @@ Conception affiche :        Bram Dauw
     <actor>Maria Perez</actor>
     <actor>Laurence Vielle</actor>
     <actor>Béatrice Graf</actor>
-    <image>Les Demeurées.jpg</image>
+    <image derived="blurred" from="Les Demeurées.jpg">Les Demeurées (blurred).jpg</image>
+    <image kind="stage-photo" credit="Augustin Rebetez" url="https://vidy.ch/fr/evenement/didier-carrier-les-demeurees/">Les Demeurées.jpg</image>
+    <image>Les Demeurées 2.jpg</image>
     <!--
 	Scénographie :
 	Florence Magni  
@@ -2327,7 +2709,7 @@ Conception affiche :        Bram Dauw
     <actor>Miriam Perraudin</actor>
     <actor>Agnes Sontheim</actor>
     <actor>Marthe Verschueren</actor>
-    <image>Les Révérends.jpg</image>
+    <image>Les Révérends.jpg</image>
     <!--
 	Régie son :         Jacques Perroud
 	Régie lumière :         Gérard Donzé
@@ -2350,7 +2732,9 @@ Conception affiche :        Bram Dauw
     <actor>David Pion</actor>
     <actor>Christian Robert-Charrue</actor>
     <actor>Philippe Mentha</actor>
+    <image derived="cropped" from="La double inconstance.jpg" crop="45 43.1 0.86">La double inconstance (cropped).jpg</image>
     <image>La double inconstance.jpg</image>
+    <image kind="stage-photo" credit="DI / Mario del Curto" url="https://www.letemps.ch/culture/philippe-mentha-chasse-linnocence-jardins-marivaux">La double inconstance 2.jpg</image>
     <!--
     décor Audrey Vuong  
     -->
@@ -2373,7 +2757,15 @@ Conception affiche :        Bram Dauw
     <actor>Nine de Montal</actor>
     <actor>Dominique Pinon</actor>
     <actor>Martine Schambacher</actor>
-    <image>Richard III.jpg</image>
+    <image kind="portrait-photo" url="https://www.theatredelincendie.fr/richard-iii/">Richard III.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://www.theatredelincendie.fr/mon-projet/">Richard III 2.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://www.theatredelincendie.fr/richard-iii/">Richard III 3.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://www.theatredelincendie.fr/richard-iii/">Richard III 4.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://www.theatredelincendie.fr/richard-iii/">Richard III 5.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://www.theatredelincendie.fr/richard-iii/">Richard III 6.jpg</image>
+    <image>Richard III 7.jpg</image>
+    <image kind="portrait-photo" url="https://www.theatredelincendie.fr/richard-iii/">Richard III 8.jpg</image>
+    <image kind="portrait-photo" url="https://www.theatredelincendie.fr/richard-iii/">Richard III 9.jpg</image>
     <!--
 	Dramaturge :
 	Vanasay Khamphommala 
@@ -2460,7 +2852,7 @@ Conception affiche :        Bram Dauw
     <actor>Virginie Meisterhans</actor>
     <actor>Nicolas Rinuy</actor>
     <actor>Christian Robert-Charrue</actor>
-    <image>Un mari idéal.jpg</image>
+    <image>Un mari idéal.jpg</image>
     <rating>5.0</rating>
   </play>
   <play>
@@ -2478,7 +2870,11 @@ Conception affiche :        Bram Dauw
     <actor>François Praud</actor>
     <actor>Philippe Cantor</actor>
     <actor>Didier Puntos</actor>
-    <image>La dame de la mer.jpg</image>
+    <image derived="cropped" from="La dame de la mer.jpg" crop="62.6 50 1">La dame de la mer (cropped).jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://malandro.ch/spectacle/la-dame-de-la-mer-dapres-henrik-ibsen/">La dame de la mer.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://malandro.ch/spectacle/la-dame-de-la-mer-dapres-henrik-ibsen/">La dame de la mer 2.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://malandro.ch/spectacle/la-dame-de-la-mer-dapres-henrik-ibsen/">La dame de la mer 3.jpg</image>
+    <image>La dame de la mer 4.jpg</image>
     <!--
 	Par le Teatro Malandro – mise en scène Omar Porras – avec Sophie Botte, Olivia Dalric, Paul Jeanson, Serge Martin, Jeanne Pasquier, François Praud, Philippe Cantor en alternance avec Benoît Capt, et Didier Puntos (pianiste) – texte français, adaptation Marco Sabbatini – assistant à la mise en scène Jacint Margarit – scénographie Amélie Kiritzé-Topor – costumes Coralie Sanvoisin assistée de Magali Angelini et Irène Schlatter – maquillages et coiffures Véronique Nguyen assistée de Julie Duriaux – lumières Mathias Roche – son Emmanuel Nappey – musique Didier Puntos – accessoires Laurent Boulanger– régie générale Simon George assisté de Chingo Bensong et de l'équipe technique du Théâtre de Carouge-Atelier de Genève.
     -->
@@ -2498,6 +2894,12 @@ Conception affiche :        Bram Dauw
     <actor>Pierre Moure</actor>
     <actor>Airy Routier</actor>
     <image>Le triomphe de l'amour.jpg</image>
+    <image kind="stage-photo" credit="Anne Nordmann" url="http://www.theatregerardphilipe.com/tgp-cdn/spectacles/le-triomphe-de-l-amour.html">Le triomphe de l'amour 2.jpg</image>
+    <image kind="stage-photo" credit="Anne Nordmann" url="http://www.theatregerardphilipe.com/tgp-cdn/spectacles/le-triomphe-de-l-amour.html">Le triomphe de l'amour 3.jpg</image>
+    <image kind="stage-photo" credit="Anne Nordmann" url="http://www.theatregerardphilipe.com/tgp-cdn/spectacles/le-triomphe-de-l-amour.html">Le triomphe de l'amour 4.jpg</image>
+    <image kind="stage-photo" credit="Anne Nordmann" url="http://www.theatregerardphilipe.com/tgp-cdn/spectacles/le-triomphe-de-l-amour.html">Le triomphe de l'amour 5.jpg</image>
+    <image kind="stage-photo" credit="Anne Nordmann" url="http://www.theatregerardphilipe.com/tgp-cdn/spectacles/le-triomphe-de-l-amour.html">Le triomphe de l'amour 6.jpg</image>
+    <image kind="stage-photo" credit="Anne Nordmann" url="http://www.theatregerardphilipe.com/tgp-cdn/spectacles/le-triomphe-de-l-amour.html">Le triomphe de l'amour 7.jpg</image>
     <!--
 	Assistante à la scénographie : 
 	Delphine Brouard
@@ -2537,7 +2939,8 @@ Conception affiche :        Bram Dauw
     <actor>Véronyque May</actor>
     <actor>Pierrette Coquoz</actor>
     <actor>Emilie May</actor>
-    <image>Le Défi.jpg</image>
+    <image derived="blurred" from="Le Défi.jpg">Le Défi (blurred).jpg</image>
+    <image>Le Défi.jpg</image>
     <!--
 	Pour son 75 ème anniversaire, le groupe théâtral Le Moulin a proposé cet été une comédie en plein air, au centre du village, devant le café du Mont-Fort.  
 
@@ -2562,18 +2965,23 @@ Conception affiche :        Bram Dauw
     <actor>Marc Liebisch</actor>
     <rating>4.5</rating>
     <comments>Musical. Music by Jim Steinman.</comments>
-    <image>Tanz der Vampire.jpg</image>
+    <image kind="poster" url="https://www.musical1.de/musicals/tanz-der-vampire/">Tanz der Vampire.png</image>
+    <image>Tanz der Vampire 2.jpg</image>
+    <image kind="other" credit="Eventpress Radke" url="https://www.berliner-kurier.de/article/tanz-der-vampire-die-blutsauger-fliegen-auf-berlin-2082340">Tanz der Vampire 3.jpg</image>
+    <image kind="stage-photo" credit="Zwalkingdead (Wikimedia Commons, CC BY-SA 3.0)" url="https://commons.wikimedia.org/wiki/File:Tanz_der_Vampire.JPG">Tanz der Vampire 4.jpg</image>
   </play>
   <play>
     <date>2012-08-18</date>
     <location>Le Bouveret, Switzerland</location>
     <name>Mamie Google</name> 
     <author>Thierry Pahud</author>
-    <director>Olivier Duperre</director>
+    <director>Olivier Duperrex</director>
     <actor>Théâtre du Croûtion</actor>
     <actor>Marianne Noël</actor>
     <rating>4.5</rating>
+    <image derived="blurred" from="Mamie Google.jpg">Mamie Google (blurred).jpg</image>
     <image>Mamie Google.jpg</image>
+    <image kind="poster" url="https://web.archive.org/web/2023/https://croution.ch/mamie-google---2012-93-pa-fr">Mamie Google 2.jpg</image>
   </play>
   <play>
     <date>2012-03-17</date>
@@ -2591,6 +2999,7 @@ Conception affiche :        Bram Dauw
 	N.-B. Tout rapprochement avec des situations ou des personnages ayant réellement existé, notamment au sein du RSV, ne serait que fortuit et indépendant de notre volonté.
 	-->
     <rating>3.0</rating>
+    <image derived="blurred" from="Donne-moi ton coeur.jpg">Donne-moi ton coeur (blurred).jpg</image>
     <image>Donne-moi ton coeur.jpg</image>
   </play> 
   <play>
@@ -2660,7 +3069,12 @@ Conception affiche :        Bram Dauw
 	Geoffroy Jourdain
 	-->
     <rating>4.5</rating>
-    <image>Histoire du soldat.jpg</image>
+    <image derived="cropped" from="Histoire du soldat.jpg" crop="45.8 50 1">Histoire du soldat (cropped).jpg</image>
+    <image kind="stage-photo" url="https://rolandauzet.com/portfolio/histoire-du-soldat/">Histoire du soldat.jpg</image>
+    <image kind="stage-photo" url="https://rolandauzet.com/portfolio/histoire-du-soldat/">Histoire du soldat 2.jpg</image>
+    <image>Histoire du soldat 3.jpg</image>
+    <image kind="stage-photo" url="https://rolandauzet.com/portfolio/histoire-du-soldat/">Histoire du soldat 4.jpg</image>
+    <image kind="other" url="https://rolandauzet.com/portfolio/histoire-du-soldat/">Histoire du soldat 5.jpg</image>
   </play>    
   <play>
     <date>2012-02-01</date>
@@ -2698,6 +3112,7 @@ Conception affiche :        Bram Dauw
 	Olivier Valcarcel
 	-->
     <rating>4.75</rating>
+    <image derived="blurred" from="La fausse suivante (ou le fourbe puni).jpg">La fausse suivante (ou le fourbe puni) (blurred).jpg</image>
     <image>La fausse suivante (ou le fourbe puni).jpg</image>
   </play>  
   <play>
@@ -2725,7 +3140,9 @@ Conception affiche :        Bram Dauw
 	Christian Dubet   
 	-->
     <rating>4.5</rating>
+    <image derived="cropped" from="Lettre au père.jpg" crop="47.3 50 1">Lettre au père (cropped).jpg</image>
     <image>Lettre au père.jpg</image>
+    <image kind="other" url="https://chatborgne.fr/creations/lettre-au-pere/">Lettre au père 2.jpg</image>
   </play>  
   <play>
     <date>2011-12-21</date>
@@ -2781,7 +3198,14 @@ Conception affiche :        Bram Dauw
 	Muriel Maggos    
 	-->
     <rating>5.0</rating>
-    <image>Quartier lointain.jpg</image>
+    <image derived="cropped" from="Quartier lointain.jpg" crop="0 50 1">Quartier lointain (cropped).jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.supertroptop.com/pieces/quartier-lointain/">Quartier lointain.jpg</image>
+    <image>Quartier lointain 2.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://www.supertroptop.com/pieces/quartier-lointain/">Quartier lointain 3.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://www.supertroptop.com/pieces/quartier-lointain/">Quartier lointain 4.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://www.supertroptop.com/pieces/quartier-lointain/">Quartier lointain 5.jpg</image>
+    <image kind="stage-photo" url="https://www.supertroptop.com/pieces/quartier-lointain/">Quartier lointain 6.jpg</image>
+    <image kind="stage-photo" url="https://www.supertroptop.com/pieces/quartier-lointain/">Quartier lointain 7.jpg</image>
   </play>
   <play>
     <date>2011-12-14</date>
@@ -2816,6 +3240,7 @@ Conception affiche :        Bram Dauw
 	Katrin Zingg     
 	-->
     <rating>4.75</rating>
+    <image derived="blurred" from="Les Juifs.jpg">Les Juifs (blurred).jpg</image>
     <image>Les Juifs.jpg</image>
   </play>
   <play>
@@ -2852,7 +3277,15 @@ Conception affiche :        Bram Dauw
 	Robert Hébrard    
 	-->
     <rating>4.5</rating>
-    <image>Deux hommes jonglaient dans leur tête.jpg</image>
+    <image derived="cropped" from="Deux hommes jonglaient dans leur tête.jpg" crop="70.1 50 1">Deux hommes jonglaient dans leur tête (cropped).jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://rolandauzet.com/portfolio/deux-hommes-jonglaient-dans-leur-tete/">Deux hommes jonglaient dans leur tête.jpg</image>
+    <image>Deux hommes jonglaient dans leur tête 2.jpg</image>
+    <image kind="portrait-photo" url="https://www.offi.fr/theatre/theatre-le-monfort-3185/deux-hommes-jonglaient-dans-leur-tete-39860.html">Deux hommes jonglaient dans leur tête 3.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://rolandauzet.com/portfolio/deux-hommes-jonglaient-dans-leur-tete/">Deux hommes jonglaient dans leur tête 4.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://rolandauzet.com/portfolio/deux-hommes-jonglaient-dans-leur-tete/">Deux hommes jonglaient dans leur tête 5.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://rolandauzet.com/portfolio/deux-hommes-jonglaient-dans-leur-tete/">Deux hommes jonglaient dans leur tête 6.jpg</image>
+    <image kind="stage-photo" url="https://rolandauzet.com/portfolio/deux-hommes-jonglaient-dans-leur-tete/">Deux hommes jonglaient dans leur tête 7.jpg</image>
+    <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://rolandauzet.com/portfolio/deux-hommes-jonglaient-dans-leur-tete/">Deux hommes jonglaient dans leur tête 8.jpg</image>
   </play>
   <play>
     <date>2011-11-08</date>
@@ -2899,7 +3332,14 @@ Conception affiche :        Bram Dauw
 	Dramuscules choisis et ordonnés par Patrick Haggiag.    
 	-->
     <rating>5.0</rating>
-    <image>Amours chagrines.jpg</image>
+    <image derived="cropped" from="Amours chagrines.jpg" crop="41.6 50 1">Amours chagrines (cropped).jpg</image>
+    <image kind="stage-photo" credit="Alain Kilar" url="https://www.theatre-ecrou.ch/content/galerie">Amours chagrines.jpg</image>
+    <image>Amours chagrines 2.jpg</image>
+    <image kind="stage-photo" credit="Alain Kilar" url="https://www.theatre-ecrou.ch/content/galerie">Amours chagrines 3.jpg</image>
+    <image kind="stage-photo" credit="Alain Kilar" url="https://www.theatre-ecrou.ch/content/galerie">Amours chagrines 4.jpg</image>
+    <image kind="stage-photo" credit="Alain Kilar" url="https://www.theatre-ecrou.ch/content/galerie">Amours chagrines 5.jpg</image>
+    <image kind="stage-photo" credit="Alain Kilar" url="https://www.theatre-ecrou.ch/content/galerie">Amours chagrines 6.jpg</image>
+    <image kind="stage-photo" credit="Alain Kilar" url="https://www.theatre-ecrou.ch/content/galerie">Amours chagrines 7.jpg</image>
   </play>
   <play>
     <date>2011-11-05</date>
@@ -2915,6 +3355,8 @@ Conception affiche :        Bram Dauw
     <actor>Sylvain Guex</actor>
     <actor>Nicolas Tornay</actor>
     <rating>3.0</rating>
+    <image derived="cropped" from="La bonne planque.jpg" crop="50 50 1">La bonne planque (cropped).jpg</image>
+    <image kind="other" credit="LDD" url="http://www.lagazette.ch/wp-content/uploads/filebase/2011/GAZ-2011-11-04.pdf">La bonne planque.jpg</image>
   </play>  
   <play>
     <date>2011-10-29</date>
@@ -2984,7 +3426,15 @@ Conception affiche :        Bram Dauw
 	Anne-Florence Schneider
 	-->
     <rating>5.25</rating>
-    <image>Lignes de faille.jpg</image>
+    <image kind="portrait-photo" url="https://chuat-reymond.com/lignes-de-faille/">Lignes de faille.jpg</image>
+    <image>Lignes de faille 2.jpg</image>
+    <image kind="portrait-photo" url="https://chuat-reymond.com/lignes-de-faille/">Lignes de faille 3.jpg</image>
+    <image kind="portrait-photo" url="https://chuat-reymond.com/lignes-de-faille/">Lignes de faille 4.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://chuat-reymond.com/lignes-de-faille/">Lignes de faille 5.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://chuat-reymond.com/lignes-de-faille/">Lignes de faille 6.jpg</image>
+    <image kind="stage-photo" credit="Sylvain Juilland" url="https://chuat-reymond.com/lignes-de-faille/">Lignes de faille 7.jpg</image>
+    <image kind="stage-photo" credit="Sylvain Juilland" url="https://chuat-reymond.com/lignes-de-faille/">Lignes de faille 8.jpg</image>
+    <image kind="stage-photo" credit="Sylvain Juilland" url="https://chuat-reymond.com/lignes-de-faille/">Lignes de faille 9.jpg</image>
   </play>
   <play>
     <date>2011-09-20</date>
@@ -3044,7 +3494,13 @@ Conception affiche :        Bram Dauw
 	Joël L’Hopitalier
 	-->
     <rating>5.25</rating>
-    <image>Tartuffe.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20110830204451/http://www.vidy.ch/spectacle/tartuffe">Tartuffe.jpg</image>
+    <image>Tartuffe 2.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://www.offi.fr/theatre/les-gemeaux-2384/tartuffe-36180.html">Tartuffe 3.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20110830204451/http://www.vidy.ch/spectacle/tartuffe">Tartuffe 4.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20110830204451/http://www.vidy.ch/spectacle/tartuffe">Tartuffe 5.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20110830204451/http://www.vidy.ch/spectacle/tartuffe">Tartuffe 6.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20110830204451/http://www.vidy.ch/spectacle/tartuffe">Tartuffe 7.jpg</image>
   </play>
   <play>
     <date>2011-05-12</date>
@@ -3063,7 +3519,9 @@ Conception affiche :        Bram Dauw
     Photo : Benjamin Eichenberger
     Graphisme : Thomas Zoller -->
     <rating>4.5</rating>
-    <image>Le médecin malgré lui ou le toubib à l'insu de son plein gré.jpg</image>
+    <image kind="poster" credit="Benjamin Eichenberger, graphisme Thomas Zoller" url="https://www.hepl.ch/accueil/actualites-et-agenda/archives-actualites/archives-2011/le-medecin-malgre-lui-ou-le-toub.html">Le médecin malgré lui ou le toubib à l'insu de son plein gré.jpg</image>
+    <image kind="other" url="https://www.hepl.ch/accueil/actualites-et-agenda/archives-actualites/archives-2011/le-medecin-malgre-lui-ou-le-toub.html">Le médecin malgré lui ou le toubib à l'insu de son plein gré 2.jpg</image>
+    <image kind="programme" credit="Benjamin Eichenberger, graphisme Thomas Zoller" url="https://www.hepl.ch/accueil/actualites-et-agenda/archives-actualites/archives-2011/le-medecin-malgre-lui-ou-le-toub.html">Le médecin malgré lui ou le toubib à l'insu de son plein gré 3.jpg</image>
   </play>
   <play>
     <date>2011-04-01</date>
@@ -3073,6 +3531,7 @@ Conception affiche :        Bram Dauw
     <director>Bernard Novet</director>
     <actor>La Compagnie des Deux Masques</actor>
     <rating>4.5</rating>
+    <image derived="blurred" from="Le Cauchemar d'Arthur Flock.jpg">Le Cauchemar d'Arthur Flock (blurred).jpg</image>
     <image>Le Cauchemar d'Arthur Flock.jpg</image>
   </play>
   <play>
@@ -3113,7 +3572,12 @@ Conception affiche :        Bram Dauw
     <person function="accessoires">Laurent Boulanger</person>
     <person function="stagiaire à la mise en scène">Pénélope Biessy</person> -->
     <rating>4.75</rating>
-    <image>Les chaises.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://archiv.ruhrtriennale.de/www.2011.ruhrtriennale.de/en/programm/2011/die-stuehle/index.html">Les chaises.jpg</image>
+    <image>Les chaises 2.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://archiv.ruhrtriennale.de/www.2011.ruhrtriennale.de/en/programm/2011/die-stuehle/index.html">Les chaises 3.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://archiv.ruhrtriennale.de/www.2011.ruhrtriennale.de/en/programm/2011/die-stuehle/index.html">Les chaises 4.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://archiv.ruhrtriennale.de/www.2011.ruhrtriennale.de/en/programm/2011/die-stuehle/index.html">Les chaises 5.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://archiv.ruhrtriennale.de/www.2011.ruhrtriennale.de/en/programm/2011/die-stuehle/index.html">Les chaises 6.jpg</image>
   </play>
   <play>
     <date>2010-10-01</date>
@@ -3134,6 +3598,11 @@ Conception affiche :        Bram Dauw
     <actor>Paul Weilenmann</actor>
     <rating>4.75</rating>
     <image>Silo 8.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/silo-8">Silo 8 2.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/silo-8">Silo 8 3.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/silo-8">Silo 8 4.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/silo-8">Silo 8 5.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/silo-8">Silo 8 6.jpg</image>
   </play>
   <play>
     <date>2010-07-30</date>
@@ -3142,7 +3611,7 @@ Conception affiche :        Bram Dauw
     <author>Alexis Giroud</author>
     <director>Olivier Duperrex</director>
     <actor>Théâtre du Croûtion</actor>
-    <image>Les Brigades du Tigre.jpg</image>
+    <image kind="poster" url="https://web.archive.org/web/2015/http://croution.ch/userfiles/BRIGADES/brigadesnetfevrier.jpg">Les Brigades du Tigre.jpg</image>
   </play>
   <play>
     <date>2010-05-04</date>
@@ -3176,7 +3645,14 @@ Conception affiche :        Bram Dauw
     <person function="confection et fabrication">Philippe Welsh</person>
     <person function="administration, production">Emmanuelle Taccard</person> -->
     <rating>4.5</rating>
-    <image>Raoul.jpg</image>
+    <image kind="poster" url="https://compagnieduhanneton.com/en/creation/raoul">Raoul.jpg</image>
+    <image kind="portrait-photo" url="https://compagnieduhanneton.com/en/creation/raoul">Raoul 2.jpg</image>
+    <image kind="stage-photo" credit="Christophe Calais" url="https://compagnieduhanneton.com/en/creation/raoul">Raoul 3.jpg</image>
+    <image kind="stage-photo" credit="Christophe Calais" url="https://compagnieduhanneton.com/en/creation/raoul">Raoul 4.jpg</image>
+    <image kind="stage-photo" credit="Christophe Calais" url="https://compagnieduhanneton.com/en/creation/raoul">Raoul 5.jpg</image>
+    <image kind="other" credit="Christophe Calais" url="https://compagnieduhanneton.com/en/creation/raoul">Raoul 6.jpg</image>
+    <image kind="stage-photo" credit="Christophe Calais" url="https://compagnieduhanneton.com/en/creation/raoul">Raoul 7.jpg</image>
+    <image kind="stage-photo" credit="Christophe Calais" url="https://compagnieduhanneton.com/en/creation/raoul">Raoul 8.jpg</image>
   </play>
   <play>
     <date>2010-03-27</date>
@@ -3195,7 +3671,8 @@ Conception affiche :        Bram Dauw
     <actor>Maria May</actor>
     <!-- <person function="décors, technique">Jean-Marc Masson</person> -->
     <rating>3.5</rating>
-    <image>Midi dernier délai.png</image>
+    <image>Midi dernier délai.png</image>
+    <image kind="stage-photo" credit="DR" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20100316-01.2.22.11.3">Midi dernier délai 2.jpg</image>
   </play>
   <play>
     <date>2010-03-18</date>
@@ -3213,6 +3690,7 @@ Conception affiche :        Bram Dauw
     <actor>Philippe Mentha</actor>
     <!-- <person function="scénographie">Jean-Claude Maret</person> -->
     <rating>4.75</rating>
+    <image derived="blurred" from="Phèdre.jpg">Phèdre (blurred).jpg</image>
     <image>Phèdre.jpg</image>
   </play>    
     <play>
@@ -3256,7 +3734,11 @@ Conception affiche :        Bram Dauw
     <person function="régie lumière">Bruno Goubert</person>
     <person function="administration">Solange Baty</person> -->
     <rating>4.5</rating>
+    <image derived="blurred" from="Pourquoi la cuisine.jpg">Pourquoi la cuisine (blurred).jpg</image>
     <image>Pourquoi la cuisine.jpg</image>
+    <image kind="stage-photo" url="https://www.huntheater.ro/en/shows/85/the-kitchen">Pourquoi la cuisine 2.jpg</image>
+    <image kind="stage-photo" url="https://www.huntheater.ro/en/shows/85/the-kitchen">Pourquoi la cuisine 3.jpg</image>
+    <image kind="stage-photo" url="https://www.huntheater.ro/en/shows/85/the-kitchen">Pourquoi la cuisine 4.jpg</image>
   </play>
     <play>
     <date>2009-11-18</date>
@@ -3271,6 +3753,8 @@ Conception affiche :        Bram Dauw
     <person function="décor">Philippe Sireuil</person> -->
     <rating>5.0</rating>
     <image>La musica deuxième.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=LLE20091022-01.2.256">La musica deuxième 2.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=COU20091008-01.2.31.6">La musica deuxième 3.jpg</image>
   </play>
   <play>
     <date>2009-11-10</date>
@@ -3286,7 +3770,8 @@ Conception affiche :        Bram Dauw
     <person function="musique">Nicolas Bonstein</person>
     <person function="régie">Estelle Becker</person> -->
     <rating>4.25</rating>
-    <image>Comédie.jpg</image>
+    <image derived="cropped" from="Comédie.jpg" crop="50 50 0.63">Comédie (cropped).jpg</image>
+    <image>Comédie.jpg</image>
   </play>
   <play>
     <date>2009-09-10</date>
@@ -3302,7 +3787,13 @@ Conception affiche :        Bram Dauw
     <person function="cirque">Jean-Luc Stegmuller</person> -->
     <rating>4.25</rating>
     <comments>"150 comédiens, figurants, techniciens, bénévoles, entourés par des professionnels du spectacle."</comments>
-    <image>Le Garçon Savoyard.jpg</image>
+    <image>Le Garçon Savoyard.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2009/http://www.legarconsavoyard.ch/galerie_24.06.09/photos_gs.php">Le Garçon Savoyard 2.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2009/http://www.legarconsavoyard.ch/galerie_27.06.09/photos_gs.php">Le Garçon Savoyard 3.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2009/http://www.legarconsavoyard.ch/galerie_27.06.09/photos_gs.php">Le Garçon Savoyard 4.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2009/http://www.legarconsavoyard.ch/galerie_24.06.09/photos_gs.php">Le Garçon Savoyard 5.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2009/http://www.legarconsavoyard.ch/galerie_27.06.09/photos_gs.php">Le Garçon Savoyard 6.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2009/http://www.legarconsavoyard.ch/galerie_27.06.09/photos_gs.php">Le Garçon Savoyard 7.jpg</image>
   </play>
   <play>
     <date>2009-08-28</date>
@@ -3329,7 +3820,13 @@ Conception affiche :        Bram Dauw
     <person function="site internet">Daniele Bevar</person>
     <person function="acteur, composition de la musique et des voix, univers sonore, musique">Olivier Gabus</person> -->
     <rating>5.0</rating>
-    <image>Ma forêt, mon fleuve.png</image>
+    <image kind="poster" url="https://montreursdimages.ch/le-theatre/nos-creations/ma-foret-mon-fleuve-de-s-corinna-bille/">Ma forêt, mon fleuve.jpg</image>
+    <image>Ma forêt, mon fleuve 2.png</image>
+    <image kind="stage-photo" credit="Zdenek Bohm" url="https://montreursdimages.ch/galerie-photos-2/ma-foret-mon-fleuve/">Ma forêt, mon fleuve 3.jpg</image>
+    <image kind="stage-photo" credit="Zdenek Bohm" url="https://montreursdimages.ch/galerie-photos-2/ma-foret-mon-fleuve/">Ma forêt, mon fleuve 4.jpg</image>
+    <image kind="stage-photo" credit="Zdenek Bohm" url="https://montreursdimages.ch/galerie-photos-2/ma-foret-mon-fleuve/">Ma forêt, mon fleuve 5.jpg</image>
+    <image kind="stage-photo" credit="Zdenek Bohm" url="https://montreursdimages.ch/galerie-photos-2/ma-foret-mon-fleuve/">Ma forêt, mon fleuve 6.jpg</image>
+    <image kind="stage-photo" credit="Zdenek Bohm" url="https://montreursdimages.ch/galerie-photos-2/ma-foret-mon-fleuve/">Ma forêt, mon fleuve 7.jpg</image>
   </play>
   <play>
     <date>2009-08-08</date>
@@ -3346,7 +3843,9 @@ Conception affiche :        Bram Dauw
     <person function="chorégraphie">Carole Maillard</person> -->
     <rating>4.75</rating>
     <comments>"50 acteurs, chanteurs, danseurs et 14 musiciens vont interpréter cette oeuvre merveilleuse, jouée 3500 fois à Broadway."</comments>
+    <image derived="blurred" from="Un violon sur le toit.jpg">Un violon sur le toit (blurred).jpg</image>
     <image>Un violon sur le toit.jpg</image>
+    <image kind="stage-photo" credit="E. Darbellay" url="https://orsieres.ch/wp-content/uploads/2020/03/03-septembre-5.pdf">Un violon sur le toit 2.jpg</image>
   </play>
   <play>
     <date>2008-09-03</date>
@@ -3376,6 +3875,9 @@ Conception affiche :        Bram Dauw
     <person function="costumes">Emilie Jollien</person> -->
     <rating>4.25</rating>
     <image>Martignix.jpg</image>
+    <image kind="stage-photo" credit="Sacha Bittel (Le Nouvelliste)" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20080816-01.2.7.1.3">Martignix 2.jpg</image>
+    <image kind="stage-photo" credit="Sacha Bittel (Le Nouvelliste)" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20080816-01.2.7.1">Martignix 3.jpg</image>
+    <image kind="stage-photo" credit="Sacha Bittel (Le Nouvelliste)" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20080816-01.2.7.1.3">Martignix 4.jpg</image>
   </play>
   <play>
     <date>2008-07-18</date>
@@ -3391,6 +3893,9 @@ Conception affiche :        Bram Dauw
     <person function="acteurs"></person> -->
     <rating>4.75</rating>
     <image>Le Comte De Monte-Cristo.jpg</image>
+    <image kind="stage-photo" credit="Mamin (Le Nouvelliste)" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20080714-01.2.20.4.1">Le Comte De Monte-Cristo 2.jpg</image>
+    <image kind="stage-photo" credit="Le Nouvelliste" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20080714-01.2.20.4.1">Le Comte De Monte-Cristo 3.jpg</image>
+    <image kind="stage-photo" credit="Le Nouvelliste" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20080714-01.2.20.4.1">Le Comte De Monte-Cristo 4.jpg</image>
   </play>
   <play>
     <date>2008-04-29</date>
@@ -3404,7 +3909,13 @@ Conception affiche :        Bram Dauw
     <person function="son">Jean-Guillaume Legrand</person>
     <person function="costumes">Barbara Van Dyck</person> -->
     <rating>5.0</rating>
+    <image derived="cropped" from="Classe.jpg" crop="0 50 1">Classe (cropped).jpg</image>
     <image>Classe.jpg</image>
+    <image kind="stage-photo" credit="Éric Didym" url="https://lesarchivesduspectacle.net/Archives-CDN-Montpellier/?IDX_Spectacle=6048">Classe 2.jpg</image>
+    <image kind="stage-photo" credit="Éric Didym" url="https://lesarchivesduspectacle.net/Archives-CDN-Montpellier/?IDX_Spectacle=6048">Classe 3.jpg</image>
+    <image kind="stage-photo" credit="Éric Didym" url="https://lesarchivesduspectacle.net/Archives-CDN-Montpellier/?IDX_Spectacle=6048">Classe 4.jpg</image>
+    <image kind="stage-photo" credit="Éric Didym" url="https://lesarchivesduspectacle.net/Archives-CDN-Montpellier/?IDX_Spectacle=6048">Classe 5.jpg</image>
+    <image kind="stage-photo" credit="Éric Didym" url="https://lesarchivesduspectacle.net/Archives-CDN-Montpellier/?IDX_Spectacle=6048">Classe 6.jpg</image>
   </play>
   <play>
     <date>2008-04-18</date>
@@ -3424,6 +3935,7 @@ Conception affiche :        Bram Dauw
     <person function="univers sonore">Jean Faravel</person>
     <person function="maquillage">Katrin Zingg</person> -->
     <rating>5.0</rating>
+    <image derived="cropped" from="Les Caprices De Marianne.jpg" crop="91.6 24.3 1.26">Les Caprices De Marianne (cropped).jpg</image>
     <image>Les Caprices De Marianne.jpg</image>
   </play>
   <play>
@@ -3451,7 +3963,8 @@ Conception affiche :        Bram Dauw
     <person function="coordination technique">Eric Proust</person>
     <person function="accessoires">Yann Dury</person> -->
     <rating>5.25</rating>
-    <image>La Seconde Surprise De L'Amour.jpg</image>
+    <image kind="poster" credit="Mario Del Curto" url="http://www.vidy.ch/imports/imports0708/entournee0708/13surprise%20/surpriseIMG.zip">La Seconde Surprise De L'Amour.jpg</image>
+    <image>La Seconde Surprise De L'Amour 2.jpg</image>
   </play>
   <play>
     <date>2008-04-08</date>
@@ -3474,7 +3987,8 @@ Conception affiche :        Bram Dauw
     <person function="stagiaire">Marina Porobic</person>
     <person function="administration">Line Lanthemann</person> -->
     <rating>4.25</rating>
-    <image>Rapport À Une Académie.jpg</image>
+    <image kind="poster" url="https://www.pulloff.ch/rapport-a-une-academie/">Rapport À Une Académie.jpg</image>
+    <image>Rapport À Une Académie 2.jpg</image>
   </play>
   <play>
     <date>2008-03-06</date>
@@ -3486,7 +4000,21 @@ Conception affiche :        Bram Dauw
     <actor>Robert Bouvier</actor>
     <actor>Yves Jenny</actor>
     <rating>4.75</rating>
-    <image>Éloge De La Faiblesse.jpg</image>
+    <image kind="poster" url="https://www.compagniedupassage.ch/2005-eloge-de-la-faiblesse/">Éloge De La Faiblesse.jpg</image>
+    <image>Éloge De La Faiblesse 2.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://www.compagniedupassage.ch/2005-eloge-de-la-faiblesse/">Éloge De La Faiblesse 3.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://www.compagniedupassage.ch/2005-eloge-de-la-faiblesse/">Éloge De La Faiblesse 4.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://www.compagniedupassage.ch/2005-eloge-de-la-faiblesse/">Éloge De La Faiblesse 5.jpg</image>
+    <image kind="stage-photo" credit="Vincent Tordjman" url="https://www.compagniedupassage.ch/2005-eloge-de-la-faiblesse/">Éloge De La Faiblesse 6.jpg</image>
+    <image kind="stage-photo" credit="Vincent Tordjman" url="https://www.compagniedupassage.ch/2005-eloge-de-la-faiblesse/">Éloge De La Faiblesse 7.jpg</image>
+    <image kind="stage-photo" credit="Vincent Tordjman" url="https://www.compagniedupassage.ch/2005-eloge-de-la-faiblesse/">Éloge De La Faiblesse 8.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="Vidy 2007-08 touring press files (Wayback), http://www.vidy.ch/imports/imports0708/entournee0708/05eloge/">Éloge De La Faiblesse 9.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="Vidy 2007-08 touring press files (Wayback), http://www.vidy.ch/imports/imports0708/entournee0708/05eloge/">Éloge De La Faiblesse 10.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="Vidy 2007-08 touring press files (Wayback), http://www.vidy.ch/imports/imports0708/entournee0708/05eloge/">Éloge De La Faiblesse 11.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="Vidy 2007-08 touring press files (Wayback), http://www.vidy.ch/imports/imports0708/entournee0708/05eloge/">Éloge De La Faiblesse 12.jpg</image>
+    <image kind="stage-photo" credit="Mario Del Curto" url="Vidy 2007-08 touring press files (Wayback), http://www.vidy.ch/imports/imports0708/entournee0708/05eloge/">Éloge De La Faiblesse 13.jpg</image>
+    <image kind="other" credit="Mario Del Curto" url="Vidy 2007-08 touring press files (Wayback), http://www.vidy.ch/imports/imports0708/entournee0708/05eloge/">Éloge De La Faiblesse 14.jpg</image>
+    <image kind="portrait-photo" url="https://www.compagniedupassage.ch/2005-eloge-de-la-faiblesse/">Éloge De La Faiblesse 15.jpg</image>
   </play>
   <play>
     <date>2008-03-05</date>
@@ -3521,6 +4049,12 @@ Conception affiche :        Bram Dauw
     <person function="graphisme">Zivo</person> -->
     <rating>4.75</rating>
     <image>Mesure Pour Mesure.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2010/http://www.pulloff.ch/spectacles/mesuremesure.html">Mesure Pour Mesure 2.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2010/http://www.pulloff.ch/spectacles/mesuremesure.html">Mesure Pour Mesure 3.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2010/http://www.pulloff.ch/spectacles/mesuremesure.html">Mesure Pour Mesure 4.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2010/http://www.pulloff.ch/spectacles/mesuremesure.html">Mesure Pour Mesure 5.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2010/http://www.pulloff.ch/spectacles/mesuremesure.html">Mesure Pour Mesure 6.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2010/http://www.pulloff.ch/spectacles/mesuremesure.html">Mesure Pour Mesure 7.jpg</image>
   </play>
   <play>
     <date>2008-02-20</date>
@@ -3551,7 +4085,8 @@ Conception affiche :        Bram Dauw
     <person function="maquillage et coiffure">Arnaud Buchs</person>
     <person function="régie générale">Edwige Dallemagne</person> -->
     <rating>4.25</rating>
-    <image>Salomé.jpg</image>
+    <image derived="blurred" from="Salomé.jpg">Salomé (blurred).jpg</image>
+    <image>Salomé.jpg</image>
   </play>
   <play>
     <date>2008-02-09</date>
@@ -3588,6 +4123,12 @@ Conception affiche :        Bram Dauw
     <person function="administration">Hélène Schneider</person> -->
     <rating>5.0</rating>
     <image>Les Liaisons Dangereuses.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2008/http://www.pulloff.ch/galeries/galerie-liaisons.html">Les Liaisons Dangereuses 2.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2008/http://www.pulloff.ch/galeries/galerie-liaisons.html">Les Liaisons Dangereuses 3.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2008/http://www.pulloff.ch/galeries/galerie-liaisons.html">Les Liaisons Dangereuses 4.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2008/http://www.pulloff.ch/galeries/galerie-liaisons.html">Les Liaisons Dangereuses 5.jpg</image>
+    <image kind="stage-photo" url="http://web.archive.org/web/2008/http://www.pulloff.ch/galeries/galerie-liaisons.html">Les Liaisons Dangereuses 6.jpg</image>
+    <image kind="other" credit="Jean-Marie Almonte" url="http://web.archive.org/web/2008/http://www.pulloff.ch/galeries/galerie-liaisons.html">Les Liaisons Dangereuses 7.jpg</image>
   </play>
   <play>
     <date>2008-01-29</date>
@@ -3614,6 +4155,8 @@ Conception affiche :        Bram Dauw
     <person function="training et mise en mouvement">Chris Gandois</person> -->
     <rating>5.0</rating>
     <image>Fish Love.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://web.archive.org/web/2008/http://theatredelaville-paris.com/theatre/fish-love.html">Fish Love 2.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://web.archive.org/web/2008/http://theatredelaville-paris.com/theatre/fish-love.html">Fish Love 3.jpg</image>
   </play>
   <play>
     <date>2008-01-10</date>
@@ -3626,6 +4169,8 @@ Conception affiche :        Bram Dauw
     <actor>Edith Cortessis</actor>
     <rating>4.75</rating>
     <image>Le clandestin et son Van Gogh.jpg</image>
+    <image kind="stage-photo" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=LFM20080115-01.2.17.1">Le clandestin et son Van Gogh 2.jpg</image>
+    <image kind="stage-photo" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=EXR20080105-01.2.56">Le clandestin et son Van Gogh 3.jpg</image>
   </play>
   <play>
     <date>2007-12-06</date>
@@ -3645,6 +4190,12 @@ Conception affiche :        Bram Dauw
     <person function="musique">Jérôme Baur</person> -->
     <rating>5.25</rating>
     <image>Honour.jpg</image>
+    <image kind="stage-photo" credit="Noura Falahi" url="https://web.archive.org/web/20080204151230/http://www.pulloff.ch:80/galeries/galerie-honour.html">Honour 2.jpg</image>
+    <image kind="stage-photo" credit="Noura Falahi" url="https://web.archive.org/web/20080204151230/http://www.pulloff.ch:80/galeries/galerie-honour.html">Honour 3.jpg</image>
+    <image kind="stage-photo" credit="Noura Falahi" url="https://web.archive.org/web/20080204151230/http://www.pulloff.ch:80/galeries/galerie-honour.html">Honour 4.jpg</image>
+    <image kind="stage-photo" credit="Noura Falahi" url="https://web.archive.org/web/20080204151230/http://www.pulloff.ch:80/galeries/galerie-honour.html">Honour 5.jpg</image>
+    <image kind="stage-photo" credit="Noura Falahi" url="https://web.archive.org/web/20080204151230/http://www.pulloff.ch:80/galeries/galerie-honour.html">Honour 6.jpg</image>
+    <image kind="stage-photo" credit="Noura Falahi" url="https://web.archive.org/web/20080204151230/http://www.pulloff.ch:80/galeries/galerie-honour.html">Honour 7.jpg</image>
   </play>
   <play>
     <date>2007-11-09</date>
@@ -3657,7 +4208,8 @@ Conception affiche :        Bram Dauw
     <actor>Nathalie Laroche</actor>
     <actor>Gérald Wauthia</actor>
     <rating>4.75</rating>
-    <image>Le Visiteur.jpg</image>
+    <image derived="blurred" from="Le Visiteur.jpg">Le Visiteur (blurred).jpg</image>
+    <image kind="stage-photo" url="https://www.theatrelepublic.be/le-visiteur">Le Visiteur.jpg</image>
   </play>
   <play>
     <date>2007-11-07</date>
@@ -3683,6 +4235,12 @@ Conception affiche :        Bram Dauw
     <person function="administration">Gwénaëlle Lelièvre</person> -->
     <rating>4.75</rating>
     <image>Il Faut Parfois Se Servir D'Un Poignard Pour Se Frayer Un Chemin.jpg</image>
+    <image kind="stage-photo" credit="Mercedes Riedy" url="http://www.compagniemarin.ch/archives/il-faut-parfois-se-servir-d-un-poignard-pour-se-frayer-un-chemin/index.html">Il Faut Parfois Se Servir D'Un Poignard Pour Se Frayer Un Chemin 2.jpg</image>
+    <image kind="stage-photo" credit="Mercedes Riedy" url="http://www.compagniemarin.ch/archives/il-faut-parfois-se-servir-d-un-poignard-pour-se-frayer-un-chemin/index.html">Il Faut Parfois Se Servir D'Un Poignard Pour Se Frayer Un Chemin 3.jpg</image>
+    <image kind="stage-photo" credit="Mercedes Riedy" url="http://www.compagniemarin.ch/archives/il-faut-parfois-se-servir-d-un-poignard-pour-se-frayer-un-chemin/index.html">Il Faut Parfois Se Servir D'Un Poignard Pour Se Frayer Un Chemin 4.jpg</image>
+    <image kind="stage-photo" credit="Mercedes Riedy" url="http://www.compagniemarin.ch/archives/il-faut-parfois-se-servir-d-un-poignard-pour-se-frayer-un-chemin/index.html">Il Faut Parfois Se Servir D'Un Poignard Pour Se Frayer Un Chemin 5.jpg</image>
+    <image kind="stage-photo" credit="Mercedes Riedy" url="http://www.compagniemarin.ch/archives/il-faut-parfois-se-servir-d-un-poignard-pour-se-frayer-un-chemin/index.html">Il Faut Parfois Se Servir D'Un Poignard Pour Se Frayer Un Chemin 6.jpg</image>
+    <image kind="stage-photo" credit="Mercedes Riedy" url="http://www.compagniemarin.ch/archives/il-faut-parfois-se-servir-d-un-poignard-pour-se-frayer-un-chemin/index.html">Il Faut Parfois Se Servir D'Un Poignard Pour Se Frayer Un Chemin 7.jpg</image>
   </play>
   <play>
     <date>2007-11-02</date>
@@ -3693,7 +4251,10 @@ Conception affiche :        Bram Dauw
     <adaptation>Bernard Levy</adaptation>
     <actor>Serge Merlin</actor>
     <rating>5.25</rating>
+    <image derived="cropped" from="Le Neveu De Wittgenstein.jpg" crop="0.9 0 1.09">Le Neveu De Wittgenstein (cropped).jpg</image>
     <image>Le Neveu De Wittgenstein.jpg</image>
+    <image kind="stage-photo" url="https://cdn.artishoc.coop/27553ace-d356-453b-851e-fea027fd893b/v1/medias/eyJfcmFpbHMiOnsibWVzc2FnZSI6Ik1qQXpNVE16IiwiZXhwIjpudWxsLCJwdXIiOiJtZWRpYS9tZWRpYV9pZCJ9fQ==--e2e163a15bcab2e8aa3892f9be12573deb12667b88cd15d791ec2553e5593e8b/8858eece7f85/le-neveu-de-wittgenstein.pdf">Le Neveu De Wittgenstein 2.jpg</image>
+    <image kind="other" credit="Mario Del Curto" url="https://web.archive.org/web/2007/http://www.vidy.ch/imports/imports0708/saison0708/ensavoirplus/10neveu.pdf">Le Neveu De Wittgenstein 3.jpg</image>
   </play>
   <play>
     <date>2007-11-01</date>
@@ -3705,6 +4266,13 @@ Conception affiche :        Bram Dauw
     <actor>Les Objets Volants</actor>
     <rating>4.5</rating>
     <comments>Nouveau cirque.</comments>
+    <image derived="blurred" from="Espresso.jpg">Espresso (blurred).jpg</image>
+    <image kind="stage-photo" credit="Heli Sorjonen" url="https://sirkusinfo.fi/en/circus-in-finland/sirkka-database/show/?work_id=80">Espresso.jpg</image>
+    <image kind="stage-photo" url="https://lesobjetsvolants.com/espresso?l=en">Espresso 2.jpg</image>
+    <image kind="stage-photo" url="https://lesobjetsvolants.com/espresso?l=en">Espresso 3.jpg</image>
+    <image kind="stage-photo" credit="Heli Sorjonen" url="https://web.archive.org/web/2007/http://www.vidy.ch/imports/imports0708/saison0708/ensavoirplus/09espresso.pdf">Espresso 4.jpg</image>
+    <image kind="stage-photo" credit="Heli Sorjonen" url="https://web.archive.org/web/2007/http://www.vidy.ch/imports/imports0708/saison0708/ensavoirplus/09espresso.pdf">Espresso 5.jpg</image>
+    <image kind="stage-photo" credit="Heli Sorjonen" url="https://web.archive.org/web/2007/http://www.vidy.ch/imports/imports0708/saison0708/ensavoirplus/09espresso.pdf">Espresso 6.jpg</image>
   </play>
   <play>
     <date>2007-09-12</date>
@@ -3733,6 +4301,12 @@ Conception affiche :        Bram Dauw
     <rating>5.25</rating>
     <comments>Musical.</comments>
     <image>The Lion King.png</image>
+    <image kind="stage-photo" url="https://www.thelionking.co.uk/about-the-show">The Lion King 2.jpg</image>
+    <image kind="stage-photo" url="https://www.thelionking.co.uk/about-the-show">The Lion King 3.jpg</image>
+    <image kind="stage-photo" url="https://www.thelionking.co.uk/about-the-show">The Lion King 4.jpg</image>
+    <image kind="stage-photo" url="https://www.thelionking.co.uk/about-the-show">The Lion King 5.jpg</image>
+    <image kind="stage-photo" url="https://www.thelionking.co.uk/about-the-show">The Lion King 6.jpg</image>
+    <image kind="other" url="https://www.thelionking.co.uk/the-lion-king-lyceum-theatre">The Lion King 7.jpg</image>
   </play>
   <play>
     <date>2007-06-15</date>
@@ -3757,7 +4331,8 @@ Conception affiche :        Bram Dauw
     <person function="univers sonore">Jean Faravel</person>
     <person function="maquillages">Katrin Zingg</person> -->
     <rating>4.75</rating>
-    <image>Le Médecin Malgré Lui.jpg</image>
+    <image>Le Médecin Malgré Lui.jpg</image>
+    <image kind="programme" url="https://web.archive.org/web/20111114020454/http://www.nanterre-amandiers.com/archives/2006-2007/le-medecin-malgre-lui">Le Médecin Malgré Lui 2.jpg</image>
   </play>
   <play>
     <date>2007-05-16</date>
@@ -3779,7 +4354,14 @@ Conception affiche :        Bram Dauw
     <person function="son">Jean-Baptiste Bosshard</person>
     <person function="costume">Florence Magni</person> -->
     <rating>4.75</rating>
-    <image>Une Lune Pour Les Déshérités.jpg</image>
+    <image kind="poster" url="https://www.compagniedupassage.ch/2004-une-lune-pour-les-desherites/">Une Lune Pour Les Déshérités.jpg</image>
+    <image>Une Lune Pour Les Déshérités 2.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://www.compagniedupassage.ch/2004-une-lune-pour-les-desherites/">Une Lune Pour Les Déshérités 3.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://www.compagniedupassage.ch/2004-une-lune-pour-les-desherites/">Une Lune Pour Les Déshérités 4.jpg</image>
+    <image kind="stage-photo" credit="Mario del Curto" url="https://www.compagniedupassage.ch/2004-une-lune-pour-les-desherites/">Une Lune Pour Les Déshérités 5.jpg</image>
+    <image kind="stage-photo" credit="Pablo Fernandez" url="https://www.compagniedupassage.ch/2004-une-lune-pour-les-desherites/">Une Lune Pour Les Déshérités 6.jpg</image>
+    <image kind="stage-photo" credit="Pablo Fernandez" url="https://www.compagniedupassage.ch/2004-une-lune-pour-les-desherites/">Une Lune Pour Les Déshérités 7.jpg</image>
+    <image kind="stage-photo" credit="Pablo Fernandez" url="https://www.compagniedupassage.ch/2004-une-lune-pour-les-desherites/">Une Lune Pour Les Déshérités 8.jpg</image>
   </play>
   <play>
     <date>2007-05-10</date>
@@ -3820,7 +4402,7 @@ Conception affiche :        Bram Dauw
     <actor>Frédéric Imberty</actor>
     <actor>Anaïs Harte</actor>
     <rating>5.5</rating>
-    <image>L'Éventail De Lady Windermere.jpg</image>
+    <image>L'Éventail De Lady Windermere.jpg</image>
   </play>
   <play>
     <date>2006-11-26</date>
@@ -3833,7 +4415,9 @@ Conception affiche :        Bram Dauw
     <!-- <person function="collaboration artistique">Simonne Moesen</person>
     <person function="collaboration artistique">Etienne Van der Belen</person> -->
     <rating>4.5</rating>
-    <image>Au Bord De L'Eau.jpg</image>
+    <image kind="poster" url="https://www.festivaloffavignon.com/revue-de-presse/au-bord-de-leau-au-theatre-transversal-avignon-off-3475">Au Bord De L'Eau.jpg</image>
+    <image>Au Bord De L'Eau 2.jpg</image>
+    <image kind="stage-photo" url="https://metropole.nantes.fr/que-faire-a-nantes/agenda/au-bord-de-leau-6939290">Au Bord De L'Eau 3.jpg</image>
   </play>
   <play>
     <date>2006-07-19</date>
@@ -3848,7 +4432,14 @@ Conception affiche :        Bram Dauw
     <person function="direction des choeurs">Karine Barman</person>
     <person function="direction des choeurs">Rino Brugnolo</person> -->
     <rating>4.75</rating>
-    <image>Léonard De Vinci.jpg</image>
+    <image derived="blurred" from="Léonard De Vinci.jpg">Léonard De Vinci (blurred).jpg</image>
+    <image>Léonard De Vinci.jpg</image>
+    <image kind="stage-photo" credit="Jean-Claude Boré or Léon Maillard" url="https://web.archive.org/web/20170324043823/http://croution.ch/da-vinci-2006-98-ga-fr">Léonard De Vinci 2.jpg</image>
+    <image kind="stage-photo" credit="Jean-Claude Boré or Léon Maillard" url="https://web.archive.org/web/20170324043823/http://croution.ch/da-vinci-2006-98-ga-fr">Léonard De Vinci 3.jpg</image>
+    <image kind="stage-photo" credit="Jean-Claude Boré or Léon Maillard" url="https://web.archive.org/web/20170324043823/http://croution.ch/da-vinci-2006-98-ga-fr">Léonard De Vinci 4.jpg</image>
+    <image kind="stage-photo" credit="Jean-Claude Boré or Léon Maillard" url="https://web.archive.org/web/20170324043823/http://croution.ch/da-vinci-2006-98-ga-fr">Léonard De Vinci 5.jpg</image>
+    <image kind="stage-photo" credit="Jean-Claude Boré or Léon Maillard" url="https://web.archive.org/web/20170324043823/http://croution.ch/da-vinci-2006-98-ga-fr">Léonard De Vinci 6.jpg</image>
+    <image kind="stage-photo" credit="Jean-Claude Boré or Léon Maillard" url="https://web.archive.org/web/20170324043823/http://croution.ch/da-vinci-2006-98-ga-fr">Léonard De Vinci 7.jpg</image>
   </play>
   <play>
     <date>2006-06-04</date>
@@ -3857,6 +4448,8 @@ Conception affiche :        Bram Dauw
     <author>Louis Pergaud</author>
     <director>Emmanuel Samatani</director>
     <adaptation>Emmanuel Samatani</adaptation>
+    <image derived="blurred" from="La Guerre Des Boutons.jpg">La Guerre Des Boutons (blurred).jpg</image>
+    <image kind="other" url="https://web.archive.org/web/2007/http://www.barnabe.ch/">La Guerre Des Boutons.jpg</image>
     <!-- <person function="création et direction musicale">Jean-Luc Dutoit</person>
     <person function="chorégraphies ">Ursula Perakis-Roehrich</person>
     <person function="décors">Françoise Bach</person>
@@ -3889,7 +4482,13 @@ Conception affiche :        Bram Dauw
     <person function="musique">Caroline Charrière</person>
     <person function="photos">Isabelle Daccord</person> -->
     <rating>5.0</rating>
-    <image>L'Avare 2006.png</image>
+    <image kind="poster" url="https://web.archive.org/web/20050205105749/http://www.theatreosses.ch:80/pieces/avare/avare.htm">L'Avare 2006.jpg</image>
+    <image>L'Avare 2006 2.png</image>
+    <image kind="stage-photo" credit="J. Daccord / Théâtre des Osses" url="https://web.archive.org/web/20060405042147/http://www.theatreosses.ch:80/presse/Dossier_ecoles(avare).pdf">L'Avare 2006 3.jpg</image>
+    <image kind="stage-photo" credit="J. Daccord / Théâtre des Osses" url="https://web.archive.org/web/20060405042147/http://www.theatreosses.ch:80/presse/Dossier_ecoles(avare).pdf">L'Avare 2006 4.jpg</image>
+    <image kind="stage-photo" credit="J. Daccord / Théâtre des Osses" url="https://web.archive.org/web/20060405042147/http://www.theatreosses.ch:80/presse/Dossier_ecoles(avare).pdf">L'Avare 2006 5.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/2005/http://www.theatreosses.ch:80/pieces/avare/avare_photo_1.htm">L'Avare 2006 6.jpg</image>
+    <image kind="other" credit="Jean-Claude De Bemels (costume designs)" url="https://web.archive.org/web/20060405042147/http://www.theatreosses.ch:80/presse/Dossier_ecoles(avare).pdf">L'Avare 2006 7.jpg</image>
   </play>
   <play>
     <date>2006-05-23</date>
@@ -3907,7 +4506,8 @@ Conception affiche :        Bram Dauw
     <actor>Brigitte Rosset</actor>
     <actor>Karim Slama</actor>
     <rating>4.5</rating>
-    <image>Le Médecin Malgré Lui Ou Le Toubib À L'Insu De Son Plein Gré 2006.jpg</image>
+    <image>Le Médecin Malgré Lui Ou Le Toubib À L'Insu De Son Plein Gré 2006.jpg</image>
+    <image kind="other" url="https://philippecohen.ch/presse/">Le Médecin Malgré Lui Ou Le Toubib À L'Insu De Son Plein Gré 2006 2.jpg</image>
   </play>
   <play>
     <date>2006-05-12</date>
@@ -3924,7 +4524,9 @@ Conception affiche :        Bram Dauw
     <person function="chorégraphie">Frédérique Chauveaux</person>
     <person function="cascades">Karim Hocini</person> -->
     <rating>3.5</rating>
+    <image derived="blurred" from="Lunes De Miel.jpg">Lunes De Miel (blurred).jpg</image>
     <image>Lunes De Miel.jpg</image>
+    <image kind="stage-photo" credit="D.R" url="https://www.dhnet.be/medias/divers/2006/03/30/la-vie-lamour-la-scene-F2GT4K2R5ZCU5HSODPJDFAOCSA/">Lunes De Miel 2.jpg</image>
   </play>
   <play>
     <date>2006-05-11</date>
@@ -3937,7 +4539,9 @@ Conception affiche :        Bram Dauw
     <person function="scénographie">Danièla Villaret</person>
     <person function="lumière">Danielle Milovic</person> -->
     <rating>5.5</rating>
-    <image>Dernière Lettre À Théo.jpg</image>
+    <image>Dernière Lettre À Théo.jpg</image>
+    <image kind="poster" credit="Anouk Schneider (photo)" url="https://web.archive.org/web/20060622005301/http://www.lepoche.ch/Saison%202005-2006/Lettre/5.htm">Dernière Lettre À Théo 2.jpg</image>
+    <image kind="poster" credit="Anouk Schneider (photo)" url="https://web.archive.org/web/20060622005301/http://www.lepoche.ch/Saison%202005-2006/Lettre/5.htm">Dernière Lettre À Théo 3.jpg</image>
   </play>
   <play>
     <date>2006-04-29</date>
@@ -3949,6 +4553,9 @@ Conception affiche :        Bram Dauw
     <actor>Blanche Heugel</actor>
     <actor>Aline Vaudan</actor>
     <rating/>
+    <image derived="cropped" from="Même les cowgirls ont le blues.jpg" crop="50 50 1">Même les cowgirls ont le blues (cropped).jpg</image>
+    <image kind="other" credit="Hofmann (Le Nouvelliste)" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20060406-01.2.34.3.1">Même les cowgirls ont le blues.jpg</image>
+    <image kind="stage-photo" credit="C. Hofmann (Le Nouvelliste)" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20060418-01.2.28.1">Même les cowgirls ont le blues 2.jpg</image>
   </play>
   <play>
     <date>2006-04-04</date>
@@ -3974,7 +4581,13 @@ Conception affiche :        Bram Dauw
 	responsable de production : Michel Sauser
     -->
     <rating/>
-    <image>Cinq filles couleur pêche.jpg</image>
+    <image>Cinq filles couleur pêche.jpg</image>
+    <image kind="stage-photo" credit="Mercedes Riedy" url="http://www.compagniemarin.ch/archives/cinq-filles-couleur-peche/index.html">Cinq filles couleur pêche 2.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20060512095237/http://www.pulloff.ch:80/galeries/galerie-5filles.html">Cinq filles couleur pêche 3.jpg</image>
+    <image kind="stage-photo" credit="Mercedes Riedy" url="http://www.compagniemarin.ch/archives/cinq-filles-couleur-peche/index.html">Cinq filles couleur pêche 4.jpg</image>
+    <image kind="stage-photo" credit="Mercedes Riedy" url="http://www.compagniemarin.ch/archives/cinq-filles-couleur-peche/index.html">Cinq filles couleur pêche 5.jpg</image>
+    <image kind="stage-photo" credit="Mercedes Riedy" url="http://www.compagniemarin.ch/archives/cinq-filles-couleur-peche/index.html">Cinq filles couleur pêche 6.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20060512095237/http://www.pulloff.ch:80/galeries/galerie-5filles.html">Cinq filles couleur pêche 7.jpg</image>
   </play>
   <play>
     <date>2006-02-12</date>
@@ -3986,7 +4599,9 @@ Conception affiche :        Bram Dauw
     <actor>Robin Renucci</actor>
     <actor>Mikhaïl Rudy</actor>
     <rating/>
-    <image>Le Pianiste.jpg</image>
+    <image kind="poster" url="https://web.archive.org/web/20080306161745/http://www.atelier-theatre-actuel.com/ata/spectacles-2007-2008/le-pianiste/index.php">Le Pianiste.jpg</image>
+    <image>Le Pianiste 2.jpg</image>
+    <image kind="stage-photo" credit="Philippe Delacroix" url="https://web.archive.org/web/20080306161745/http://www.atelier-theatre-actuel.com/ata/spectacles-2007-2008/le-pianiste/index.php">Le Pianiste 3.jpg</image>
   </play>
   <play>
     <date>2005-12-16</date>
@@ -4000,6 +4615,8 @@ Conception affiche :        Bram Dauw
     <actor>Sébastien Martel</actor>
     <actor>Pascal Oyong-Oly</actor>
     <rating/>
+    <image derived="blurred" from="William Burroughs surpris en possession du Chant du vieux marin de Samuel Taylor Coleridge.png">William Burroughs surpris en possession du Chant du vieux marin de Samuel Taylor Coleridge (blurred).jpg</image>
+    <image kind="programme" credit="Mario Del Curto" url="https://web.archive.org/web/20060409173340/http://www.vidy.ch:80/imports/billetterie/archives0506/petitprogramme1.pdf">William Burroughs surpris en possession du Chant du vieux marin de Samuel Taylor Coleridge.png</image>
     <!--
 	Mise en scène   Dan Jemmett
 	Interprétation  Karine Barbey
@@ -4025,12 +4642,22 @@ Conception affiche :        Bram Dauw
     <director>Olivier Duperrex</director>
     <actor>Théâtre du Croûtion</actor>
     <image>Don Camillo II.jpg</image>
+    <image kind="stage-photo" credit="Léon Maillard" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20050715-01.2.32.1">Don Camillo II 2.jpg</image>
+    <image kind="stage-photo" credit="Léon Maillard" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20050715-01.2.32.1">Don Camillo II 3.jpg</image>
+    <image kind="stage-photo" credit="Léon Maillard" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20050715-01.2.32.1">Don Camillo II 4.jpg</image>
+    <image kind="stage-photo" credit="Léon Maillard" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20050715-01.2.32.1">Don Camillo II 5.jpg</image>
   </play>
   <play>
     <date>2004-08-19</date>
     <location>Carrière des Andonces, St-Triphon, Switzerland</location>
     <name>Akua</name>
     <author>Karl's Kühne Gassenschau</author>
+    <image kind="poster" url="https://www.karlskuehnegassenschau.ch/fr/qui-sommes-nous">Akua.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/akua">Akua 2.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/akua">Akua 3.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/akua">Akua 4.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/akua">Akua 5.jpg</image>
+    <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/akua">Akua 6.jpg</image>
   </play>
   <play>
     <date>2004-04-16</date>
@@ -4058,6 +4685,12 @@ Conception affiche :        Bram Dauw
     <actor>René Moser</actor>
     <actor>José Vogel</actor>
     <comments>More information <a href="https://www.atelier-theatre-bagnes.ch/page6/page28/page28.html">here</a>.</comments>
+    <image derived="blurred" from="En Mon For Extérieur.jpg">En Mon For Extérieur (blurred).jpg</image>
+    <image kind="stage-photo" credit="Le Nouvelliste" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20040410-01.2.15.11.1">En Mon For Extérieur.jpg</image>
+    <image kind="stage-photo" credit="Le Nouvelliste" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20040410-01.2.15.11.1">En Mon For Extérieur 2.jpg</image>
+    <image kind="stage-photo" credit="Le Nouvelliste" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20040410-01.2.15.11.1">En Mon For Extérieur 3.jpg</image>
+    <image kind="stage-photo" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=GDM20040423-01.2.22.1">En Mon For Extérieur 4.jpg</image>
+    <image kind="stage-photo" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=GDM20040423-01.2.22.1">En Mon For Extérieur 5.jpg</image>
     <!--
 	Distribution
 	Fellay Edith, Guigoz Valérie, Humbert Nathalie, May Martine, Simon Aude, Turro Corine, Voutaz Ophélie, Alter Maurice, Baillifard Christophe, Besse Grégory, Besse Jacques, Colomb Julien, Colomb Tristan, Dumoulin Christophe, Filiez César, Maret Gérald, Maye Vincent, Moser René, Vogel José.
@@ -4096,7 +4729,7 @@ Conception affiche :        Bram Dauw
     <actor>Eleonore Bender</actor>
     <actor>René-Claude Emery</actor>
     <actor>Pierre Filliez</actor>
-    <image>Les Précieux Ridicules.jpg</image>
+    <image kind="poster" credit="Eddy Juillerat (photo), Adeline Rouiller (design)" url="https://www.atmosphere-theatre.ch/retro-atmo/">Les Précieux Ridicules.jpg</image>
   </play>
   <play>
     <date>2001-07-21</date>
@@ -4105,6 +4738,13 @@ Conception affiche :        Bram Dauw
     <author>Marcel Pagnol</author>
     <director>Olivier Duperrex</director>
     <actor>Théâtre du Croûtion</actor>
+    <image derived="blurred" from="Fanny.jpg">Fanny (blurred).jpg</image>
+    <image kind="stage-photo" credit="Jean-Claude Boré, Léon Maillard" url="https://web.archive.org/web/20170324044924/http://croution.ch/fanny-et-cesar-2001-93-ga-fr">Fanny.jpg</image>
+    <image kind="stage-photo" credit="Jean-Claude Boré, Léon Maillard" url="https://web.archive.org/web/20170324044924/http://croution.ch/fanny-et-cesar-2001-93-ga-fr">Fanny 2.jpg</image>
+    <image kind="stage-photo" credit="Jean-Claude Boré, Léon Maillard" url="https://web.archive.org/web/20170324044924/http://croution.ch/fanny-et-cesar-2001-93-ga-fr">Fanny 3.jpg</image>
+    <image kind="stage-photo" credit="Jean-Claude Boré, Léon Maillard" url="https://web.archive.org/web/20170324044924/http://croution.ch/fanny-et-cesar-2001-93-ga-fr">Fanny 4.jpg</image>
+    <image kind="stage-photo" credit="Jean-Claude Boré, Léon Maillard" url="https://web.archive.org/web/20170324044924/http://croution.ch/fanny-et-cesar-2001-93-ga-fr">Fanny 5.jpg</image>
+    <image kind="poster" url="https://web.archive.org/web/20170323043158/http://croution.ch/2001-fanny-71-pa-fr">Fanny 6.jpg</image>
   </play>
   <play>
     <date>2000-07-15</date>
@@ -4112,6 +4752,10 @@ Conception affiche :        Bram Dauw
     <name>Les Frères Bagnes</name>
     <author>Alexis Giroud</author>
     <director>Alexis Giroud</director>
+    <image derived="blurred" from="Les Frères Bagnes.jpg">Les Frères Bagnes (blurred).jpg</image>
+    <image kind="stage-photo" credit="Joliat (La Gazette de Martigny)" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=GDM20000810-01.2.31.1">Les Frères Bagnes.jpg</image>
+    <image kind="stage-photo" credit="Joliat (La Gazette de Martigny)" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=GDM20000810-01.2.31.1">Les Frères Bagnes 2.jpg</image>
+    <image kind="stage-photo" credit="Joliat (La Gazette de Martigny)" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=GDM20000810-01.2.31.1">Les Frères Bagnes 3.jpg</image>
   </play>
   <play>
     <date>1994-04-08</date>
@@ -4120,6 +4764,9 @@ Conception affiche :        Bram Dauw
     <author>Alexis Giroud &amp; Fabien Gargiulo</author>
     <director>Alexis Giroud &amp; Fabien Gargiulo</director>
     <image>Les Gitans.jpg</image>
+    <image kind="stage-photo" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=GDM19940407-01.2.16.1">Les Gitans 2.jpg</image>
+    <image kind="stage-photo" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=GDM19940407-01.2.16.1">Les Gitans 3.jpg</image>
+    <image kind="stage-photo" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=GDM19940407-01.2.16.1">Les Gitans 4.jpg</image>
     <!--
 	Les Gitans:
 	Giroud Alexis, Maret Sylvain, Di Martino Sarah, Baillifard Nathalie, Rebelo Elisabeth, Giroud Nicolas, Stettlet Laure, Giroud Olivier, Tarrago Diego, Allaman Samuel, Corthay Luc, Dos Santos Filipa, Greve Nancy, Perraudin Caroline, Berguerand Yves
@@ -4137,6 +4784,8 @@ Conception affiche :        Bram Dauw
     <rating/>
     <comments>Possible dates: July 25-26, August 1, 2, 8, 9, or 15, 1986. Music by Anan Diepen.</comments>
     <image>L'Ortie Sauvage.png</image>
+    <image kind="stage-photo" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=GDM19860731-01.2.4">L'Ortie Sauvage 2.jpg</image>
+    <image kind="stage-photo" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE19860731-01.2.40.13">L'Ortie Sauvage 3.jpg</image>
   </play>
 
   <!--
