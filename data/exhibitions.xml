@@ -3,6 +3,15 @@
 <exhibitions created="2011-05-17">
     <introduction>A list of exhibitions I've visited.</introduction>
     <exhibition>
+        <date>2026-11-24</date>
+        <name>Charles Blanc-Gatti. Les couleurs du son</name>
+        <museum>Musée cantonal des Beaux-Arts, MCBA, Lausanne, Switzerland</museum>
+        <rating>4.5</rating>
+        <comments>Un artiste lausannois dont j'ignorais complètement l'existence. Il était apparemment doué de synesthésie, mais a également expérimenté avec la mescaline (peyotl).</comments>
+        <image>Charles Blanc-Gatti. Les couleurs du son.jpg</image>
+        <!-- <pictures url=""/> -->
+    </exhibition>
+    <exhibition>
         <date>2026-11-07</date>
         <name>Rodin selon Rilke</name>
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>

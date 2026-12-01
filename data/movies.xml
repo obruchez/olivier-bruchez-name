@@ -3,6 +3,28 @@
   <introduction>A list of movies I've seen.</introduction>
   <!-- Add rating to IMDb -->
   <movie>
+    <date>2026-11-27</date>
+    <theater home="true"/>
+    <director>Gary Trousdale &amp; Kirk Wise</director>
+    <title>Beauty and the Beast</title>
+    <title language="fr">La Belle et la Bête</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0101414/</url>
+    <rating>4.5</rating>
+    <comments>Vu avec mon fils de 8 ans. De nombreuses scènes du film m'étaient familières, mais je ne l'avais encore jamais vu en entier. La scène du bal a été réalisée en grande partie en images de synthèse. Il a apparemment fallu 2 ans de travail pour la réaliser.</comments>
+    <image>Beauty and the Beast.jpg</image>
+  </movie>
+  <movie>
+    <date>2026-11-24</date>
+    <theater home="true"/>
+    <director>Woody Allen</director>
+    <title>Broadway Danny Rose</title>
+    <url>https://www.imdb.com/title/tt0087003/</url>
+    <rating>4.75</rating>
+    <comments>Une comédie que j'ai peut-être un tout petit peu moins aimée que les derniers films de Woody Allen que j'ai vus. Le noir et blanc était une touche bienvenue. La structure narrative, originale, m'a plu également.</comments>
+    <image>Broadway Danny Rose.jpg</image>
+  </movie>
+  <movie>
     <date>2026-11-20</date>
     <theater home="true"/>
     <director>Woody Allen</director>

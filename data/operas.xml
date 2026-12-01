@@ -7,6 +7,30 @@
     <musician inst=""></musician>
   -->
   <opera>
+    <date>2026-11-25</date>
+    <location>Opéra de Lausanne, Lausanne, Switzerland</location>
+    <name>Agrippina</name>
+    <composer>George Frideric Handel</composer>
+    <musician inst="vocals">Magdalena Kožená</musician>
+    <musician inst="vocals">Julia Lezhneva</musician>
+    <musician inst="vocals">Christophe Dumaux</musician>
+    <musician inst="vocals">Adèle Charvet</musician>
+    <musician inst="vocals">Nicolas Brooymans</musician>
+    <musician inst="vocals">Adrien Fournaison</musician>
+    <musician inst="vocals">Paul Figuier</musician>
+    <musician inst="vocals">Matthieu Walendzik</musician>
+    <musician inst="orchestra">Les Accents</musician>
+    <musician inst="conductor">Thibault Noally</musician>
+    <rating>5.0</rating>
+    <comments>Superbe performance des chanteurs dans cet opéra en version concert, le premier de ce type que je vois. Pas de décors et de mise en scène, donc, mais un orchestre sur scène, ce qui est très agréable également.</comments>
+    <image>Agrippina.jpg</image>
+    <!--
+	Version concert, coproduction avec le Festival Bach de Lausanne. Thibault Noally : direction musicale et violon.
+	Rôles : Magdalena Kožená (Agrippina), Julia Lezhneva (Poppea), Christophe Dumaux (Ottone), Adèle Charvet (Nerone), Nicolas Brooymans (Claudio), Adrien Fournaison (Pallante), Paul Figuier (Narciso), Matthieu Walendzik (Lesbo).
+	Image : Les Accents et Thibault Noally, photo Amandine Lauriol (site du Festival Bach de Lausanne) ; pas d'affiche de la production.
+    -->
+  </opera>
+  <opera>
     <date>2026-06-21</date>
     <location>Opéra de Lausanne, Lausanne, Switzerland</location>
     <name>Rigoletto</name>

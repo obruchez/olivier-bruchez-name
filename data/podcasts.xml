@@ -2,6 +2,28 @@
 <podcasts created="2016-05-10">
   <introduction>A list of podcasts I've listened to.</introduction>
   <podcast>
+    <date>2026-12-01</date>
+    <name url="https://www.samharris.org/podcast">Making Sense with Sam Harris</name>
+    <episode url="https://www.samharris.org/podcasts/making-sense-episodes/504-the-poison-in-the-honey" number="504">The Poison in the Honey</episode>
+    <description>Sam Harris speaks with Dalia Ziada and Yasmine Mohammed about political Islam in the West. They discuss Dalia's escape from Egypt after condemning Hamas on October 7th, Islamism and jihadism, the evolution of the Muslim Brotherhood, CAIR, entryism and "electoral jihad," the campaigns of Zohran Mamdani and Abdul El-Sayed, immigration and the UK grooming gangs, the risk of a far-right backlash, and other topics.</description>
+    <image>Making Sense with Sam Harris.jpg</image>
+  </podcast>
+  <podcast>
+    <date>2026-12-01</date>
+    <name url="https://www.samharris.org/podcast">Making Sense with Sam Harris</name>
+    <episode url="https://www.samharris.org/podcasts/making-sense-episodes/505-the-greatest-grift" number="505">The Greatest Grift</episode>
+    <description>Sam Harris speaks with Jonathan Swan about Donald Trump's second term. They discuss Swan's new book with Maggie Haberman, the alternate reality Trump creates around himself, why scandals don't stick, corruption and the midterms, cult-like devotion, Stephen Miller's power, the politicization of the DOJ, Elon Musk and DOGE, the reinstatement of Jensen Huang at Nvidia, Trump's affinity for strongmen, and other topics.</description>
+    <image>Making Sense with Sam Harris.jpg</image>
+  </podcast>
+  <podcast>
+    <date>2026-11-24</date>
+    <name url="http://verybadwizards.com/">Very Bad Wizards</name>
+    <episode url="https://verybadwizards.com/episode/episode-329-why-we-suffer" number="329">Why We Suffer</episode>
+    <description>David and Tamler return to the work of Richard Shweder and colleagues, focusing this time on his foundational paper "The 'Big Three' of Morality (Autonomy, Community, Divinity) and the 'Big Three' Explanations of Suffering." What are the various ways that people explain suffering and illness across cultures? What do we lose when we only emphasize biomedical explanations? Why can't social psychology be more like this?</description>
+    <comments>Un point de vue un peu nostalgique sur la façon de mener des études en psychologie. Il y a quelques décennies, il était encore possible d'étudier "en profondeur" quelques dizaines de sujets, en les interviewant très longuement, par exemple. A l'heure actuelle, c'est à peu près impensable.</comments>
+    <image>Very Bad Wizards.jpg</image>
+  </podcast>
+  <podcast>
     <date>2026-11-21</date>
     <name url="https://www.samharris.org/podcast">Making Sense with Sam Harris</name>
     <episode url="https://www.samharris.org/podcasts/making-sense-episodes/503-more-from-sam-ai-takeover-odds-podcast-bros-spidey-sense-and-more" number="503">More From Sam: AI Takeover Odds, Podcast Bros, Spidey Sense, and More</episode>
