@@ -16,6 +16,13 @@
   </show> -->
   <show>
     <date></date>
+    <name url="https://en.wikipedia.org/wiki/Parks_and_Recreation">Parks and Recreation</name>
+    <series url="https://en.wikipedia.org/wiki/Parks_and_Recreation_season_2" type="season">2</series>
+    <comments></comments>
+    <image>Parks and Recreation.jpg</image>
+  </show>
+  <show>
+    <date></date>
     <name url="https://en.wikipedia.org/wiki/Rick_and_Morty">Rick and Morty</name>
     <series url="https://en.wikipedia.org/wiki/Rick_and_Morty_(season_8)" type="season">8</series>
     <comments></comments>
