@@ -3,6 +3,16 @@
   <introduction>A list of movies I've seen.</introduction>
   <!-- Add rating to IMDb -->
   <movie>
+    <date>2026-12-02</date>
+    <theater home="true"/>
+    <director>Woody Allen</director>
+    <title>Love and Death</title>
+    <url>https://www.imdb.com/title/tt0073312/</url>
+    <rating>4.75</rating>
+    <comments>Je découvre l'oeuvre de Woody Allen un peu à l'envers. C'est donc mon premier film "burlesque" de lui. L'expérience est surprenante. Je comprends désormais les gens qui se désolaient du fait qu'Allen avait changé de style avec le temps, sans leur donner raison.</comments>
+    <image>Love and Death.jpg</image>
+  </movie>
+  <movie>
     <date>2026-11-27</date>
     <theater home="true"/>
     <director>Gary Trousdale &amp; Kirk Wise</director>
