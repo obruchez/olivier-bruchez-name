@@ -3,6 +3,16 @@
   <introduction>A list of movies I've seen.</introduction>
   <!-- Add rating to IMDb -->
   <movie>
+    <date></date>
+    <theater home="true"/>
+    <director>Woody Allen</director>
+    <title>Radio Days</title>
+    <url>https://www.imdb.com/title/tt0093818/</url>
+    <rating></rating>
+    <comments></comments>
+    <image>Radio Days.jpg</image>
+  </movie>
+  <movie>
     <date>2026-12-02</date>
     <theater home="true"/>
     <director>Woody Allen</director>
