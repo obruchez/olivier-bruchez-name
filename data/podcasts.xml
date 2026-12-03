@@ -2,6 +2,13 @@
 <podcasts created="2016-05-10">
   <introduction>A list of podcasts I've listened to.</introduction>
   <podcast>
+    <date>2026-12-02</date>
+    <name url="https://www.youtube.com/@LeFuturologue">Le Futurologue</name>
+    <episode url="https://www.youtube.com/watch?v=SOaOrUp0PnM">Et si tout le monde se trompait sur l’IA ?</episode>
+    <comments>La solution selon lui, donc : arrêter la course à l'AGI et favoriser les IA spécialisées et plus efficaces. L'idée est séduisante, mais je ne vois pas comment le cours des choses pourrait changer.</comments>
+    <image>Le Futurologue.jpg</image>
+  </podcast>
+  <podcast>
     <date>2026-12-01</date>
     <name url="https://www.samharris.org/podcast">Making Sense with Sam Harris</name>
     <episode url="https://www.samharris.org/podcasts/making-sense-episodes/504-the-poison-in-the-honey" number="504">The Poison in the Honey</episode>
@@ -499,10 +506,10 @@
   </podcast>
   <podcast>
     <date>2026-02-14</date>
-    <name url="https://www.youtube.com/@LeFuturologuePodcast">Le Futurologue Podcast</name>
+    <name url="https://www.youtube.com/@LeFuturologue">Le Futurologue</name>
     <episode url="https://www.youtube.com/watch?v=IyMwJp7V2xA">L'IA en 2026 | 13 prédictions sur l'avenir</episode>
     <comments>Pas de prédiction spécifique sur la perte d'emploi (pour le moment), mais quelques prédictions plus positives, sur l'augmentation des résistances sociales à l'IA, l'impact positif de l'IA sur la science, la prise en compte de l'IA en politique (on n'attend que ça !) et le "renforcement de l'écosystème de sécurité de l'IA". On est loin par contre de la prédiction récente de Mustafa Suleyman que tous les emplois de bureau ("white collar jobs") pourront être automatisés par des IA d'ici un an et demi.</comments>
-    <image>Le Futurologue Podcast.jpg</image>
+    <image>Le Futurologue.jpg</image>
   </podcast>
   <podcast>
     <date>2026-02-10</date>
@@ -646,10 +653,10 @@
   </podcast>
   <podcast>
     <date>2025-11-14</date>
-    <name url="https://www.youtube.com/@LeFuturologuePodcast">Le Futurologue Podcast</name>
+    <name url="https://www.youtube.com/@LeFuturologue">Le Futurologue</name>
     <episode url="https://www.youtube.com/watch?v=WC8MKbf_Rzc">Expert de la conscience : "ChatGPT est peut-être déjà conscient."</episode>
     <comments>Une discussion assez fascinante sur le sujet de la conscience, que je trouve profondément mystérieux depuis 25-30 ans. L'intelligence artificielle va nous mettre face à notre incapacité de comprendre ce phénomène subjectif pourtant si fondamental, à la base de tout système éthique.</comments>
-    <image>Le Futurologue Podcast.jpg</image>
+    <image>Le Futurologue.jpg</image>
   </podcast>
   <podcast>
     <date>2025-11-04</date>
@@ -688,10 +695,10 @@
   </podcast>
   <podcast>
     <date>2025-10-07</date>
-    <name url="https://www.youtube.com/@LeFuturologuePodcast">Le Futurologue Podcast</name>
+    <name url="https://www.youtube.com/@LeFuturologue">Le Futurologue</name>
     <episode url="https://www.youtube.com/watch?v=97H71XMy4EI">Économiste : "Oui, l'IA pourrait tous nous mettre au chômage."</episode>
     <comments>Je n'ai de loin pas tout écouté du Futurologue, mais Axelle Arquié est pour l'instant la personne la plus sensée que j'ai écoutée sur ce podcast. Son analyse est correcte. Elle n'a pas vraiment de solution concrète à proposer, quelques pistes de réflexion, mais, au moins, la base de sa thèse me semble solide.</comments>
-    <image>Le Futurologue Podcast.jpg</image>
+    <image>Le Futurologue.jpg</image>
   </podcast>
   <podcast>
     <date>2025-09-28</date>
@@ -709,10 +716,10 @@
   </podcast>
   <podcast>
     <date>2025-09-26</date>
-    <name url="https://www.youtube.com/@LeFuturologuePodcast">Le Futurologue Podcast</name>
+    <name url="https://www.youtube.com/@LeFuturologue">Le Futurologue</name>
     <episode url="https://www.youtube.com/watch?v=yYKt1864NQI">"L'IA est un désastre écologique !" - Philippe Bihouix</episode>
     <comments>J'ai l'impression d'être d'accord avec à peu près 80-90% de ce que dit Philippe Bihouix, mais je ressors de cet entretien sans vraiment savoir ce qu'il propose concrètement. Il fait partie de ces gens qui constatent. C'est déjà ça. Mais que fait-on ensuite ?</comments>
-    <image>Le Futurologue Podcast.jpg</image>
+    <image>Le Futurologue.jpg</image>
   </podcast>
   <podcast>
     <date>2025-09-12</date>
@@ -808,10 +815,10 @@
   </podcast>
   <podcast>
     <date>2025-06-16</date>
-    <name url="https://www.youtube.com/@LeFuturologuePodcast">Le Futurologue Podcast</name>
+    <name url="https://www.youtube.com/@LeFuturologue">Le Futurologue</name>
     <episode url="https://www.youtube.com/watch?v=yYKt1864NQI">"L'IA est plus dangereuse que la bombe atomique." - Flavien Chervet</episode>
     <comments>La troisième interview du Futurologue que j'écoute et de loin la plus raisonnable pour le moment.</comments>
-    <image>Le Futurologue Podcast.jpg</image>
+    <image>Le Futurologue.jpg</image>
   </podcast>
   <podcast>
     <date>2025-06-16</date>
@@ -850,17 +857,17 @@
   </podcast>
   <podcast>
     <date>2025-05-22</date>
-    <name url="https://www.youtube.com/@LeFuturologuePodcast">Le Futurologue Podcast</name>
+    <name url="https://www.youtube.com/@LeFuturologue">Le Futurologue</name>
     <episode url="https://www.youtube.com/watch?v=EEWXqoFKGk0">Ce qu'on ne vous dit pas sur ChatGPT</episode>
     <comments>Une bonne introduction à tout le sujet de l'intelligence artificielle, des modèles LLM, des risques, etc.</comments>
-    <image>Le Futurologue Podcast.jpg</image>
+    <image>Le Futurologue.jpg</image>
   </podcast>
   <podcast>
     <date>2025-05-20</date>
-    <name url="https://www.youtube.com/@LeFuturologuePodcast">Le Futurologue Podcast</name>
+    <name url="https://www.youtube.com/@LeFuturologue">Le Futurologue</name>
     <episode url="https://www.youtube.com/watch?v=hRs-A3M-1u8">Intelligence Artificielle : Le Grand Déni - Laurent Alexandre</episode>
     <comments>Je partage son enthousiasme par rapport aux possibilités de l'intelligence artificielle, beaucoup moins ses positions politiques, bien plus à droite que les miennes. Je m'étonne par contre qu'il ne se fasse pas de souci par rapport aux risques potentiels de l'IA, qu'il ne "croie" pas en la singularité technologique, et qu'il pense (comme Kurzweil ?) que nous fusionnerons forcément avec les IA et que, par conséquent, nous ne perdrons pas nos emplois, par exemple.</comments>
-    <image>Le Futurologue Podcast.jpg</image>
+    <image>Le Futurologue.jpg</image>
   </podcast>
   <podcast>
     <date>2025-05-13</date>
@@ -885,10 +892,10 @@
   </podcast>
   <podcast>
     <date>2025-05-09</date>
-    <name url="https://www.youtube.com/@LeFuturologuePodcast">Le Futurologue Podcast</name>
+    <name url="https://www.youtube.com/@LeFuturologue">Le Futurologue</name>
     <episode url="https://www.youtube.com/watch?v=9tpzIk5Polo&amp;ab_channel=LeFuturologuePodcast">"Il est urgent de mettre l'IA en pause." - Maxime Fournes</episode>
     <comments>Pour être transparent, je dirais d'abord que j'ai un biais négatif par rapport à la personne interviewée. Je l'ai perçue comme peu modeste, mais je ne saurais mettre précisément le doigt sur ce qui me fait dire cela. Concernant ses arguments, peut-être est-ce un problème de temps limité ou de format de l'interview, mais je les ai trouvés un peu courts. Pour savoir ce qu'une intelligence artificielle supérieure à l'intelligence humaine ferait de nous, il suffirait de regarder ce que l'humanité a fait aux animaux ? Alors, oui, les être humains tuent, exploitent, etc. les animaux, mais on pourrait aussi choisir de voir les mouvements développés en faveur de la protection des animaux. Les végétariens/végans. Les sanctuaires pour animaux. Les gens qui adoptent des animaux abandonnés. Etc, etc. Donc on en revient au problème de l'alignement. Fournes se dit en paix avec sa mortalité et l'extinction de l'espèce humaine. Il méditerait deux heures par jour. "On va tous mourir un jour.", dit-il. Soit. Je pense que c'est bien d'accepter notre finitude. Mais devons-nous comprendre qu'il ne croit pas que l'être humain repoussera la mort, par la recherche médicale et scientifique, jusqu'à rendre l'être humain "quasi-immortel" ? Fournes semble avoir une dent contre Yann LeCun ("qui ne comprend rien à l'IA"). Pas très modeste, donc. Fournes propose de "mettre en pause" la recherche avec des traités internationaux, mais, à moins que quelque chose ne m'échappe, il ne dit pas vraiment comment y parvenir. Est-ce vraiment réaliste ? Que fait-on avec les Etats qui ne sont pas d'accord ? Personnellement, je suis sensible à la problématique du danger de l'intelligence artificielle, mais je m'étonne qu'une voie, développée par Ray Kurzweil dans <i>The Singularity is Nearer</i>, dans le contexte des nanotechnologies, ne soit pas discutée : utiliser l'intelligence artificielle pour lutter, justement, contre les mauvaises utilisations de l'intelligence artificielle. Pourra-t-on tout prévoir ? Non, mais des approches générales pourraient fonctionner, j'en reste convaincu.</comments>
-    <image>Le Futurologue Podcast.jpg</image>
+    <image>Le Futurologue.jpg</image>
   </podcast>
   <podcast>
     <date>2025-05-05</date>
