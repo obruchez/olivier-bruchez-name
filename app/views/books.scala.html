@@ -6,7 +6,7 @@
   @entry(book, book.rating, book.comments) {
     <a href="@book.url.toString">@book.title</a>@book.subtitle.map { subtitle =><span class="entry-subtitle">: @subtitle</span>}
   } {
-    <p>@book.author, @book.year@book.notes.map { notes =>, <a href="@routes.BookNotesController.bookNotes(notes.slug)">@notes.description.getOrElse(BookNotes.DefaultDescription).toLowerCase</a>}</p>
+    <p>@book.author, @book.year@book.notes.map { notes =>, <a href="@routes.BookNotesController.bookNotes(notes.slug)">@notes.linkText</a>}</p>
   }
 }
 

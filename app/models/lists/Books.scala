@@ -12,10 +12,19 @@ import util._
 case class BookNotes(description: Option[String], url: URL, slug: String) {
   def fileSource: FileSource =
     FileSource(name = description.getOrElse(BookNotes.DefaultDescription), sourceUrl = url)
+
+  /** The description as it reads in the middle of a line: in lower case, except for names. */
+  def linkText: String =
+    description
+      .getOrElse(BookNotes.DefaultDescription)
+      .split(" ")
+      .map(word => if (BookNotes.Names(word)) word else word.toLowerCase)
+      .mkString(" ")
 }
 
 object BookNotes {
   val DefaultDescription = "Notes"
+  private val Names = Set("Kindle")
 
   def apply(rootNode: Node, author: String, title: String): Try[Option[BookNotes]] = Try {
     Option(rootNode.text.trim).filter(_.nonEmpty) map { url =>
