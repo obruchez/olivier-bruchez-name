@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <lifeprinciples created="2011-06-17">
-    <introduction>My life principles (in French).</introduction>
-    <introduction>Le premier jet de cette liste date de 2011. J'essaie de faire en sorte qu'elle corresponde en permanence à mes principes de vie actuels.</introduction>
+    <introduction lang="en">My life principles (in French).</introduction>
+    <introduction lang="fr">Le premier jet de cette liste date de 2011. J'essaie de faire en sorte qu'elle corresponde en permanence à mes principes de vie actuels.</introduction>
     <lifeprinciple summary="Agir" slug="agir">Être plus dynamique, moins passif. Moins hésiter, prendre des décisions rationnelles mais rapides. Eviter le perfectionnisme (favoriser le "good enough"). Savoir saisir les opportunités (pour ne pas regretter plus tard de ne pas avoir fait quelque chose).</lifeprinciple>
     <lifeprinciple summary="Apprendre" slug="apprendre">Être curieux. Comprendre le monde qui m’entoure. Savoir ce que je crois et pourquoi je le crois. Savoir me remettre en question. Apprendre de mes erreurs. Apprendre de nouvelles choses régulièrement, si possible tous les jours. Acquérir des connaissances de base dans le plus de domaines possibles. Acquérir des connaissances beaucoup plus approfondies dans quelques domaines spécifiques qui me tiennent à coeur. Développer ma culture (art, cinéma, littérature, musique, etc.).</lifeprinciple>
     <lifeprinciple summary="Communiquer" slug="communiquer">Communiquer mes idées le plus clairement et honnêtement possible. Apprendre à mieux écrire. Ecrire sur ce qui me tient à coeur. Apprendre à mieux parler. Dire ce que je veux aux gens. Me plaindre le moins possible.</lifeprinciple>

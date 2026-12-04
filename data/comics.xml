@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <comics created="2017-01-28">
-  <introduction>A list of comics I've read.</introduction>
+  <introduction lang="en">A list of comics I've read.</introduction>
   <comic>
     <date>2023-12-30</date>
     <writer>De Groot</writer>
     <artist>Turk</artist>
     <series url="https://fr.wikipedia.org/wiki/Robin_Dubois">Robin Dubois</series>
     <volume url="https://www.bedetheque.com/BD-Robin-Dubois-Tome-15-L-Eldoradingue-10330.html" number="15">L'Eldoradingue</volume>
-    <comments>Lu avec mon fils de 5 ans et demi.</comments>
+    <comments lang="fr">Lu avec mon fils de 5 ans et demi.</comments>
     <image>Robin Dubois - L'Eldoradingue.jpg</image>
   </comic>
   <comic>
@@ -16,7 +16,7 @@
     <artist>Gilles Chaillet</artist>
     <series url="https://fr.wikipedia.org/wiki/Lefranc_(bande_dessin%C3%A9e)">Lefranc</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Portes_de_l%27enfer_(Lefranc)" number="5">Les Portes de l'enfer</volume>
-    <comments>Relecture "de Noël" d'un tome que j'ai toujours bien présent à l'esprit, probablement à cause de son côté post-apocalyptique.</comments>
+    <comments lang="fr">Relecture "de Noël" d'un tome que j'ai toujours bien présent à l'esprit, probablement à cause de son côté post-apocalyptique.</comments>
     <image>Lefranc - Les Portes de l'enfer.jpg</image>
   </comic>
   <comic>
@@ -25,7 +25,7 @@
     <artist>Turk</artist>
     <series url="https://fr.wikipedia.org/wiki/Robin_Dubois">Robin Dubois</series>
     <volume url="https://www.bedetheque.com/BD-Robin-Dubois-Tome-15-L-Eldoradingue-10330.html" number="15">L'Eldoradingue</volume>
-    <comments>Un tome que j'ai beaucoup lu étant enfant.</comments>
+    <comments lang="fr">Un tome que j'ai beaucoup lu étant enfant.</comments>
     <image>Robin Dubois - L'Eldoradingue.jpg</image>
   </comic>
   <comic>
@@ -35,7 +35,7 @@
     <colorist>Florence Spitéri</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_Retour_sur_Ald%C3%A9baran">Retour sur Aldébaran</series>
     <volume url="https://www.dargaud.com/bd/les-mondes-daldebaran/retour-sur-aldebaran/retour-sur-aldebaran-tome-3-episode-3-bda5326190" number="3">Épisode 3</volume>
-    <comments>Un tome qui se termine avec une vraie conclusion et des explications sur les origines des différentes espèces d'humanoïdes rencontrés dans la série. J'ai décidément toujours un peu de peine avec les dialogues, pas très sophistiqués.</comments>
+    <comments lang="fr">Un tome qui se termine avec une vraie conclusion et des explications sur les origines des différentes espèces d'humanoïdes rencontrés dans la série. J'ai décidément toujours un peu de peine avec les dialogues, pas très sophistiqués.</comments>
     <image>Retour sur Aldébaran - Épisode 3.jpg</image>
   </comic>
   <comic>
@@ -44,7 +44,7 @@
     <artist>Greg</artist>
     <series url="https://fr.wikipedia.org/wiki/Achille_Talon">Achille Talon</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Petits_Desseins_d%27Achille_Talon" number="9">Les Petits Desseins d'Achille Talon</volume>
-    <comments>Un tome sur la lancée du précédent, avec quelques caricatures d'autres styles de bandes dessinées (un peu à la Gotlib, finalement ?).</comments>
+    <comments lang="fr">Un tome sur la lancée du précédent, avec quelques caricatures d'autres styles de bandes dessinées (un peu à la Gotlib, finalement ?).</comments>
     <image>Achille Talon - Les Petits Desseins d'Achille Talon.jpg</image>
   </comic>
   <comic>
@@ -53,7 +53,7 @@
     <artist>Greg</artist>
     <series url="https://fr.wikipedia.org/wiki/Achille_Talon">Achille Talon</series>
     <volume url="https://fr.wikipedia.org/wiki/Achille_Talon_m%C3%A9prise_l%27obstacle" number="8">Achille Talon méprise l'obstacle</volume>
-    <comments>Un bon tome, avec moins de gags en mode "remplissage".</comments>
+    <comments lang="fr">Un bon tome, avec moins de gags en mode "remplissage".</comments>
     <image>Achille Talon - Achille Talon méprise l'obstacle.jpg</image>
   </comic>
   <comic>
@@ -63,7 +63,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Anges_et_Faucons" number="29">Anges et Faucons</volume>
-    <comments>Une double aventure, avec des voyages dans le temps, des avions et des momies. Beaucoup de personnages. C'est parfois un peu difficile à suivre.</comments>
+    <comments lang="fr">Une double aventure, avec des voyages dans le temps, des avions et des momies. Beaucoup de personnages. C'est parfois un peu difficile à suivre.</comments>
     <image>Yoko Tsuno - Anges et Faucons.jpg</image>
   </comic>
   <comic>
@@ -72,7 +72,7 @@
     <artist>Greg</artist>
     <series url="https://fr.wikipedia.org/wiki/Achille_Talon">Achille Talon</series>
     <volume url="https://fr.wikipedia.org/wiki/Achille_Talon_au_pouvoir" number="6">Achille Talon au pouvoir</volume>
-    <comments>Beaucoup de mises en abyme (journal Polite, imprimerie, métier de dessinateur, etc.).</comments>
+    <comments lang="fr">Beaucoup de mises en abyme (journal Polite, imprimerie, métier de dessinateur, etc.).</comments>
     <image>Achille Talon - Achille Talon au pouvoir.jpg</image>
   </comic>
   <comic>
@@ -81,7 +81,7 @@
     <artist>Greg</artist>
     <series url="https://fr.wikipedia.org/wiki/Achille_Talon">Achille Talon</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Insolences_d%27Achille_Talon" number="7">Les Insolences d'Achille Talon</volume>
-    <comments>De plus en plus de mises en abyme. Une assez longue série de gags sur un "burn out" d'Achille.</comments>
+    <comments lang="fr">De plus en plus de mises en abyme. Une assez longue série de gags sur un "burn out" d'Achille.</comments>
     <image>Achille Talon - Les Insolences d'Achille Talon.jpg</image>
   </comic>
   <comic>
@@ -90,7 +90,7 @@
     <artist>Greg</artist>
     <series url="https://fr.wikipedia.org/wiki/Achille_Talon">Achille Talon</series>
     <volume url="https://fr.wikipedia.org/wiki/L%27Indispensable_Achille_Talon" number="5">L'Indispensable Achille Talon</volume>
-    <comments>Le style se précise. Clairement le meilleur tome jusque là.</comments>
+    <comments lang="fr">Le style se précise. Clairement le meilleur tome jusque là.</comments>
     <image>Achille Talon - L'Indispensable Achille Talon.jpg</image>
   </comic>
   <comic>
@@ -99,7 +99,7 @@
     <artist>Greg</artist>
     <series url="https://fr.wikipedia.org/wiki/Achille_Talon">Achille Talon</series>
     <volume url="https://fr.wikipedia.org/wiki/Mon_fils_%C3%A0_moi_!" number="4">Mon fils à moi !</volume>
-    <comments>Le père et la mère d'Achille sont particulièrement présents dans ce tome.</comments>
+    <comments lang="fr">Le père et la mère d'Achille sont particulièrement présents dans ce tome.</comments>
     <image>Achille Talon - Mon fils à moi !.jpg</image>
   </comic>
   <comic>
@@ -108,7 +108,7 @@
     <artist>Greg</artist>
     <series url="https://fr.wikipedia.org/wiki/Achille_Talon">Achille Talon</series>
     <volume url="https://fr.wikipedia.org/wiki/Achille_Talon_persiste_et_signe" number="3">Achille Talon persiste et signe</volume>
-    <comments>Maman Talon fait son apparition. De plus en plus de gags autour du journal Polite/Pilote.</comments>
+    <comments lang="fr">Maman Talon fait son apparition. De plus en plus de gags autour du journal Polite/Pilote.</comments>
     <image>Achille Talon - Achille Talon persiste et signe.jpg</image>
   </comic>
   <comic>
@@ -117,7 +117,7 @@
     <artist>Greg</artist>
     <series url="https://fr.wikipedia.org/wiki/Achille_Talon">Achille Talon</series>
     <volume url="https://fr.wikipedia.org/wiki/Achille_Talon_aggrave_son_cas_!" number="2">Achille Talon aggrave son cas !</volume>
-    <comments>Papa Talon et Goscinny font leur apparition. On est déjà loin des imperfections du premier tome.</comments>
+    <comments lang="fr">Papa Talon et Goscinny font leur apparition. On est déjà loin des imperfections du premier tome.</comments>
     <image>Achille Talon - Achille Talon aggrave son cas !.jpg</image>
   </comic>
   <comic>
@@ -126,7 +126,7 @@
     <artist>Greg</artist>
     <series url="https://fr.wikipedia.org/wiki/Achille_Talon">Achille Talon</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Id%C3%A9es_d%27Achille_Talon,_cerveau-choc_!" number="1">Les Idées d'Achille Talon, cerveau-choc !</volume>
-    <comments>Le dessin est encore imparfait. Les gags sont parfois un peu naïfs. La personnalité d'Achille Talon est encore mal définie. Mais l'essentiel est déjà là.</comments>
+    <comments lang="fr">Le dessin est encore imparfait. Les gags sont parfois un peu naïfs. La personnalité d'Achille Talon est encore mal définie. Mais l'essentiel est déjà là.</comments>
     <image>Achille Talon - Les Idées d'Achille Talon, cerveau-choc !.jpg</image>
   </comic>
   <comic>
@@ -134,7 +134,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/Donald_et_la_chasse_aux_crocos_du_Nil">Donald et la chasse aux crocos du Nil</volume>
-    <comments>Après plusieurs histoires courtes de qualité très moyenne, à nouveau une véritable aventure, plus longue, du type de celles qui m'ont fait aimer Don Rosa.</comments>
+    <comments lang="fr">Après plusieurs histoires courtes de qualité très moyenne, à nouveau une véritable aventure, plus longue, du type de celles qui m'ont fait aimer Don Rosa.</comments>
     <image>Don Rosa - Donald et la chasse aux crocos du Nil.jpg</image>
   </comic>
   <comic>
@@ -142,7 +142,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/Gal%C3%A8re_buissonni%C3%A8re">Galère buissonière</volume>
-    <comments>Pas non plus fan de cette histoire d'école buissonière qui se termine sur un châtiment corporel.</comments>
+    <comments lang="fr">Pas non plus fan de cette histoire d'école buissonière qui se termine sur un châtiment corporel.</comments>
     <image>Don Rosa - Galère buissonière.jpg</image>
   </comic>
   <comic>
@@ -150,7 +150,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/Le_Poids_de_la_fortune">Le Poids de la fortune</volume>
-    <comments>Une histoire en deux pages. Rien de spécial.</comments>
+    <comments lang="fr">Une histoire en deux pages. Rien de spécial.</comments>
     <image>Don Rosa - Le Poids de la fortune.jpg</image>
   </comic>
   <comic>
@@ -158,7 +158,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/Rocket_de_r%C3%AAve">Rocket de rêve</volume>
-    <comments>Une histoire en deux pages. Rien de spécial.</comments>
+    <comments lang="fr">Une histoire en deux pages. Rien de spécial.</comments>
     <image>Don Rosa - Rocket de rêve.jpg</image>
   </comic>
   <comic>
@@ -166,7 +166,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/Dernier_tra%C3%AEneau_pour_Dawson">Dernier traîneau pour Dawson</volume>
-    <comments>Un épisode touchant, sur le thème de la nostalgie, de la vie simple et de la valeur du travail.</comments>
+    <comments lang="fr">Un épisode touchant, sur le thème de la nostalgie, de la vie simple et de la valeur du travail.</comments>
     <image>Don Rosa - Dernier traîneau pour Dawson.jpg</image>
   </comic>
   <comic>
@@ -174,7 +174,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/La_Chasse_au_canard...">La Chasse au canard...</volume>
-    <comments>Une histoire en deux pages. Rien de spécial.</comments>
+    <comments lang="fr">Une histoire en deux pages. Rien de spécial.</comments>
     <image>Don Rosa - La Chasse au canard....jpg</image>
   </comic>
   <comic>
@@ -182,7 +182,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/La_Poisse_au_thon_!">La Poisse au thon !</volume>
-    <comments>Une histoire courte, avec une "chute" vaguement inspirée par les probabilités/statistiques.</comments>
+    <comments lang="fr">Une histoire courte, avec une "chute" vaguement inspirée par les probabilités/statistiques.</comments>
     <image>Don Rosa - La Poisse au thon !.jpg</image>
   </comic>
   <comic>
@@ -190,7 +190,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/Citrouille_carabin%C3%A9e">Citrouille carabinée</volume>
-    <comments>Guerre de voisinage. Je suis peu fan.</comments>
+    <comments lang="fr">Guerre de voisinage. Je suis peu fan.</comments>
     <image>Don Rosa - Citrouille carabinée.jpg</image>
   </comic>
   <comic>
@@ -198,7 +198,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/Un_sapin_de_luxe">Un sapin de luxe</volume>
-    <comments>Une très courte histoire.</comments>
+    <comments lang="fr">Une très courte histoire.</comments>
     <image>Don Rosa - Un sapin de luxe.jpg</image>
   </comic>
   <comic>
@@ -206,7 +206,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/L%27argent_coule_%C3%A0_flots">L'argent coule à flots</volume>
-    <comments>Une histoire basée sur une interprétation très libre (mais drôle) de quelques concepts physiques.</comments>
+    <comments lang="fr">Une histoire basée sur une interprétation très libre (mais drôle) de quelques concepts physiques.</comments>
     <image>Don Rosa - L'argent coule à flots.jpg</image>
   </comic>
   <comic>
@@ -214,7 +214,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/Caisse_%C3%A0_la_casse">Caisse à la casse</volume>
-    <comments>Constat : Donald est quand même bien violent !</comments>
+    <comments lang="fr">Constat : Donald est quand même bien violent !</comments>
     <image>Don Rosa - Caisse à la casse.jpg</image>
   </comic>
   <comic>
@@ -222,7 +222,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/Chat_s%C5%93ur_deux_trop_f%C3%A9e_!">Chat sœur deux trop fée !</volume>
-    <comments>Le titre français est mauvais. L'histoire est relativement drôle.</comments>
+    <comments lang="fr">Le titre français est mauvais. L'histoire est relativement drôle.</comments>
     <image>Don Rosa - Chat sœur deux trop fée.jpg</image>
   </comic>
   <comic>
@@ -230,7 +230,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/La_valse_des_investisseurs">La valse des investisseurs</volume>
-    <comments>Une "petite histoire" de Don Rosa. Je suis moins fan.</comments>
+    <comments lang="fr">Une "petite histoire" de Don Rosa. Je suis moins fan.</comments>
     <image>Don Rosa - La valse des investisseurs.jpg</image>
   </comic>
   <comic>
@@ -238,7 +238,7 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://fr.wikipedia.org/wiki/Le_Fils_du_soleil_(bande_dessin%C3%A9e)">Le Fils du soleil</volume>
-    <comments>Je décide de lire l'intégrale de Don Rosa en français, pour la nostalgie. Impossible de savoir combien de fois j'ai lu cette histoire, qui m'est très familière. J'ai dû la lire pour la première fois en 1988. Je me souviens très bien du numéro 200 de Picsou Magazine, avec tous ses petits autocollants.</comments>
+    <comments lang="fr">Je décide de lire l'intégrale de Don Rosa en français, pour la nostalgie. Impossible de savoir combien de fois j'ai lu cette histoire, qui m'est très familière. J'ai dû la lire pour la première fois en 1988. Je me souviens très bien du numéro 200 de Picsou Magazine, avec tous ses petits autocollants.</comments>
     <image>Don Rosa - Le Fils du soleil.jpg</image>
   </comic>
   <comic>
@@ -248,7 +248,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Temple_des_immortels" number="28">Le Temple des immortels</volume>
-    <comments>Au risque d'enfoncer une porte ouverte, les derniers tomes de la série sont tout de même moins bons. Le dessin n'est plus aussi précis. La multiplication inutile des personnages est un peu fatigante. J'ai souvent l'impression que les histoires sont un peu tirées par les cheveux. C'est la première fois depuis très longtemps que je relis la série. Je réalise que Yoko Tsuno, c'est de la science-fiction, oui, mais un peu "light", peu pointue. Les références régulières à la religion me dérangent plus qu'il y a une vingtaine d'années. Cela reste globalement de la très bonne BD, mais, à la fin, ça part un peu dans tous les sens. J'aurais apprécié des histoires un peu plus cohérentes. Il me reste à lire <i>Anges et Faucons</i>, que je n'ai pas encore.</comments>
+    <comments lang="fr">Au risque d'enfoncer une porte ouverte, les derniers tomes de la série sont tout de même moins bons. Le dessin n'est plus aussi précis. La multiplication inutile des personnages est un peu fatigante. J'ai souvent l'impression que les histoires sont un peu tirées par les cheveux. C'est la première fois depuis très longtemps que je relis la série. Je réalise que Yoko Tsuno, c'est de la science-fiction, oui, mais un peu "light", peu pointue. Les références régulières à la religion me dérangent plus qu'il y a une vingtaine d'années. Cela reste globalement de la très bonne BD, mais, à la fin, ça part un peu dans tous les sens. J'aurais apprécié des histoires un peu plus cohérentes. Il me reste à lire <i>Anges et Faucons</i>, que je n'ai pas encore.</comments>
     <image>Yoko Tsuno - Le Temple des immortels.jpg</image>
   </comic>
   <comic>
@@ -258,7 +258,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Secret_de_Kh%C3%A2ny" number="27">Le Secret de Khâny</volume>
-    <comments>"Quelque chose en moi est-il toujours à moi ?"</comments>
+    <comments lang="fr">"Quelque chose en moi est-il toujours à moi ?"</comments>
     <image>Yoko Tsuno - Le Secret de Khâny.jpg</image>
   </comic>
   <comic>
@@ -268,7 +268,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Mal%C3%A9fice_de_l%27am%C3%A9thyste" number="26">Le Maléfice de l'améthyste</volume>
-    <comments>Des avions et des voyages dans le temps.</comments>
+    <comments lang="fr">Des avions et des voyages dans le temps.</comments>
     <image>Yoko Tsuno - Le Maléfice de l'améthyste.jpg</image>
   </comic>
   <comic>
@@ -278,7 +278,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Servante_de_Lucifer" number="25">La Servante de Lucifer</volume>
-    <comments>Je ne suis pas fan de Cécilia, pour l'instant. Roger Leloup aime dessiner les avions et les vieux bâtiments, quitte à les dessiner dans des lieux improbables (sous terre).</comments>
+    <comments lang="fr">Je ne suis pas fan de Cécilia, pour l'instant. Roger Leloup aime dessiner les avions et les vieux bâtiments, quitte à les dessiner dans des lieux improbables (sous terre).</comments>
     <image>Yoko Tsuno - La Servante de Lucifer.jpg</image>
   </comic>
   <comic>
@@ -288,7 +288,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Septi%C3%A8me_Code" number="24">Le Septième Code</volume>
-    <comments>Pour la deuxième fois de suite, le prétexte de l'histoire est tiré par les cheveux ("Yoko, Vic, Pol et Rosée vont en Amazonie pour que Pol y dispute une partie d'échecs."). On y découvre <a href="https://fr.wikipedia.org/wiki/%C3%89milia_Mac_Kinley">Émilia</a>, un personnage qui deviendra récurrent. C'est une histoire que je n'avais, je crois, encore jamais lue, contrairement à toutes les précédentes.</comments>
+    <comments lang="fr">Pour la deuxième fois de suite, le prétexte de l'histoire est tiré par les cheveux ("Yoko, Vic, Pol et Rosée vont en Amazonie pour que Pol y dispute une partie d'échecs."). On y découvre <a href="https://fr.wikipedia.org/wiki/%C3%89milia_Mac_Kinley">Émilia</a>, un personnage qui deviendra récurrent. C'est une histoire que je n'avais, je crois, encore jamais lue, contrairement à toutes les précédentes.</comments>
     <image>Yoko Tsuno - Le Septième Code.jpg</image>
   </comic>
   <comic>
@@ -298,7 +298,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Pagode_des_brumes" number="23">La Pagode des brumes</volume>
-    <comments>Une histoire mêlant voyage dans le temps, science-fiction et mystère. C'est un peu tiré par les cheveux par moments (le prétexte pour faire le voyage dans le temps, en particulier), mais les paysages et les bâtiments sont très beaux, comme souvent.</comments>
+    <comments lang="fr">Une histoire mêlant voyage dans le temps, science-fiction et mystère. C'est un peu tiré par les cheveux par moments (le prétexte pour faire le voyage dans le temps, en particulier), mais les paysages et les bâtiments sont très beaux, comme souvent.</comments>
     <image>Yoko Tsuno - La Pagode des brumes.jpg</image>
   </comic>
   <comic>
@@ -308,7 +308,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Jonque_c%C3%A9leste" number="22">La Jonque céleste</volume>
-    <comments>Une assez jolie histoire. Ça commence à faire beaucoup de personnes sauvées du passé !</comments>
+    <comments lang="fr">Une assez jolie histoire. Ça commence à faire beaucoup de personnes sauvées du passé !</comments>
     <image>Yoko Tsuno - La Jonque céleste.jpg</image>
   </comic>
   <comic>
@@ -318,7 +318,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Porte_des_%C3%A2mes" number="21">La Porte des âmes</volume>
-    <comments>Philosophiquement, c'est une histoire un peu étrange, avec une confusion déconcertante entre le concept religieux d'âme, d'un côté, et ceux tout à fait scientifiques de conscience, de connaissances, de souvenirs, etc., de l'autre.</comments>
+    <comments lang="fr">Philosophiquement, c'est une histoire un peu étrange, avec une confusion déconcertante entre le concept religieux d'âme, d'un côté, et ceux tout à fait scientifiques de conscience, de connaissances, de souvenirs, etc., de l'autre.</comments>
     <image>Yoko Tsuno - La Porte des âmes.jpg</image>
   </comic>
   <comic>
@@ -328,7 +328,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/L%27Astrologue_de_Bruges" number="20">L'Astrologue de Bruges</volume>
-    <comments>De très belles images de Bruges. Une histoire qui nous fait gagner un nouveau personnage récurrent (si je me souviens bien).</comments>
+    <comments lang="fr">De très belles images de Bruges. Une histoire qui nous fait gagner un nouveau personnage récurrent (si je me souviens bien).</comments>
     <image>Yoko Tsuno - L'Astrologue de Bruges.jpg</image>
   </comic>
   <comic>
@@ -338,7 +338,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/L%27Or_du_Rhin_(Yoko_Tsuno)" number="19">L'Or du Rhin</volume>
-    <comments>Une histoire vaguement Agatha-Christesque, un peu trop dense en idées.</comments>
+    <comments lang="fr">Une histoire vaguement Agatha-Christesque, un peu trop dense en idées.</comments>
     <image>Yoko Tsuno - L'Or du Rhin.jpg</image>
   </comic>
   <comic>
@@ -348,7 +348,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Exil%C3%A9s_de_Kifa" number="18">Les Exilés de Kifa</volume>
-    <comments>Des thèmes typiques de la science-fiction : voyages plus rapides que la vitesse de la lumière, cité spatiale, vie éternelle, mind uploading, etc.</comments>
+    <comments lang="fr">Des thèmes typiques de la science-fiction : voyages plus rapides que la vitesse de la lumière, cité spatiale, vie éternelle, mind uploading, etc.</comments>
     <image>Yoko Tsuno - Les Exilés de Kifa.jpg</image>
   </comic>
   <comic>
@@ -358,7 +358,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Matin_du_monde" number="17">Le Matin du monde</volume>
-    <comments>Voyage dans le temps, dinosaures et Yoko tuant un animal (en s'excusant auprès de Bouddha).</comments>
+    <comments lang="fr">Voyage dans le temps, dinosaures et Yoko tuant un animal (en s'excusant auprès de Bouddha).</comments>
     <image>Yoko Tsuno - Le Matin du monde.jpg</image>
   </comic>
   <comic>
@@ -368,7 +368,7 @@
     <colorist>Florence Spitéri</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_Retour_sur_Ald%C3%A9baran">Retour sur Aldébaran</series>
     <volume url="https://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Retour-sur-Aldebaran/Retour-sur-Aldebaran-tome-2-Retour-sur-Aldebaran-tome-2" number="2">Épisode 2</volume>
-    <comments>Est-ce que c'est moi ou est-ce que les héros masculins de Léo sont régulièrement "lourds" envers les femmes, insistant sur leur physique ? Sinon, on retrouve petit à petit la végétation et la faune belle et/ou monstrueuse auxquelles bien des tomes précédents nous avaient habitués.</comments>
+    <comments lang="fr">Est-ce que c'est moi ou est-ce que les héros masculins de Léo sont régulièrement "lourds" envers les femmes, insistant sur leur physique ? Sinon, on retrouve petit à petit la végétation et la faune belle et/ou monstrueuse auxquelles bien des tomes précédents nous avaient habitués.</comments>
     <image>Retour sur Aldébaran - Épisode 2.jpg</image>
   </comic>
   <comic>
@@ -378,7 +378,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Dragon_de_Hong_Kong" number="16">Le Dragon de Hong Kong</volume>
-    <comments>Une histoire à nouveau un peu abracadabrante, avec une fin triste.</comments>
+    <comments lang="fr">Une histoire à nouveau un peu abracadabrante, avec une fin triste.</comments>
     <image>Yoko Tsuno - Le Dragon de Hong Kong.jpg</image>
   </comic>
   <comic>
@@ -388,7 +388,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Canon_de_Kra" number="15">Le Canon de Kra</volume>
-    <comments>Des avions et un canon. Je suis moins fan des thèmes de cette histoire.</comments>
+    <comments lang="fr">Des avions et un canon. Je suis moins fan des thèmes de cette histoire.</comments>
     <image>Yoko Tsuno - Le Canon de Kra.jpg</image>
   </comic>
   <comic>
@@ -398,7 +398,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Feu_de_Wotan" number="14">Le Feu de Wotan</volume>
-    <comments>Une histoire assez simple. Les références aux ordinateurs et aux réseaux informatiques internationaux devaient être assez impressionnantes il y a 36 ans. Aujourd'hui, cela permet de prendre un peu de recul et de réaliser les progrès réalisés.</comments>
+    <comments lang="fr">Une histoire assez simple. Les références aux ordinateurs et aux réseaux informatiques internationaux devaient être assez impressionnantes il y a 36 ans. Aujourd'hui, cela permet de prendre un peu de recul et de réaliser les progrès réalisés.</comments>
     <image>Yoko Tsuno - Le Feu de Wotan.jpg</image>
   </comic>
   <comic>
@@ -408,7 +408,7 @@
     <colorist>Florence Spitéri</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_Retour_sur_Ald%C3%A9baran">Retour sur Aldébaran</series>
     <volume url="https://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Retour-sur-Aldebaran/Retour-sur-Aldebaran-tome-1-Retour-sur-Aldebaran-tome-1" number="1">Épisode 1</volume>
-    <comments>Un long début laborieux. Une fin intriguante.</comments>
+    <comments lang="fr">Un long début laborieux. Une fin intriguante.</comments>
     <image>Retour sur Aldébaran - Épisode 1.jpg</image>
   </comic>
   <comic>
@@ -418,7 +418,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Archanges_de_Vin%C3%A9a" number="13">Les Archanges de Vinéa</volume>
-    <comments>Je ne me souvenais que très peu de cette histoire "aquatique", se déroulant dans les océans vinéens.</comments>
+    <comments lang="fr">Je ne me souvenais que très peu de cette histoire "aquatique", se déroulant dans les océans vinéens.</comments>
     <image>Yoko Tsuno - Les Archanges de Vinéa.jpg</image>
   </comic>
   <comic>
@@ -428,7 +428,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Proie_et_l%27Ombre" number="12">La Proie et l'Ombre</volume>
-    <comments>Une histoire un tout petit peu tirée par les cheveux, mais pas mauvaise non plus.</comments>
+    <comments lang="fr">Une histoire un tout petit peu tirée par les cheveux, mais pas mauvaise non plus.</comments>
     <image>Yoko Tsuno - La Proie et l'Ombre.jpg</image>
   </comic>
   <comic>
@@ -438,7 +438,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Spirale_du_temps" number="11">La Spirale du temps</volume>
-    <comments>Un mélange de science-fiction et d'horreur/mystère. Toujours avec un fond de poésie.</comments>
+    <comments lang="fr">Un mélange de science-fiction et d'horreur/mystère. Toujours avec un fond de poésie.</comments>
     <image>Yoko Tsuno - La Spirale du temps.jpg</image>
   </comic>
   <comic>
@@ -448,7 +448,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Lumi%C3%A8re_d%27Ixo" number="10">La Lumière d'Ixo</volume>
-    <comments>A nouveau une histoire plus "technique", cette fois-ci côté vinéen.</comments>
+    <comments lang="fr">A nouveau une histoire plus "technique", cette fois-ci côté vinéen.</comments>
     <image>Yoko Tsuno - La Lumière d'Ixo.jpg</image>
   </comic>
   <comic>
@@ -458,7 +458,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Fille_du_vent" number="9">La Fille du vent</volume>
-    <comments>Une histoire un peu plus "technique". J'ai moins adhéré.</comments>
+    <comments lang="fr">Une histoire un peu plus "technique". J'ai moins adhéré.</comments>
     <image>Yoko Tsuno - La Fille du vent.jpg</image>
   </comic>
   <comic>
@@ -468,7 +468,7 @@
     <colorist>Emma</colorist>
     <series>Un autre regard</series>
     <volume url="https://books.google.com/books?id=HMI8DwAAQBAJ" number="2">Un autre regard 2</volume>
-    <comments>Un meilleur tome que le premier.</comments>
+    <comments lang="fr">Un meilleur tome que le premier.</comments>
     <image>Un autre regard 2.jpg</image>
   </comic>
   <comic>
@@ -478,7 +478,7 @@
     <colorist>Emma</colorist>
     <series>Un autre regard</series>
     <volume url="https://books.google.com/books?id=ycMjDwAAQBAJ" number="1">Un autre regard</volume>
-    <comments>Pas trop mal. Le point de vue français manque peut-être un peu d'universalité.</comments>
+    <comments lang="fr">Pas trop mal. Le point de vue français manque peut-être un peu d'universalité.</comments>
     <image>Un autre regard.jpg</image>
   </comic>
   <comic>
@@ -488,7 +488,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Titans_(Yoko_Tsuno)" number="8">Les Titans</volume>
-    <comments>"Les formes qui différencient les êtres importent peu si leurs pensées s'unissent pour bâtir un univers." Un tome publié l'année de ma naissance.</comments>
+    <comments lang="fr">"Les formes qui différencient les êtres importent peu si leurs pensées s'unissent pour bâtir un univers." Un tome publié l'année de ma naissance.</comments>
     <image>Yoko Tsuno - Les Titans.jpg</image>
   </comic>
   <comic>
@@ -498,7 +498,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Fronti%C3%A8re_de_la_vie" number="7">La Frontière de la vie</volume>
-    <comments>Une histoire un peu plus faible. L'intervention de Yoko Tsuno en tant que narrateur, vers la fin, est un peu étrange.</comments>
+    <comments lang="fr">Une histoire un peu plus faible. L'intervention de Yoko Tsuno en tant que narrateur, vers la fin, est un peu étrange.</comments>
     <image>Yoko Tsuno - La Frontière de la vie.jpg</image>
   </comic>
   <comic>
@@ -508,7 +508,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Trois_Soleils_de_Vin%C3%A9a" number="6">Les Trois Soleils de Vinéa</volume>
-    <comments>Une très bonne histoire, la première sur Vinéa.</comments>
+    <comments lang="fr">Une très bonne histoire, la première sur Vinéa.</comments>
     <image>Yoko Tsuno - Les Trois Soleils de Vinéa.jpg</image>
   </comic>
   <comic>
@@ -518,7 +518,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Message_pour_l%27%C3%A9ternit%C3%A9" number="5">Message pour l'éternité</volume>
-    <comments>Une histoire de qualité. Probablement la meilleure de la série jusque là.</comments>
+    <comments lang="fr">Une histoire de qualité. Probablement la meilleure de la série jusque là.</comments>
     <image>Yoko Tsuno - Message pour l'éternité.jpg</image>
   </comic>
   <comic>
@@ -528,7 +528,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Aventures_%C3%A9lectroniques" number="4">Aventures électroniques</volume>
-    <comments>Un recueil de six histoires courtes. Ça n'est pas mauvais, mais les histoires longues/complètes sont nettement plus intéressantes.</comments>
+    <comments lang="fr">Un recueil de six histoires courtes. Ça n'est pas mauvais, mais les histoires longues/complètes sont nettement plus intéressantes.</comments>
     <image>Yoko Tsuno - Aventures électroniques.jpg</image>
   </comic>
   <comic>
@@ -538,7 +538,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Forge_de_Vulcain_(Yoko_Tsuno)" number="3">La Forge de Vulcain</volume>
-    <comments>Une histoire où l'on découvre la puissance (et les limites) de la technologie vinéenne.</comments>
+    <comments lang="fr">Une histoire où l'on découvre la puissance (et les limites) de la technologie vinéenne.</comments>
     <image>Yoko Tsuno - La Forge de Vulcain.jpg</image>
   </comic>
   <comic>
@@ -548,7 +548,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/L%27Orgue_du_diable" number="2">L'Orgue du diable</volume>
-    <comments>Une histoire sans les Vinéens. Le dessin et le style se précisent.</comments>
+    <comments lang="fr">Une histoire sans les Vinéens. Le dessin et le style se précisent.</comments>
     <image>Yoko Tsuno - L'Orgue du diable.jpg</image>
   </comic>
   <comic>
@@ -558,7 +558,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Trio_de_l%27%C3%A9trange" number="1">Le Trio de l'étrange</volume>
-    <comments>Je n'avais pas entrepris la relecture de toute la série Yoko Tsuno depuis 2002. Je vais y remédier.</comments>
+    <comments lang="fr">Je n'avais pas entrepris la relecture de toute la série Yoko Tsuno depuis 2002. Je vais y remédier.</comments>
     <image>Yoko Tsuno - Le Trio de l'étrange.jpg</image>
   </comic>
   <comic>
@@ -568,7 +568,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Parade">Donjon Parade</series>
     <volume url="https://fr.wikipedia.org/wiki/Technique_Grogro" number="5">Technique Grogro</volume>
-    <comments>On reste dans le léger pour ce dernier tome (en date) de Donjon Parade.</comments>
+    <comments lang="fr">On reste dans le léger pour ce dernier tome (en date) de Donjon Parade.</comments>
     <image>Donjon Parade - Technique Grogro.jpg</image>
   </comic>
   <comic>
@@ -578,7 +578,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Parade">Donjon Parade</series>
     <volume url="https://fr.wikipedia.org/wiki/Des_fleurs_et_des_marmots" number="4">Des fleurs et des marmots</volume>
-    <comments>Un tome à la fois scatologique et aliénesque.</comments>
+    <comments lang="fr">Un tome à la fois scatologique et aliénesque.</comments>
     <image>Donjon Parade - Des fleurs et des marmots.jpg</image>
   </comic>
   <comic>
@@ -588,7 +588,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Parade">Donjon Parade</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Jour_des_crapauds" number="3">Le Jour des crapauds</volume>
-    <comments>C'est court. C'est léger. Ça se lit facilement.</comments>
+    <comments lang="fr">C'est court. C'est léger. Ça se lit facilement.</comments>
     <image>Donjon Parade - Le Jour des crapauds.jpg</image>
   </comic>
   <comic>
@@ -598,7 +598,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Parade">Donjon Parade</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Sage_du_ghetto" number="2">Le Sage du ghetto</volume>
-    <comments>On continue dans le léger, avec des concours de pets, entre autres.</comments>
+    <comments lang="fr">On continue dans le léger, avec des concours de pets, entre autres.</comments>
     <image>Donjon Parade - Le Sage du ghetto.jpg</image>
   </comic>
   <comic>
@@ -608,7 +608,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Parade">Donjon Parade</series>
     <volume url="https://fr.wikipedia.org/wiki/Un_donjon_de_trop" number="1">Un donjon de trop</volume>
-    <comments>Une histoire légère, qui se lit facilement.</comments>
+    <comments lang="fr">Une histoire légère, qui se lit facilement.</comments>
     <image>Donjon Parade - Un donjon de trop.jpg</image>
   </comic>
   <comic>
@@ -618,7 +618,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_(bande_dessin%C3%A9e)#Donjon_Monsters">Donjon Monsters</series>
     <volume number="12">Le Grimoire de l'inventeur</volume>
-    <comments>Un tome un peu plus confus, malgré des dessins clairs. Les automates tueurs rappellent <a href ="https://en.wikipedia.org/wiki/AI_control_problem">un problème classique de l'intelligence artificielle</a>.</comments>
+    <comments lang="fr">Un tome un peu plus confus, malgré des dessins clairs. Les automates tueurs rappellent <a href ="https://en.wikipedia.org/wiki/AI_control_problem">un problème classique de l'intelligence artificielle</a>.</comments>
     <image>Donjon Monsters - Le Grimoire de l'inventeur.jpg</image>
   </comic>
   <comic>
@@ -628,7 +628,7 @@
     <colorist>Dominique Thomas</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_(bande_dessin%C3%A9e)#Donjon_Monsters">Donjon Monsters</series>
     <volume number="11">Le Grand Animateur</volume>
-    <comments>Après plusieurs tomes "artistiques", on revient ici à quelque chose de plus standard. Un dessin qui a quelque chose d'enfantin, je trouve.</comments>
+    <comments lang="fr">Après plusieurs tomes "artistiques", on revient ici à quelque chose de plus standard. Un dessin qui a quelque chose d'enfantin, je trouve.</comments>
     <image>Donjon Monsters - Le Grand Animateur.jpg</image>
   </comic>
   <comic>
@@ -638,7 +638,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_(bande_dessin%C3%A9e)#Donjon_Monsters">Donjon Monsters</series>
     <volume number="10">Des soldats d'honneur</volume>
-    <comments>On retrouve un style plus "artistique", comme dans les tomes 7 et 8. Ce tome est particulièrement réussi. Très sombre.</comments>
+    <comments lang="fr">On retrouve un style plus "artistique", comme dans les tomes 7 et 8. Ce tome est particulièrement réussi. Très sombre.</comments>
     <image>Donjon Monsters - Des soldats d'honneur.jpg</image>
   </comic>
   <comic>
@@ -648,7 +648,7 @@
     <colorist>Walter &amp; Patrice Killoffer</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_(bande_dessin%C3%A9e)#Donjon_Monsters">Donjon Monsters</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Profondeurs" number="9">Les Profondeurs</volume>
-    <comments>Un tome étonnant. Après deux tomes plus "artistiques", le dessin est ici à nouveau plus classique, mais le contexte (les profondeurs marines, le sang se répandant dans l'eau, etc.) et une esthétique un peu "gore" rendent la lecture des cases parfois un peu difficile.</comments>
+    <comments lang="fr">Un tome étonnant. Après deux tomes plus "artistiques", le dessin est ici à nouveau plus classique, mais le contexte (les profondeurs marines, le sang se répandant dans l'eau, etc.) et une esthétique un peu "gore" rendent la lecture des cases parfois un peu difficile.</comments>
     <image>Donjon Monsters - Les Profondeurs.jpg</image>
   </comic>
   <comic>
@@ -658,7 +658,7 @@
     <colorist>Carlos Nine</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_(bande_dessin%C3%A9e)#Donjon_Monsters">Donjon Monsters</series>
     <volume number="8">Crève-cœur</volume>
-    <comments>Un tome dont le dessin a probablement divisé. Personnellement, j'aime beaucoup. On continue dans l'approche "artistique" de Butch, mais dans un autre style.</comments>
+    <comments lang="fr">Un tome dont le dessin a probablement divisé. Personnellement, j'aime beaucoup. On continue dans l'approche "artistique" de Butch, mais dans un autre style.</comments>
     <image>Donjon Monsters - Crève-cœur.jpg</image>
   </comic>
   <comic>
@@ -668,7 +668,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_(bande_dessin%C3%A9e)#Donjon_Monsters">Donjon Monsters</series>
     <volume number="7">Mon fils le tueur</volume>
-    <comments>Un tome de bonne qualité. J'ai mis un moment pour m'habituer au style de Blutch, qui a un je-ne-sais-quoi "artistique" qui tranche avec tous les tomes précédents de la série Monsters.</comments>
+    <comments lang="fr">Un tome de bonne qualité. J'ai mis un moment pour m'habituer au style de Blutch, qui a un je-ne-sais-quoi "artistique" qui tranche avec tous les tomes précédents de la série Monsters.</comments>
     <image>Donjon Monsters - Mon fils le tueur.jpg</image>
   </comic>
   <comic>
@@ -678,7 +678,7 @@
     <colorist>Jidéhem &amp; Vittorio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Gaston_(bande_dessin%C3%A9e)">Gaston</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Bureau_des_gaffes_en_gros" number="5">Le Bureau des gaffes en gros</volume>
-    <comments>M'enfin ?! Mes neveux sont dans leur phase "Gaston". J'ai relu un tome au hasard. Cela devait faire 15-20 ans ou plus que je n'avais pas lu de Gaston.</comments>
+    <comments lang="fr">M'enfin ?! Mes neveux sont dans leur phase "Gaston". J'ai relu un tome au hasard. Cela devait faire 15-20 ans ou plus que je n'avais pas lu de Gaston.</comments>
     <image>Gaston - Le Bureau des gaffes en gros.jpg</image>
   </comic>
   <comic>
@@ -688,7 +688,7 @@
     <colorist>Yoann</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_(bande_dessin%C3%A9e)#Donjon_Monsters">Donjon Monsters</series>
     <volume number="6">Du ramdam chez les brasseurs</volume>
-    <comments>"Donner, c'est donner, reprendre, c'est voler."</comments>
+    <comments lang="fr">"Donner, c'est donner, reprendre, c'est voler."</comments>
     <image>Donjon Monsters - Du ramdam chez les brasseurs.jpg</image>
   </comic>
   <comic>
@@ -698,7 +698,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_(bande_dessin%C3%A9e)#Donjon_Monsters">Donjon Monsters</series>
     <volume number="5">La Nuit du tombeur</volume>
-    <comments>Un tome à nouveau un peu meilleur. La tendance semble se confirmer.</comments>
+    <comments lang="fr">Un tome à nouveau un peu meilleur. La tendance semble se confirmer.</comments>
     <image>Donjon Monsters - La Nuit du tombeur.jpg</image>
   </comic>
   <comic>
@@ -708,7 +708,7 @@
     <colorist>?</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_(bande_dessin%C3%A9e)#Donjon_Monsters">Donjon Monsters</series>
     <volume number="4">Le Noir Seigneur</volume>
-    <comments>Un rythme un peu rapide, sinon pas trop mal.</comments>
+    <comments lang="fr">Un rythme un peu rapide, sinon pas trop mal.</comments>
     <image>Donjon Monsters - Le Noir Seigneur.jpg</image>
   </comic>
   <comic>
@@ -718,7 +718,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_(bande_dessin%C3%A9e)#Donjon_Monsters">Donjon Monsters</series>
     <volume number="3">La Carte majeure</volume>
-    <comments>C'est un peu meilleur que le tome précédent.</comments>
+    <comments lang="fr">C'est un peu meilleur que le tome précédent.</comments>
     <image>Donjon Monsters - La Carte majeure.jpg</image>
   </comic>
   <comic>
@@ -728,7 +728,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_(bande_dessin%C3%A9e)#Donjon_Monsters">Donjon Monsters</series>
     <volume number="2">Le Géant qui pleure</volume>
-    <comments>Ni le dessin ni l'histoire ne m'ont convaincu. Je dirais même que c'est mauvais.</comments>
+    <comments lang="fr">Ni le dessin ni l'histoire ne m'ont convaincu. Je dirais même que c'est mauvais.</comments>
     <image>Donjon Monsters - Le Géant qui pleure.jpg</image>
   </comic>
   <comic>
@@ -738,7 +738,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_(bande_dessin%C3%A9e)#Donjon_Monsters">Donjon Monsters</series>
     <volume url="https://fr.wikipedia.org/wiki/Jean-Jean_la_terreur" number="1">Jean-Jean la terreur</volume>
-    <comments>Un tome plaisant, sans plus. Je ne suis pour l'instant pas convaincu par le concept de Donjon Monsters.</comments>
+    <comments lang="fr">Un tome plaisant, sans plus. Je ne suis pour l'instant pas convaincu par le concept de Donjon Monsters.</comments>
     <image>Donjon Monsters - Jean-Jean la terreur.jpg</image>
   </comic>
   <comic>
@@ -748,7 +748,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Cr%C3%A9puscule">Donjon Crépuscule</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Fin_du_Donjon" number="111">La Fin du Donjon</volume>
-    <comments>Un tome plein d'aventure et, évidemment, touchant (même si c'est un peu convenu). Le fait d'avoir deux tomes parallèles présentant différents points de vue, se recoupant parfois, n'est pas nouveau, mais j'aime bien.</comments>
+    <comments lang="fr">Un tome plein d'aventure et, évidemment, touchant (même si c'est un peu convenu). Le fait d'avoir deux tomes parallèles présentant différents points de vue, se recoupant parfois, n'est pas nouveau, mais j'aime bien.</comments>
     <image>Donjon Crépuscule - La Fin du Donjon.jpg</image>
   </comic>
   <comic>
@@ -758,7 +758,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Cr%C3%A9puscule">Donjon Crépuscule</series>
     <volume url="https://fr.wikipedia.org/wiki/Haut_Septentrion" number="110">Haut Septentrion</volume>
-    <comments>Une histoire un peu difficile à suivre par moments. Un nouveau dessinateur. Des combats. De la science-fiction (?).</comments>
+    <comments lang="fr">Une histoire un peu difficile à suivre par moments. Un nouveau dessinateur. Des combats. De la science-fiction (?).</comments>
     <image>Donjon Crépuscule - Haut Septentrion.jpg</image>
   </comic>
   <comic>
@@ -768,7 +768,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Cr%C3%A9puscule">Donjon Crépuscule</series>
     <volume url="https://fr.wikipedia.org/wiki/R%C3%A9volutions_(Donjon)" number="106">Révolutions</volume>
-    <comments>Un tome très réussi. J'aime beaucoup ce concept de mini-planète, qui n'est pas sans rappeler <i>Le Petit Prince</i>.</comments>
+    <comments lang="fr">Un tome très réussi. J'aime beaucoup ce concept de mini-planète, qui n'est pas sans rappeler <i>Le Petit Prince</i>.</comments>
     <image>Donjon Crépuscule - Révolutions.jpg</image>
   </comic>
   <comic>
@@ -778,7 +778,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Cr%C3%A9puscule">Donjon Crépuscule</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Nouveaux_Centurions" number="105">Les Nouveaux Centurions</volume>
-    <comments>Un tome légèrement meilleur que le précédent. Un peu plus intéressant graphiquement aussi, peut-être.</comments>
+    <comments lang="fr">Un tome légèrement meilleur que le précédent. Un peu plus intéressant graphiquement aussi, peut-être.</comments>
     <image>Donjon Crépuscule - Les Nouveaux Centurions.jpg</image>
   </comic>
   <comic>
@@ -788,7 +788,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Cr%C3%A9puscule">Donjon Crépuscule</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Dojo_du_lagon" number="104">Le Dojo du lagon</volume>
-    <comments>Un scénario nettement plus faible que les tomes précédents.</comments>
+    <comments lang="fr">Un scénario nettement plus faible que les tomes précédents.</comments>
     <image>Donjon Crépuscule - Le Dojo du lagon.jpg</image>
   </comic>
   <comic>
@@ -798,7 +798,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Cr%C3%A9puscule">Donjon Crépuscule</series>
     <volume url="https://fr.wikipedia.org/wiki/Armaggedon_(Donjon)" number="103">Armaggedon</volume>
-    <comments>Un tome où il se passe beaucoup de choses. Des flashbacks. Des trips. Pas mal de plans larges.</comments>
+    <comments lang="fr">Un tome où il se passe beaucoup de choses. Des flashbacks. Des trips. Pas mal de plans larges.</comments>
     <image>Donjon Crépuscule - Armaggedon.jpg</image>
   </comic>
   <comic>
@@ -808,7 +808,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Cr%C3%A9puscule">Donjon Crépuscule</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Volcan_des_Vaucanson" number="102">Le Volcan des Vaucanson</volume>
-    <comments>Des chauves-souris et des membres tranchés.</comments>
+    <comments lang="fr">Des chauves-souris et des membres tranchés.</comments>
     <image>Donjon Crépuscule - Le Volcan des Vaucanson.jpg</image>
   </comic>
   <comic>
@@ -818,7 +818,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Cr%C3%A9puscule">Donjon Crépuscule</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Cimeti%C3%A8re_des_dragons" number="101">Le Cimetière des dragons</volume>
-    <comments>Un tome plein d'aventure et un peu triste aussi.</comments>
+    <comments lang="fr">Un tome plein d'aventure et un peu triste aussi.</comments>
     <image>Donjon Crépuscule - Le Cimetière des dragons.jpg</image>
   </comic>
   <comic>
@@ -828,7 +828,7 @@
     <colorist>Boulet &amp; Lucie Albon</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Z%C3%A9nith">Donjon Zénith</series>
     <volume url="https://fr.wikipedia.org/wiki/Retour_en_fanfare" number="6">Retour en fanfare</volume>
-    <comments>Un très bon tome.</comments>
+    <comments lang="fr">Un très bon tome.</comments>
     <image>Donjon Zénith - Retour en fanfare.jpg</image>
   </comic>
   <comic>
@@ -838,7 +838,7 @@
     <colorist>Boulet &amp; Lucie Albon</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Z%C3%A9nith">Donjon Zénith</series>
     <volume url="https://fr.wikipedia.org/wiki/Un_mariage_%C3%A0_part" number="5">Un mariage à part</volume>
-    <comments>Changement de dessinateur. C'est radical. Le dessin est plus abouti. Peut-être plus sérieux, dans un sens.</comments>
+    <comments lang="fr">Changement de dessinateur. C'est radical. Le dessin est plus abouti. Peut-être plus sérieux, dans un sens.</comments>
     <image>Donjon Zénith - Un mariage à part.jpg</image>
   </comic>
   <comic>
@@ -848,7 +848,7 @@
     <colorist>Brigitte Findakly &amp; Lewis Trondheim</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Z%C3%A9nith">Donjon Zénith</series>
     <volume url="https://fr.wikipedia.org/wiki/Sortil%C3%A8ge_et_Avatar" number="4">Sortilège et Avatar</volume>
-    <comments>De la magie et de la bagarre.</comments>
+    <comments lang="fr">De la magie et de la bagarre.</comments>
     <image>Donjon Zénith - Sortilège et Avatar.jpg</image>
   </comic>
   <comic>
@@ -858,7 +858,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Z%C3%A9nith">Donjon Zénith</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Princesse_des_barbares" number="3">La Princesse des barbares</volume>
-    <comments>Un troisième tome bon, mais sans plus. Père d'un bébé de 9 mois, j'ai trouvé les scènes avec les trolls moyennement drôles ("-Qu'est-ce que c'est que ça ? -C'est du manger."). :)</comments>
+    <comments lang="fr">Un troisième tome bon, mais sans plus. Père d'un bébé de 9 mois, j'ai trouvé les scènes avec les trolls moyennement drôles ("-Qu'est-ce que c'est que ça ? -C'est du manger."). :)</comments>
     <image>Donjon Zénith - La Princesse des barbares.jpg</image>
   </comic>
   <comic>
@@ -868,7 +868,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Z%C3%A9nith">Donjon Zénith</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Roi_de_la_bagarre" number="2">Le Roi de la bagarre</volume>
-    <comments>"Je suis le mal absolu et j'espère que vous ne me dérangez pas pour rien."</comments>
+    <comments lang="fr">"Je suis le mal absolu et j'espère que vous ne me dérangez pas pour rien."</comments>
     <image>Donjon Zénith - Le Roi de la bagarre.jpg</image>
   </comic>
   <comic>
@@ -878,7 +878,7 @@
     <colorist>Lewis Trondheim</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Z%C3%A9nith">Donjon Zénith</series>
     <volume url="https://fr.wikipedia.org/wiki/C%C5%93ur_de_canard" number="1">Cœur de canard</volume>
-    <comments>Les héros sont végétariens. Cela leur sauve la vie. Tout est dit. :)</comments>
+    <comments lang="fr">Les héros sont végétariens. Cela leur sauve la vie. Tout est dit. :)</comments>
     <image>Donjon Zénith - Cœur de canard.jpg</image>
   </comic>
   <comic>
@@ -888,7 +888,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/...Courent_dans_la_montagne" number="14">...Courent dans la montagne</volume>
-    <comments>Le seul tome du Génie des alpages que je n'avais encore jamais lu (je crois).</comments>
+    <comments lang="fr">Le seul tome du Génie des alpages que je n'avais encore jamais lu (je crois).</comments>
     <image>Le Génie des alpages - ...Courent dans la montagne.jpg</image>
   </comic>
   <comic>
@@ -898,7 +898,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/Cheptel_maudit" number="13">Cheptel maudit</volume>
-    <comments>J'ai un petit faible pour la "Semaine de chien", à la fois absurde, poétique et avec très peu de texte.</comments>
+    <comments lang="fr">J'ai un petit faible pour la "Semaine de chien", à la fois absurde, poétique et avec très peu de texte.</comments>
     <image>Le Génie des alpages - Cheptel maudit.jpg</image>
   </comic>
   <comic>
@@ -908,7 +908,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/Bouge_tranquille_!" number="12">Bouge tranquille !</volume>
-    <comments>"- Ô, cousin, comme tu as de grandes oreilles ! - Cousine, c'est pour mieux ouïr ton oualquemane..." La pièce de Foxy Corneille (pas l'autre) et les pattuscrits du chien font aussi partie des bons moments de ce tome globalement de meilleure qualité que les précédents.</comments>
+    <comments lang="fr">"- Ô, cousin, comme tu as de grandes oreilles ! - Cousine, c'est pour mieux ouïr ton oualquemane..." La pièce de Foxy Corneille (pas l'autre) et les pattuscrits du chien font aussi partie des bons moments de ce tome globalement de meilleure qualité que les précédents.</comments>
     <image>Le Génie des alpages - Bouge tranquille !.jpg</image>
   </comic>
   <comic>
@@ -918,7 +918,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/Sabotage_et_p%C3%A2turage" number="11">Sabotage et pâturage</volume>
-    <comments>"Il est idiot, mais avec panache..."</comments>
+    <comments lang="fr">"Il est idiot, mais avec panache..."</comments>
     <image>Le Génie des alpages - Sabotage et pâturage.jpg</image>
   </comic>
   <comic>
@@ -928,7 +928,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/Monter,_descendre,_%C3%A7a_glisse_pareil" number="10">Monter, descendre, ça glisse pareil</volume>
-    <comments>Après deux tomes un peu meilleurs, un tome à nouveau un peu plus moyen. J'aime beaucoup les expressions du chien, qui, pour une fois, ne parle pas, dans la version freudienne de "Gone with the Wind".</comments>
+    <comments lang="fr">Après deux tomes un peu meilleurs, un tome à nouveau un peu plus moyen. J'aime beaucoup les expressions du chien, qui, pour une fois, ne parle pas, dans la version freudienne de "Gone with the Wind".</comments>
     <image>Le Génie des alpages - Monter, descendre, ça glisse pareil.jpg</image>
   </comic>
   <comic>
@@ -938,7 +938,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/Apr%C3%A8s_nous..._le_d%C3%A9luge_%3F" number="9">Après nous... le déluge ?</volume>
-    <comments>Le retour à la forme se confirme. Je retiens surtout le match de tennis avec la vache, suivi d'une partie de rugby cosmiquement absurde.</comments>
+    <comments lang="fr">Le retour à la forme se confirme. Je retiens surtout le match de tennis avec la vache, suivi d'une partie de rugby cosmiquement absurde.</comments>
     <image>Le Génie des alpages - Après nous... le déluge.jpg</image>
   </comic>
   <comic>
@@ -948,7 +948,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/Dans_les_nuages" number="8">Dans les nuages</volume>
-    <comments>Un retour à la forme, je dirais. Le clin d'oeil aux Monty Python vers la fin me semble maintenant évident, mais je n'avais jamais consciemment fait le lien entre ces deux mondes absurdes auparavant.</comments>
+    <comments lang="fr">Un retour à la forme, je dirais. Le clin d'oeil aux Monty Python vers la fin me semble maintenant évident, mais je n'avais jamais consciemment fait le lien entre ces deux mondes absurdes auparavant.</comments>
     <image>Le Génie des alpages - Dans les nuages.jpg</image>
   </comic>
   <comic>
@@ -958,7 +958,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/Tonnerre,_et_Mille_sabots_!" number="7">Tonnerre, et Mille sabots !</volume>
-    <comments>Un tome un peu plus faible que les précédents.</comments>
+    <comments lang="fr">Un tome un peu plus faible que les précédents.</comments>
     <image>Le Génie des alpages - Tonnerre, et Mille sabots !.jpg</image>
   </comic>
   <comic>
@@ -968,7 +968,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/Hi-Yo,_c%27est_l%27%C3%A9cho" number="6">Hi-Yo, c'est l'écho</volume>
-    <comments>Avec un simple parapluie, on passe de la politique ("La société est un grand parapluie défectueux. Soudain il se referme.") à la cosmologie daliesque, avec le Grand Parapluie Cosmique et la Grande Baleine Cosmique. Dans ce tome, on philosophe, mais on rêve aussi : "Chien, cette nuit je fis un splendide cauchemar. C'était une rue... Et chacun de ses deux trottoirs avait un potentiel énergétique différent !"</comments>
+    <comments lang="fr">Avec un simple parapluie, on passe de la politique ("La société est un grand parapluie défectueux. Soudain il se referme.") à la cosmologie daliesque, avec le Grand Parapluie Cosmique et la Grande Baleine Cosmique. Dans ce tome, on philosophe, mais on rêve aussi : "Chien, cette nuit je fis un splendide cauchemar. C'était une rue... Et chacun de ses deux trottoirs avait un potentiel énergétique différent !"</comments>
     <image>Le Génie des alpages - Hi-Yo, c'est l'écho.jpg</image>
   </comic>
   <comic>
@@ -978,7 +978,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Intondables" number="5">Les Intondables</volume>
-    <comments>Toujours beaucoup d'absurde, mais aussi un peu de surnaturel et d'horreur (le chiendent et le Grand Givré, par exemple). Le mélange est intéressant.</comments>
+    <comments lang="fr">Toujours beaucoup d'absurde, mais aussi un peu de surnaturel et d'horreur (le chiendent et le Grand Givré, par exemple). Le mélange est intéressant.</comments>
     <image>Le Génie des alpages - Les Intondables.jpg</image>
   </comic>
   <comic>
@@ -988,7 +988,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/Un_grand_silence_fris%C3%A9" number="4">Un grand silence frisé</volume>
-    <comments>"Intercalaire ne prend qu'un L".</comments>
+    <comments lang="fr">"Intercalaire ne prend qu'un L".</comments>
     <image>Le Génie des alpages - Un grand silence frisé.jpg</image>
   </comic>
   <comic>
@@ -998,7 +998,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/Barre-toi_de_mon_herbe" number="3">Barre-toi de mon herbe</volume>
-    <comments>Le grand concours de "scépulture" est pour moi mémorable. Un troisième tome plus "mature" que les deux premiers.</comments>
+    <comments lang="fr">Le grand concours de "scépulture" est pour moi mémorable. Un troisième tome plus "mature" que les deux premiers.</comments>
     <image>Le Génie des alpages - Barre-toi de mon herbe.jpg</image>
   </comic>
   <comic>
@@ -1008,7 +1008,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/Comme_des_b%C3%AAtes" number="2">Comme des bêtes</volume>
-    <comments>Complètement dans la continuité du premier tome. Il faut être dans le bon état d'esprit pour apprécier ce type d'humour, mais, la plupart du temps, ça marche bien.</comments>
+    <comments lang="fr">Complètement dans la continuité du premier tome. Il faut être dans le bon état d'esprit pour apprécier ce type d'humour, mais, la plupart du temps, ça marche bien.</comments>
     <image>Le Génie des alpages - Comme des bêtes.jpg</image>
   </comic>
   <comic>
@@ -1018,7 +1018,7 @@
     <colorist>F'murr</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages">Le Génie des alpages</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_G%C3%A9nie_des_alpages_(album)" number="1">Le Génie des alpages</volume>
-    <comments>J'ai été attristé d'apprendre le décès de F'murr (Richard Peyzaret) il y a quelques semaines. Cela fait longtemps que je n'avais pas relu son oeuvre. C'est encore un peu plus absurde que dans mes souvenirs...</comments>
+    <comments lang="fr">J'ai été attristé d'apprendre le décès de F'murr (Richard Peyzaret) il y a quelques semaines. Cela fait longtemps que je n'avais pas relu son oeuvre. C'est encore un peu plus absurde que dans mes souvenirs...</comments>
     <image>Le Génie des alpages.jpg</image>
   </comic>
   <comic>
@@ -1028,7 +1028,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Potron-Minet">Donjon Potron-Minet</series>
     <volume url="https://fr.wikipedia.org/wiki/Sans_un_bruit_(Donjon)" number="-83">Sans un bruit</volume>
-    <comments>Une histoire plus simple à suivre. Un dessin plus clair, mais aussi un peu moins "artistique".</comments>
+    <comments lang="fr">Une histoire plus simple à suivre. Un dessin plus clair, mais aussi un peu moins "artistique".</comments>
     <image>Donjon - Sans un bruit.jpg</image>
   </comic>
   <comic>
@@ -1038,7 +1038,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Potron-Minet">Donjon Potron-Minet</series>
     <volume url="https://fr.wikipedia.org/wiki/Apr%C3%A8s_la_pluie_(Donjon)" number="-84">Après la pluie</volume>
-    <comments>Un tome chaotique, autant au niveau de l'histoire que du dessin. J'ai eu un peu plus de peine à suivre.</comments>
+    <comments lang="fr">Un tome chaotique, autant au niveau de l'histoire que du dessin. J'ai eu un peu plus de peine à suivre.</comments>
     <image>Donjon - Après la pluie.jpg</image>
   </comic>
   <comic>
@@ -1048,7 +1048,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Potron-Minet">Donjon Potron-Minet</series>
     <volume url="https://fr.wikipedia.org/wiki/Une_jeunesse_qui_s%27enfuit" number="-97">Une jeunesse qui s'enfuit</volume>
-    <comments>La perte de l'innocence. Du sexe et de la violence. Un tome un peu plus sombre que le précédent.</comments>
+    <comments lang="fr">La perte de l'innocence. Du sexe et de la violence. Un tome un peu plus sombre que le précédent.</comments>
     <image>Donjon - Une jeunesse qui s'enfuit.jpg</image>
   </comic>
   <comic>
@@ -1058,7 +1058,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Potron-Minet">Donjon Potron-Minet</series>
     <volume url="https://fr.wikipedia.org/wiki/Un_justicier_dans_l%27ennui" number="-98">Un justicier dans l'ennui</volume>
-    <comments>Une histoire moins "constrastée" que le tome précédent. On suit essentiellement l'activité nocturne de Hyacinthe de Cavallère (en justicier). Pas trop mal tout de même.</comments>
+    <comments lang="fr">Une histoire moins "constrastée" que le tome précédent. On suit essentiellement l'activité nocturne de Hyacinthe de Cavallère (en justicier). Pas trop mal tout de même.</comments>
     <image>Donjon - Un justicier dans l'ennui.jpg</image>
   </comic>
   <comic>
@@ -1068,7 +1068,7 @@
     <colorist>Walter</colorist>
     <series url="https://fr.wikipedia.org/wiki/Donjon_Potron-Minet">Donjon Potron-Minet</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Chemise_de_la_nuit" number="-99">La Chemise de la nuit</volume>
-    <comments>Premier album de Donjon que je relis depuis de longues années. J'ai eu un peu de peine à m'habituer au dessin. Le côté anti-héros et idéaliste du personnage principal est plaisant. La scène avec la larme de l'arbolesse est touchante.</comments>
+    <comments lang="fr">Premier album de Donjon que je relis depuis de longues années. J'ai eu un peu de peine à m'habituer au dessin. Le côté anti-héros et idéaliste du personnage principal est plaisant. La scène avec la larme de l'arbolesse est touchante.</comments>
     <image>Donjon - La Chemise de la nuit.jpg</image>
   </comic>
   <comic>
@@ -1078,7 +1078,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot#Les_Nouvelles_Aventures_de_Lapinot">Les Nouvelles Aventures de Lapinot</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot#Les_Nouvelles_Aventures_de_Lapinot" number="1">Un monde un peu meilleur</volume>
-    <comments>On a un certain plaisir à retrouver Lapinot, mais ça reste un peu "plat". Le bien, le mal, les médias, les sites de rencontre, les conséquences imprévues de nos actes, etc. Il y a quelques idées, mais qui ont de la peine à décoller.</comments>
+    <comments lang="fr">On a un certain plaisir à retrouver Lapinot, mais ça reste un peu "plat". Le bien, le mal, les médias, les sites de rencontre, les conséquences imprévues de nos actes, etc. Il y a quelques idées, mais qui ont de la peine à décoller.</comments>
     <image>Lapinot - Un monde un peu meilleur.jpg</image>
   </comic>
   <comic>
@@ -1088,7 +1088,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot#Les_Formidables_Aventures_sans_Lapinot">Les Formidables Aventures sans Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-sans-Lapinot-Les/Formidables-aventures-sans-Lapinot-Les-tome-3-Cyberculture-mon-amour" number="3">Cyberculture mon amour</volume>
-    <comments>Comme le tome précédent, pas mal de détails (de nature technologique) font que ça a un peu mal vieilli, mais ce tome est nettement meilleur. Le futur, à l'époque, c'était encore les "téléphones-caméras", mais on retrouve une certaine critique, juste, du "système", de la société, des divertissements et de la télévision, une réflexion concernant la technologie (y compris la dépendance à la technologie), l'art, la création. Et le sens de la vie, bien entendu.</comments>
+    <comments lang="fr">Comme le tome précédent, pas mal de détails (de nature technologique) font que ça a un peu mal vieilli, mais ce tome est nettement meilleur. Le futur, à l'époque, c'était encore les "téléphones-caméras", mais on retrouve une certaine critique, juste, du "système", de la société, des divertissements et de la télévision, une réflexion concernant la technologie (y compris la dépendance à la technologie), l'art, la création. Et le sens de la vie, bien entendu.</comments>
     <image>Cyberculture mon amour.jpg</image>
   </comic>
   <comic>
@@ -1098,7 +1098,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot#Les_Formidables_Aventures_sans_Lapinot">Les Formidables Aventures sans Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-sans-Lapinot-Les/Formidables-aventures-sans-Lapinot-Les-tome-2-Ordinateur-mon-ami" number="2">Ordinateur mon ami</volume>
-    <comments>Pas totalement mauvais, mais, au bout du compte, ça a assez mal vieilli. Moins bon que le premier tome.</comments>
+    <comments lang="fr">Pas totalement mauvais, mais, au bout du compte, ça a assez mal vieilli. Moins bon que le premier tome.</comments>
     <image>Ordinateur mon ami.jpg</image>
   </comic>
   <comic>
@@ -1108,7 +1108,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot#Les_Formidables_Aventures_sans_Lapinot">Les Formidables Aventures sans Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-sans-Lapinot-Les/Formidables-aventures-sans-Lapinot-Les-tome-1-Aventures-de-l-Univers-Les" number="1">Les Aventures de l'univers</volume>
-    <comments>La vie à la campagne, les enfants, le sport, l'actualité, le capitalisme, le travail, les vacances, la technologie, la société. Bref, la vie et l'univers. Tout y passe, avec sérieux et légèreté en même temps. Sans prétention.</comments>
+    <comments lang="fr">La vie à la campagne, les enfants, le sport, l'actualité, le capitalisme, le travail, les vacances, la technologie, la société. Bref, la vie et l'univers. Tout y passe, avec sérieux et légèreté en même temps. Sans prétention.</comments>
     <image>Les Aventures de l'univers.jpg</image>
   </comic>
   <comic>
@@ -1118,7 +1118,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot">Les Formidables Aventures de Lapinot</series>
     <volume url="https://fr.wikipedia.org/wiki/L%27Acc%C3%A9l%C3%A9rateur_atomique" number="9">L'Accélérateur atomique</volume>
-    <comments>Lapinot en Spirou. C'est un exercice de style. Un hommage. C'est léger. C'est drôle. Ça manque un peu de philosophie comparé au reste de la série, mais c'est plutôt réussi.</comments>
+    <comments lang="fr">Lapinot en Spirou. C'est un exercice de style. Un hommage. C'est léger. C'est drôle. Ça manque un peu de philosophie comparé au reste de la série, mais c'est plutôt réussi.</comments>
     <image>Lapinot - L'Accélérateur atomique.jpg</image>
   </comic>
   <comic>
@@ -1128,7 +1128,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot">Les Formidables Aventures de Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-de-Lapinot-Les/Formidables-aventures-de-Lapinot-Les-tome-8-Vie-comme-elle-vient-La" number="8">La Vie comme elle vient</volume>
-    <comments>Je ne l'avais jamais lu. J'en avais vaguement entendu parler. Un tome très triste. Plein de philosophie. J'ai bien aimé.</comments>
+    <comments lang="fr">Je ne l'avais jamais lu. J'en avais vaguement entendu parler. Un tome très triste. Plein de philosophie. J'ai bien aimé.</comments>
     <image>Lapinot - La Vie comme elle vient.jpg</image>
   </comic>
   <comic>
@@ -1138,7 +1138,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot">Les Formidables Aventures de Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-de-Lapinot-Les/Formidables-aventures-de-Lapinot-Les-tome-7-Couleur-de-l-enfer-La" number="7">La Couleur de l'enfer</volume>
-    <comments>J'aime beaucoup l'idée de la vingtaine d'appartements contigus, qui est une sorte de fantasme enfantin. La question du militantisme est, finalement, assez sérieuse. Quant à l'histoire du chat du voisin, elle est fondamentalement triste. Un tome réussi, mais qui me laisse une impression mélancolique...</comments>
+    <comments lang="fr">J'aime beaucoup l'idée de la vingtaine d'appartements contigus, qui est une sorte de fantasme enfantin. La question du militantisme est, finalement, assez sérieuse. Quant à l'histoire du chat du voisin, elle est fondamentalement triste. Un tome réussi, mais qui me laisse une impression mélancolique...</comments>
     <image>Lapinot - La Couleur de l'enfer.jpg</image>
   </comic>
   <comic>
@@ -1148,7 +1148,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot">Les Formidables Aventures de Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-de-Lapinot-Les/Formidables-aventures-de-Lapinot-Les-tome-6-Pour-de-vrai" number="6">Pour de vrai</volume>
-    <comments>Un nouveau tome "contemporain", avec une touche de paranormal. C'est meilleur que le tome précédent, mais... un peu étrange.</comments>
+    <comments lang="fr">Un nouveau tome "contemporain", avec une touche de paranormal. C'est meilleur que le tome précédent, mais... un peu étrange.</comments>
     <image>Lapinot - Pour de vrai.jpg</image>
   </comic>
   <comic>
@@ -1158,7 +1158,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot">Les Formidables Aventures de Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-de-Lapinot-Les/Formidables-aventures-de-Lapinot-Les-tome-5-Vacances-de-printemps" number="5">Vacances de printemps</volume>
-    <comments>Je suis un peu déçu par ce tome. Le thème de l'amour n'est pas forcément mauvais, mais ça manque de mordant. Je m'aperçois à l'instant que le scénario n'est pas de Trondheim. Ça ne m'étonne pas (et me rassure un peu, à vrai dire).</comments>
+    <comments lang="fr">Je suis un peu déçu par ce tome. Le thème de l'amour n'est pas forcément mauvais, mais ça manque de mordant. Je m'aperçois à l'instant que le scénario n'est pas de Trondheim. Ça ne m'étonne pas (et me rassure un peu, à vrai dire).</comments>
     <image>Lapinot - Vacances de printemps.jpg</image>
   </comic>
   <comic>
@@ -1168,7 +1168,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot">Les Formidables Aventures de Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-de-Lapinot-Les/Formidables-aventures-de-Lapinot-Les-tome-4-Amour-et-Interim" number="4">Amour &amp; Intérim</volume>
-    <comments>Un tome "réaliste" / contemporain (relativement) de Lapinot. J'aime bien l'humour ancré dans le quotidien de Trondheim, ainsi que les questionnements philosophiques des personnages (j'aime bien l'idée d'une forme de "philosophie pratiquée au quotidien", également). Comme les tomes précédents, ça doit être la deuxième fois que je lis ce tome.</comments>
+    <comments lang="fr">Un tome "réaliste" / contemporain (relativement) de Lapinot. J'aime bien l'humour ancré dans le quotidien de Trondheim, ainsi que les questionnements philosophiques des personnages (j'aime bien l'idée d'une forme de "philosophie pratiquée au quotidien", également). Comme les tomes précédents, ça doit être la deuxième fois que je lis ce tome.</comments>
     <image>Lapinot - Amour &amp; Intérim.jpg</image>
   </comic>
   <comic>
@@ -1178,7 +1178,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot">Les Formidables Aventures de Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-de-Lapinot-Les/Formidables-aventures-de-Lapinot-Les-tome-3-Walter" number="3">Walter</volume>
-    <comments>Je ne sais pas pourquoi, mais, dans mes souvenirs, les aventures de Lapinot étaient plus ou moins réalistes (comme dans Slaloms), mais j'ai dû confondre. Je ne m'étonnerai désormais donc plus du côté fantastique, surnaturel, etc. de la série. Un peu moins convaincu par ce tome que par les précédents.</comments>
+    <comments lang="fr">Je ne sais pas pourquoi, mais, dans mes souvenirs, les aventures de Lapinot étaient plus ou moins réalistes (comme dans Slaloms), mais j'ai dû confondre. Je ne m'étonnerai désormais donc plus du côté fantastique, surnaturel, etc. de la série. Un peu moins convaincu par ce tome que par les précédents.</comments>
     <image>Lapinot - Walter.jpg</image>
   </comic>
   <comic>
@@ -1188,7 +1188,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot">Les Formidables Aventures de Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-de-Lapinot-Les/Formidables-aventures-de-Lapinot-Les-tome-2-Pichenettes" number="2">Pichenettes</volume>
-    <comments>Je ne suis pas fan du thème du surnaturel, mais ça reste très drôle, en particulier la scène de la galerie d'art.</comments>
+    <comments lang="fr">Je ne suis pas fan du thème du surnaturel, mais ça reste très drôle, en particulier la scène de la galerie d'art.</comments>
     <image>Lapinot - Pichenettes.jpg</image>
   </comic>
   <comic>
@@ -1198,7 +1198,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot">Les Formidables Aventures de Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-de-Lapinot-Les/Formidables-aventures-de-Lapinot-Les-tome-1-Blacktown" number="1">Blacktown</volume>
-    <comments>"Ce premier tome des formidables aventures de Lapinot réjouira les amateurs de western, d'humour, de philosophie et de plâtrées de gros fayots rouges." Je ne suis pas très amateur de western, mais j'aime définitivement l'humour de Trondheim, la philosophie et les haricots rouges. Un tome réussi.</comments>
+    <comments lang="fr">"Ce premier tome des formidables aventures de Lapinot réjouira les amateurs de western, d'humour, de philosophie et de plâtrées de gros fayots rouges." Je ne suis pas très amateur de western, mais j'aime définitivement l'humour de Trondheim, la philosophie et les haricots rouges. Un tome réussi.</comments>
     <image>Lapinot - Blacktown.jpg</image>
   </comic>
   <comic>
@@ -1208,7 +1208,7 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot">Les Formidables Aventures de Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-de-Lapinot-Les/Formidables-aventures-de-Lapinot-Les-tome-0-Slaloms" number="0">Slaloms</volume>
-    <comments>Le loup tueur d'homme est finalement l'élément le moins réaliste de ce tome. Trondheim se traite de névropathe pour avoir passé des mois à redessiner ce tome, mais il faut bien admettre que la version originale, non colorisée, est esthétiquement bien moins agréable...</comments>
+    <comments lang="fr">Le loup tueur d'homme est finalement l'élément le moins réaliste de ce tome. Trondheim se traite de névropathe pour avoir passé des mois à redessiner ce tome, mais il faut bien admettre que la version originale, non colorisée, est esthétiquement bien moins agréable...</comments>
     <image>Lapinot - Slaloms.jpg</image>
   </comic>
   <comic>
@@ -1218,7 +1218,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_Survivants">Les Survivants</series>
     <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Survivants/Survivants-tome-5-Anomalies-quantiques-Episode-5" number="5">Épisode 5</volume>
-    <comments>"Je me sens comme dans un film de science-fiction !" On ne change pas les vieilles habitudes... C'est un tome un peu "happy end". On imagine déjà (un peu trop) aisément à quoi ressemblera la prochaine série (avec Manon et Kim, assurément).</comments>
+    <comments lang="fr">"Je me sens comme dans un film de science-fiction !" On ne change pas les vieilles habitudes... C'est un tome un peu "happy end". On imagine déjà (un peu trop) aisément à quoi ressemblera la prochaine série (avec Manon et Kim, assurément).</comments>
     <image>Survivants - Épisode 5.jpg</image>
   </comic>
   <comic>
@@ -1228,7 +1228,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_Survivants">Les Survivants</series>
     <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Survivants/Survivants-tome-4-Anomalies-quantiques-Episode-4" number="4">Épisode 4</volume>
-    <comments>Le <i>cliffhanger</i> de l'épisode précédent est "résolu" dès la première page. Un épisode qui se termine un peu comme il a commencé. Beaucoup de violence. Encore une rencontre avec la Mantrisse.</comments>
+    <comments lang="fr">Le <i>cliffhanger</i> de l'épisode précédent est "résolu" dès la première page. Un épisode qui se termine un peu comme il a commencé. Beaucoup de violence. Encore une rencontre avec la Mantrisse.</comments>
     <image>Survivants - Épisode 4.jpg</image>
   </comic>
   <comic>
@@ -1238,7 +1238,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_Survivants">Les Survivants</series>
     <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Survivants/Survivants-tome-3-Anomalies-quantiques-Episode-3" number="3">Épisode 3</volume>
-    <comments>Un tome plus "calme". Un retour à la civilisation, suivi de la découverte des "phénomènes quantiques". Je ne suis pas trop fan du concept de "physique quantique qui explique les phénomènes les plus incroyables" (voir également l'idée de <a href="https://fr.wikipedia.org/wiki/Mysticisme_quantique">mysticisme quantique</a>), mais Les Mondes d'Aldébaran ne sont pas réputés pour leur réalisme scientifique... On a droit à un <i>cliffhanger</i> un peu plus marqué que d'habitude (?) à la fin.</comments>
+    <comments lang="fr">Un tome plus "calme". Un retour à la civilisation, suivi de la découverte des "phénomènes quantiques". Je ne suis pas trop fan du concept de "physique quantique qui explique les phénomènes les plus incroyables" (voir également l'idée de <a href="https://fr.wikipedia.org/wiki/Mysticisme_quantique">mysticisme quantique</a>), mais Les Mondes d'Aldébaran ne sont pas réputés pour leur réalisme scientifique... On a droit à un <i>cliffhanger</i> un peu plus marqué que d'habitude (?) à la fin.</comments>
     <image>Survivants - Épisode 3.jpg</image>
   </comic>
   <comic>
@@ -1248,7 +1248,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_Survivants">Les Survivants</series>
     <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Survivants/Survivants-tome-2-Anomalies-quantiques-Episode-2" number="2">Épisode 2</volume>
-    <comments>Du sexe, de la violence, des phénomènes étranges, etc. Un tome assez dense en évènements. On a à nouveau droit à l'usage du terme "science-fiction" de manière involontairement ironique (je pense). L'histoire du père de Manon, activiste athée, violent, détruisant des églises, etc., est assez "amusante" (tant ce concept de "terroriste athée" n'a absolument aucun sens dans "notre réalité").</comments>
+    <comments lang="fr">Du sexe, de la violence, des phénomènes étranges, etc. Un tome assez dense en évènements. On a à nouveau droit à l'usage du terme "science-fiction" de manière involontairement ironique (je pense). L'histoire du père de Manon, activiste athée, violent, détruisant des églises, etc., est assez "amusante" (tant ce concept de "terroriste athée" n'a absolument aucun sens dans "notre réalité").</comments>
     <image>Survivants - Épisode 2.jpg</image>
   </comic>
   <comic>
@@ -1258,7 +1258,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_Survivants">Les Survivants</series>
     <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Survivants/Survivants-tome-1-Anomalies-quantiques-Episode-1" number="1">Épisode 1</volume>
-    <comments>Un nouveau cycle sans les personnages habituels (Kim, etc.). J'aime bien l'idée de base : une petite navette atterrit en catastrophe sur une planète inconnue. Les "survivants" doivent se nourrir, décider ce qu'ils font, s'organiser, etc. Depuis Robinson Crusoe, le concept fonctionne. J'ai juste été un peu déçu par l'apparence de la "faune locale". Léo nous avait habitué à plus de fantaisie. Veut-il revenir à plus de sobriété ?</comments>
+    <comments lang="fr">Un nouveau cycle sans les personnages habituels (Kim, etc.). J'aime bien l'idée de base : une petite navette atterrit en catastrophe sur une planète inconnue. Les "survivants" doivent se nourrir, décider ce qu'ils font, s'organiser, etc. Depuis Robinson Crusoe, le concept fonctionne. J'ai juste été un peu déçu par l'apparence de la "faune locale". Léo nous avait habitué à plus de fantaisie. Veut-il revenir à plus de sobriété ?</comments>
     <image>Survivants - Épisode 1.jpg</image>
   </comic>
   <comic>
@@ -1268,7 +1268,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_d.27Antar.C3.A8s">Antarès</series>
     <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Antares/Antares-tome-6-Episode-6" number="6">Épisode 6</volume>
-    <comments>La fin du cycle. Pas mal de dénouements, mais aussi de mystères et d'ouvertures pour... un futur cycle ?</comments>
+    <comments lang="fr">La fin du cycle. Pas mal de dénouements, mais aussi de mystères et d'ouvertures pour... un futur cycle ?</comments>
     <image>Antarès - Épisode 6.jpg</image>
   </comic>
   <comic>
@@ -1278,7 +1278,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_d.27Antar.C3.A8s">Antarès</series>
     <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Antares/Antares-tome-5-Episode-5" number="5">Épisode 5</volume>
-    <comments>Des plantes et des animaux dangereux, le thème de la religion/secte extrémiste, une boule mystérieuse, etc. Tous les ingrédients habituels sont là. Un volume peut-être un peu plus prenant que le précédent.</comments>
+    <comments lang="fr">Des plantes et des animaux dangereux, le thème de la religion/secte extrémiste, une boule mystérieuse, etc. Tous les ingrédients habituels sont là. Un volume peut-être un peu plus prenant que le précédent.</comments>
     <image>Antarès - Épisode 5.jpg</image>
   </comic>
   <comic>
@@ -1288,7 +1288,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_d.27Antar.C3.A8s">Antarès</series>
     <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Antares/Antares-tome-4-Episode-4" number="4">Épisode 4</volume>
-    <comments>Les références à la science-fiction comme quelque chose que Les Mondes d'Aldébaran ne sont pas se répètent : "[...] comme dans les films de science-fiction" (Kim, planche 8). Je trouve cela toujours aussi amusant/ironique. La religion/secte est toujours critiquée (réaction négative contre la prière, suppression des droits des femmes, etc.). Il y a à nouveau des morts dramatiques/spectactulaires. Le retournement de situation ("révolte" contre la "secte) est un peu rapide.</comments>
+    <comments lang="fr">Les références à la science-fiction comme quelque chose que Les Mondes d'Aldébaran ne sont pas se répètent : "[...] comme dans les films de science-fiction" (Kim, planche 8). Je trouve cela toujours aussi amusant/ironique. La religion/secte est toujours critiquée (réaction négative contre la prière, suppression des droits des femmes, etc.). Il y a à nouveau des morts dramatiques/spectactulaires. Le retournement de situation ("révolte" contre la "secte) est un peu rapide.</comments>
     <image>Antarès - Épisode 4.jpg</image>
   </comic>
   <comic>
@@ -1298,7 +1298,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_d.27Antar.C3.A8s">Antarès</series>
     <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Antares/Antares-tome-3-Episode-3" number="3">Épisode 3</volume>
-    <comments>Un passage qui me prend par les sentiments (je suis fan de Keith Jarrett) : "- Tu aimes le jazz ? - Ah oui ! Surtout celui des origines, de la fin du vingtième. - Alors tu vas adorer ça ! Ecoute. - Alors ? - C'est fantastique ! C'est Keith Jarrett et son trio, enregistré en 1988, environ. - Waouh ! Bravo ! Tu es une mélomane avertie, alors !" Je ne sais pas de quel album il s'agit (rien d'officiel n'a été enregistré en 1988), mais je trouve la référence amusante. Comme souvent, il y a de belles scènes (animaux, végétations, etc.). Cela rattrape certaines faiblesses du scénario et des dialogues (combien de fois va-t-on devoir "entendre" un personnage masculin vanter les mérites physiques de Kim ?).</comments>
+    <comments lang="fr">Un passage qui me prend par les sentiments (je suis fan de Keith Jarrett) : "- Tu aimes le jazz ? - Ah oui ! Surtout celui des origines, de la fin du vingtième. - Alors tu vas adorer ça ! Ecoute. - Alors ? - C'est fantastique ! C'est Keith Jarrett et son trio, enregistré en 1988, environ. - Waouh ! Bravo ! Tu es une mélomane avertie, alors !" Je ne sais pas de quel album il s'agit (rien d'officiel n'a été enregistré en 1988), mais je trouve la référence amusante. Comme souvent, il y a de belles scènes (animaux, végétations, etc.). Cela rattrape certaines faiblesses du scénario et des dialogues (combien de fois va-t-on devoir "entendre" un personnage masculin vanter les mérites physiques de Kim ?).</comments>
     <image>Antarès - Épisode 3.jpg</image>
   </comic>
   <comic>
@@ -1308,7 +1308,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_d.27Antar.C3.A8s">Antarès</series>
     <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Antares/Antares-tome-2-Episode-2" number="2">Épisode 2</volume>
-    <comments>Le thème du viol et des "tenues provocatrices" est abordé. Celui des effets néfastes de la religion, également. Sinon, on a encore droit à un voyage interplanétaire vers une nouvelle planète (Antarès, donc), avec les personnages habituels. C'est pour l'instant un tout petit peu répétitif.</comments>
+    <comments lang="fr">Le thème du viol et des "tenues provocatrices" est abordé. Celui des effets néfastes de la religion, également. Sinon, on a encore droit à un voyage interplanétaire vers une nouvelle planète (Antarès, donc), avec les personnages habituels. C'est pour l'instant un tout petit peu répétitif.</comments>
     <image>Antarès - Épisode 2.jpg</image>
   </comic>
   <comic>
@@ -1318,7 +1318,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_d.27Antar.C3.A8s">Antarès</series>
     <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Antares/Antares-tome-1-Episode-1" number="1">Épisode 1</volume>
-    <comments>A nouveau un trait d'humour involontaire (?) : "On dirait vraiment un roman de science-fiction." Paris en 2196 : toujours énormément de véhicules, comme au début du 20e siècle (mais qui au moins se conduisent tout seuls), de la pollution, des zoos avec des animaux enfermés dans de minuscules pièces vitrées, la télévision avec ses journaux télévisés. Peu de progrès, somme toute. La scène avec "2001: A Space Odyssey" est amusante (malgré la faute d'anglais). Encore un homme qui complimente Kim sur son physique au bout de quelques secondes de rencontre. Le tome se termine sur un drame. On a évidemment envie de connaître la suite.</comments>
+    <comments lang="fr">A nouveau un trait d'humour involontaire (?) : "On dirait vraiment un roman de science-fiction." Paris en 2196 : toujours énormément de véhicules, comme au début du 20e siècle (mais qui au moins se conduisent tout seuls), de la pollution, des zoos avec des animaux enfermés dans de minuscules pièces vitrées, la télévision avec ses journaux télévisés. Peu de progrès, somme toute. La scène avec "2001: A Space Odyssey" est amusante (malgré la faute d'anglais). Encore un homme qui complimente Kim sur son physique au bout de quelques secondes de rencontre. Le tome se termine sur un drame. On a évidemment envie de connaître la suite.</comments>
     <image>Antarès - Épisode 1.jpg</image>
   </comic>
   <comic>
@@ -1328,7 +1328,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_de_B.C3.A9telgeuse">Bételgeuse</series>
     <volume url="https://fr.wikipedia.omantrg/wiki/L'Autre_(B%C3%A9telgeuse)" number="5">L'autre</volume>
-    <comments>Des rencontres, avec la risse, avec ce qui se cache derrière la "boule mystérieuse", du sexe, comme d'habitude, et une conclusion un peu bateau laissant deviner une suite.</comments>
+    <comments lang="fr">Des rencontres, avec la risse, avec ce qui se cache derrière la "boule mystérieuse", du sexe, comme d'habitude, et une conclusion un peu bateau laissant deviner une suite.</comments>
     <image>Bételgeuse - L'autre.jpg</image>
   </comic>
   <comic>
@@ -1338,7 +1338,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_de_B.C3.A9telgeuse">Bételgeuse</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Cavernes_(B%C3%A9telgeuse)" number="4">Les cavernes</volume>
-    <comments>Un tome légèrement meilleur que le précédent. On y découvre la faune dangereuse de Bételgeuse. Des drames rythment l'histoire. Et on assiste à une complexification des protagonistes (apparition d'une boule mystérieuse). Un peu d'humour (involontaire ?) aussi : "Ça ressemble à de la science-fiction."</comments>
+    <comments lang="fr">Un tome légèrement meilleur que le précédent. On y découvre la faune dangereuse de Bételgeuse. Des drames rythment l'histoire. Et on assiste à une complexification des protagonistes (apparition d'une boule mystérieuse). Un peu d'humour (involontaire ?) aussi : "Ça ressemble à de la science-fiction."</comments>
     <image>Bételgeuse - Les cavernes.jpg</image>
   </comic>
   <comic>
@@ -1348,7 +1348,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_de_B.C3.A9telgeuse">Bételgeuse</series>
     <volume url="https://fr.wikipedia.org/wiki/L'Exp%C3%A9dition_(B%C3%A9telgeuse)" number="3">L'expédition</volume>
-    <comments>Un peu de violence, à nouveau un peu d'érotisme, une touche de mystère (le temple des Iums), une rencontre avec la Mantrisse. Un épisode qui fait avancer l'histoire, mais peut-être légèrement décousu.</comments>
+    <comments lang="fr">Un peu de violence, à nouveau un peu d'érotisme, une touche de mystère (le temple des Iums), une rencontre avec la Mantrisse. Un épisode qui fait avancer l'histoire, mais peut-être légèrement décousu.</comments>
     <image>Bételgeuse - L'expédition.png</image>
   </comic>
   <comic>
@@ -1358,7 +1358,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_de_B.C3.A9telgeuse">Bételgeuse</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Survivants_(B%C3%A9telgeuse)" number="2">Les survivants</volume>
-    <comments>L'opposition entre les deux camps est un peu caricaturale. Le "principe de fonctionnement de l'impulseur centrifuge de l'aérojeep" ne me semble pas avoir de sens d'un point de vue physique. Un peu d'érotisme, mais aussi pas mal de sexisme ordinaire, dans cette série. Est-ce voulu ? Cela m'avait en tout cas moins frappé lors de ma première lecture, il y a de nombreuses années.</comments>
+    <comments lang="fr">L'opposition entre les deux camps est un peu caricaturale. Le "principe de fonctionnement de l'impulseur centrifuge de l'aérojeep" ne me semble pas avoir de sens d'un point de vue physique. Un peu d'érotisme, mais aussi pas mal de sexisme ordinaire, dans cette série. Est-ce voulu ? Cela m'avait en tout cas moins frappé lors de ma première lecture, il y a de nombreuses années.</comments>
     <image>Bételgeuse - Les survivants.jpg</image>
   </comic>
   <comic>
@@ -1368,7 +1368,7 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_de_B.C3.A9telgeuse">Bételgeuse</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Plan%C3%A8te_(B%C3%A9telgeuse)" number="1">La planète</volume>
-    <comments>Quelques éléments me rappellent furieusement des films connus tels que "Star Wars" et "2001: A Space Odyssey" : l'habitation dans le désert et l'ordinateur de bord qui se fait pirater. La scène du réveil de l'hibernation est également un classique de la science-fiction. Globalement une bonne introduction.</comments>
+    <comments lang="fr">Quelques éléments me rappellent furieusement des films connus tels que "Star Wars" et "2001: A Space Odyssey" : l'habitation dans le désert et l'ordinateur de bord qui se fait pirater. La scène du réveil de l'hibernation est également un classique de la science-fiction. Globalement une bonne introduction.</comments>
     <image>Bételgeuse - La planète.jpg</image>
   </comic>
   <comic>
@@ -1706,7 +1706,7 @@
     <colorist>François Schuiten</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Cit%C3%A9s_obscures">Les Cités obscures</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Tour_(bande_dessin%C3%A9e)" number="3">La Tour</volume>
-    <comments>Lu en anglais (<i>The Tower</i>).</comments>
+    <comments lang="fr">Lu en anglais (<i>The Tower</i>).</comments>
     <image>Les Cités obscures - La Tour.jpg</image>
   </comic>
   <comic>
@@ -1775,7 +1775,7 @@
     <colorist>Studio Leonardo</colorist>
     <series url="https://fr.wikipedia.org/wiki/Yoko_Tsuno">Yoko Tsuno</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Pagode_des_brumes" number="23">La Pagode des brumes</volume>
-    <comments>"J’ai aussi terminé le dernier Yoko Tsuno, que j’ai moins apprécié que les précédents - je trouve que le scénario est tiré par les cheveux."</comments>
+    <comments lang="fr">"J’ai aussi terminé le dernier Yoko Tsuno, que j’ai moins apprécié que les précédents - je trouve que le scénario est tiré par les cheveux."</comments>
     <image>Yoko Tsuno - La Pagode des brumes.jpg</image>
   </comic>
   <comic>
@@ -1982,7 +1982,7 @@
     <artist>Gilles Chaillet</artist>
     <series url="https://fr.wikipedia.org/wiki/Lefranc_(bande_dessin%C3%A9e)">Lefranc</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Portes_de_l%27enfer_(Lefranc)" number="5">Les Portes de l'enfer</volume>
-    <comments>Un tome atypique, mais que j'ai toujours bien aimé.</comments>
+    <comments lang="fr">Un tome atypique, mais que j'ai toujours bien aimé.</comments>
     <image>Lefranc - Les Portes de l'enfer.jpg</image>
   </comic>
   <comic>
@@ -1992,7 +1992,7 @@
     <colorist>François Schuiten</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Cit%C3%A9s_obscures">Les Cités obscures</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Tour_(bande_dessin%C3%A9e)" number="3">La Tour</volume>
-    <comments>Lu en anglais (<i>The Tower</i>). Je crois que c'est la première histoire de la série des Cités obscures que j'ai lue.</comments>
+    <comments lang="fr">Lu en anglais (<i>The Tower</i>). Je crois que c'est la première histoire de la série des Cités obscures que j'ai lue.</comments>
     <image>Les Cités obscures - La Tour.jpg</image>
   </comic>
   <!-- <comic>

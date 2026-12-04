@@ -1,62 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
 <hikes created="2012-12-15">
-  <introduction>A list of hikes I've been on.</introduction>
+  <introduction lang="en">A list of hikes I've been on.</introduction>
   <hike>
     <date>2026-10-17</date>
     <place>Cabane Brunet / Col de Lâne, Switzerland</place>
     <!-- <pictures url="/"/> -->
-    <comments>Solo hike during my October stay at the chalet in Fionnay. I turned back 50-100 m below the pass: too much snow, too dangerous.</comments>
+    <comments lang="en">Solo hike during my October stay at the chalet in Fionnay. I turned back 50-100 m below the pass: too much snow, too dangerous.</comments>
   </hike>
   <hike>
     <date>2026-10-15</date>
     <place>Mauvoisin / Col de Crête Sèche / Glacier d'Otemma / Cabane de Chanrion, Switzerland</place>
     <!-- <pictures url="/"/> -->
-    <comments>E-bike from Mauvoisin to the Otemma water intake. Out and back up the Crête Sèche valley to the Col de Crête Sèche, then out and back up the Otemma valley to the glacier. I didn't meet anyone, but I saw five chamois and two ibex. Short detour via the Cabane de Chanrion.</comments>
+    <comments lang="en">E-bike from Mauvoisin to the Otemma water intake. Out and back up the Crête Sèche valley to the Col de Crête Sèche, then out and back up the Otemma valley to the glacier. I didn't meet anyone, but I saw five chamois and two ibex. Short detour via the Cabane de Chanrion.</comments>
   </hike>
   <hike>
     <date>2026-08-30</date>
     <place>Riggisalp / Brecca / Schwarzsee, Switzerland</place>
     <!-- <pictures url="/"/> -->
-    <comments>I don't think I'd ever been to Schwarzsee before. We did this relatively short hike with our 8-year-old son and some friends of ours.</comments>
+    <comments lang="en">I don't think I'd ever been to Schwarzsee before. We did this relatively short hike with our 8-year-old son and some friends of ours.</comments>
   </hike>
   <hike>
     <date>2026-08-09</date>
     <place>Solalex / Anzeindaz, Switzerland</place>
     <!-- <pictures url="/"/> -->
-    <comments>See previous hike.</comments>
+    <comments lang="en">See previous hike.</comments>
   </hike>
   <hike>
     <date>2026-08-02</date>
     <place>Morgins / Tovassière / Lac de Chésery, Switzerland</place>
     <!-- <pictures url="/"/> -->
-    <comments>Nice hike with our 8-year-old son in an area I barely know.</comments>
+    <comments lang="en">Nice hike with our 8-year-old son in an area I barely know.</comments>
   </hike>
   <hike>
     <date>2025-10-18</date>
     <place>Louvie / Le Dâ / Le Crêt / Le Vasevay / Mauvoisin, Switzerland</place>
     <!-- <pictures url="/"/> -->
-    <comments>I hadn't done this particular hike in 6 years. It was a really beautiful day.</comments>
+    <comments lang="en">I hadn't done this particular hike in 6 years. It was a really beautiful day.</comments>
   </hike>
   <hike>
     <date>2025-08-03</date>
     <place>Col des Avouillons, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720328629591/"/>
     <image url="https://www.flickr.com/photos/bruchez/54748325165/in/album-72177720328629591/">2025-08-03 Col des Avouillons, Switzerland.jpg</image>
-    <comments>A small hike after e-biking from Montagnier to Pindin (in the area above Cabane Brunet).</comments>
+    <comments lang="en">A small hike after e-biking from Montagnier to Pindin (in the area above Cabane Brunet).</comments>
   </hike>
   <hike>
     <date>2024-10-21</date>
     <place>Lac de Mauvoisin / Glacier d'Otemma / Lac de Crête Sèche, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720321753627"/>
     <image url="https://www.flickr.com/photos/bruchez/54121960494/in/album-72177720321753627/">2024-10-21 Lac de Mauvoisin - Glacier d'Otemma - Lac de Crête Sèche, Switzerland.jpg</image>
-    <comments>A (very) long hike in the <i>Haut Val de Bagnes</i>. 10 hours. More than 36.5 km and 48,000 steps. I had never been to the vallon d'Otemma. It's a beautiful, desert-like area. During almost 3 hours, I was all alone in that large side valley (and without phone coverage). The Crête Sèche area is also quite nice. I just went to the lake. I'd like to go to the Col de Crête Sèche someday. That seems pretty doable (about 90 minutes from the lake).</comments>
+    <comments lang="en">A (very) long hike in the <i>Haut Val de Bagnes</i>. 10 hours. More than 36.5 km and 48,000 steps. I had never been to the vallon d'Otemma. It's a beautiful, desert-like area. During almost 3 hours, I was all alone in that large side valley (and without phone coverage). The Crête Sèche area is also quite nice. I just went to the lake. I'd like to go to the Col de Crête Sèche someday. That seems pretty doable (about 90 minutes from the lake).</comments>
   </hike>
   <hike>
     <date>2024-07-20</date>
     <place>Bisse du Trient Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720319290930/"/>
     <image url="https://www.flickr.com/photos/bruchez/53899274773/in/album-72177720319290930/">2024-07-20 Bisse du Trient Switzerland.jpg</image>
-    <comments>A small and easy hike done with my 6-year old son. The Buvette du Glacier du Trient at the end of the bisse is a nice reward.</comments>
+    <comments lang="en">A small and easy hike done with my 6-year old son. The Buvette du Glacier du Trient at the end of the bisse is a nice reward.</comments>
   </hike>
   <hike>
     <date>2024-07-14</date>
@@ -69,14 +69,14 @@
     <place>Chanrion / Prise d'eau d'Otemma, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720312976006/"/>
     <image url="https://www.flickr.com/photos/bruchez/53360660989/in/album-72177720312976006/">2023-10-22 Chanrion - Prise d'eau d'Otemma, Switzerland.jpg</image>
-    <comments>For some reasons, I hadn't been in Chanrion since August 2003. This is a wonderful place. I need to go back there soon.</comments>
+    <comments lang="en">For some reasons, I hadn't been in Chanrion since August 2003. This is a wonderful place. I need to go back there soon.</comments>
   </hike>
   <hike>
     <date>2023-08-13</date>
     <place>Cabane Brunet / Buvette de Pindin, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720310642582/"/>
     <image url="https://www.flickr.com/photos/bruchez/53177222185/in/album-72177720310642582/">2023-08-13 Cabane Brunet - Buvette de Pindin, Switzerland.jpg</image>
-    <comments>A small hike we did with our 5-year-old son. We went to the buvette using the path that follows the Torrent de Sery and went back using the main road.</comments>
+    <comments lang="en">A small hike we did with our 5-year-old son. We went to the buvette using the path that follows the Torrent de Sery and went back using the main road.</comments>
   </hike>
   <hike>
     <date>2023-07-16</date>
@@ -113,14 +113,14 @@
     <place>Tour des Lacs, Bagnes, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157720125615879"/>
     <image url="https://www.flickr.com/photos/bruchez/51668693859/in/album-72157720125615879/">2021-10-02 Tour des Lacs, Bagnes, Switzerland.jpg</image>
-    <comments>Longer tour than in 2018.</comments>
+    <comments lang="en">Longer tour than in 2018.</comments>
   </hike>
   <hike>
     <date>2021-01-16</date>
     <place>Col des Planches / Mont Chemin, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157718285705331"/>
     <image url="https://www.flickr.com/photos/bruchez/50942171183/in/album-72157718285705331/">2021-01-16 Col des Planches - Mont Chemin, Switzerland.jpg</image>
-    <comments>Snowshoeing.</comments>
+    <comments lang="en">Snowshoeing.</comments>
   </hike>
   <hike>
     <date>2020-10-19</date>
@@ -145,7 +145,7 @@
     <place>Tour des Lacs, Bagnes, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157700422753421"/>
     <image url="https://www.flickr.com/photos/bruchez/45013245932/in/album-72157700422753421/">2018-09-29 Tour des Lacs, Bagnes, Switzerland.jpg</image>
-    <comments>Incomplete tour. I missed the Lac des Ougets and Lac des Adzerous (among others?).</comments>
+    <comments lang="en">Incomplete tour. I missed the Lac des Ougets and Lac des Adzerous (among others?).</comments>
   </hike>
   <hike>
     <date>2018-09-13</date>
@@ -192,28 +192,28 @@
   <hike>
     <date>2016-05-21</date>
     <place>Clambin, Switzerland</place>
-    <comments>Started from Montagnier.</comments>
+    <comments lang="en">Started from Montagnier.</comments>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157671413342570"/>
     <image url="https://www.flickr.com/photos/bruchez/28763570430/in/album-72157671413342570/">2016-05-21 Clambin, Switzerland.jpg</image>
   </hike>
   <hike>
     <date>2016-01-24</date>
     <place>Cabane Brunet, Switzerland</place>
-    <comments>Ski touring.</comments>
+    <comments lang="en">Ski touring.</comments>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157667989774956/"/>
     <image url="https://www.flickr.com/photos/bruchez/26596809500/in/album-72157667989774956/">2016-01-24 Cabane Brunet, Switzerland.jpg</image>
   </hike>
   <hike>
     <date>2015-09-26</date>
     <place>Combe de l'A, Switzerland</place>
-    <comments>Brame du cerf.</comments>
+    <comments lang="fr">Brame du cerf.</comments>
   </hike>
   <hike>
     <date>2015-08-12</date>
     <place>Maligne Canyon / Beaver Lake / Valley of the Five Lakes, Jasper National Park, AB, Canada</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157671729402665"/>
     <image url="https://www.flickr.com/photos/bruchez/20772719395/in/album-72157671729402665/">2015-08-12 Maligne Canyon - Beaver Lake - Valley of the Five Lakes, Jasper National Park,.jpg</image>
-    <comments>Three separate small hikes.</comments>
+    <comments lang="en">Three separate small hikes.</comments>
   </hike>
   <hike>
     <date>2015-08-10</date>
@@ -232,14 +232,14 @@
     <place>Tow Hill / Blow Hole, Naikoon Provincial Park, BC, Canada</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157671636188366"/>
     <image url="https://www.flickr.com/photos/bruchez/20763268931/in/album-72157671636188366/">2015-08-06 Tow Hill - Blow Hole, Naikoon Provincial Park, BC, Canada.jpg</image>
-    <comments>Also did the short Golden Spruce Trail in Port Clements in the afternoon.</comments>
+    <comments lang="en">Also did the short Golden Spruce Trail in Port Clements in the afternoon.</comments>
   </hike>
   <hike>
     <date>2015-07-31</date>
     <place>Nuu Chah Nulth Trail, Pacific Rim National Park, BC, Canada</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157668762236093"/>
     <image url="https://www.flickr.com/photos/bruchez/20720146696/in/album-72157668762236093/">2015-07-31 Nuu Chah Nulth Trail, Pacific Rim National Park, BC, Canada.jpg</image>
-    <comments>Also did a short section of the Pacific Wild Trail in Ucluelet the day after.</comments>
+    <comments lang="en">Also did a short section of the Pacific Wild Trail in Ucluelet the day after.</comments>
   </hike>
   <hike>
     <date>2014-10-18</date>
@@ -557,7 +557,7 @@
     <place>Chanrion, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72057594073531851/"/>
     <image url="https://www.flickr.com/photos/bruchez/103356967/in/album-72057594073531851/">2003-08-09 Chanrion, Switzerland.jpg</image>
-    <comments>Two-day hike.</comments>
+    <comments lang="en">Two-day hike.</comments>
   </hike>
   <hike>
     <date>2003-08-02</date>
@@ -650,7 +650,7 @@
   <hike>
     <date>2001-10-03</date>
     <place>Combe de l'A, Switzerland</place>
-    <comments>Brame du cerf.</comments>
+    <comments lang="fr">Brame du cerf.</comments>
   </hike>
   <hike>
     <date>2001-08-11</date>

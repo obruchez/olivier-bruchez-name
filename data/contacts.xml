@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <contacts created="2015-04-11">
-  <introduction>Email is the best way to reach me. You can also find me on the following sites.</introduction>
+  <introduction lang="en">Email is the best way to reach me. You can also find me on the following sites.</introduction>
   <contact>
     <name>Email</name>
     <url description="olivier@bruchez.org">mailto:olivier@bruchez.org</url>

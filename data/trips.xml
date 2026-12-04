@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <trips created="2008-02-26">
-  <introduction>A list of trips I've taken.</introduction>
+  <introduction lang="en">A list of trips I've taken.</introduction>
   <trip>
     <from>2026-08-04</from>
     <to>2026-08-07</to>
     <place>Annecy, France</place>
     <!-- <pictures url=""/> -->
-    <comments>Surprisingly, this was our first stay in Annecy, even though we live only an hour and a half away from it. Some of the activities we did during our stay: Château de Menthon-Saint-Bernard, swimming in the lake, Fort Boyard Aventures, boat trip (Annecy-Doussard), cycling halfway around the lake (Doussard-Annecy), and a license-free electric boat (max 6 km/h). The area very clearly suffers from overtourism and is somewhat choking on its car traffic, even as it promotes cycling.</comments>
+    <comments lang="en">Surprisingly, this was our first stay in Annecy, even though we live only an hour and a half away from it. Some of the activities we did during our stay: Château de Menthon-Saint-Bernard, swimming in the lake, Fort Boyard Aventures, boat trip (Annecy-Doussard), cycling halfway around the lake (Doussard-Annecy), and a license-free electric boat (max 6 km/h). The area very clearly suffers from overtourism and is somewhat choking on its car traffic, even as it promotes cycling.</comments>
   </trip>
   <trip>
     <from>2026-06-27</from>
     <to>2026-07-12</to>
     <place>Croatia / Venice, Italy</place>
     <!-- <pictures url=""/> -->
-    <comments>My first time in Croatia and also my first (but probably not last) trip to Venice. In Croatia, we visited Dubrovnik, Trogir, Split, Zadar, Šibenik, Krka, Rovinj, and Pula.</comments>
+    <comments lang="en">My first time in Croatia and also my first (but probably not last) trip to Venice. In Croatia, we visited Dubrovnik, Trogir, Split, Zadar, Šibenik, Krka, Rovinj, and Pula.</comments>
   </trip>
   <trip>
     <from>2026-05-22</from>
     <to>2026-05-25</to>
     <place>Paris, France</place>
     <!-- <pictures url=""/> -->
-    <comments>My first trip to Paris in 17 years. We visited a few tourist hotspots (Montmartre, Sacré-Coeur, Notre-Dame). I think I took a bateau-mouche for the first time in my life. We also visited the Lee Miller exhibit at the Musée d'Art Moderne and saw <i>Le Roi Lion</i> at the Théâtre Mogador.</comments>
+    <comments lang="en">My first trip to Paris in 17 years. We visited a few tourist hotspots (Montmartre, Sacré-Coeur, Notre-Dame). I think I took a bateau-mouche for the first time in my life. We also visited the Lee Miller exhibit at the Musée d'Art Moderne and saw <i>Le Roi Lion</i> at the Théâtre Mogador.</comments>
   </trip>
   <trip>
     <from>2026-04-13</from>
@@ -28,7 +28,7 @@
     <place>Tyrol, Austria</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720333445286"/>
     <image url="https://www.flickr.com/photos/bruchez/55246607881/in/album-72177720333445286/">2026-04-13 Tyrol, Austria.jpg</image>
-    <comments>We stayed 4 nights at the Aqua Dome in Oberlängenfeld, which we loved (nice hotel and baths, fantastic food). After a few days, we realized that we already went to the Aqua Dome back in 2011! We also went to the Neuschwanstein Castle.</comments>
+    <comments lang="en">We stayed 4 nights at the Aqua Dome in Oberlängenfeld, which we loved (nice hotel and baths, fantastic food). After a few days, we realized that we already went to the Aqua Dome back in 2011! We also went to the Neuschwanstein Castle.</comments>
   </trip>
   <trip>
     <from>2026-01-16</from>
@@ -36,7 +36,7 @@
     <place>Basel, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720331916069"/>
     <image url="https://www.flickr.com/photos/bruchez/55083561453/in/album-72177720331916069/">2026-01-16 Basel, Switzerland.jpg</image>
-    <comments>We went back to the Zoological Gardens (Basel Zoo) and the Spielzeug Welten Museum (Toy Worlds Museum), which we visited also with our son more than 5 years ago. He didn't remember it. We also visited the fantastic Yayoi Kusama exhibition at the Fondation Beyeler.</comments>
+    <comments lang="en">We went back to the Zoological Gardens (Basel Zoo) and the Spielzeug Welten Museum (Toy Worlds Museum), which we visited also with our son more than 5 years ago. He didn't remember it. We also visited the fantastic Yayoi Kusama exhibition at the Fondation Beyeler.</comments>
   </trip>
   <trip>
     <from>2025-11-28</from>
@@ -44,7 +44,7 @@
     <place>Zürich, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720330927760"/>
     <image url="https://www.flickr.com/photos/bruchez/54986824143/in/album-72177720330927760/">2025-11-28 Zürich, Switzerland.jpg</image>
-    <comments>We went to the Dolder ice rink (very fun!), we returned to Haus Hiltl, the world's first vegetarian restaurant (1898), we visited Zauberpark and its light installations, and we also visited the Titanic exhibition at the Lichthalle MAAG, among other things.</comments>
+    <comments lang="en">We went to the Dolder ice rink (very fun!), we returned to Haus Hiltl, the world's first vegetarian restaurant (1898), we visited Zauberpark and its light installations, and we also visited the Titanic exhibition at the Lichthalle MAAG, among other things.</comments>
   </trip>
   <trip>
     <from>2025-10-15</from>
@@ -54,7 +54,7 @@
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720330063000/">Milan: Pinacoteca di Brera</pictures>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720330085268/">Milan: Museo del Novecento</pictures>
     <image url="https://www.flickr.com/photos/bruchez/54898263691/in/album-72177720330062445/">2025-10-15 Milan, Italy.jpg</image>
-    <comments>A 2-day trip to Milan. I went there mainly for a KNOWER concert, but I also visited the Cathedral (Duomo), the Teatro alla Scala Museum, the Pinacoteca di Brera, the Museo del Novecento, the Sforzesco Castle courtyards, and the Parco Sempione.</comments>
+    <comments lang="en">A 2-day trip to Milan. I went there mainly for a KNOWER concert, but I also visited the Cathedral (Duomo), the Teatro alla Scala Museum, the Pinacoteca di Brera, the Museo del Novecento, the Sforzesco Castle courtyards, and the Parco Sempione.</comments>
   </trip>
   <trip>
     <from>2025-09-20</from>
@@ -62,7 +62,7 @@
     <place>Basel, Switzerland / Europa-Park (Rust), Germany</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720329475032/"/>
     <image url="https://www.flickr.com/photos/bruchez/54834237216/in/album-72177720329475032/">2025-09-20 Basel, Switzerland - Europa-Park (Rust), Germany.jpg</image>
-    <comments>My 7<sup>th</sup> visit to Europa-Park, the 3<sup>rd</sup> one with our 7-year-old son, who now had access to more roller coasters: Wodan (2012), Poseidon (2000), Matterhorn-Blitz (1999), and Swiss Bob Run (1985). We went to Aquabasilea on our way to Rust.</comments>
+    <comments lang="en">My 7<sup>th</sup> visit to Europa-Park, the 3<sup>rd</sup> one with our 7-year-old son, who now had access to more roller coasters: Wodan (2012), Poseidon (2000), Matterhorn-Blitz (1999), and Swiss Bob Run (1985). We went to Aquabasilea on our way to Rust.</comments>
   </trip>
   <trip>
     <from>2025-08-07</from>
@@ -70,7 +70,7 @@
     <place>Center Parcs Les Trois Forêts, Hattigny, France</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720328653224"/>
     <image url="https://www.flickr.com/photos/bruchez/54748195258/in/album-72177720328653224/">2025-08-07 Center Parcs Les Trois Forêts, Hattigny, France.jpg</image>
-    <comments>My first time at a Center Parcs resort, with our 7-year-old son.</comments>
+    <comments lang="en">My first time at a Center Parcs resort, with our 7-year-old son.</comments>
   </trip>
   <trip>
     <from>2025-06-28</from>
@@ -83,7 +83,7 @@
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720328636222/">Québec: Québec &amp; Île d'Orléans</pictures>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720328629016/">Québec: Montréal</pictures>
     <image url="https://www.flickr.com/photos/bruchez/54747086558/in/album-72177720328634078/">2025-06-28 Québec, Canada.jpg</image>
-    <comments>My 3<sup>rd</sup> trip to Québec and 4<sup>th</sup> trip to Canada (5<sup>th</sup>, counting a brief visit of Niagara Falls back in 2001). We visited Montréal, Québec, La Mauricie National Park, the Lake Saint-Jean, Saguenay, and Tadoussac areas. We stayed at two lakeside chalets, which was very nice. We also saw Mike Stern at the Festival International de Jazz de Montréal. I'm still fascinated by the far north areas, which we have never visited - and which probably are more boring in practice than in theory. Still, I'd really like to visit one of those towns in the North part of Québec someday.</comments>
+    <comments lang="en">My 3<sup>rd</sup> trip to Québec and 4<sup>th</sup> trip to Canada (5<sup>th</sup>, counting a brief visit of Niagara Falls back in 2001). We visited Montréal, Québec, La Mauricie National Park, the Lake Saint-Jean, Saguenay, and Tadoussac areas. We stayed at two lakeside chalets, which was very nice. We also saw Mike Stern at the Festival International de Jazz de Montréal. I'm still fascinated by the far north areas, which we have never visited - and which probably are more boring in practice than in theory. Still, I'd really like to visit one of those towns in the North part of Québec someday.</comments>
   </trip>
   <trip>
     <from>2025-04-20</from>
@@ -98,7 +98,7 @@
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720326307996/">Rome: Palazzo Colonna</pictures>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720326328513/">Rome: Palazzo Cipolla (Picasso lo straniero)</pictures>
     <image url="https://www.flickr.com/photos/bruchez/54538542308/in/album-72177720326307306/">2025-04-20 Rome, Italy.jpg</image>
-    <comments>A pretty packed trip to Rome, including visits to: the Trevi Fountain, Trastevere, the Colosseum (with the Roman Forum and Palatine Hill), the Pantheon, the Galleria Borghese, the Papal Basilica of Saint Mary Major, the Catacombs of Callixtus (San Callisto), the Vatican (Saint Peter’s Basilica, the Vatican Museums, and the Sistine Chapel), the Palazzo Colonna, and Piazza Navona. We also saw the temporary exhibition "Picasso lo straniero" at the Palazzo Cipolla. This wasn’t planned, but visiting Saint Peter’s Basilica also meant seeing Pope Francis' remains. This was my first trip to Rome since 2004 (Keith Jarrett concert, Colosseum, Vatican Museums, Trevi Fountain, etc.).</comments>
+    <comments lang="en">A pretty packed trip to Rome, including visits to: the Trevi Fountain, Trastevere, the Colosseum (with the Roman Forum and Palatine Hill), the Pantheon, the Galleria Borghese, the Papal Basilica of Saint Mary Major, the Catacombs of Callixtus (San Callisto), the Vatican (Saint Peter’s Basilica, the Vatican Museums, and the Sistine Chapel), the Palazzo Colonna, and Piazza Navona. We also saw the temporary exhibition "Picasso lo straniero" at the Palazzo Cipolla. This wasn’t planned, but visiting Saint Peter’s Basilica also meant seeing Pope Francis' remains. This was my first trip to Rome since 2004 (Keith Jarrett concert, Colosseum, Vatican Museums, Trevi Fountain, etc.).</comments>
   </trip>
   <trip>
     <from>2025-02-28</from>
@@ -106,7 +106,7 @@
     <place>Charmey / Gruyères, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720324192199"/>
     <image url="https://www.flickr.com/photos/bruchez/54361029891/in/album-72177720324192199/">2025-02-28 Charmey - Gruyères, Switzerland.jpg</image>
-    <comments>A very short stay in the Charmey and Gruyères region. It was the second time I went to the thermal baths of Charmey, the second time I visited the Gruyères Castle and the second time also that I went to the Maison Cailler. The first time I actually visited the inside of the Gruyères Castle was in 2011 and the first time I went to Charmey and the Maison Cailler was in 2017.</comments>
+    <comments lang="en">A very short stay in the Charmey and Gruyères region. It was the second time I went to the thermal baths of Charmey, the second time I visited the Gruyères Castle and the second time also that I went to the Maison Cailler. The first time I actually visited the inside of the Gruyères Castle was in 2011 and the first time I went to Charmey and the Maison Cailler was in 2017.</comments>
   </trip>
   <trip>
     <from>2025-01-17</from>
@@ -114,7 +114,7 @@
     <place>Basel, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720323545207/"/>
     <image url="https://www.flickr.com/photos/bruchez/54300016477/in/album-72177720323545207/">2025-01-17 Basel, Switzerland.jpg</image>
-    <comments>Our 6<sup>th</sup> time in Basel. We visited the Naturhistorisches Museum, Tinguely Museum, and Beyeler Foundation (Matisse - Invitation to the Voyage).</comments>
+    <comments lang="en">Our 6<sup>th</sup> time in Basel. We visited the Naturhistorisches Museum, Tinguely Museum, and Beyeler Foundation (Matisse - Invitation to the Voyage).</comments>
   </trip>
   <trip>
     <from>2024-11-29</from>
@@ -122,7 +122,7 @@
     <place>Zürich, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720322440871/"/>
     <image url="https://www.flickr.com/photos/bruchez/54191571741/in/album-72177720322440871/">2024-11-29 Zürich, Switzerland.jpg</image>
-    <comments>Possibly my first time in Zürich since 2009. In the past, I mainly went there to see concerts: Prince in 1998 and 2002, Marcus Miller in 2002 and 2005, Keith Jarrett in 2009. For some reason, we also saw David Copperfield at the Hallenstadion in 2005 (I was not impressed). This time, I particularly liked the Altstadt and the Kunsthaus (Matthew Wong - Vincent Van Gogh exhibition). We also passed by Kaufleuten, the club where I shook Prince's hand in 2002, among other things.</comments>
+    <comments lang="en">Possibly my first time in Zürich since 2009. In the past, I mainly went there to see concerts: Prince in 1998 and 2002, Marcus Miller in 2002 and 2005, Keith Jarrett in 2009. For some reason, we also saw David Copperfield at the Hallenstadion in 2005 (I was not impressed). This time, I particularly liked the Altstadt and the Kunsthaus (Matthew Wong - Vincent Van Gogh exhibition). We also passed by Kaufleuten, the club where I shook Prince's hand in 2002, among other things.</comments>
   </trip>
   <trip>
     <from>2024-09-13</from>
@@ -130,14 +130,14 @@
     <place>Leukerbad, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720321122270"/>
     <image url="https://www.flickr.com/photos/bruchez/54060918153/in/album-72177720321122270/">2024-09-13 Leukerbad, Switzerland.jpg</image>
-    <comments>Our 6<sup>th</sup> stay in Leukerbad and our 3<sup>rd</sup> at the Bristol Hotel. We took the Gemmi cable car and did a small hike from the top (there was a lot of snow). We should do a longer hike in the area the next time we go there (e.g. Kandersteg).</comments>
+    <comments lang="en">Our 6<sup>th</sup> stay in Leukerbad and our 3<sup>rd</sup> at the Bristol Hotel. We took the Gemmi cable car and did a small hike from the top (there was a lot of snow). We should do a longer hike in the area the next time we go there (e.g. Kandersteg).</comments>
   </trip>
   <trip>
     <from>2024-07-27</from>
     <to>2024-08-08</to>
     <place>Île de Ré, France</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720319290955/"/>
-    <comments>Our first time on the Île de Ré. A very nice island. We obviously did a lot of cycling (that's what people do there). Some places we visited on our way to the island and back: Guédelon, Zoo de Beauval, Château de Chenonceau, Puy du fou, Tours, and Dijon.</comments>
+    <comments lang="en">Our first time on the Île de Ré. A very nice island. We obviously did a lot of cycling (that's what people do there). Some places we visited on our way to the island and back: Guédelon, Zoo de Beauval, Château de Chenonceau, Puy du fou, Tours, and Dijon.</comments>
   </trip>
   <trip>
     <from>2024-07-03</from>
@@ -145,7 +145,7 @@
     <place>Berlin, Germany</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720319309194"/>
     <image url="https://www.flickr.com/photos/bruchez/53898961231/in/album-72177720319309194/">2024-07-03 Berlin, Germany.jpg</image>
-    <comments>My 19<sup>th</sup> trip to Berlin. Our first trip with our son and my parents. This year, our focus was on landmarks, since 3 persons were discovering Berlin for the first time.</comments>
+    <comments lang="en">My 19<sup>th</sup> trip to Berlin. Our first trip with our son and my parents. This year, our focus was on landmarks, since 3 persons were discovering Berlin for the first time.</comments>
   </trip>
   <trip>
     <from>2023-09-16</from>
@@ -153,7 +153,7 @@
     <place>Europa-Park (Rust), Germany</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720311611007/"/>
     <image url="https://www.flickr.com/photos/bruchez/53227303358/in/album-72177720311611007/">2023-09-16 Europa-Park (Rust), Germany.jpg</image>
-    <comments>Our 6<sup>th</sup> visit to Europa-Park. 3 days. 2 nights. It was a blast. We met several friends and their children. This was also our longest trip with our VW ID.3.</comments>
+    <comments lang="en">Our 6<sup>th</sup> visit to Europa-Park. 3 days. 2 nights. It was a blast. We met several friends and their children. This was also our longest trip with our VW ID.3.</comments>
   </trip>
   <trip>
     <from>2023-07-29</from>
@@ -161,7 +161,7 @@
     <place>England, UK</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720310642672/"/>
     <image url="https://www.flickr.com/photos/bruchez/53133591623/in/album-72177720310642672/">2023-07-29 England, UK.jpg</image>
-    <comments>My first time in the UK outside of London. We visited Canterbury, Brighton, Portsmouth, Salisbury, Bath, and Oxford. I didn't know anything about most of those places, so that was an enriching trip. Stonehenge was a highlight, but there were many things to like, from cathedrals/abbeys to old warships. I was also pleasantly surprised by the fact that vegetarian/vegan dishes are available in most restaurants. This is not something you see often in Swiss restaurants...</comments>
+    <comments lang="en">My first time in the UK outside of London. We visited Canterbury, Brighton, Portsmouth, Salisbury, Bath, and Oxford. I didn't know anything about most of those places, so that was an enriching trip. Stonehenge was a highlight, but there were many things to like, from cathedrals/abbeys to old warships. I was also pleasantly surprised by the fact that vegetarian/vegan dishes are available in most restaurants. This is not something you see often in Swiss restaurants...</comments>
   </trip>
   <trip>
     <from>2023-07-01</from>
@@ -169,7 +169,7 @@
     <place>Corse, France</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720309724616"/>
     <image url="https://www.flickr.com/photos/bruchez/53041063812/in/album-72177720309724616/">2023-07-01 Corse, France.jpg</image>
-    <comments>My first time in Corsica. We stayed in the Ajaccio, Porto-Vecchio, and Bonifacio areas. Beautiful landscapes, mountains, beaches, etc. I hope we'll have the opportunity to return there one day.</comments>
+    <comments lang="en">My first time in Corsica. We stayed in the Ajaccio, Porto-Vecchio, and Bonifacio areas. Beautiful landscapes, mountains, beaches, etc. I hope we'll have the opportunity to return there one day.</comments>
   </trip>
   <trip>
     <from>2023-04-14</from>
@@ -177,7 +177,7 @@
     <place>London, UK</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720308404690"/>
     <image url="https://www.flickr.com/photos/bruchez/52910730135/in/album-72177720308404690/">2023-04-14 London, UK.jpg</image>
-    <comments>My 3<sup>rd</sup> trip to London. The 1<sup>st</sup> time, in 2003, was to see Keith Jarrett at the Royal Festival Hall. The 2<sup>nd</sup> time, in 2007, was to see Prince at the O2 and at the Indigo2. This time, we didn't see any concert, but we saw a play (<i>The Mousetrap</i>), a musical (<i>Back to the Future: The Musical</i>) and visited three museums (Tate Modern, British Museum, and National Gallery), among other things. That was fun. I will miss the vegetarian/vegan restaurants, like in Berlin.</comments>
+    <comments lang="en">My 3<sup>rd</sup> trip to London. The 1<sup>st</sup> time, in 2003, was to see Keith Jarrett at the Royal Festival Hall. The 2<sup>nd</sup> time, in 2007, was to see Prince at the O2 and at the Indigo2. This time, we didn't see any concert, but we saw a play (<i>The Mousetrap</i>), a musical (<i>Back to the Future: The Musical</i>) and visited three museums (Tate Modern, British Museum, and National Gallery), among other things. That was fun. I will miss the vegetarian/vegan restaurants, like in Berlin.</comments>
   </trip>
   <trip>
     <from>2022-09-17</from>
@@ -186,7 +186,7 @@
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72177720303101500">Basel</pictures>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72177720303112284">Europa-Park</pictures>
     <image url="https://www.flickr.com/photos/bruchez/52397503846/in/album-72177720303101500/">2022-09-17 Basel, Switzerland - Europa-Park (Rust), Germany.jpg</image>
-    <comments>Our 5<sup>th</sup> trip to Basel and 5<sup>th</sup> visit to Europa-Park, this time with our 4-year-old son. In Basel, we visited the Basel Paper Mill, which is a fantastic place for children (and adults!), and went to Aquabasilea.</comments>
+    <comments lang="en">Our 5<sup>th</sup> trip to Basel and 5<sup>th</sup> visit to Europa-Park, this time with our 4-year-old son. In Basel, we visited the Basel Paper Mill, which is a fantastic place for children (and adults!), and went to Aquabasilea.</comments>
   </trip>
   <trip>
     <from>2022-07-27</from>
@@ -196,7 +196,7 @@
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720302889427">Carcassonne</pictures>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720302889492">Toulouse</pictures>
     <image url="https://www.flickr.com/photos/bruchez/52271413544/in/album-72177720301137237/">2022-07-27 Le Boucanet - Montpellier - Carcassonne - Toulouse, France.jpg</image>
-    <comments>My first time in all those nice places. I'd like to go back to Toulouse someday, but probably during spring or fall, when it is less hot.</comments>
+    <comments lang="en">My first time in all those nice places. I'd like to go back to Toulouse someday, but probably during spring or fall, when it is less hot.</comments>
   </trip>
   <trip>
     <from>2022-07-09</from>
@@ -207,7 +207,7 @@
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72177720301743230">Verona</pictures>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72177720301743290">Iseo / Stresa</pictures>
     <image url="https://www.flickr.com/photos/bruchez/52269375462/in/album-72177720301754642/">2022-07-09 Turin - Milan - Verona - Stresa, Italy.jpg</image>
-    <comments>Turin and Milan both have beautiful areas, but Verona was our favorite place visited during this trip. We'll probably visit it again in the near future. Possibly in spring/autumn, as the temperatures were too high for my taste. Stresa and the Borromean Islands were also very nice, with the advantage of being quite close to where we live (i.e. also an idea for an upcoming weekend).</comments>
+    <comments lang="en">Turin and Milan both have beautiful areas, but Verona was our favorite place visited during this trip. We'll probably visit it again in the near future. Possibly in spring/autumn, as the temperatures were too high for my taste. Stresa and the Borromean Islands were also very nice, with the advantage of being quite close to where we live (i.e. also an idea for an upcoming weekend).</comments>
   </trip>
   <trip>
     <from>2022-05-25</from>
@@ -215,7 +215,7 @@
     <place>Weil-am-Rhein, Germany / Basel, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720299701101"/>
     <image url="https://www.flickr.com/photos/bruchez/52136582177/in/album-72177720299701101/">2022-05-25 Weil-am-Rhein, Germany - Basel, Switzerland.jpg</image>
-    <comments>This was our first time in Weil am Rhein and our 4<sup>th</sup> trip to Basel. We had an excellent meal (vegan menu, for me) at Gasthaus zur Krone. We visited the Beyeler Foundation, the Vitra Campus, the Kunstmuseum Basel, and Augusta Raurica, among other things.</comments>
+    <comments lang="en">This was our first time in Weil am Rhein and our 4<sup>th</sup> trip to Basel. We had an excellent meal (vegan menu, for me) at Gasthaus zur Krone. We visited the Beyeler Foundation, the Vitra Campus, the Kunstmuseum Basel, and Augusta Raurica, among other things.</comments>
   </trip>
   <trip>
     <from>2022-04-25</from>
@@ -223,7 +223,7 @@
     <place>Berlin, Germany</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720298640125">Berlin</pictures>
     <image url="https://www.flickr.com/photos/bruchez/52050952064/in/album-72177720298640125/">2022-04-25 Berlin, Germany.jpg</image>
-    <comments>My 18<sup>th</sup> trip to Berlin (my 4<sup>th</sup> since 2010 actually). This was a trip to mark our 10 years of marriage, as Berlin is a special city for us. We visited the Humboldt Forum for the first time (twice), among other museums. We planned two special diners at a vegetarian (<a href="https://cookiescream.com/">Cookies Cream</a>) and vegan (<a href="https://lucky-leek.com/">Lucky Leek</a>) Michelin restaurants, and visited some of our favorite "normal" restaurants as well (Atame, Samadhi, and Oxymoron). We also biked quite a lot. That was fun.</comments>
+    <comments lang="en">My 18<sup>th</sup> trip to Berlin (my 4<sup>th</sup> since 2010 actually). This was a trip to mark our 10 years of marriage, as Berlin is a special city for us. We visited the Humboldt Forum for the first time (twice), among other museums. We planned two special diners at a vegetarian (<a href="https://cookiescream.com/">Cookies Cream</a>) and vegan (<a href="https://lucky-leek.com/">Lucky Leek</a>) Michelin restaurants, and visited some of our favorite "normal" restaurants as well (Atame, Samadhi, and Oxymoron). We also biked quite a lot. That was fun.</comments>
   </trip>
   <trip>
     <from>2021-07-19</from>
@@ -233,7 +233,7 @@
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72157719876112824">Saint Gall</pictures>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72157719929031400">Grisons</pictures>
     <image url="https://www.flickr.com/photos/bruchez/51391239497/in/album-72157719892985572/">2021-07-19 Schaffhausen - Saint Gall - Grisons, Switzerland.jpg</image>
-    <comments>I might have already visited Schaffhausen, Saint Gall, and the Grisons when I was a child, but I'm not sure. It would have been a very long time ago. Anyway, Switzerland is expensive, but it's also beautiful. We should probably go back to the Grisons once our son is older, so we can hike and bike there.</comments>
+    <comments lang="en">I might have already visited Schaffhausen, Saint Gall, and the Grisons when I was a child, but I'm not sure. It would have been a very long time ago. Anyway, Switzerland is expensive, but it's also beautiful. We should probably go back to the Grisons once our son is older, so we can hike and bike there.</comments>
   </trip>
   <trip>
     <from>2021-07-05</from>
@@ -241,7 +241,7 @@
     <place>Vallorbe / Bern / Lucerne / Interlaken, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72157719709409859"/>
     <image url="https://www.flickr.com/photos/bruchez/51391201972/in/album-72157719709409859/">2021-07-05 Vallorbe - Bern - Lucerne - Interlaken, Switzerland.jpg</image>
-    <comments>A family trip in Vallorbe (Vallorbe Caves), Bern, Lucerne (Swiss Museum of Transport), and Interlaken (rain, mostly).</comments>
+    <comments lang="en">A family trip in Vallorbe (Vallorbe Caves), Bern, Lucerne (Swiss Museum of Transport), and Interlaken (rain, mostly).</comments>
   </trip>
   <trip>
     <from>2021-04-06</from>
@@ -249,7 +249,7 @@
     <place>Leukerbad, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157719275100714"/>
     <image url="https://www.flickr.com/photos/bruchez/51206098460/in/album-72157719275100714/">2021-04-06 Leukerbad, Switzerland.jpg</image>
-    <comments>Our fifth stay in Leukerbad and our second at the Bristol Hotel, which has its own indoor and outdoor thermal bath. It was a welcome break, without our almost-3-year-old son. Being able to go to a bar and a restaurant for the first time in four months was also pretty cool.</comments>
+    <comments lang="en">Our fifth stay in Leukerbad and our second at the Bristol Hotel, which has its own indoor and outdoor thermal bath. It was a welcome break, without our almost-3-year-old son. Being able to go to a bar and a restaurant for the first time in four months was also pretty cool.</comments>
   </trip>
   <trip>
     <from>2020-09-19</from>
@@ -257,7 +257,7 @@
     <place>Basel, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72157716361426522"/>
     <image url="https://www.flickr.com/photos/bruchez/50453509047/in/album-72157716361426522/">2020-09-19 Basel, Switzerland.jpg</image>
-    <comments>Our third weekend in Basel (and our first with our 2-year old son). We went to the Spielzeug Welten Museum, among other things (walking in the Old Town, crossing the Rhine on small boats, having delicious food at Markthalle, etc.). This certainly won't be our last stay in that nice city.</comments>
+    <comments lang="en">Our third weekend in Basel (and our first with our 2-year old son). We went to the Spielzeug Welten Museum, among other things (walking in the Old Town, crossing the Rhine on small boats, having delicious food at Markthalle, etc.). This certainly won't be our last stay in that nice city.</comments>
   </trip>
   <trip>
     <from>2020-07-25</from>
@@ -265,7 +265,7 @@
     <place>Bretagne / Brittany, France</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72157715464151228"/>
     <image url="https://www.flickr.com/photos/bruchez/50219229963/in/album-72157715464151228/">2020-07-25 Bretagne - Brittany, France.jpg</image>
-    <comments>This was my first trip to Bretagne / Brittany in about 30 years. I didn't swim in the English Channel (La Manche), this time (one story I heard a lot those last 30 years: I apparently was almost taken by strong currents when swimming in La Manche in St-Malo - I didn't realize at the time I could have been in danger). We ate a lot of <i>crêpes</i> (sometimes because it was the easiest way to eat something vegetarian), a lot of pastries (<a href="https://en.wikipedia.org/wiki/Kouign-amann">kouign-amann</a> and others), and drank a lot of cider. If it wasn't for the non-vegetarian-friendly food (seafood and French cuisine in general), I guess I could live in Brittany. This is a really nice region.</comments>
+    <comments lang="en">This was my first trip to Bretagne / Brittany in about 30 years. I didn't swim in the English Channel (La Manche), this time (one story I heard a lot those last 30 years: I apparently was almost taken by strong currents when swimming in La Manche in St-Malo - I didn't realize at the time I could have been in danger). We ate a lot of <i>crêpes</i> (sometimes because it was the easiest way to eat something vegetarian), a lot of pastries (<a href="https://en.wikipedia.org/wiki/Kouign-amann">kouign-amann</a> and others), and drank a lot of cider. If it wasn't for the non-vegetarian-friendly food (seafood and French cuisine in general), I guess I could live in Brittany. This is a really nice region.</comments>
   </trip>
   <trip>
     <from>2019-09-14</from>
@@ -273,7 +273,7 @@
     <place>Leukerbad, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72157711163526826"/>
     <image url="https://www.flickr.com/photos/bruchez/48833026558/in/album-72157711163526826/">2019-09-14 Leukerbad, Switzerland.jpg</image>
-    <comments>Our fourth stay in Leukerbad (after 2006, 2014, and 2018). Our first weekend without our 16-month-old baby.</comments>
+    <comments lang="en">Our fourth stay in Leukerbad (after 2006, 2014, and 2018). Our first weekend without our 16-month-old baby.</comments>
   </trip>
   <trip>
     <from>2019-07-18</from>
@@ -281,7 +281,7 @@
     <place>Oslo / Northern Norway</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72157710120421426"/>
     <image url="https://www.flickr.com/photos/bruchez/48468293232/in/album-72157710120421426/">2019-07-18 Oslo - Northern Norway.jpg</image>
-    <comments>I already visited Oslo in 2002, but this was the first time I visited Northern Norway. We had a lot of luck with the weather (a lot of sun, comfortable temperatures, often around 20 °C). North Cape (Nordkapp) was a bit underwhelming (it's a place "at the end of the world", but it somehow looks fake/artificial). I'm glad we went to Magerøya (the island), though. I really like sparsely populated areas. The Lofoten Islands were absolutely fantastic, of course. I'd like to go back there again, someday, and visit Senja and possibly other islands as well.</comments>
+    <comments lang="en">I already visited Oslo in 2002, but this was the first time I visited Northern Norway. We had a lot of luck with the weather (a lot of sun, comfortable temperatures, often around 20 °C). North Cape (Nordkapp) was a bit underwhelming (it's a place "at the end of the world", but it somehow looks fake/artificial). I'm glad we went to Magerøya (the island), though. I really like sparsely populated areas. The Lofoten Islands were absolutely fantastic, of course. I'd like to go back there again, someday, and visit Senja and possibly other islands as well.</comments>
   </trip>
   <trip>
     <from>2018-09-07</from>
@@ -289,7 +289,7 @@
     <place>Cala Mesquida, Mallorca, Balearic Islands, Spain</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157671479966797">Mallorca</pictures>
     <image url="https://www.flickr.com/photos/bruchez/43002198360/in/album-72157671479966797/">2018-09-07 Cala Mesquida, Mallorca, Balearic Islands, Spain.jpg</image>
-    <comments>We did a similar trip last year (in Alcúdia, more or less on the same side of the island, 50 minutes away from Cala Mesquida), this time with a 4-month-old baby. The plan was more or less the same: sleep, eat, go to the swimming pool or the beach, read books, etc. This time I finished five books (three of which I had started many weeks ago). I also did a short hike to Talaia de son Jaumell (beautiful view). I think I prefered Cala Mesquida to Alcúdia (more nature, no cars, beautiful beach, mountains, etc.), but the hotel in Alcúdia (PortBlue Club Pollentia Resort &amp; Spa) was probably a bit better than the one in Cala Mesquida (Zafiro Cala Mesquida). Next time, we should really visit the whole island more (with a rented car, possibly).</comments>
+    <comments lang="en">We did a similar trip last year (in Alcúdia, more or less on the same side of the island, 50 minutes away from Cala Mesquida), this time with a 4-month-old baby. The plan was more or less the same: sleep, eat, go to the swimming pool or the beach, read books, etc. This time I finished five books (three of which I had started many weeks ago). I also did a short hike to Talaia de son Jaumell (beautiful view). I think I prefered Cala Mesquida to Alcúdia (more nature, no cars, beautiful beach, mountains, etc.), but the hotel in Alcúdia (PortBlue Club Pollentia Resort &amp; Spa) was probably a bit better than the one in Cala Mesquida (Zafiro Cala Mesquida). Next time, we should really visit the whole island more (with a rented car, possibly).</comments>
   </trip>
   <trip>
     <from>2018-03-09</from>
@@ -297,7 +297,7 @@
     <place>Leukerbad, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157691937266112/"/>
     <image url="https://www.flickr.com/photos/bruchez/41100631221/in/album-72157691937266112/">2018-03-09 Leukerbad, Switzerland.jpg</image>
-    <comments>Our third stay in Leukerbad (after 2006 and 2014) and our last weekend/trip before our baby was born. Like last time, we had a massage at the Sources des Alpes (but we stayed at another, way cheaper hotel).</comments>
+    <comments lang="en">Our third stay in Leukerbad (after 2006 and 2014) and our last weekend/trip before our baby was born. Like last time, we had a massage at the Sources des Alpes (but we stayed at another, way cheaper hotel).</comments>
   </trip>
   <trip>
     <from>2017-10-07</from>
@@ -311,7 +311,7 @@
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157664617197957/">New York: The Metropolitan Museum of Art of New York</pictures>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157667875160388/">New York: Museum of Modern Art (MoMA)</pictures>
     <image url="https://www.flickr.com/photos/bruchez/38047023486/in/album-72157662909297987/">2017-10-07 Chicago - New Orleans - New York, USA.jpg</image>
-    <comments>I had never been to Chicago. It's a nice city (lake, river, buildings, etc.). I particularly liked the Art Institute of Chicago (a fantastic museum!). It was the second time I went to New Orleans and the first time since 2001. This is the city I liked the least among the three. I liked the National WWII Museum, though. It's very well done. Finally, this was the third time I went to New York (after 2001 and 2004). A fantastic city, of course. <i>The</i> city. The Metropolitan Museum of Art is impressive. Probably one of the best museums in the world. The National 9/11 Memorial &amp; Museum was completely different, but very moving and also very well done. It had a special meaning for me, as I first visited New York in September 2001, a few days before 9/11. I will also miss the vegan restaurants. A lot.</comments>
+    <comments lang="en">I had never been to Chicago. It's a nice city (lake, river, buildings, etc.). I particularly liked the Art Institute of Chicago (a fantastic museum!). It was the second time I went to New Orleans and the first time since 2001. This is the city I liked the least among the three. I liked the National WWII Museum, though. It's very well done. Finally, this was the third time I went to New York (after 2001 and 2004). A fantastic city, of course. <i>The</i> city. The Metropolitan Museum of Art is impressive. Probably one of the best museums in the world. The National 9/11 Memorial &amp; Museum was completely different, but very moving and also very well done. It had a special meaning for me, as I first visited New York in September 2001, a few days before 9/11. I will also miss the vegan restaurants. A lot.</comments>
   </trip>
   <trip>
     <from>2017-08-25</from>
@@ -319,7 +319,7 @@
     <place>Adelboden, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157689995368546">Adelboden &amp; Thun</pictures>
     <image url="https://www.flickr.com/photos/bruchez/24181186568/in/album-72157689995368546/">2017-08-25 Adelboden, Switzerland.jpg</image>
-    <comments>A weekend in Adelboden for our 5-year wedding anniversary. We stayed at The Cambrian, a wonderful hotel, with a beautiful view, a spa, an indoor pool, a small outdoor pool (warmer), an excellent restaurant, etc. A very relaxing stay. We visited Thun Castle on our way back.</comments>
+    <comments lang="en">A weekend in Adelboden for our 5-year wedding anniversary. We stayed at The Cambrian, a wonderful hotel, with a beautiful view, a spa, an indoor pool, a small outdoor pool (warmer), an excellent restaurant, etc. A very relaxing stay. We visited Thun Castle on our way back.</comments>
   </trip>
   <trip>
     <from>2017-07-28</from>
@@ -327,7 +327,7 @@
     <place>Alcúdia, Mallorca, Balearic Islands, Spain</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157684952745471">Mallorca</pictures>
     <image url="https://www.flickr.com/photos/bruchez/36620423855/in/album-72157684952745471/">2017-07-28 Alcúdia, Mallorca, Balearic Islands, Spain.jpg</image>
-    <comments>This is not the kind of trips I'm naturally "attracted" to. We spent seven nights at PortBlue Club Pollentia Resort &amp; Spa. We didn't visit the area. At all. Instead, we slept, ate, went to the swimming pool and to the spa, read books, etc. For six complete days. This was the plan and this is what we did. I finished <i>A Guide to the Good Life: The Ancient Art of Stoic Joy</i> and started <i>Homo Deus: A Brief History of Tomorrow</i>. The last time we did something similar was in 2013, when we went to Fuerteventura.</comments>
+    <comments lang="en">This is not the kind of trips I'm naturally "attracted" to. We spent seven nights at PortBlue Club Pollentia Resort &amp; Spa. We didn't visit the area. At all. Instead, we slept, ate, went to the swimming pool and to the spa, read books, etc. For six complete days. This was the plan and this is what we did. I finished <i>A Guide to the Good Life: The Ancient Art of Stoic Joy</i> and started <i>Homo Deus: A Brief History of Tomorrow</i>. The last time we did something similar was in 2013, when we went to Fuerteventura.</comments>
   </trip>
   <trip>
     <from>2017-04-08</from>
@@ -339,7 +339,7 @@
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157689295919285/">Kyoto</pictures>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157689296078225/">Nara</pictures>
     <image url="https://www.flickr.com/photos/bruchez/33413597044/in/album-72157686360476230/">2017-04-08 Tokyo - Kyoto, Japan.jpg</image>
-    <comments>This was a trip we had wanted to do for several years. It was obviously very different from our trip to Namibia in 2016: big cities (Tokyo, especially), many people (in the subway, in the stations, in the streets), a language (Japanese) we couldn't read, etc.; but it was also quite "exotic", in a different way. This was the cherry blossom season, so nature was still an important dimension of the trip, in a sense, although we mainly visited cities. It was quite a dense trip, which I see as a kind of introduction to a country I had never visited before. We definitely need to go back to Japan someday.</comments>
+    <comments lang="en">This was a trip we had wanted to do for several years. It was obviously very different from our trip to Namibia in 2016: big cities (Tokyo, especially), many people (in the subway, in the stations, in the streets), a language (Japanese) we couldn't read, etc.; but it was also quite "exotic", in a different way. This was the cherry blossom season, so nature was still an important dimension of the trip, in a sense, although we mainly visited cities. It was quite a dense trip, which I see as a kind of introduction to a country I had never visited before. We definitely need to go back to Japan someday.</comments>
   </trip>
   <trip>
     <from>2016-12-29</from>
@@ -908,7 +908,7 @@
     <from>2001-07-18</from>
     <to>2001-07-19</to>
     <place>Paris, France</place>
-    <comments>Short trip to Paris for a Keith Jarrett concert at the Palais des Congrès.</comments>
+    <comments lang="en">Short trip to Paris for a Keith Jarrett concert at the Palais des Congrès.</comments>
   </trip>
   <trip>
     <from>2000-07-26</from>
@@ -932,7 +932,7 @@
     <to>1999-08-11</to>
     <place>Colmar / Bischwiller, France</place>
     <!-- <pictures url=""/> -->
-    <comments>Short trip to watch the total solar eclipse of August 11, 1999.</comments>
+    <comments lang="en">Short trip to watch the total solar eclipse of August 11, 1999.</comments>
   </trip>
   <trip>
     <from>1997-08-05</from>
@@ -947,7 +947,7 @@
     <place>Ticino, Switzerland</place>
     <!-- Scans photos papa -->
     <!-- <pictures url=""/> -->
-    <comments>Riazzino, Bellinzona, etc.</comments>
+    <comments lang="en">Riazzino, Bellinzona, etc.</comments>
   </trip>
   <trip>
     <from>1995-08-12</from>
@@ -955,7 +955,7 @@
     <place>Porto / Nazaré / Algarve / Lisbon, Portugal</place>
     <!-- Scans photos papa -->
     <!-- <pictures url=""/> -->
-    <comments>Porto, Batalha, Nazaré, Fátima, the Algarve (Albufeira, Cape St. Vincent), Évora, and Lisbon.</comments>
+    <comments lang="en">Porto, Batalha, Nazaré, Fátima, the Algarve (Albufeira, Cape St. Vincent), Évora, and Lisbon.</comments>
   </trip>
   <trip>
     <from>1995-04-17</from>
@@ -963,7 +963,7 @@
     <place>Paris, France</place>
     <!-- Scans photos -->
     <!-- <pictures url=""/> -->
-    <comments>Class trip.</comments>
+    <comments lang="en">Class trip.</comments>
   </trip>
   <trip>
     <from>1994-07-27</from>
@@ -971,7 +971,7 @@
     <place>Liguria (Cinque Terre, etc.) / Tuscany (Pisa, etc.), Italy</place>
     <!-- Scans photos papa -->
     <!-- <pictures url=""/> -->
-    <comments>Stays in Massa-Carrara, Volterra, and Fivizzano, with visits to the Cinque Terre, Pisa, and Siena. Exact return date unknown (between August 2 and 8).</comments>
+    <comments lang="en">Stays in Massa-Carrara, Volterra, and Fivizzano, with visits to the Cinque Terre, Pisa, and Siena. Exact return date unknown (between August 2 and 8).</comments>
   </trip>
   <trip>
     <from>1993-07-27</from>
@@ -986,7 +986,7 @@
     <place>Ticino, Switzerland</place>
     <!-- Scans photos papa -->
     <!-- <pictures url=""/> -->
-    <comments>Riazzino, etc.</comments>
+    <comments lang="en">Riazzino, etc.</comments>
   </trip>
   <!-- Paris/Bretagne, Belgique/Luxembourg, Tessin (plusieurs fois), Tour de Suisse, etc. -->
 </trips>

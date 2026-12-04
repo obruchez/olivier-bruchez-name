@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plays created="2006-05-11">
-  <introduction>A list of plays I've seen.</introduction>
+  <introduction lang="en">A list of plays I've seen.</introduction>
   <!--
     <author></author>
     <director></director>
@@ -25,7 +25,7 @@
     <actor>Omar Porras</actor>
     <actor>Marie-Evane Schallenberger</actor>
     <rating>5.0</rating>
-    <comments>On est projeté dans un univers singulier, entre le burlesque et le côté inquiétant des masques. Il y a ce dilemme moral central à la pièce, jamais complètement résolu, l'argent, la corruption, la déresponsabilisation collective. C'est très prenant.</comments>
+    <comments lang="fr">On est projeté dans un univers singulier, entre le burlesque et le côté inquiétant des masques. Il y a ce dilemme moral central à la pièce, jamais complètement résolu, l'argent, la corruption, la déresponsabilisation collective. C'est très prenant.</comments>
     <image kind="poster" url="https://www.tkm.ch/le-tkm/archives/affiches-de-saison/">La Visite de la vieille dame.jpg</image>
     <image kind="portrait-photo" url="https://www.tkm.ch/representation/la-visite-de-la-vieille-dame-2/">La Visite de la vieille dame 2.jpg</image>
     <image>La Visite de la vieille dame 3.jpg</image>
@@ -72,7 +72,7 @@
     <actor>Karyll Elgrichi</actor>
     <actor>Federico Vanni</actor>
     <rating>4.75</rating>
-    <comments>Une adaptation déjantée d'un classique du théâtre. Avec du Radiohead et du Starmania, entre autres.</comments>
+    <comments lang="fr">Une adaptation déjantée d'un classique du théâtre. Avec du Radiohead et du Starmania, entre autres.</comments>
     <image kind="portrait-photo" url="https://www.offi.fr/theatre/la-piscine-3005/histoire-dun-cid-97356.html">Histoire d'un Cid.jpg</image>
     <image>Histoire d'un Cid 2.jpg</image>
     <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://www.tnp-villeurbanne.com/spectacle/histoire-dun-cid-24-25/">Histoire d'un Cid 3.jpg</image>
@@ -103,7 +103,7 @@
     <actor>Emmanuel Moser</actor>
     <actor>Raphaël Pedroli</actor>
     <rating>4.25</rating>
-    <comments>Un spectacle déjanté, entre théâtre et musique, avec quelques participations du public sur scène. Notre fils a beaucoup aimé.</comments>
+    <comments lang="fr">Un spectacle déjanté, entre théâtre et musique, avec quelques participations du public sur scène. Notre fils a beaucoup aimé.</comments>
     <image kind="poster" credit="Alex-B" url="https://batteursdepaves.com/spectacle/dracula/">Dracula.png</image>
     <image credit="Vincent Guignet">Dracula 2.jpg</image>
     <image kind="stage-photo" url="https://batteursdepaves.com/spectacle/dracula/">Dracula 3.jpg</image>
@@ -128,7 +128,7 @@
     <actor>Margarita Sanchez</actor>
     <actor>Anne-Laure Luisoni</actor>
     <rating>4.5</rating>
-    <comments>Une pièce touchante et drôle abordant le rôle de la transformation personnelle et de l'émancipation tardive.</comments>
+    <comments lang="fr">Une pièce touchante et drôle abordant le rôle de la transformation personnelle et de l'émancipation tardive.</comments>
     <image>La Colocataire.jpg</image>
     <image kind="stage-photo" credit="Marija Mitrusic" url="https://www.pulloff.ch/la-colocataire/">La Colocataire 2.png</image>
     <image kind="stage-photo" credit="Marija Mitrusic" url="https://www.pulloff.ch/la-colocataire/">La Colocataire 3.png</image>
@@ -148,7 +148,7 @@
     <actor>Phindile Ndlovu</actor>
     <actor>Jo Neyja</actor>
     <rating>5.25</rating>
-    <comments>That was a lot of fun! My wife and I saw the <i>Lion King</i> musical in London in 2007. This French version is well done. The body puppets, masks, and costumes were impressive.</comments>
+    <comments lang="en">That was a lot of fun! My wife and I saw the <i>Lion King</i> musical in London in 2007. This French version is well done. The body puppets, masks, and costumes were impressive.</comments>
     <image kind="poster" url="https://www.offi.fr/theatre/theatre-mogador-2815/le-roi-lion-33928.html">Le Roi Lion.jpg</image>
     <image kind="stage-photo" url="https://www.stage-entertainment.fr/musicals-shows/le-roi-lion-le-musical-site-officiel">Le Roi Lion 2.jpg</image>
     <image kind="stage-photo" url="https://www.stage-entertainment.fr/musicals-shows/le-roi-lion-le-musical-site-officiel">Le Roi Lion 3.jpg</image>
@@ -168,7 +168,7 @@
     <actor>Lucas Savioz</actor>
     <actor>Mathilde Soutter</actor>
     <rating>4.5</rating>
-    <comments>Une pièce abordant des idées plus difficiles, de manière parfois un peu "cash", tels que les relations difficiles entre parents et enfants, l'adolescence, l'homosexualité, la mort, etc.</comments>
+    <comments lang="fr">Une pièce abordant des idées plus difficiles, de manière parfois un peu "cash", tels que les relations difficiles entre parents et enfants, l'adolescence, l'homosexualité, la mort, etc.</comments>
     <image kind="poster" url="https://lepetittheatre.ch/spectacle/moustique/">Moustique.jpg</image>
     <image credit="Philippe Pache">Moustique 2.jpg</image>
     <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/moustique/">Moustique 3.jpg</image>
@@ -213,7 +213,7 @@
     <actor>Victor Dantas</actor>
     <actor>Maxence Marmy</actor>
     <rating>4.5</rating>
-    <comments>Pas toujours ma tasse de thé (les comédies musicales en général), mais il y avait vraiment de très bonnes choses.</comments>
+    <comments lang="fr">Pas toujours ma tasse de thé (les comédies musicales en général), mais il y avait vraiment de très bonnes choses.</comments>
     <image kind="poster" url="https://barnabe.ch/cafe-theatre-barnabe/le-grand-concert-de-broadway/">Le grand concert de Broadway.jpg</image>
     <image>Le grand concert de Broadway 2.jpg</image>
     <image kind="poster" url="https://barnabe.ch/cafe-theatre-barnabe/le-grand-concert-de-broadway/">Le grand concert de Broadway 3.jpg</image>
@@ -242,7 +242,7 @@
     <actor>Jacques Maitre</actor>
     <actor>Pascale Vachoux</actor>
     <rating>4.75</rating>
-    <comments>Notre première pièce au Pulloff depuis presque une année. Une pièce très prenante sur le couple, son usure, ce que nous cherchons chez notre partenaire, etc.</comments>
+    <comments lang="fr">Notre première pièce au Pulloff depuis presque une année. Une pièce très prenante sur le couple, son usure, ce que nous cherchons chez notre partenaire, etc.</comments>
     <image kind="poster" url="https://www.pulloff.ch/petits-crimes-conjugaux/">Petits crimes conjugaux.png</image>
     <image kind="portrait-photo" url="https://www.pulloff.ch/petits-crimes-conjugaux/">Petits crimes conjugaux 2.jpg</image>
     <image kind="poster" url="https://lecrevecoeur.ch/produit/petits-crimes-conjugaux-13-01-2026/">Petits crimes conjugaux 3.jpg</image>
@@ -270,7 +270,7 @@ Administration : Beatrice Cazorla
     <actor>Salvatore Orlando</actor>
     <actor>Solange Schifferdecker</actor>
     <rating>4.25</rating>
-    <comments>Ma première fois au Petit Théâtre en 2025, alors que j'y étais allé 4 fois en 2024. Une pièce avec marionnettes et caméras. La vidéo est utilisée avec moins de parcimonie que dans une pièce telle que <i>Les Voyages de Gulliver</i>. C'est créatif/inventif et, en même temps, je regrette peut-être d'avoir encore affaire à un écran, alors qu'en général le théâtre est un lieu qui me permet justement d'échapper aux écrans, qui font partie de mon quotidien.</comments>
+    <comments lang="fr">Ma première fois au Petit Théâtre en 2025, alors que j'y étais allé 4 fois en 2024. Une pièce avec marionnettes et caméras. La vidéo est utilisée avec moins de parcimonie que dans une pièce telle que <i>Les Voyages de Gulliver</i>. C'est créatif/inventif et, en même temps, je regrette peut-être d'avoir encore affaire à un écran, alors qu'en général le théâtre est un lieu qui me permet justement d'échapper aux écrans, qui font partie de mon quotidien.</comments>
     <image kind="poster" url="https://lepetittheatre.ch/wp-json/wp/v2/media?search=LPT_25-26_3">Brocéliande.jpg</image>
     <image>Brocéliande 2.jpg</image>
     <image kind="portrait-photo" url="https://lepetittheatre.ch/wp-json/wp/v2/media?search=broceliande">Brocéliande 3.jpg</image>
@@ -310,7 +310,7 @@ Administration : Beatrice Cazorla
     <director>Dan Jemmett</director>
     <actor>Gilles Privat</actor>
     <rating>5.0</rating>
-    <comments>Une comédie d'après William Shakespeare. Enfin presque. C'était bien loufoque. Je m'aperçois que j'avais déjà vu Gilles Privat dans <i>Serial Lover</i> au cinéma en 1998.</comments>
+    <comments lang="fr">Une comédie d'après William Shakespeare. Enfin presque. C'était bien loufoque. Je m'aperçois que j'avais déjà vu Gilles Privat dans <i>Serial Lover</i> au cinéma en 1998.</comments>
     <image kind="poster" url="https://www.tkm.ch/le-tkm/archives/affiches-de-saison/">Presque Hamlet.jpg</image>
     <image>Presque Hamlet 2.jpg</image>
     <image kind="stage-photo" credit="Mario del Curto" url="https://21-26.theatredecarouge.ch/spectacle/presque-hamlet/">Presque Hamlet 3.jpg</image>
@@ -380,7 +380,7 @@ Administration : Beatrice Cazorla
 	<actor>Chloé Gérona</actor>
 	<actor>Stéphane Rudaz</actor>
     <rating>4.5</rating>
-    <comments>Assez similaire à <i>Robin des Bois</i>, vu en début d'année, également avec notre fils. C'est définitivement divertissant.</comments>
+    <comments lang="fr">Assez similaire à <i>Robin des Bois</i>, vu en début d'année, également avec notre fils. C'est définitivement divertissant.</comments>
     <image>Jules César.jpg</image>
     <image kind="stage-photo" url="https://barnabe.ch/cafe-theatre-barnabe/julescesar/">Jules César 2.jpg</image>
     <image kind="stage-photo" url="https://barnabe.ch/cafe-theatre-barnabe/julescesar/">Jules César 3.jpg</image>
@@ -401,7 +401,7 @@ Administration : Beatrice Cazorla
     <actor>Adama Diop</actor>
     <actor>Alison Dechamps</actor>
     <rating>5.25</rating>
-    <comments>Une pièce très forte, des comédiens très présents, une mise en scène astucieuse, autour des thèmes de la crise climatique, de la colonisation spatiale, des relations intergénérationnelles, du rôle de la mémoire et de l'histoire, de l'oubli, etc. La fin était très émouvante.</comments>
+    <comments lang="fr">Une pièce très forte, des comédiens très présents, une mise en scène astucieuse, autour des thèmes de la crise climatique, de la colonisation spatiale, des relations intergénérationnelles, du rôle de la mémoire et de l'histoire, de l'oubli, etc. La fin était très émouvante.</comments>
     <image kind="programme" url="https://www.offi.fr/theatre/theatre-71-3268/la-distance-101801.html">La Distance.jpg</image>
     <image>La Distance 2.jpg</image>
     <image kind="portrait-photo" url="https://vidy.ch/fr/evenement/tiago-rodrigues-la-distance/">La Distance 3.jpg</image>
@@ -458,7 +458,7 @@ Administration : Beatrice Cazorla
     <actor>David Sighicelli</actor>
     <actor>Maxime Tshibangu</actor>
     <rating>5.25</rating>
-    <comments>Une excellente surprise. On nous avait avertit que c'était une pièce à propos de l'amour. Je m'attendais à quelque chose d'un peu mièvre. La pièce est au contraire très intense, à tour de rôle comique, sombre ou choquante. Vingt scène indépendantes, dont la première est un extrait de <i>Scènes de la vie conjugale</i> d'Ingmar Bergman, que j'avais vu en 2022.</comments>
+    <comments lang="fr">Une excellente surprise. On nous avait avertit que c'était une pièce à propos de l'amour. Je m'attendais à quelque chose d'un peu mièvre. La pièce est au contraire très intense, à tour de rôle comique, sombre ou choquante. Vingt scène indépendantes, dont la première est un extrait de <i>Scènes de la vie conjugale</i> d'Ingmar Bergman, que j'avais vu en 2022.</comments>
     <image derived="cropped" from="La réunification des deux Corées.jpg" crop="84.3 50 1">La réunification des deux Corées (cropped).jpg</image>
     <image kind="stage-photo" credit="Agathe Pommerat" url="https://theatredujorat.ch/fin-de-saison-2025-avec-la-reunification-des-deux-corees-de-joel-pommerat/">La réunification des deux Corées.jpg</image>
     <image kind="stage-photo" credit="Elizabeth Carecchio" url="https://www.sortiraparis.com/scenes/theatre/articles/307204-la-reunification-des-deux-corees-la-piece-de-joel-pommerat-notre-critique">La réunification des deux Corées 2.jpg</image>
@@ -513,7 +513,7 @@ Administration : Beatrice Cazorla
     <actor>Jason Quintero</actor>
     <actor>Luna Trinkler</actor>
     <rating>3.75</rating>
-    <comments>Un théâtre immersif pour les enfants. Les comédiens étaient un peu inégaux, mais, globalement, c'était "pas mal". L'environnement, les jardins du Château de Vullierens, était très sympathique. Il faudra que nous y retournions.</comments>
+    <comments lang="fr">Un théâtre immersif pour les enfants. Les comédiens étaient un peu inégaux, mais, globalement, c'était "pas mal". L'environnement, les jardins du Château de Vullierens, était très sympathique. Il faudra que nous y retournions.</comments>
     <image>Alice revient au Jardin des Merveilles.jpg</image>
     <image kind="poster" url="https://lunidea.com/ (media library, uploaded 2025-04-13, file titled 'Little deer')">Alice revient au Jardin des Merveilles 2.jpg</image>
     <image kind="stage-photo" production="other" credit="Christophe Cosset" url="http://web.archive.org/web/20250420110121/https://www.chateauvullierens.ch/alice/">Alice revient au Jardin des Merveilles 3.jpg</image>
@@ -527,7 +527,7 @@ Administration : Beatrice Cazorla
     <director>Julien Opoix</director>
 	<actor>?</actor>
     <rating>4.5</rating>
-    <comments>Nous avions préparé notre fils à cette comédie musicale avec le film de Tim Burton, vu quelques semaines plus tôt. C'était plaisant, quoique clairement plus ciblé pour un jeune public que d'autres productions du Théâtre Barnabé.</comments>
+    <comments lang="fr">Nous avions préparé notre fils à cette comédie musicale avec le film de Tim Burton, vu quelques semaines plus tôt. C'était plaisant, quoique clairement plus ciblé pour un jeune public que d'autres productions du Théâtre Barnabé.</comments>
     <image>Charlie et la Chocolaterie.jpg</image>
     <image kind="other" url="https://barnabe.ch/cafe-theatre-barnabe/charlie/">Charlie et la Chocolaterie 2.jpg</image>
     <image kind="stage-photo" credit="T. Cuenat" url="https://barnabe.ch/cafe-theatre-barnabe/charlie/">Charlie et la Chocolaterie 3.jpg</image>
@@ -549,7 +549,7 @@ Administration : Beatrice Cazorla
     <actor>Eloïse Pochon</actor>
     <actor>Michel Voïta</actor>
     <rating>5.0</rating>
-    <comments>On plonge dans la tête de Gustave Flaubert, en train d'écrire <i>Madame Bovary</i>, et dans sa relation avec Louise Colet, avec une Emma Bovary incarnée sur scène. C'est original et très bien joué.</comments>
+    <comments lang="fr">On plonge dans la tête de Gustave Flaubert, en train d'écrire <i>Madame Bovary</i>, et dans sa relation avec Louise Colet, avec une Emma Bovary incarnée sur scène. C'est original et très bien joué.</comments>
     <image>Emma, c’est moi !.png</image>
     <image kind="stage-photo" credit="Nicéphore" url="https://www.pulloff.ch/emma-cest-moi/">Emma, c’est moi ! 2.png</image>
     <image kind="stage-photo" credit="Nicéphore" url="https://www.pulloff.ch/emma-cest-moi/">Emma, c’est moi ! 3.jpg</image>
@@ -568,7 +568,7 @@ Administration : Beatrice Cazorla
     <director>Marc Oosterhoff</director>
     <actor>Marc Oosterhoff</actor>
     <rating>4.25</rating>
-    <comments>Notre fils de 6 ans et demi a beaucoup aimé. Il y avait quelques longueurs. Sinon de l'humour absurde, de la magie, de l'acrobatie. C'était définitivement original.</comments>
+    <comments lang="fr">Notre fils de 6 ans et demi a beaucoup aimé. Il y avait quelques longueurs. Sinon de l'humour absurde, de la magie, de l'acrobatie. C'était définitivement original.</comments>
     <image kind="programme" url="https://www.ciemoost.com/spectacle/preparation-pour-un-miracle-2023/">Préparation pour un miracle.jpg</image>
     <image>Préparation pour un miracle 2.jpg</image>
     <image kind="portrait-photo" url="https://vidy.ch/fr/evenement/preparation-pour-un-miracle-2/">Préparation pour un miracle 3.jpg</image>
@@ -657,7 +657,7 @@ Administration : Beatrice Cazorla
     <actor>Tyssa</actor>
     <actor>Tania Zoppi</actor>
     <rating>4.5</rating>
-    <comments>Une comédie musicale très loufoque vue avec notre fils de 6 ans et demi. Il a aimé, mais le langage était probablement un peu trop fleuri pour son âge... J'adore cette salle atypique. Nous étions au balcon, sous le toit, près des poutres.</comments>
+    <comments lang="fr">Une comédie musicale très loufoque vue avec notre fils de 6 ans et demi. Il a aimé, mais le langage était probablement un peu trop fleuri pour son âge... J'adore cette salle atypique. Nous étions au balcon, sous le toit, près des poutres.</comments>
     <image>Robin des Bois.jpg</image>
     <image kind="other" url="https://barnabe.ch/ (media library, uploaded 2024-11)">Robin des Bois 2.jpg</image>
     <image kind="other" url="https://www.le-courrier.ch/60-ans-de-convergence-vers-barnabe/">Robin des Bois 3.jpg</image>
@@ -694,7 +694,7 @@ Administration : Beatrice Cazorla
 	administration : Romain Butikofer
 	-->
     <rating>4.0</rating>
-    <comments>Notre premier retour au théâtre 2.21 depuis... 2009 ! Cette fois-ci aussi pour une pièce décalée, si je me souviens bien. Difficile à suivre/comprendre.</comments>
+    <comments lang="fr">Notre premier retour au théâtre 2.21 depuis... 2009 ! Cette fois-ci aussi pour une pièce décalée, si je me souviens bien. Difficile à suivre/comprendre.</comments>
     <image>Peut-être braconne-t-elle.jpg</image>
     <image kind="other" url="http://web.archive.org/web/20241106041640/https://theatre221.ch/spectacle/609/peut-%C3%AAtre-braconne-t-elle">Peut-être braconne-t-elle 2.jpg</image>
   </play>
@@ -712,7 +712,7 @@ Administration : Beatrice Cazorla
     <actor>Nicolas Rossier</actor>
     <actor>Kim Sélamet</actor>
     <rating>4.5</rating>
-    <comments>Un conte musical sur fond de cirque.</comments>
+    <comments lang="fr">Un conte musical sur fond de cirque.</comments>
     <image kind="poster" url="https://lepetittheatre.ch/wp-json/wp/v2/media?search=LPT_24-25">Lala et le cirque du vent.jpg</image>
     <image>Lala et le cirque du vent 2.jpg</image>
     <image kind="portrait-photo" url="https://lepetittheatre.ch/wp-json/wp/v2/media?search=cirque+du+vent">Lala et le cirque du vent 3.jpg</image>
@@ -780,7 +780,7 @@ Administration : Beatrice Cazorla
     <actor>Laurent Poitrenaux</actor>
     <actor>Dominique Reymond</actor>
     <rating>4.5</rating>
-    <comments>Une mise en scène très dépouillée. Un peu trop, peut-être ? J'ai eu de la peine à suivre. Certains éléments étaient bien trouvés, pourtant (les comédiens dans et autour du public, etc.).</comments>
+    <comments lang="fr">Une mise en scène très dépouillée. Un peu trop, peut-être ? J'ai eu de la peine à suivre. Certains éléments étaient bien trouvés, pourtant (les comédiens dans et autour du public, etc.).</comments>
     <image derived="cropped" from="L'Amante anglaise.jpg" crop="50 50 0.28">L'Amante anglaise (cropped).jpg</image>
     <image kind="other" credit="Patrick Fouque" url="https://vidy.ch/fr/evenement/lamante-anglaise/">L'Amante anglaise.jpg</image>
     <image kind="programme" url="https://www.vidy.ch/fr/evenement/lamante-anglaise/">L'Amante anglaise 2.jpg</image>
@@ -821,7 +821,7 @@ Administration : Beatrice Cazorla
     <actor>Victor Poltier</actor>
     <actor>Christian Scheidt</actor>
     <rating>4.75</rating>
-    <comments>Une pièce sur les apparences, la différence, les stéréotypes, etc. Encore une belle création au Petit Théâtre.</comments>
+    <comments lang="fr">Une pièce sur les apparences, la différence, les stéréotypes, etc. Encore une belle création au Petit Théâtre.</comments>
     <image>Lavomatic.jpg</image>
     <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/lavomatic/">Lavomatic 2.jpg</image>
     <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/lavomatic/">Lavomatic 3.jpg</image>
@@ -879,7 +879,7 @@ Administration : Beatrice Cazorla
     <actor>Laurent Natrella</actor>
     <actor>Marie-Evane Schallenberger</actor>
     <rating>4.75</rating>
-    <comments>Encore une adaptation déjantée. Peut-être un peu trop. Des explosions, des chansons, de l'humour absurde. En principe, j'aurais dû bien aimer. La fatigue, peut-être ? On était peut-être un peu trop constamment dans la démesure.</comments>
+    <comments lang="fr">Encore une adaptation déjantée. Peut-être un peu trop. Des explosions, des chansons, de l'humour absurde. En principe, j'aurais dû bien aimer. La fatigue, peut-être ? On était peut-être un peu trop constamment dans la démesure.</comments>
     <image kind="poster" url="https://www.tkm.ch/wp-json/wp/v2/media?search=scapin">Les Fourberies de Scapin.png</image>
     <image kind="stage-photo" credit="Lauren Pasche" url="https://www.tkm.ch/pratique/espace-pro/diffusion-presse/">Les Fourberies de Scapin 2.jpg</image>
     <image kind="stage-photo" credit="Lauren Pasche" url="https://www.tkm.ch/pratique/espace-pro/diffusion-presse/">Les Fourberies de Scapin 3.jpg</image>
@@ -957,7 +957,7 @@ Administration : Beatrice Cazorla
     <actor>Vincent Gilliéron</actor>
     <actor>François Monteverde</actor>
     <rating>4.75</rating>
-    <comments>Une comédie musicale à propos de la sorcellerie, dans un temple, un dimanche. L'histoire était un peu prévisible, mais très bien mise en scène, de manière spectaculaire.</comments>
+    <comments lang="fr">Une comédie musicale à propos de la sorcellerie, dans un temple, un dimanche. L'histoire était un peu prévisible, mais très bien mise en scène, de manière spectaculaire.</comments>
     <image derived="cropped" from="Sorciere.jpg" crop="45.5 50 1">Sorciere (cropped).jpg</image>
     <image>Sorciere.jpg</image>
     <image kind="portrait-photo" url="https://sorciere-lemusical.ch/le-spectacle/en-images">Sorciere 2.jpg</image>
@@ -981,7 +981,7 @@ Administration : Beatrice Cazorla
     <actor>Héloïse Meire</actor>
     <actor>Simon Wauters</actor>
     <rating>5.0</rating>
-    <comments>Une adaptation complètement loufoque de cette pièce de Shakespeare que je ne connaissais pas. L'utilisation des marionettes participe à introduire un côté humoristique, mais aussi très perturbant.</comments>
+    <comments lang="fr">Une adaptation complètement loufoque de cette pièce de Shakespeare que je ne connaissais pas. L'utilisation des marionettes participe à introduire un côté humoristique, mais aussi très perturbant.</comments>
     <image kind="portrait-photo" url="https://pointzero.be/songe-d-une-nuit-d-ete/">Le Songe d'une nuit d'été.jpg</image>
     <image>Le Songe d'une nuit d'été 2.jpg</image>
     <image kind="portrait-photo" url="https://pointzero.be/songe-d-une-nuit-d-ete/">Le Songe d'une nuit d'été 3.jpg</image>
@@ -1022,7 +1022,7 @@ Administration : Beatrice Cazorla
     <actor>Mikael Fau</actor>
     <actor>Cécile Brune</actor>
     <rating>5.25</rating>
-    <comments>Une superbe adaptation déjantée de cette oeuvre de Jules Vernes, dans un théâtre que nous découvrions avec ma femme et mon fils.</comments>
+    <comments lang="fr">Une superbe adaptation déjantée de cette oeuvre de Jules Vernes, dans un théâtre que nous découvrions avec ma femme et mon fils.</comments>
     <image kind="portrait-photo" url="https://www.offi.fr/theatre/theatre-de-la-porte-saint-martin-3023/20000-lieues-sous-les-mers-57685.html">20’000 Lieues sous les mers.jpg</image>
     <image>20’000 Lieues sous les mers 2.jpg</image>
     <image kind="stage-photo" credit="Fabrice Robin" url="https://www.mc2grenoble.fr/spectacle/20-000-lieues-sous-les-mers/2024-05-29/">20’000 Lieues sous les mers 3.jpg</image>
@@ -1052,7 +1052,7 @@ Administration : Beatrice Cazorla
     <actor>Verena Lopes</actor>
     <actor>Yvan Richardet</actor>
     <rating>5.25</rating>
-    <comments>Encore un excellent spectacle, autant pour les enfants que pour les parents, au Petit Théâtre de Lausanne. La vidéo (en direct ou non) était bien intégrée au reste du spectacle, de manière inventive.</comments>
+    <comments lang="fr">Encore un excellent spectacle, autant pour les enfants que pour les parents, au Petit Théâtre de Lausanne. La vidéo (en direct ou non) était bien intégrée au reste du spectacle, de manière inventive.</comments>
     <image kind="poster" url="https://lepetittheatre.ch/spectacle/les-voyages-de-gulliver/">Les Voyages de Gulliver.jpg</image>
     <image>Les Voyages de Gulliver 2.jpg</image>
     <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/les-voyages-de-gulliver/">Les Voyages de Gulliver 3.jpg</image>
@@ -1102,7 +1102,7 @@ Administration : Beatrice Cazorla
     <actor>Simon Ramseier</actor>
     <actor>Nina Richard</actor>
     <rating>4.5</rating>
-    <comments>Une "pièce" (danse, musique, ventriloquie) bien dans l'esprit de Vidy, vue avec notre fils de presque 6 ans. Un bon moment, bien décalé, suivi d'un échange très ludique avec le public.</comments>
+    <comments lang="fr">Une "pièce" (danse, musique, ventriloquie) bien dans l'esprit de Vidy, vue avec notre fils de presque 6 ans. Un bon moment, bien décalé, suivi d'un échange très ludique avec le public.</comments>
     <image kind="portrait-photo" url="https://yasminehugonnet.com/sacsamurmures2/">Sacs à Murmures.jpg</image>
     <image>Sacs à Murmures 2.jpg</image>
     <image kind="stage-photo" credit="Lechat" url="https://admin.vidy.ch/ (media library, uploaded 2024-04-17)">Sacs à Murmures 3.jpg</image>
@@ -1148,7 +1148,7 @@ Administration : Beatrice Cazorla
     <actor>Alexandra Marcos</actor>
     <actor>Raphaël Tschudi</actor>
     <rating>4.25</rating>
-    <comments>Pas une mauvaise pièce, mais un peu trop "linéaire" et factuel (?) à mon goût.</comments>
+    <comments lang="fr">Pas une mauvaise pièce, mais un peu trop "linéaire" et factuel (?) à mon goût.</comments>
     <image kind="poster" url="https://www.pulloff.ch/eg-2023-2024-zurich/">Zürich - Petrograd.jpg</image>
     <image kind="stage-photo" credit="Brigou" url="https://lepommier.ch/event/780">Zürich - Petrograd 2.jpg</image>
     <image kind="stage-photo" credit="Brigou" url="https://lepommier.ch/event/780">Zürich - Petrograd 3.jpg</image>
@@ -1172,7 +1172,7 @@ Administration : Beatrice Cazorla
     <actor>Céline Frey</actor>
     <actor>Stéphane Rentznik</actor>
     <rating>4.75</rating>
-    <comments>Une pièce très sympa et déjantée, vue avec mon fils.</comments>
+    <comments lang="fr">Une pièce très sympa et déjantée, vue avec mon fils.</comments>
     <image kind="programme" url="https://lepetittheatre.ch/spectacle/track-attack/">Track Attack.png</image>
     <image>Track Attack 2.jpg</image>
     <image kind="portrait-photo" url="https://lepetittheatre.ch/spectacle/track-attack/">Track Attack 3.jpg</image>
@@ -1231,7 +1231,7 @@ Administration : Beatrice Cazorla
     <actor>Céline Rey</actor>
     <actor>Cyril Tassi</actor>
     <rating>4.75</rating>
-    <comments>Notre premier retour au Théâtre Barnabé depuis 2006 ! Un spectacle de qualité et une ancienne salle qui a du caractère.</comments>
+    <comments lang="fr">Notre premier retour au Théâtre Barnabé depuis 2006 ! Un spectacle de qualité et une ancienne salle qui a du caractère.</comments>
     <image>Viva Vegas.jpg</image>
     <image kind="poster" url="https://barnabe.ch/ (media library, uploaded 2023-07)">Viva Vegas 2.jpg</image>
     <image kind="stage-photo" url="https://www.le-courrier.ch/vous-ne-savez-pas-quoi-faire-durant-les-vacances/">Viva Vegas 3.jpg</image>
@@ -1251,7 +1251,7 @@ Administration : Beatrice Cazorla
     <actor>Léo Piccirelli</actor>
     <actor>Salvatore Orlando</actor>
     <rating>5.25</rating>
-    <comments>Une superbe pièce vue avec mon fils. Je ne m'attendais pas à quelque chose d'aussi bien fait. Une vraie réussite, pleine de poésie et d'imagination.</comments>
+    <comments lang="fr">Une superbe pièce vue avec mon fils. Je ne m'attendais pas à quelque chose d'aussi bien fait. Une vraie réussite, pleine de poésie et d'imagination.</comments>
     <image kind="poster" url="https://lepetittheatre.ch/produit/nils-le-merveilleux-voyage-31-12-2023-1700/">Nils, le merveilleux voyage.jpg</image>
     <image>Nils, le merveilleux voyage 2.jpg</image>
     <image kind="portrait-photo" url="https://lepetittheatre.ch/produit/nils-le-merveilleux-voyage-31-12-2023-1700/">Nils, le merveilleux voyage 3.jpg</image>
@@ -1302,7 +1302,7 @@ Administration : Beatrice Cazorla
     <actor>Anne-Catherine Savoy</actor>
     <actor>Nicolas Rossier</actor>
     <rating>4.5</rating>
-    <comments>Une courte pièce assez intense à propos d'un couple qui s'aime, mais se déteste, tout cela sur fond d'alcool.</comments>
+    <comments lang="fr">Une courte pièce assez intense à propos d'un couple qui s'aime, mais se déteste, tout cela sur fond d'alcool.</comments>
     <image>Occident.png</image>
     <image kind="stage-photo" credit="Julien James Auzan" url="https://www.crochetan.ch/event/occident/">Occident 2.jpg</image>
     <image kind="stage-photo" credit="Julien James Auzan" url="https://lesosses-archives.ch/2014-2023/archives/2022-2023/occident/index.html">Occident 3.jpg</image>
@@ -1339,7 +1339,7 @@ Administration : Beatrice Cazorla
     <actor>?</actor>
     <actor>?</actor>
     <rating>4.0</rating>
-    <comments>Comédie musicale vue avec notre fils de 5 ans et demi.</comments>
+    <comments lang="fr">Comédie musicale vue avec notre fils de 5 ans et demi.</comments>
     <image>La Petite Fille aux allumettes.jpg</image>
     <image kind="poster" url="https://www.familinparis.fr/la-petite-fille-aux-allumettes/">La Petite Fille aux allumettes 2.jpg</image>
     <image kind="stage-photo" url="https://www.lepingalant.com/evenement/la-petite-fille-aux-allumettes/">La Petite Fille aux allumettes 3.jpg</image>
@@ -1359,7 +1359,7 @@ Administration : Beatrice Cazorla
     <actor>Thierry Raynaud</actor>
     <actor>Gaëtan Vourc'h</actor>
     <rating>4.75</rating>
-    <comments>La première fois que nous retournons au Théâtre de Vidy depuis 2017 ! Nous étions avant cela des habitués. Nous avons profité cette fois-ci des "chouettes garderies créatives" proposées par Vidy, qui permettent aux parents de faire garder leurs enfants durant la pièce de théâtre. Très pratique ! Quant à la pièce, j'ai eu envie de la voir surtout parce qu'elle puise son inspiration dans l'oeuvre du même nom de Jérôme Bosch, que j'avais découverte au Prado en 2006. J'avais été complètement subjugué par elle et j'aime bien dire que je ne m'en suis jamais remis. C'est une oeuvre absolument extraordinaire, en avance sur son temps par certains aspects. La pièce, elle, est décalée, loufoque, absurde, parfois très dôle, invite à d'autres moments à la méditation.</comments>
+    <comments lang="fr">La première fois que nous retournons au Théâtre de Vidy depuis 2017 ! Nous étions avant cela des habitués. Nous avons profité cette fois-ci des "chouettes garderies créatives" proposées par Vidy, qui permettent aux parents de faire garder leurs enfants durant la pièce de théâtre. Très pratique ! Quant à la pièce, j'ai eu envie de la voir surtout parce qu'elle puise son inspiration dans l'oeuvre du même nom de Jérôme Bosch, que j'avais découverte au Prado en 2006. J'avais été complètement subjugué par elle et j'aime bien dire que je ne m'en suis jamais remis. C'est une oeuvre absolument extraordinaire, en avance sur son temps par certains aspects. La pièce, elle, est décalée, loufoque, absurde, parfois très dôle, invite à d'autres moments à la méditation.</comments>
     <image kind="programme" url="https://admin.vidy.ch/wp-content/uploads/2023/09/dprod-quesne-jardin-des-delices-fr-230911-1.pdf">Le Jardin des délices.jpg</image>
     <image kind="stage-photo" credit="Martin Argyroglo" url="https://www.berlinerfestspiele.de/en/performing-arts-season/programm/2024/spielplan/der-garten-der-lueste">Le Jardin des délices 2.jpg</image>
     <image kind="stage-photo" credit="Christophe Raynaud de Lage" url="https://festival-avignon.com/en/edition-2023/programme/le-jardin-des-delices-331864">Le Jardin des délices 3.jpg</image>
@@ -1452,7 +1452,7 @@ Administration : Beatrice Cazorla
     <actor>Gary Trainor</actor>
     <actor>Emma Lloyd</actor>
     <rating>5.5</rating>
-    <comments>I was not prepared to be as impressed as I was. I'm not a fan of musicals in general, but it was excellent. The sets and special effects, in particular, were astounding.</comments>
+    <comments lang="en">I was not prepared to be as impressed as I was. I'm not a fan of musicals in general, but it was excellent. The sets and special effects, in particular, were astounding.</comments>
     <image kind="poster" url="https://www.londontheatre.co.uk/theatre-news/news/everything-you-need-to-know-about-back-to-the-future-the-musical-west-end">Back to the Future - The Musical.jpg</image>
     <image>Back to the Future - The Musical 2.jpg</image>
     <image kind="stage-photo" credit="Matt Crockett" url="https://www.whatsonstage.com/news/back-to-the-future-the-musical-releases-new-west-end-production-shots_1662503">Back to the Future - The Musical 3.jpg</image>
@@ -1477,7 +1477,7 @@ Administration : Beatrice Cazorla
     <actor>Rob Pomfret</actor>
     <actor>George Jones (?)</actor>
     <rating>4.75</rating>
-    <comments>"The world's longest running play." Definitely not bad, although I'm not a fan of Agatha Christie. Yes, you will suspect everybody at some point and, yes, you will be (kind of) surprised at the end.</comments>
+    <comments lang="en">"The world's longest running play." Definitely not bad, although I'm not a fan of Agatha Christie. Yes, you will suspect everybody at some point and, yes, you will be (kind of) surprised at the end.</comments>
     <image kind="poster" url="http://www.1st4londontheatre.co.uk/">The Mousetrap.jpg</image>
     <image>The Mousetrap 2.jpg</image>
     <image kind="poster" url="https://uk.the-mousetrap.co.uk/">The Mousetrap 3.png</image>
@@ -1502,7 +1502,7 @@ Administration : Beatrice Cazorla
     <actor>Paola Landolt</actor>
     <actor>Stéphane Rentznik</actor>
     <rating>4.25</rating>
-    <comments>Attiré par les mentions de David Lynch et autres, je me suis un peu ennuyé. Il y avait pourtant tous les éléments pour bien faire : de bons acteurs, de l'émotion, des rebondissements, de l'absurde, etc. La sauce n'a pas pris pour moi. Peut-être la fatigue ? Ou alors autre chose; je ne sais pas.</comments>
+    <comments lang="fr">Attiré par les mentions de David Lynch et autres, je me suis un peu ennuyé. Il y avait pourtant tous les éléments pour bien faire : de bons acteurs, de l'émotion, des rebondissements, de l'absurde, etc. La sauce n'a pas pris pour moi. Peut-être la fatigue ? Ou alors autre chose; je ne sais pas.</comments>
     <image>Circus.png</image>
     <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/circus/">Circus 2.jpg</image>
     <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/circus/">Circus 3.jpg</image>
@@ -1539,7 +1539,7 @@ photographe : Valdemar Verissimo
     <actor>Mathis Pellaux</actor>
     <actor>Simon Pellaux</actor>
     <rating>4.5</rating>
-    <comments>"A mi-chemin entre le conte poétique et le bestiaire musical, Tout bêtement est un spectacle théâtral en musique et en chansons où l’on se rêve animal, avec une trompe ou un museau. Vous y croiserez un lapin curieux, un éléphanteau peureux et aussi une oie audacieuse, une baleine conteuse, un sanglier au grand cœur et des singes songeurs." Un spectacle plus décalé que prévu, vu avec notre fils, qui a bientôt 5 ans.</comments>
+    <comments lang="fr">"A mi-chemin entre le conte poétique et le bestiaire musical, Tout bêtement est un spectacle théâtral en musique et en chansons où l’on se rêve animal, avec une trompe ou un museau. Vous y croiserez un lapin curieux, un éléphanteau peureux et aussi une oie audacieuse, une baleine conteuse, un sanglier au grand cœur et des singes songeurs." Un spectacle plus décalé que prévu, vu avec notre fils, qui a bientôt 5 ans.</comments>
     <image>Tout bêtement.jpg</image>
     <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/tout-betement/">Tout bêtement 2.jpg</image>
     <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/tout-betement/">Tout bêtement 3.jpg</image>
@@ -1576,7 +1576,7 @@ Costumes Karine Dubois
     <actor>Nicolas Soulié</actor>
     <actor>Inès Valarcher</actor>
     <rating>4.0</rating>
-    <comments>Comédie musicale vue avec notre fils de 4 ans et demi. Liste des comédiens pas confirmée.</comments>
+    <comments lang="fr">Comédie musicale vue avec notre fils de 4 ans et demi. Liste des comédiens pas confirmée.</comments>
     <image>Pinocchio.jpg</image>
     <image kind="stage-photo" credit="Fabienne Rappeneau" url="https://www.offi.fr/enfants/theatre-des-varietes-3361/pinocchio-76987.html">Pinocchio 2.jpg</image>
     <image kind="stage-photo" credit="Fabienne Rappeneau" url="https://www.offi.fr/enfants/theatre-des-varietes-3361/pinocchio-76987.html">Pinocchio 3.jpg</image>
@@ -1605,7 +1605,7 @@ Costumes Karine Dubois
 	<actor>Nicolas Toussaint</actor>
 	<actor>Gilles Vajou</actor>
     <rating>4.0</rating>
-    <comments>Comédie musicale vue avec notre fils de 4 ans et demi. Liste des comédiens pas confirmée.</comments>
+    <comments lang="fr">Comédie musicale vue avec notre fils de 4 ans et demi. Liste des comédiens pas confirmée.</comments>
     <image>Le Livre de la Jungle.jpg</image>
     <image kind="stage-photo" url="https://www.offi.fr/enfants/theatre-de-paris-3269/le-livre-de-la-jungle-63857.html">Le Livre de la Jungle 2.jpg</image>
     <image kind="stage-photo" url="https://www.offi.fr/enfants/theatre-de-paris-3269/le-livre-de-la-jungle-63857.html">Le Livre de la Jungle 3.jpg</image>
@@ -1631,7 +1631,7 @@ Costumes Karine Dubois
     <actor>Laurence Crevoisier</actor>
     <actor>Louise Knobil</actor>
     <rating>5.0</rating>
-    <comments>Je ne sais pas s'il y a un message. Il s'agit plus d'un questionnement : l'intelligence fait-elle automatiquement le bonheur ? Pas forcément, j'imagine. Quoi qu'il en soit, l'intérêt de la pièce n'était pas forcément là. Il était dans la mise en scène, pleine d'énergie, d'enthousiasme et de surprises. Les comédiens étaient également excellents. Le public a adoré. C'est la magie du théâtre, quoi.</comments>
+    <comments lang="fr">Je ne sais pas s'il y a un message. Il s'agit plus d'un questionnement : l'intelligence fait-elle automatiquement le bonheur ? Pas forcément, j'imagine. Quoi qu'il en soit, l'intérêt de la pièce n'était pas forcément là. Il était dans la mise en scène, pleine d'énergie, d'enthousiasme et de surprises. Les comédiens étaient également excellents. Le public a adoré. C'est la magie du théâtre, quoi.</comments>
     <image kind="poster" url="https://www.tkm.ch/le-tkm/archives/affiches-de-saison/">Charlie.jpg</image>
     <image>Charlie 2.jpg</image>
     <image kind="stage-photo" credit="LaureN Pasche" url="https://www.tkm.ch/representation/charlie-2/">Charlie 3.jpg</image>
@@ -1690,7 +1690,7 @@ Costumes Karine Dubois
     <actor>Elise Agati</actor>
     <actor>Sébastien Rey</actor>
     <rating>4.75</rating>
-    <comments>Une belle pièce sur la vie réelle et imaginée de Saint Exupéry. "Que peut-on opposer à la dévastation ? Peu de choses : le courage et le regard juste, d’où naissent l’amour et la solidarité. Saint Exupéry, volé au ciel, esquisse, de manière impressionniste, les mots, les actions, les forces et les faiblesses d’un homme qui a pris la mesure de lui-même dans l’épreuve concrète de l’engagement." Des acteurs plein d'énergie, qui remplissent le public d'émotion et de bonheur.</comments>
+    <comments lang="fr">Une belle pièce sur la vie réelle et imaginée de Saint Exupéry. "Que peut-on opposer à la dévastation ? Peu de choses : le courage et le regard juste, d’où naissent l’amour et la solidarité. Saint Exupéry, volé au ciel, esquisse, de manière impressionniste, les mots, les actions, les forces et les faiblesses d’un homme qui a pris la mesure de lui-même dans l’épreuve concrète de l’engagement." Des acteurs plein d'énergie, qui remplissent le public d'émotion et de bonheur.</comments>
     <image>Saint Exupéry, volé au ciel.png</image>
     <!--
     composition : Elise Agati, Stéphane Albelda, Sébastien Rey
@@ -1709,7 +1709,7 @@ Costumes Karine Dubois
     <actor>Stanka Pavlova</actor>
     <actor>Raphaël Bourdin</actor>
     <rating>4.5</rating>
-    <comments>La première "pièce de théâtre" de notre fils.</comments>
+    <comments lang="fr">La première "pièce de théâtre" de notre fils.</comments>
     <image kind="programme" url="https://www.themaa-marionnettes.com/images/spectacles/files/d98dfa52aa83ed9392d7a6eeea83af90.pdf">Chat Chat.jpg</image>
     <image kind="stage-photo" url="https://beausobre.ch/spectacles/chat-chat/">Chat Chat 2.jpg</image>
     <image kind="stage-photo" credit="Didier Crasnault" url="https://compagniezapoi.com/chat-chat/">Chat Chat 3.jpg</image>
@@ -1726,7 +1726,7 @@ Costumes Karine Dubois
     <actor>Jean-Marc Hérouin</actor>
     <actor>Nicolas Ruegg</actor>
     <rating>4.75</rating>
-    <comments>Notre premier retour au Pulloff depuis 2018. Ça fait du bien. Un questionnement intelligent - plus qu'une réponse - par rapport au deep learning, aux réseaux sociaux, à la réalité virtuelle, au transhumanisme, à notre dépendance croissante à internet et à l'électricité, etc. C'est la première fois que je vois une pièce de théâtre mentionnant le resvératrol. L'influence de Kurzweil, sans doute ? L'ambiance est celle d'une dystopie, mais les thèmes sont pourtant tous contemporains. Il ne s'agit pas de science-fiction. On en ressort donc un peu secoué.</comments>
+    <comments lang="fr">Notre premier retour au Pulloff depuis 2018. Ça fait du bien. Un questionnement intelligent - plus qu'une réponse - par rapport au deep learning, aux réseaux sociaux, à la réalité virtuelle, au transhumanisme, à notre dépendance croissante à internet et à l'électricité, etc. C'est la première fois que je vois une pièce de théâtre mentionnant le resvératrol. L'influence de Kurzweil, sans doute ? L'ambiance est celle d'une dystopie, mais les thèmes sont pourtant tous contemporains. Il ne s'agit pas de science-fiction. On en ressort donc un peu secoué.</comments>
     <image kind="poster" url="https://www.theatreactif.ch/2022/01/02/les-seigneurs-des-nanos/">Les Seigneurs des nanos.jpg</image>
     <image kind="poster" url="https://www.pulloff.ch/seigneurs-des-nanos/">Les Seigneurs des nanos 2.jpg</image>
     <!--
@@ -1770,7 +1770,7 @@ Costumes Karine Dubois
     <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/sektor-1-backstage-theater-sektor-1">Sektor1 6.jpg</image>
     <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/sektor-1-backstage-theater-sektor-1">Sektor1 7.jpg</image>
     <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/sektor-1-backstage-theater-sektor-1">Sektor1 8.jpg</image>
-    <comments>Un spectacle dans la lignée des spectacles précédents de Karl's Kühne Gassenschau. A voir plus pour le côté spectaculaire, justement, que les textes, par exemple.</comments>
+    <comments lang="fr">Un spectacle dans la lignée des spectacles précédents de Karl's Kühne Gassenschau. A voir plus pour le côté spectaculaire, justement, que les textes, par exemple.</comments>
   </play>
   <play>
     <date>2018-01-12</date>
@@ -1789,7 +1789,7 @@ Costumes Karine Dubois
     <actor>Damien Naimi</actor>
     <actor>Edmond Vullioud</actor>
     <rating>4.5</rating>
-    <comments>Beaucoup d'acteurs que j'avais déjà vus. Globalement, une bonne prestation, avec peut-être quelques imprécisions au niveau du texte. Je n'ai par contre pas été très touché par le texte de Victor Hugo. Il s'agit d'un drame finalement assez classique, dont la révélation finale n'est pas une surprise (mais est-elle censée l'être ?).</comments>
+    <comments lang="fr">Beaucoup d'acteurs que j'avais déjà vus. Globalement, une bonne prestation, avec peut-être quelques imprécisions au niveau du texte. Je n'ai par contre pas été très touché par le texte de Victor Hugo. Il s'agit d'un drame finalement assez classique, dont la révélation finale n'est pas une surprise (mais est-elle censée l'être ?).</comments>
     <image>Lucrèce Borgia.png</image>
     <image kind="stage-photo" url="http://web.archive.org/web/20190715204114/http://www.pulloff.ch/lucrece-borgia/">Lucrèce Borgia 2.jpg</image>
     <image kind="stage-photo" url="http://web.archive.org/web/20190715204114/http://www.pulloff.ch/lucrece-borgia/">Lucrèce Borgia 3.jpg</image>
@@ -1855,7 +1855,7 @@ Costumes Karine Dubois
     Céline Gaudier
     -->
     <rating>5.25</rating>
-    <comments>Je n'y connais pas grand-chose en théâtre, mais je dirais qu'il est devenu presque rare que les "vieilles" pièces ne soient pas mises en scène dans un contexte contemporain. <i>L'Avare</i> n'échappe ici pas à cette règle. 349 ans plus tard, la mise en scène est résolument moderne : entrepôt d'import-export, téléviseur, caméra de surveillance, smartphones, etc. ; mais aussi la manière de parler, les attitudes, les tics de langage ; tout est là pour nous rappeler l'époque contemporaine. Pourtant, ce qui aurait pu n'être qu'un simple <i>gimmick</i> fonctionne étonnamment bien. Il y a un certain décalage comique entre le texte et le contexte, mais, en même temps, pas tant que cela, ce qui démontre du coup l'intemporalité de Molière. J'ai beaucoup aimé.</comments>
+    <comments lang="fr">Je n'y connais pas grand-chose en théâtre, mais je dirais qu'il est devenu presque rare que les "vieilles" pièces ne soient pas mises en scène dans un contexte contemporain. <i>L'Avare</i> n'échappe ici pas à cette règle. 349 ans plus tard, la mise en scène est résolument moderne : entrepôt d'import-export, téléviseur, caméra de surveillance, smartphones, etc. ; mais aussi la manière de parler, les attitudes, les tics de langage ; tout est là pour nous rappeler l'époque contemporaine. Pourtant, ce qui aurait pu n'être qu'un simple <i>gimmick</i> fonctionne étonnamment bien. Il y a un certain décalage comique entre le texte et le contexte, mais, en même temps, pas tant que cela, ce qui démontre du coup l'intemporalité de Molière. J'ai beaucoup aimé.</comments>
     <image kind="portrait-photo" url="https://www.offi.fr/theatre/odeon-theatre-de-leurope-2866/lavare-32466.html">L'Avare.jpg</image>
     <image>L'Avare 2.jpg</image>
     <image kind="stage-photo" credit="Pascal Gély" url="https://vidy.ch/fr/production/ludovic-lagarde-lavare-de-moliere/">L'Avare 3.png</image>
@@ -1918,7 +1918,7 @@ Costumes Karine Dubois
     Barbara Giongo
     -->
     <rating>4.5</rating>
-    <comments>Je n'avais pas vu le film et je n'ai pas l'intention de le regarder, vu les critiques... J'aime beaucoup Lars von Trier, pourtant. L'adaptation est ici une interprétation absurde. Je ne sais pas si le film l'était autant. Il y avait de très bons moments. Certaines longueurs, aussi. La critique du monde du travail reste superficielle. La conclusion était très simpliste (le bien et le mal). Démarche volontaire ?</comments>
+    <comments lang="fr">Je n'avais pas vu le film et je n'ai pas l'intention de le regarder, vu les critiques... J'aime beaucoup Lars von Trier, pourtant. L'adaptation est ici une interprétation absurde. Je ne sais pas si le film l'était autant. Il y avait de très bons moments. Certaines longueurs, aussi. La critique du monde du travail reste superficielle. La conclusion était très simpliste (le bien et le mal). Démarche volontaire ?</comments>
     <image derived="cropped" from="Le Direktør.jpg" crop="21.9 50 1">Le Direktør (cropped).jpg</image>
     <image kind="other" url="https://alakran.ch/spectacle/le-direktor/">Le Direktør.jpg</image>
     <image>Le Direktør 2.jpg</image>
@@ -1940,7 +1940,7 @@ Costumes Karine Dubois
     <actor>Simon Bonvin</actor>
     <actor>Marc Mayoraz</actor>
     <rating>4.5</rating>
-    <comments>Un sujet étonnant et difficile (la schizophrénie), mais une belle prestation de la part des cinq comédiens. J'ai bien aimé la forme poétique du texte.</comments>
+    <comments lang="fr">Un sujet étonnant et difficile (la schizophrénie), mais une belle prestation de la part des cinq comédiens. J'ai bien aimé la forme poétique du texte.</comments>
     <image kind="poster" url="https://web.archive.org/web/2018/http://www.compagniemarin.ch/site/">En découdre.jpg</image>
     <image>En découdre 2.png</image>
     <image kind="stage-photo" url="http://www.compagniemarin.ch/site/#en-decoudre">En découdre 3.jpg</image>
@@ -1974,7 +1974,7 @@ Costumes Karine Dubois
     <actor>Chad Jennings</actor>
     <actor>Kristen Martin</actor>
     <rating>4.5</rating>
-    <comments>Musical. Music and lyrics by Stephen Schwartz. Book by Winnie Holzman. Based on the novel by Gregory Maguire. I had a good time. Some of the dialogues were a bit hard to understand (for my French-speaking ears). Also, we were a bit far from the stage.</comments>
+    <comments lang="en">Musical. Music and lyrics by Stephen Schwartz. Book by Winnie Holzman. Based on the novel by Gregory Maguire. I had a good time. Some of the dialogues were a bit hard to understand (for my French-speaking ears). Also, we were a bit far from the stage.</comments>
     <image>Wicked.jpg</image>
     <image kind="stage-photo" credit="Joan Marcus" url="https://playbill.com/gallery/weve-been-changed-for-good-by-these-breathtaking-former-stars-of-wicked-from-the-past-12-years-com-5213">Wicked 2.jpg</image>
     <image kind="stage-photo" credit="Joan Marcus" url="https://playbill.com/gallery/weve-been-changed-for-good-by-these-breathtaking-former-stars-of-wicked-from-the-past-12-years-com-5213">Wicked 3.jpg</image>
@@ -1996,7 +1996,7 @@ Costumes Karine Dubois
     <actor>Françoise Schneebeli</actor>
     <actor>Gilles Stuby</actor>
     <rating>4.75</rating>
-    <comments>Une comédie réussie. Comme on peut l'attendre de la part de Laurent Baffie, c'est un peu vulgaire, mais pas forcément gratuitement. Est-ce particulièrement moral ou intelligent de se moquer de gens ayant des troubles obsessionnels compulsifs (TOC) ou souffrant du syndrome de Gilles de La Tourette ? Si c'est fait avec tendresse et un message positif (presque sirupeux), de tolérance, comme c'est le cas ici, alors, oui, pourquoi pas ? L'utilisation d'un personnage souffrant du syndrome de Gilles de La Tourette me rappelle la série <a href="https://en.wikipedia.org/wiki/Horace_and_Pete"><i>Horace and Pete</i></a>, très touchante et nettement moins comique.</comments>
+    <comments lang="fr">Une comédie réussie. Comme on peut l'attendre de la part de Laurent Baffie, c'est un peu vulgaire, mais pas forcément gratuitement. Est-ce particulièrement moral ou intelligent de se moquer de gens ayant des troubles obsessionnels compulsifs (TOC) ou souffrant du syndrome de Gilles de La Tourette ? Si c'est fait avec tendresse et un message positif (presque sirupeux), de tolérance, comme c'est le cas ici, alors, oui, pourquoi pas ? L'utilisation d'un personnage souffrant du syndrome de Gilles de La Tourette me rappelle la série <a href="https://en.wikipedia.org/wiki/Horace_and_Pete"><i>Horace and Pete</i></a>, très touchante et nettement moins comique.</comments>
     <image derived="blurred" from="Toc Toc.jpg">Toc Toc (blurred).jpg</image>
     <image>Toc Toc.jpg</image>
     <image kind="stage-photo" url="https://web.archive.org/web/20170921222024/http://legar.ch/">Toc Toc 2.jpg</image>
@@ -2010,7 +2010,7 @@ Costumes Karine Dubois
     <actor>Geoffrey Dyson</actor>
     <actor>James Spencer</actor>
     <rating>4.75</rating>
-    <comments>An unexpected play. I didn't even realize (or remember) that it was in English. The two actors were excellent. You could say it's science fiction, but it's more a play about the ethics of cloning and about the fact that individuals depend a lot on their environment, not only on their genes. I guess it's the positive conclusion of the play.</comments>
+    <comments lang="en">An unexpected play. I didn't even realize (or remember) that it was in English. The two actors were excellent. You could say it's science fiction, but it's more a play about the ethics of cloning and about the fact that individuals depend a lot on their environment, not only on their genes. I guess it's the positive conclusion of the play.</comments>
     <image kind="poster" url="https://www.pulloff.ch/a-number/">A number.jpg</image>
     <image>A number 2.jpg</image>
   </play>
@@ -2041,7 +2041,7 @@ Costumes Karine Dubois
     relations publiques Pierrette Peter
     -->
     <rating>3.5</rating>
-    <comments>Les comédiens, la mise en scène, etc. n'étaient pas forcément mauvais, mais ça n'est tout simplement pas mon genre de pièces (vaudeville). Je n'ai rien contre un peu de vulgarité, mais, là, c'était un peu trop (surtout la "présentation ex cathedra" avant la pièce elle-même).</comments>
+    <comments lang="fr">Les comédiens, la mise en scène, etc. n'étaient pas forcément mauvais, mais ça n'est tout simplement pas mon genre de pièces (vaudeville). Je n'ai rien contre un peu de vulgarité, mais, là, c'était un peu trop (surtout la "présentation ex cathedra" avant la pièce elle-même).</comments>
     <image kind="poster" url="https://www.pulloff.ch/on-purge-bebe/">On purge bébé.jpg</image>
     <image>On purge bébé 2.jpg</image>
     <image kind="stage-photo" credit="Valdemar Verissimo" url="https://www.pulloff.ch/on-purge-bebe/">On purge bébé 3.jpg</image>
@@ -2069,7 +2069,7 @@ Costumes Karine Dubois
     relations publiques Pierre Lang 
     -->
     <rating>4.25</rating>
-    <comments>Pas une mauvaise pièce, mais je n'ai pas accroché. Je n'ai pas adhéré au ton volontairement vulgaire et violent. Le côté vaudeville ne m'a pas plu. Il y a aussi eu quelques imprécisions gênantes au niveau du texte.</comments>
+    <comments lang="fr">Pas une mauvaise pièce, mais je n'ai pas accroché. Je n'ai pas adhéré au ton volontairement vulgaire et violent. Le côté vaudeville ne m'a pas plu. Il y a aussi eu quelques imprécisions gênantes au niveau du texte.</comments>
     <image>L'enculé au chapeau.jpg</image>
   </play>
   <play>
@@ -2347,7 +2347,7 @@ Conception affiche :        Bram Dauw
     <actor>Elise Wilson</actor>
     <actor>Sophia Curalli</actor>
     <rating>3.0</rating>
-    <comments>Musical. Music by Marc Shaiman. Lyrics by Scott Wittman and Marc Shaiman.</comments>
+    <comments lang="en">Musical. Music by Marc Shaiman. Lyrics by Scott Wittman and Marc Shaiman.</comments>
     <image derived="blurred" from="Hairspray.jpg">Hairspray (blurred).jpg</image>
     <image>Hairspray.jpg</image>
     <image kind="stage-photo" credit="Tim Matheson" url="https://joledingham.ca/hairspray/">Hairspray 2.jpg</image>
@@ -2499,7 +2499,7 @@ Conception affiche :        Bram Dauw
     Claire de Ribaupierre.
     -->
     <rating>4.25</rating>
-    <comments>Other possible actors: Ana Tordera, Marie Gili-Pierre, Charlotte Deschamps, Anne-Christine Nicole della Valle, Marian Crole-Rees, Sandra Wicky, Céline Frochaux, Anaïs Moors.</comments>
+    <comments lang="fr">Other possible actors: Ana Tordera, Marie Gili-Pierre, Charlotte Deschamps, Anne-Christine Nicole della Valle, Marian Crole-Rees, Sandra Wicky, Céline Frochaux, Anaïs Moors.</comments>
     <image>Constellation Cendrillon.jpg</image>
   </play>
   <play>
@@ -2964,7 +2964,7 @@ Conception affiche :        Bram Dauw
     <actor>Stefan Büdenbender</actor>
     <actor>Marc Liebisch</actor>
     <rating>4.5</rating>
-    <comments>Musical. Music by Jim Steinman.</comments>
+    <comments lang="en">Musical. Music by Jim Steinman.</comments>
     <image kind="poster" url="https://www.musical1.de/musicals/tanz-der-vampire/">Tanz der Vampire.png</image>
     <image>Tanz der Vampire 2.jpg</image>
     <image kind="other" credit="Eventpress Radke" url="https://www.berliner-kurier.de/article/tanz-der-vampire-die-blutsauger-fliegen-auf-berlin-2082340">Tanz der Vampire 3.jpg</image>
@@ -3786,7 +3786,7 @@ Conception affiche :        Bram Dauw
     <person function="script">Stéphane Truan</person>
     <person function="cirque">Jean-Luc Stegmuller</person> -->
     <rating>4.25</rating>
-    <comments>"150 comédiens, figurants, techniciens, bénévoles, entourés par des professionnels du spectacle."</comments>
+    <comments lang="fr">"150 comédiens, figurants, techniciens, bénévoles, entourés par des professionnels du spectacle."</comments>
     <image>Le Garçon Savoyard.jpg</image>
     <image kind="stage-photo" url="http://web.archive.org/web/2009/http://www.legarconsavoyard.ch/galerie_24.06.09/photos_gs.php">Le Garçon Savoyard 2.jpg</image>
     <image kind="stage-photo" url="http://web.archive.org/web/2009/http://www.legarconsavoyard.ch/galerie_27.06.09/photos_gs.php">Le Garçon Savoyard 3.jpg</image>
@@ -3842,7 +3842,7 @@ Conception affiche :        Bram Dauw
     <person function="direction orchestre">Cédric Jacquemettaz</person>
     <person function="chorégraphie">Carole Maillard</person> -->
     <rating>4.75</rating>
-    <comments>"50 acteurs, chanteurs, danseurs et 14 musiciens vont interpréter cette oeuvre merveilleuse, jouée 3500 fois à Broadway."</comments>
+    <comments lang="fr">"50 acteurs, chanteurs, danseurs et 14 musiciens vont interpréter cette oeuvre merveilleuse, jouée 3500 fois à Broadway."</comments>
     <image derived="blurred" from="Un violon sur le toit.jpg">Un violon sur le toit (blurred).jpg</image>
     <image>Un violon sur le toit.jpg</image>
     <image kind="stage-photo" credit="E. Darbellay" url="https://orsieres.ch/wp-content/uploads/2020/03/03-septembre-5.pdf">Un violon sur le toit 2.jpg</image>
@@ -4265,7 +4265,7 @@ Conception affiche :        Bram Dauw
     <actor>Circo Aero</actor>
     <actor>Les Objets Volants</actor>
     <rating>4.5</rating>
-    <comments>Nouveau cirque.</comments>
+    <comments lang="fr">Nouveau cirque.</comments>
     <image derived="blurred" from="Espresso.jpg">Espresso (blurred).jpg</image>
     <image kind="stage-photo" credit="Heli Sorjonen" url="https://sirkusinfo.fi/en/circus-in-finland/sirkka-database/show/?work_id=80">Espresso.jpg</image>
     <image kind="stage-photo" url="https://lesobjetsvolants.com/espresso?l=en">Espresso 2.jpg</image>
@@ -4299,7 +4299,7 @@ Conception affiche :        Bram Dauw
     <person function="scenic design">Richard Hudson</person>
     <person function="lighting design">Donald Holder</person> -->
     <rating>5.25</rating>
-    <comments>Musical.</comments>
+    <comments lang="en">Musical.</comments>
     <image>The Lion King.png</image>
     <image kind="stage-photo" url="https://www.thelionking.co.uk/about-the-show">The Lion King 2.jpg</image>
     <image kind="stage-photo" url="https://www.thelionking.co.uk/about-the-show">The Lion King 3.jpg</image>
@@ -4684,7 +4684,7 @@ Conception affiche :        Bram Dauw
     <actor>Vincent Maye</actor>
     <actor>René Moser</actor>
     <actor>José Vogel</actor>
-    <comments>More information <a href="https://www.atelier-theatre-bagnes.ch/page6/page28/page28.html">here</a>.</comments>
+    <comments lang="en">More information <a href="https://www.atelier-theatre-bagnes.ch/page6/page28/page28.html">here</a>.</comments>
     <image derived="blurred" from="En Mon For Extérieur.jpg">En Mon For Extérieur (blurred).jpg</image>
     <image kind="stage-photo" credit="Le Nouvelliste" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20040410-01.2.15.11.1">En Mon For Extérieur.jpg</image>
     <image kind="stage-photo" credit="Le Nouvelliste" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE20040410-01.2.15.11.1">En Mon For Extérieur 2.jpg</image>
@@ -4782,7 +4782,7 @@ Conception affiche :        Bram Dauw
     <author>Simone Collet</author>
     <director>Gérard Demière</director>
     <rating/>
-    <comments>Possible dates: July 25-26, August 1, 2, 8, 9, or 15, 1986. Music by Anan Diepen.</comments>
+    <comments lang="en">Possible dates: July 25-26, August 1, 2, 8, 9, or 15, 1986. Music by Anan Diepen.</comments>
     <image>L'Ortie Sauvage.png</image>
     <image kind="stage-photo" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=GDM19860731-01.2.4">L'Ortie Sauvage 2.jpg</image>
     <image kind="stage-photo" url="https://www.e-newspaperarchives.ch/?a=d&amp;d=NVE19860731-01.2.40.13">L'Ortie Sauvage 3.jpg</image>

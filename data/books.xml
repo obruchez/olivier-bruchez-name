@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <books created="2006-08-20">
-    <introduction>A list of books I've read.</introduction>
+    <introduction lang="en">A list of books I've read.</introduction>
     <!-- TODO: replace links to Google Books with links to Goodreads -->
     <!-- <book>
         <date></date>
@@ -33,7 +33,7 @@
         <rating>4.75</rating>
         <url>https://fr.wikipedia.org/wiki/Le_Chevalier_inexistant</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Un livre à nouveau très "ludique" d'Italo Calvino qui propose, derrière des personnages presque amusants et un contexte de chevalerie, une réflexion sur les questions d'identité et de nos rôles dans la société.</comments>
+        <comments lang="fr">Un livre à nouveau très "ludique" d'Italo Calvino qui propose, derrière des personnages presque amusants et un contexte de chevalerie, une réflexion sur les questions d'identité et de nos rôles dans la société.</comments>
         <image>Le Chevalier inexistant.jpg</image>
     </book>
     <book>
@@ -44,7 +44,7 @@
         <rating>5.25</rating>
         <url>https://fr.wikipedia.org/wiki/Le_Horla</url>
         <notes description="Kindle highlights"></notes>
-        <comments>C'est court. C'est prenant. On ne sait pas où s'arrête la réalité et où commence la folie.</comments>
+        <comments lang="fr">C'est court. C'est prenant. On ne sait pas où s'arrête la réalité et où commence la folie.</comments>
         <image>Le Horla.jpg</image>
     </book>
     <book>
@@ -55,7 +55,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/Si_par_une_nuit_d%27hiver_un_voyageur</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Un roman qui en contient dix. L'auteur s'amuse avec le lecteur. C'est très ludique. Assez difficile à suivre, aussi. Peut-être qu'une seconde lecture pourrait m'être bénéfique.</comments>
+        <comments lang="fr">Un roman qui en contient dix. L'auteur s'amuse avec le lecteur. C'est très ludique. Assez difficile à suivre, aussi. Peut-être qu'une seconde lecture pourrait m'être bénéfique.</comments>
         <image>Si une nuit d'hiver un voyageur.jpg</image>
     </book>
     <book>
@@ -66,7 +66,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/La_Vie_devant_soi</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Une écriture singulière. Une histoire très prenante. On se laisse très rapidement emmener dans ce récit narré largement à la première personne par Momo.</comments>
+        <comments lang="fr">Une écriture singulière. Une histoire très prenante. On se laisse très rapidement emmener dans ce récit narré largement à la première personne par Momo.</comments>
         <image>La Vie devant soi.jpg</image>
     </book>
     <book>
@@ -77,7 +77,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/Le_K</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Un recueil d'une cinquantaine de nouvelles lu sur presque trois mois. Certaines d'entre elles auraient pu être des épisodes de <i>The Twilight Zone</i>. J'aime bien ce mélange de mystère, de légèreté, parfois presque d'humour. Certaines nouvelles sont au contraire inquiétantes, voire carrément tristes. J'ai particulièrement aimé <a href="https://fr.wikipedia.org/wiki/La_Tour_Eiffel"><i>La Tour Eiffel</i></a>, <a href="https://fr.wikipedia.org/wiki/L%27Ascenseur_(nouvelle)"><i>L'Ascenseur</i></a>, <a href="https://fr.wikipedia.org/wiki/Douce_Nuit_(nouvelle)"><i>Douce Nuit</i></a> et la série de neuf nouvelles à partir de <a href="https://fr.wikipedia.org/wiki/Voyage_aux_enfers_du_si%C3%A8cle"><i>Voyage aux enfers du siècle</i></a>.</comments>
+        <comments lang="fr">Un recueil d'une cinquantaine de nouvelles lu sur presque trois mois. Certaines d'entre elles auraient pu être des épisodes de <i>The Twilight Zone</i>. J'aime bien ce mélange de mystère, de légèreté, parfois presque d'humour. Certaines nouvelles sont au contraire inquiétantes, voire carrément tristes. J'ai particulièrement aimé <a href="https://fr.wikipedia.org/wiki/La_Tour_Eiffel"><i>La Tour Eiffel</i></a>, <a href="https://fr.wikipedia.org/wiki/L%27Ascenseur_(nouvelle)"><i>L'Ascenseur</i></a>, <a href="https://fr.wikipedia.org/wiki/Douce_Nuit_(nouvelle)"><i>Douce Nuit</i></a> et la série de neuf nouvelles à partir de <a href="https://fr.wikipedia.org/wiki/Voyage_aux_enfers_du_si%C3%A8cle"><i>Voyage aux enfers du siècle</i></a>.</comments>
         <image>Le K.jpg</image>
     </book>
     <book>
@@ -88,7 +88,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/Une_femme</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Une sorte de suite logique de <i>La Place</i>. Le style de ce roman est toutefois différent. Plus austère, peut-être ? Je suis personnellement touché par la fin de la vie de la mère d'Annie Ernaux. Il est difficile de ne pas faire un parallèle avec les personnes que l'on connaît et qui sont passées par là.</comments>
+        <comments lang="fr">Une sorte de suite logique de <i>La Place</i>. Le style de ce roman est toutefois différent. Plus austère, peut-être ? Je suis personnellement touché par la fin de la vie de la mère d'Annie Ernaux. Il est difficile de ne pas faire un parallèle avec les personnes que l'on connaît et qui sont passées par là.</comments>
         <image>Une femme.jpg</image>
     </book>
     <book>
@@ -99,7 +99,7 @@
         <rating>4.25</rating>
         <url>https://fr.wikipedia.org/wiki/Journal_d%27un_corps</url>
         <notes description="Kindle highlights"></notes>
-        <comments>C'est bien écrit, mais j'ai moins été fan du concept et des passages plus scatologiques ou érotiques, voire pornographiques. Je crois que mon prochain Pennac sera quelque chose d'un peu plus léger.</comments>
+        <comments lang="fr">C'est bien écrit, mais j'ai moins été fan du concept et des passages plus scatologiques ou érotiques, voire pornographiques. Je crois que mon prochain Pennac sera quelque chose d'un peu plus léger.</comments>
         <image>Journal d'un corps.jpg</image>
     </book>
     <book>
@@ -110,7 +110,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/La_Place</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Je découvre Annie Ernaux un peu par hasard. Je cherchais une lecture courte. <i>La Place</i> est un livre court, certes, mais aussi très prenant. J'aime beaucoup le style de l'auteur et également le thème biographique, l'histoire de ce père appartenant à un autre temps et ayant une personnalité toute autre que celle de sa fille.</comments>
+        <comments lang="fr">Je découvre Annie Ernaux un peu par hasard. Je cherchais une lecture courte. <i>La Place</i> est un livre court, certes, mais aussi très prenant. J'aime beaucoup le style de l'auteur et également le thème biographique, l'histoire de ce père appartenant à un autre temps et ayant une personnalité toute autre que celle de sa fille.</comments>
         <image>La Place.jpg</image>
     </book>
     <book>
@@ -121,7 +121,7 @@
         <rating>4.5</rating>
         <url>https://fr.wikipedia.org/wiki/La_Chatte_(roman)</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Uns lecture beaucoup plus facile que <i>Moderato cantabile</i>, qui m'a fait du bien. Cette rivalité femme/chatte est un peu surréaliste, mais fonctionne bien.</comments>
+        <comments lang="fr">Uns lecture beaucoup plus facile que <i>Moderato cantabile</i>, qui m'a fait du bien. Cette rivalité femme/chatte est un peu surréaliste, mais fonctionne bien.</comments>
         <image>La Chatte.jpg</image>
     </book>
     <book>
@@ -132,7 +132,7 @@
         <rating>3.5</rating>
         <url>https://fr.wikipedia.org/wiki/Moderato_cantabile</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Je ne suis apparemment pas fan de Marguerite Duras. Cela faisait longtemps que je ne m'étais pas ennuyé ainsi en lisant un livre. Je peux en reconnaître les qualités objectives, mais, dans la pratique, je n'ai eu aucun plaisir à le lire.</comments>
+        <comments lang="fr">Je ne suis apparemment pas fan de Marguerite Duras. Cela faisait longtemps que je ne m'étais pas ennuyé ainsi en lisant un livre. Je peux en reconnaître les qualités objectives, mais, dans la pratique, je n'ai eu aucun plaisir à le lire.</comments>
         <image>Moderato cantabile.jpg</image>
     </book>
     <book>
@@ -144,7 +144,7 @@
         <rating>3.75</rating>
         <url>https://www.goodreads.com/book/show/218372426</url>
         <notes description="Kindle highlights"></notes>
-        <comments>I read this book after hearing a conversation between Bregman and Sam Harris. I thought it might bring back some of my interest in effective altruism. In the end, the book is mostly a series of stories about people who did very ethical and impactful things in their lives. It doesn't really offer a clear method. How can we reconcile our modern lives - family, children, work - with more impactful actions? I still don't know. I guess one conclusion could be: don't let perfect be the enemy of good.</comments>
+        <comments lang="en">I read this book after hearing a conversation between Bregman and Sam Harris. I thought it might bring back some of my interest in effective altruism. In the end, the book is mostly a series of stories about people who did very ethical and impactful things in their lives. It doesn't really offer a clear method. How can we reconcile our modern lives - family, children, work - with more impactful actions? I still don't know. I guess one conclusion could be: don't let perfect be the enemy of good.</comments>
         <image>Moral Ambition.jpg</image>
     </book>
     <book>
@@ -155,7 +155,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/Le_D%C3%A9sert_des_Tartares</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Un excellent roman, à propos du temps qui passe, de l'attente, de la guerre (et de son absurdité) et, finalement, du sens de la vie. On pourrait même dire que c'est aussi un livre à propos de la crise de la quarantaine, un concept qui, j'imagine, n'est apparu que bien plus tard.</comments>
+        <comments lang="fr">Un excellent roman, à propos du temps qui passe, de l'attente, de la guerre (et de son absurdité) et, finalement, du sens de la vie. On pourrait même dire que c'est aussi un livre à propos de la crise de la quarantaine, un concept qui, j'imagine, n'est apparu que bien plus tard.</comments>
         <image>Le Désert des Tartares.jpg</image>
     </book>
     <book>
@@ -167,7 +167,7 @@
         <rating>4.5</rating>
         <url>https://en.wikipedia.org/wiki/The_Singularity_Is_Nearer</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Shorter than <i>The Singularity Is Near</i>. I'm not sure I learned anything new. I'm quite convinced that AI is on the path described by Kurzweil for a couple of decades now. Kurzweil predicts that AI will reach human intelligence by 2029. I'm still not sure about nanotechnology and nanobots, though. Kurzweil predicts that, in the 2030s, nanobots could enter our bodies, repair our cells, etc. This sounds exciting, but harder to believe, somehow.</comments>
+        <comments lang="en">Shorter than <i>The Singularity Is Near</i>. I'm not sure I learned anything new. I'm quite convinced that AI is on the path described by Kurzweil for a couple of decades now. Kurzweil predicts that AI will reach human intelligence by 2029. I'm still not sure about nanotechnology and nanobots, though. Kurzweil predicts that, in the 2030s, nanobots could enter our bodies, repair our cells, etc. This sounds exciting, but harder to believe, somehow.</comments>
         <image>The Singularity Is Nearer.jpg</image>
     </book>
     <book>
@@ -178,7 +178,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/Au_bonheur_des_ogres</url>
         <image>Au bonheur des ogres.jpg</image>
-        <comments>La deuxième (peut-être même troisième) fois que je lis ce livre de Pennac. J'avais oublié toute l'intrigue et l'explication finalement assez glauque derrière les explosions dans le magasin.</comments>
+        <comments lang="fr">La deuxième (peut-être même troisième) fois que je lis ce livre de Pennac. J'avais oublié toute l'intrigue et l'explication finalement assez glauque derrière les explosions dans le magasin.</comments>
 	</book>
      <book>
         <date>2024-12-15</date>
@@ -189,7 +189,7 @@
         <rating>3.5</rating>
         <url>https://www.goodreads.com/book/show/208432021</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Le second et probablement dernier livre de Le Breton que je lis. J'aurais probablement dû relire ce que j'avais pensé du premier livre que j'avais lu de lui... Ça se répète quand même beaucoup. On est dans la généralité. Il y a peu de nuances. Et surtout peu de pistes de réflexion, de solution. A part... marcher ?</comments>
+        <comments lang="fr">Le second et probablement dernier livre de Le Breton que je lis. J'aurais probablement dû relire ce que j'avais pensé du premier livre que j'avais lu de lui... Ça se répète quand même beaucoup. On est dans la généralité. Il y a peu de nuances. Et surtout peu de pistes de réflexion, de solution. A part... marcher ?</comments>
         <image>La fin de la conversation.jpg</image>
     </book>
 	<book>
@@ -200,7 +200,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/Comme_un_roman</url>
         <notes description="Kindle highlights"></notes>
-        <comments>C'est la première fois que je relis ce livre depuis 1996. C'est un bon rappel pour moi. Désacraliser la lecture, c'est important. J'ai trop tendance à vouloir lire "utile". Lire des classiques. Il faut que je me donne plus de liberté. C'est aussi l'occasion de lancer une réflexion à propos de notre fils de 6 ans, qui adore qu'on lui lise des livres. Il faut que nous trouvions un moyen de conserver ce rapport enthousiaste qu'il entretient avec les livres. Sans tomber dans les pièges que décrit Pennac (le dogme - "il faut lire").</comments>
+        <comments lang="fr">C'est la première fois que je relis ce livre depuis 1996. C'est un bon rappel pour moi. Désacraliser la lecture, c'est important. J'ai trop tendance à vouloir lire "utile". Lire des classiques. Il faut que je me donne plus de liberté. C'est aussi l'occasion de lancer une réflexion à propos de notre fils de 6 ans, qui adore qu'on lui lise des livres. Il faut que nous trouvions un moyen de conserver ce rapport enthousiaste qu'il entretient avec les livres. Sans tomber dans les pièges que décrit Pennac (le dogme - "il faut lire").</comments>
         <image>Comme un roman.jpg</image>
     </book>
     <book>
@@ -212,7 +212,7 @@
         <rating>4.5</rating>
         <url>https://fr.wikipedia.org/wiki/Les_Choses</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Le style de Perec (en tout cas dans ce livre, je ne connais pas les autres) est déconcertant. Il n'y a pas vraiment d'action, d'intrigue, presque uniquement des descriptions. Pas de dialogue non plus. Les longues énumérations sont fréquentes. Toute la partie consacrée à Sfax est spéciale également. Je l'ai lue/ressentie comme une sorte de rêve.</comments>
+        <comments lang="fr">Le style de Perec (en tout cas dans ce livre, je ne connais pas les autres) est déconcertant. Il n'y a pas vraiment d'action, d'intrigue, presque uniquement des descriptions. Pas de dialogue non plus. Les longues énumérations sont fréquentes. Toute la partie consacrée à Sfax est spéciale également. Je l'ai lue/ressentie comme une sorte de rêve.</comments>
         <image>Les Choses.jpg</image>
     </book>
     <book>
@@ -223,7 +223,7 @@
         <rating>4.5</rating>
         <url>https://fr.wikipedia.org/wiki/Bonjour_tristesse</url>
         <notes description="Kindle highlights"></notes>
-        <comments>J'étais familier avec le titre de ce roman, mais je n'en connaissais rien. Une lecture très prenante. Une belle écriture. Une histoire qui me touche néanmoins relativement peu.</comments>
+        <comments lang="fr">J'étais familier avec le titre de ce roman, mais je n'en connaissais rien. Une lecture très prenante. Une belle écriture. Une histoire qui me touche néanmoins relativement peu.</comments>
         <image>Bonjour tristesse.jpg</image>
     </book>
     <book>
@@ -234,7 +234,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/L%27Homme_qui_plantait_des_arbres</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Un très court récit. J'en avais besoin, après <i>Les Frères Karamazov</i>. Cela m'a aussi fait du bien de lire quelque chose d'aussi positif. C'est une parabole, mais l'idée même de planter des arbres, en soi, est captivante. Je devrais le faire aussi. Littéralement, comme figurativement.</comments>
+        <comments lang="fr">Un très court récit. J'en avais besoin, après <i>Les Frères Karamazov</i>. Cela m'a aussi fait du bien de lire quelque chose d'aussi positif. C'est une parabole, mais l'idée même de planter des arbres, en soi, est captivante. Je devrais le faire aussi. Littéralement, comme figurativement.</comments>
         <image>L'Homme qui plantait des arbres.jpg</image>
     </book>
     <book>
@@ -245,7 +245,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/Les_Fr%C3%A8res_Karamazov</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Un classique. Un long livre. Je dois admettre que j'ai eu un peu de peine à le lire. A coup de 10-15 minutes par soir, ça n'était pas suffisant. C'est vraiment lorsque j'ai commencé à dédier de plus grandes tranches de temps à ce livre que j'ai pu véritablement entrer dans le récit. La partie dédié au procès est captivante.</comments>
+        <comments lang="fr">Un classique. Un long livre. Je dois admettre que j'ai eu un peu de peine à le lire. A coup de 10-15 minutes par soir, ça n'était pas suffisant. C'est vraiment lorsque j'ai commencé à dédier de plus grandes tranches de temps à ce livre que j'ai pu véritablement entrer dans le récit. La partie dédié au procès est captivante.</comments>
         <image>Les Frères Karamazov.jpg</image>
     </book>
     <book>
@@ -257,7 +257,7 @@
         <rating>4.5</rating>
         <url>https://www.goodreads.com/book/show/56922622</url>
         <notes description="Kindle highlights"></notes>
-        <comments>There's a subtle relationship between suffering, meaning, and happiness. I still don't know what it is, but I guess this book is raising a few useful questions. To quote The Guardian: "Bloom endorses motivational pluralism: we're all a tangled mess of complicated drives and enthusiasms, and finding the sweet spot that includes just the right mix of suffering and value and satisfaction is, as the book's subtitle puts it, the "key to a good life"."</comments>
+        <comments lang="en">There's a subtle relationship between suffering, meaning, and happiness. I still don't know what it is, but I guess this book is raising a few useful questions. To quote The Guardian: "Bloom endorses motivational pluralism: we're all a tangled mess of complicated drives and enthusiasms, and finding the sweet spot that includes just the right mix of suffering and value and satisfaction is, as the book's subtitle puts it, the "key to a good life"."</comments>
         <image>The Sweet Spot.jpg</image>
     </book>
     <book>
@@ -268,7 +268,7 @@
         <rating>4.75</rating>
         <url>https://www.goodreads.com/book/show/60671823</url>
         <notes description="Kindle highlights"></notes>
-        <comments>It's difficult not to think about Disney's interpretation of the story. The book is quite different. Probably weirder.</comments>
+        <comments lang="en">It's difficult not to think about Disney's interpretation of the story. The book is quite different. Probably weirder.</comments>
         <image>Alice's Adventures in Wonderland.jpg</image>
     </book>
     <book>
@@ -280,7 +280,7 @@
         <rating>4.75</rating>
         <url>https://www.goodreads.com/book/show/61153739</url>
         <notes description="Kindle highlights"></notes>
-        <comments>I've been listening to Peter Attia's podcast for 4 years now. I like his rather conservative approach to longevity. My personal takeaway is that I should exercise way more and eat more protein.</comments>
+        <comments lang="en">I've been listening to Peter Attia's podcast for 4 years now. I like his rather conservative approach to longevity. My personal takeaway is that I should exercise way more and eat more protein.</comments>
         <image>Outlive.jpg</image>
     </book>
     <book>
@@ -292,7 +292,7 @@
         <rating>4.25</rating>
         <url>https://www.goodreads.com/book/show/52950915</url>
         <notes description="Kindle highlights"></notes>
-        <comments>I started reading Perkins' book after hearing him on Peter Attia's podcast. Basically, this is a rich guy telling other people to spend more money, earlier in life. He makes some good points, I guess. Invest in experiences and people. Don't plan to do too many things when you're retired, as people's health get worse rather quickly. He's not wrong, but those are not very original ideas. His most interesting idea is that you should really think about the rest of your life and how you're going to spend your money. And maybe - maybe! - you're saving too much money, even if you're not rich. Maybe. I'm not convinced, as I don't live on a yacht, but I'll think about it.</comments>
+        <comments lang="en">I started reading Perkins' book after hearing him on Peter Attia's podcast. Basically, this is a rich guy telling other people to spend more money, earlier in life. He makes some good points, I guess. Invest in experiences and people. Don't plan to do too many things when you're retired, as people's health get worse rather quickly. He's not wrong, but those are not very original ideas. His most interesting idea is that you should really think about the rest of your life and how you're going to spend your money. And maybe - maybe! - you're saving too much money, even if you're not rich. Maybe. I'm not convinced, as I don't live on a yacht, but I'll think about it.</comments>
         <image>Die With Zero.jpg</image>
     </book>
     <book>
@@ -304,7 +304,7 @@
         <rating>4.75</rating>
         <url>https://www.goodreads.com/book/show/25666050</url>
         <notes description="Kindle highlights"></notes>
-        <comments>I have a master in computer science, so I often think about the world in terms of algorithms. Some of them are useful on a day-to-day basis. Some of them are useful to better understand the world (so more in a philosophical way, almost). Some of the more advanced concepts coming from machine learning, for example. This book made me realize that there are more links than expected between computer science and the "real world".</comments>
+        <comments lang="en">I have a master in computer science, so I often think about the world in terms of algorithms. Some of them are useful on a day-to-day basis. Some of them are useful to better understand the world (so more in a philosophical way, almost). Some of the more advanced concepts coming from machine learning, for example. This book made me realize that there are more links than expected between computer science and the "real world".</comments>
         <image>Algorithms to Live by.jpg</image>
     </book>
     <book>
@@ -315,7 +315,7 @@
         <rating>5.25</rating>
         <url>https://fr.wikipedia.org/wiki/Le_Dernier_Jour_d%27un_condamn%C3%A9</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Un livre absolument fascinant et en avance sur son temps, puisqu'il a fallu attendre presque 150 ans pour que la peine de mort soit enfin abolie en France.</comments>
+        <comments lang="fr">Un livre absolument fascinant et en avance sur son temps, puisqu'il a fallu attendre presque 150 ans pour que la peine de mort soit enfin abolie en France.</comments>
         <image>Le Dernier Jour d’un condamné.jpg</image>
     </book>
     <book>
@@ -326,7 +326,7 @@
         <rating>3.5</rating>
         <url>https://en.wikipedia.org/wiki/So_Long,_and_Thanks_for_All_the_Fish</url>
         <notes description="Kindle highlights"></notes>
-        <comments>Surprisingly quite boring compared to the previous books in the <i>The Hitchhiker's Guide to the Galaxy</i> franchise.</comments>
+        <comments lang="en">Surprisingly quite boring compared to the previous books in the <i>The Hitchhiker's Guide to the Galaxy</i> franchise.</comments>
         <image>So Long, and Thanks for All the Fish.jpg</image>
     </book>
     <book>
@@ -338,7 +338,7 @@
         <rating>4.75</rating>
         <url>https://www.goodreads.com/book/show/25744928</url>
         <notes description="Kindle highlights"></notes>
-        <comments>An important book at this point in my life. I've been implementing Getting Things Done (GTD) for more than 15 years now and I think I've come to terms with the idea that our time is limited (see <a href="https://olivier.bruchez.name/books#2022-01-29"><i>Four Thousand Weeks</i></a> and <a href="https://olivier.bruchez.name/books#2023-01-28"><i>Midlife</i></a>, for example). The logical conclusion is that we should have a clear set of priorities for all the domains/projects in our lives (e.g. it should be quite clear to anybody that health and the people you love should be at the top of your list) and that when you decide to do something, you should do it with intention and focus, hence the idea that deep work is important. As Newport explains in his book, deep work doesn't come without any effort. You have to decide that you want to work deeply and then make it possible to do it, with strategies such as time blocking, scheduling your days, quitting social networks, etc.</comments>
+        <comments lang="en">An important book at this point in my life. I've been implementing Getting Things Done (GTD) for more than 15 years now and I think I've come to terms with the idea that our time is limited (see <a href="https://olivier.bruchez.name/books#2022-01-29"><i>Four Thousand Weeks</i></a> and <a href="https://olivier.bruchez.name/books#2023-01-28"><i>Midlife</i></a>, for example). The logical conclusion is that we should have a clear set of priorities for all the domains/projects in our lives (e.g. it should be quite clear to anybody that health and the people you love should be at the top of your list) and that when you decide to do something, you should do it with intention and focus, hence the idea that deep work is important. As Newport explains in his book, deep work doesn't come without any effort. You have to decide that you want to work deeply and then make it possible to do it, with strategies such as time blocking, scheduling your days, quitting social networks, etc.</comments>
         <image>Deep Work.jpg</image>
     </book>
     <book>
@@ -350,7 +350,7 @@
         <rating>4.75</rating>
         <url>https://books.google.com/books?id=fvSnDgAAQBAJ</url>
         <notes description="Kindle highlights">Midlife (Kieran Setiya).md</notes>
-        <comments>A way better book than Christopher Hamilton's <i>Middle Age</i>, with some relatively actionable pieces of advice.</comments>
+        <comments lang="en">A way better book than Christopher Hamilton's <i>Middle Age</i>, with some relatively actionable pieces of advice.</comments>
         <image>Midlife.jpg</image>
     </book>
     <book>
@@ -362,7 +362,7 @@
         <rating>4.0</rating>
         <url>https://books.google.com/books?id=KKoVBgAAQBAJ</url>
         <notes description="Kindle highlights">The Like Switch (Jack Schafer &amp; Marvin Karlins).md</notes>
-        <comments>Part of this book contains useful tips to be more friendly to other people (nonverbal cues, showing empathy, etc.). The rest looks like a guide to become a spy.</comments>
+        <comments lang="en">Part of this book contains useful tips to be more friendly to other people (nonverbal cues, showing empathy, etc.). The rest looks like a guide to become a spy.</comments>
         <image>The Like Switch.jpg</image>
     </book>
     <book>
@@ -373,7 +373,7 @@
         <rating>4.5</rating>
         <url>https://en.wikipedia.org/wiki/Heaven_and_Hell_(essay)</url>
         <notes description="Kindle highlights">Heaven and Hell (Aldous Huxley).md</notes>
-        <comments>An essay included along with <i>The Doors of Perception</i>. I found it to be a bit more accessible.</comments>
+        <comments lang="en">An essay included along with <i>The Doors of Perception</i>. I found it to be a bit more accessible.</comments>
         <image>Heaven and Hell.jpg</image>
     </book>
     <book>
@@ -384,7 +384,7 @@
         <rating>4.0</rating>
         <url>https://en.wikipedia.org/wiki/The_Doors_of_Perception</url>
         <notes description="Kindle highlights">The Doors of Perception (Aldous Huxley).md</notes>
-        <comments>An intriguing book. A very intellectual take on a mescaline trip, among other topics. Again, I'm not a fan of Huxley's writing. I don't know why exactly.</comments>
+        <comments lang="en">An intriguing book. A very intellectual take on a mescaline trip, among other topics. Again, I'm not a fan of Huxley's writing. I don't know why exactly.</comments>
         <image>The Doors of Perception.jpg</image>
     </book>
     <book>
@@ -395,7 +395,7 @@
         <rating>4.0</rating>
         <url>https://en.wikipedia.org/wiki/Brave_New_World</url>
         <notes description="Kindle highlights">Brave New World (Aldous Huxley).md</notes>
-        <comments>It's a classic, but for some reasons I found it very hard to enjoy it. Maybe the vocabulary is harder to understand for non-native English readers than in most books? I don't know. I had to read a summary of the story half-way through to get an idea of what was happening.</comments>
+        <comments lang="en">It's a classic, but for some reasons I found it very hard to enjoy it. Maybe the vocabulary is harder to understand for non-native English readers than in most books? I don't know. I had to read a summary of the story half-way through to get an idea of what was happening.</comments>
         <image>Brave New World.jpg</image>
     </book>
     <book>
@@ -406,7 +406,7 @@
         <rating>5.25</rating>
         <url>https://fr.wikipedia.org/wiki/Le_Joueur_d%27%C3%A9checs</url>
         <notes description="Kindle highlights">Le Joueur d'échecs (Stefan Zweig).md</notes>
-        <comments>Un très court roman qui m'a vraiment tenu en haleine. Pratiquant la méditation, j'ai par contre été (un peu) amusé par le peu de tolérance à l'ennui du mystérieux personnage du joueur d'échec, pour qui le quotidien dans sa chambre d'hôtel était intolérable. Je ne dis pas que j'aurais été insensible au manque de divertissements, mais la manière dont il décrit ces moments-là m'interpelle.</comments>
+        <comments lang="fr">Un très court roman qui m'a vraiment tenu en haleine. Pratiquant la méditation, j'ai par contre été (un peu) amusé par le peu de tolérance à l'ennui du mystérieux personnage du joueur d'échec, pour qui le quotidien dans sa chambre d'hôtel était intolérable. Je ne dis pas que j'aurais été insensible au manque de divertissements, mais la manière dont il décrit ces moments-là m'interpelle.</comments>
         <image>Le Joueur d'échecs.jpg</image>
     </book>
     <book>
@@ -418,7 +418,7 @@
         <rating>4.25</rating>
         <url>https://en.wikipedia.org/wiki/Everything_Is_Fucked</url>
         <notes description="Kindle highlights">Everything Is Fucked (Mark Manson).md</notes>
-        <comments>Coming from quite a different angle (meditation, etc.), Sam Harris also thinks that hope is not as positive as we think. It's basically wanting things to be different than what they are, which is often actually a negative thing.</comments>
+        <comments lang="en">Coming from quite a different angle (meditation, etc.), Sam Harris also thinks that hope is not as positive as we think. It's basically wanting things to be different than what they are, which is often actually a negative thing.</comments>
         <image>Everything Is Fucked.jpg</image>
     </book>
     <book>
@@ -429,7 +429,7 @@
         <rating>5.0</rating>
         <url>https://en.wikipedia.org/wiki/Animal_Farm</url>
         <notes description="Kindle highlights">Animal Farm (George Orwell).md</notes>
-        <comments>Another (short) classic I hadn't read yet. I don't know why, but I expected it to be a book for children. I was pleasantly surprised to discover what it really is (i.e. a critique of political systems).</comments>
+        <comments lang="en">Another (short) classic I hadn't read yet. I don't know why, but I expected it to be a book for children. I was pleasantly surprised to discover what it really is (i.e. a critique of political systems).</comments>
         <image>Animal Farm.jpg</image>
     </book>
     <book>
@@ -440,7 +440,7 @@
         <rating>4.75</rating>
         <url>https://fr.wikipedia.org/wiki/Les_R%C3%AAveries_du_promeneur_solitaire</url>
         <notes description="Kindle highlights">Les Rêveries du promeneur solitaire (Jean-Jacques Rousseau).md</notes>
-        <comments>Ne connaissant rien à Rousseau, j'ai mis du temps à entrer dans cette œuvre, en particulier à cause des passages traitant de la persécution dont Rousseau disait être victime (on a rapidement l'impression qu'il y a là une certaine paranoïa). Les différents chapitres ("promenades") sont autant de thèmes distincts qui sont abordés et on se prend rapidement à un jeu qui consiste à se demander de quoi Rousseau va ensuite parler. Éléments biographiques, retraite sur l'Île Saint-Pierre, réflexions philosophiques (qu'est-ce que le mensonge ?), passion pour la nature et la botanique, etc. sont autant de sujets abordés.</comments>
+        <comments lang="fr">Ne connaissant rien à Rousseau, j'ai mis du temps à entrer dans cette œuvre, en particulier à cause des passages traitant de la persécution dont Rousseau disait être victime (on a rapidement l'impression qu'il y a là une certaine paranoïa). Les différents chapitres ("promenades") sont autant de thèmes distincts qui sont abordés et on se prend rapidement à un jeu qui consiste à se demander de quoi Rousseau va ensuite parler. Éléments biographiques, retraite sur l'Île Saint-Pierre, réflexions philosophiques (qu'est-ce que le mensonge ?), passion pour la nature et la botanique, etc. sont autant de sujets abordés.</comments>
         <image>Les Rêveries du promeneur solitaire.jpg</image>
     </book>
     <book>
@@ -452,7 +452,7 @@
         <rating>4.25</rating>
         <url>https://books.google.com/books?id=9ty-zQEACAAJ</url>
         <notes description="Kindle highlights">Wanting (Luke Burgis).md</notes>
-        <comments>A book about <a href="https://en.wikipedia.org/wiki/Mimetic_theory">mimetic theory</a>.</comments>
+        <comments lang="en">A book about <a href="https://en.wikipedia.org/wiki/Mimetic_theory">mimetic theory</a>.</comments>
         <image>Wanting.jpg</image>
     </book>
     <book>
@@ -464,7 +464,7 @@
         <rating>4.5</rating>
         <url>https://books.google.com/books?id=FjHIAAAACAAJ</url>
         <notes description="Kindle highlights">Jacques et son maître (Milan Kundera).md</notes>
-        <comments>Une variation, au sens musical du terme, de <i>Jacques le Fataliste et son maître</i>, l'un des romans préférés de Kundera. Avec cette pièce de théâtre, plutôt divertissante, j'ai terminé de lire les oeuvres "officielles" de Kundera, c'est-à-dire les oeuvres qu'il reconnaît lui-même comme dignes d'intérêt, le reste n'ayant pas été réédité ou traduit. Je suis prêt pour le prochain livre de Kundera, qu'il est, je l'espère, en train d'écrire malgré son âge avancé.</comments>
+        <comments lang="fr">Une variation, au sens musical du terme, de <i>Jacques le Fataliste et son maître</i>, l'un des romans préférés de Kundera. Avec cette pièce de théâtre, plutôt divertissante, j'ai terminé de lire les oeuvres "officielles" de Kundera, c'est-à-dire les oeuvres qu'il reconnaît lui-même comme dignes d'intérêt, le reste n'ayant pas été réédité ou traduit. Je suis prêt pour le prochain livre de Kundera, qu'il est, je l'espère, en train d'écrire malgré son âge avancé.</comments>
         <image>Jacques et son maître.jpg</image>
     </book>
     <book>
@@ -476,7 +476,7 @@
         <rating>5.0</rating>
         <url>https://books.google.com/books?id=WFP2DwAAQBAJ</url>
         <notes description="Kindle highlights">Four Thousand Weeks (Oliver Burkeman).md</notes>
-        <comments>This is a book I <i>really</i> needed to read right now. I tend to commit to too many projects, without completing any of them, which causes anxiety/stress. Life is short/finite. We all have too many things to do compared to the time we have, so we have to get our priorities straight and commit to one important project at a time.</comments>
+        <comments lang="en">This is a book I <i>really</i> needed to read right now. I tend to commit to too many projects, without completing any of them, which causes anxiety/stress. Life is short/finite. We all have too many things to do compared to the time we have, so we have to get our priorities straight and commit to one important project at a time.</comments>
         <image>Four Thousand Weeks.jpg</image>
     </book>
     <book>
@@ -487,7 +487,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/L%27Immortalit%C3%A9</url>
         <notes description="Kindle highlights">L'Immortalité (Milan Kundera).md</notes>
-        <comments>Un roman rempli de thèmes qui me touchent : la musique, la pollution sonore (les motos, etc.), la pollution visuelle (les voitures dans les villes), le concept de chemin (qui permet une forme de méditation en marche) vs celui de route (qui permet d'aller d'un point A à un point B), vivre vs être (encore un appel à la méditation au sens moderne du terme, bien que Kundera ne semble pas très familier avec le concept), etc. Kundera oppose toujours assez naïvement la "grande musique" (i.e. la musique classique) et la "musique rock". C'est son côté vieux con, qui me plaît bien, au final. Je prends encore une fois conscience que les romans de Kundera sont difficiles à résumer. Les personnages se croisent. Le récit n'est pas linéaire. Les parenthèses sont nombreuses. Chacune d'entre elle est l'occasion de s'arrêter, de se questionner, de contempler. Oui, il y a définitivement un appel à la méditation et à la contemplation chez Kundera.</comments>
+        <comments lang="fr">Un roman rempli de thèmes qui me touchent : la musique, la pollution sonore (les motos, etc.), la pollution visuelle (les voitures dans les villes), le concept de chemin (qui permet une forme de méditation en marche) vs celui de route (qui permet d'aller d'un point A à un point B), vivre vs être (encore un appel à la méditation au sens moderne du terme, bien que Kundera ne semble pas très familier avec le concept), etc. Kundera oppose toujours assez naïvement la "grande musique" (i.e. la musique classique) et la "musique rock". C'est son côté vieux con, qui me plaît bien, au final. Je prends encore une fois conscience que les romans de Kundera sont difficiles à résumer. Les personnages se croisent. Le récit n'est pas linéaire. Les parenthèses sont nombreuses. Chacune d'entre elle est l'occasion de s'arrêter, de se questionner, de contempler. Oui, il y a définitivement un appel à la méditation et à la contemplation chez Kundera.</comments>
         <image>L'Immortalité.jpg</image>
     </book> 
     <book>
@@ -498,7 +498,7 @@
         <rating>4.75</rating>
         <url>https://fr.wikipedia.org/wiki/Fahrenheit_451</url>
         <notes description="Kindle highlights">Fahrenheit 451 (Ray Bradbury).md</notes>
-        <comments>A classic I hadn't read yet. I don't know why, but it evoked eerie and dream-like images in my mind, instead of futuristic ones. I could see David Lynch working on an adaptation. Strangely, it was François Truffaut who directed <a href="https://www.imdb.com/title/tt0060390/">an adaptation of it in 1966</a>, which I'll probably see soon, out of curiosity.</comments>
+        <comments lang="en">A classic I hadn't read yet. I don't know why, but it evoked eerie and dream-like images in my mind, instead of futuristic ones. I could see David Lynch working on an adaptation. Strangely, it was François Truffaut who directed <a href="https://www.imdb.com/title/tt0060390/">an adaptation of it in 1966</a>, which I'll probably see soon, out of curiosity.</comments>
         <image>Fahrenheit 451.jpg</image>
     </book>
     <book>
@@ -509,7 +509,7 @@
         <rating>5.25</rating>
         <url>https://fr.wikipedia.org/wiki/Le_Nom_de_la_rose_(roman)</url>
         <notes description="Kindle highlights">Le Nom de la rose (Umberto Eco).md</notes>
-        <comments>I watched the movie a long time ago (probably in the 90s). I still remember some aspects of it, which influenced my reading (e.g. picturing William of Baskerville as Sean Connery...). The book itself is brilliant, full of long parts about specific elements, such as a dream Adso had, inspired by the Coena Cypriani, which I really liked (it's very Rabelaisesque at times). Probably a book I'll read again in the future.</comments>
+        <comments lang="en">I watched the movie a long time ago (probably in the 90s). I still remember some aspects of it, which influenced my reading (e.g. picturing William of Baskerville as Sean Connery...). The book itself is brilliant, full of long parts about specific elements, such as a dream Adso had, inspired by the Coena Cypriani, which I really liked (it's very Rabelaisesque at times). Probably a book I'll read again in the future.</comments>
         <image>Le Nom de la rose.jpg</image>
     </book> 
     <book>
@@ -520,7 +520,7 @@
         <rating>5.25</rating>
         <url>https://books.google.com/books?id=zJ4qEAAAQBAJ</url>
         <notes description="Kindle highlights">Prince and the Parade and Sign O' The Times Era Studio Sessions - 1985 and 1986 (Duane Tudahl).md</notes>
-        <comments>A brilliant book, even better than the previous one. I could almost copy-paste my comments for the book about 1983-84. At the time, I concluded: "He was a really hard-working artist." Yes, Prince was a genius, but he was also very lonely. And weird. It's quite obvious that he worked so much because he didn't really know what to do when not playing music. I hope more books will be released, especially about the 1987-88 years.</comments>
+        <comments lang="en">A brilliant book, even better than the previous one. I could almost copy-paste my comments for the book about 1983-84. At the time, I concluded: "He was a really hard-working artist." Yes, Prince was a genius, but he was also very lonely. And weird. It's quite obvious that he worked so much because he didn't really know what to do when not playing music. I hope more books will be released, especially about the 1987-88 years.</comments>
         <image>Prince and the Parade and Sign O' The Times Era Studio Sessions - 1985 and 1986.jpg</image>
     </book>
     <book>
@@ -532,7 +532,7 @@
         <rating>4.0</rating>
         <url>https://books.google.com/books?id=2yWHDwAAQBAJ</url>
         <notes description="Kindle highlights">Radical Compassion (Tara Brach).md</notes>
-        <comments>I'm quite convinced by the <a href="https://www.tarabrach.com/rain-practice-radical-compassion/">RAIN method</a> described in this book, which itself was quite average (i.e. too long for the actual amount of information it contains).</comments>
+        <comments lang="en">I'm quite convinced by the <a href="https://www.tarabrach.com/rain-practice-radical-compassion/">RAIN method</a> described in this book, which itself was quite average (i.e. too long for the actual amount of information it contains).</comments>
         <image>Radical Compassion.jpg</image>
     </book>
     <book>
@@ -544,7 +544,7 @@
         <rating>5.0</rating>
         <url>https://books.google.com/books?id=7BC3rQEACAAJ</url>
         <notes description="Kindle highlights">Consolations (David Whyte).md</notes>
-        <comments>My second David Whyte collection. I really like his writing. I'm also currently listening to him reading his essays in Sam Harris' Waking Up app.</comments>
+        <comments lang="en">My second David Whyte collection. I really like his writing. I'm also currently listening to him reading his essays in Sam Harris' Waking Up app.</comments>
         <image>Consolations.jpg</image>
     </book>
     <book>
@@ -555,7 +555,7 @@
         <rating>5.0</rating>
         <url>https://en.wikipedia.org/wiki/Stories_of_Your_Life_and_Others</url>
         <notes description="Kindle highlights">Stories of Your Life and Others (Ted Chiang).md</notes>
-        <comments>Another excellent short stories collection. The movie <i>Arrival</i>, which I really like, was based on one of those stories. The only frustrating thing is that I've now apparently read pretty much everything Ted Chiang ever wrote...</comments>
+        <comments lang="en">Another excellent short stories collection. The movie <i>Arrival</i>, which I really like, was based on one of those stories. The only frustrating thing is that I've now apparently read pretty much everything Ted Chiang ever wrote...</comments>
         <image>Stories of Your Life and Others.jpg</image>
     </book>
     <book>
@@ -567,7 +567,7 @@
         <rating>4.25</rating>
         <url>https://books.google.com/books?id=gLT1twEACAAJ</url>
         <notes description="Kindle highlights">The Joys and Sorrows of Parenting (The School of Life).md</notes>
-        <comments>A bit too short/light, but not bad. I should probably read some of those essays again from time to time.</comments>
+        <comments lang="en">A bit too short/light, but not bad. I should probably read some of those essays again from time to time.</comments>
         <image>The Joys and Sorrows of Parenting.jpg</image>
     </book>
     <book>
@@ -578,7 +578,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/La_vie_est_ailleurs</url>
         <notes description="Kindle highlights">La vie est ailleurs (Milan Kundera).md</notes>
-        <comments>J'ai lu ce livre il y a 21 ans. Je ne m'en souvenais quasiment plus du tout. Un roman réussi à propos de la poésie, du communisme, de l'art, de la politique, de l'amour (y compris maternel), etc. J'ai bien aimé les passages oniriques, en particulier au début. Ce mélange rêve/réalité - qu'est-ce que la réalité ? - est aussi un thème/style que j'apprécie chez David Lynch.</comments>
+        <comments lang="fr">J'ai lu ce livre il y a 21 ans. Je ne m'en souvenais quasiment plus du tout. Un roman réussi à propos de la poésie, du communisme, de l'art, de la politique, de l'amour (y compris maternel), etc. J'ai bien aimé les passages oniriques, en particulier au début. Ce mélange rêve/réalité - qu'est-ce que la réalité ? - est aussi un thème/style que j'apprécie chez David Lynch.</comments>
         <image>La vie est ailleurs.jpg</image>
     </book> 
     <book>
@@ -589,7 +589,7 @@
         <rating>3.0</rating>
         <url>https://castaliafoundation.com/</url>
         <notes description="Kindle highlights">MDMA solo (Phoenix Kaspian).md</notes>
-        <comments>This was a weird read. There are some good things in this book, obviously inspired by the Internal Family System (IFS) model and <i>Self-Therapy</i> book, but it sounds like it was written by someone who's really paranoid and anti-authority.</comments>
+        <comments lang="en">This was a weird read. There are some good things in this book, obviously inspired by the Internal Family System (IFS) model and <i>Self-Therapy</i> book, but it sounds like it was written by someone who's really paranoid and anti-authority.</comments>
         <image>MDMA solo.jpg</image>
     </book>
     <book>
@@ -600,7 +600,7 @@
         <rating>5.0</rating>
         <url>https://en.wikipedia.org/wiki/Exhalation:_Stories</url>
         <notes description="Kindle highlights">Exhalation - Stories (Ted Chiang).md</notes>
-        <comments>I discovered Ted Chiang thanks to the Very Bad Wizards podcast. This is the kind of science fiction I like. I've already bought another collection, <i>Stories of Your Life and Others</i>.</comments>
+        <comments lang="en">I discovered Ted Chiang thanks to the Very Bad Wizards podcast. This is the kind of science fiction I like. I've already bought another collection, <i>Stories of Your Life and Others</i>.</comments>
         <image>Exhalation - Stories.jpg</image>
     </book>
     <book>
@@ -611,7 +611,7 @@
         <rating>4.75</rating>
         <url>https://fr.wikipedia.org/wiki/La_Valse_aux_adieux</url>
         <notes description="Kindle highlights">La Valse aux adieux (Milan Kundera).md</notes>
-        <comments>J'ai eu un peu de peine à entrer dans ce roman. Puis on se laisse emmener par ces destins croisés, par ces personnages dont la destinée leur échappe.</comments>
+        <comments lang="fr">J'ai eu un peu de peine à entrer dans ce roman. Puis on se laisse emmener par ces destins croisés, par ces personnages dont la destinée leur échappe.</comments>
         <image>La Valse aux adieux.jpg</image>
     </book> 
     <book>
@@ -623,7 +623,7 @@
         <rating>4.5</rating>
         <url>https://en.wikipedia.org/wiki/Lifespan:_Why_We_Age_%E2%80%93_and_Why_We_Don%27t_Have_To</url>
         <notes description="Kindle highlights">Lifespan (David Andrew Sinclair).md</notes>
-        <comments>I was already familiar with David's ideas and discoveries. You basically just need to watch a few YouTube videos to learn about them. I was especially curious about his views on how humanity will have to adapt to longer lifespans/healthspans and that part of the book somewhat disappointed me. Not all my concerns were addressed. In particular, automation/machine learning and the facts that a lot of jobs will really disappear at some point, without new jobs to replace them, the need for some form of universal basic income, and the fact that, mathematically, even if we still die, the world population will really become problematic at some point if we keep having children (maybe not in 100 or 200 years, but still). I recently heard David in a podcast briefly mention the fact that human beings will have to find a way to go to other planets in the future (or something to that effect). I guess that's what I expected to read in his book. But he wanted to stay optimistic, so he focused on the near-term future, I guess.</comments>
+        <comments lang="en">I was already familiar with David's ideas and discoveries. You basically just need to watch a few YouTube videos to learn about them. I was especially curious about his views on how humanity will have to adapt to longer lifespans/healthspans and that part of the book somewhat disappointed me. Not all my concerns were addressed. In particular, automation/machine learning and the facts that a lot of jobs will really disappear at some point, without new jobs to replace them, the need for some form of universal basic income, and the fact that, mathematically, even if we still die, the world population will really become problematic at some point if we keep having children (maybe not in 100 or 200 years, but still). I recently heard David in a podcast briefly mention the fact that human beings will have to find a way to go to other planets in the future (or something to that effect). I guess that's what I expected to read in his book. But he wanted to stay optimistic, so he focused on the near-term future, I guess.</comments>
         <image>Lifespan.jpg</image>
     </book>
     <book>
@@ -635,7 +635,7 @@
         <rating>3.5</rating>
         <url>https://www.goodreads.com/book/show/52431581-the-art-of-living</url>
         <notes description="Kindle highlights">The Art of Living (Youssef El Baba).md</notes>
-        <comments>This book convinced me that it's time to migrate from my current system (based on G Suite) to a more specific tool (maybe Omnifocus - I was not convinced by 2Do).</comments>
+        <comments lang="en">This book convinced me that it's time to migrate from my current system (based on G Suite) to a more specific tool (maybe Omnifocus - I was not convinced by 2Do).</comments>
         <image>The Art of Living.jpg</image>
     </book>
     <book>
@@ -647,7 +647,7 @@
         <rating>4.5</rating>
         <url>https://en.wikipedia.org/wiki/A_Brief_History_of_Time</url>
         <notes description="Kindle highlights">A Brief History of Time (Stephen Hawking).md</notes>
-        <comments>I don't know why, but I expected something overly-simplified (not to say dumbed-down). Something I could understand. :) I was somewhat surprised to discover that this book tries to explain very hard concepts in a relatively simple way, which still leads to... a complex book with very complex concepts. I don't think you could say it's highly accessible. Which makes me wonder whether anybody could do better than Hawking. I'm not saying he failed. Popularizing science is really hard. I'm just saying I was a bit disappointed.</comments>
+        <comments lang="en">I don't know why, but I expected something overly-simplified (not to say dumbed-down). Something I could understand. :) I was somewhat surprised to discover that this book tries to explain very hard concepts in a relatively simple way, which still leads to... a complex book with very complex concepts. I don't think you could say it's highly accessible. Which makes me wonder whether anybody could do better than Hawking. I'm not saying he failed. Popularizing science is really hard. I'm just saying I was a bit disappointed.</comments>
         <image>A Brief History of Time.jpg</image>
     </book>
     <book>
@@ -658,7 +658,7 @@
         <rating>4.75</rating>
         <url>https://fr.wikipedia.org/wiki/L%27Identit%C3%A9</url>
         <notes description="Kindle highlights">L'Identité (Milan Kundera).md</notes>
-        <comments>Étrange passage de la réalité au rêve, autour de la thématique de l'identité et de ses frontières. L'essai suivant le texte est très éclairant.</comments>
+        <comments lang="fr">Étrange passage de la réalité au rêve, autour de la thématique de l'identité et de ses frontières. L'essai suivant le texte est très éclairant.</comments>
         <image>L'Identité.jpg</image>
     </book>
     <book>
@@ -669,7 +669,7 @@
         <rating>4.5</rating>
         <url>https://en.wikipedia.org/wiki/The_Carpet_People</url>
         <notes description="Kindle highlights">The Carpet People (Terry Pratchett).md</notes>
-        <comments>My first book by Terry Pratchett. I've heard a lot about him, but I'm not sure if I'm a fan of his style (granted, this is probably not his most representative book).</comments>
+        <comments lang="en">My first book by Terry Pratchett. I've heard a lot about him, but I'm not sure if I'm a fan of his style (granted, this is probably not his most representative book).</comments>
         <image>The Carpet People.jpg</image>
     </book>
     <book>
@@ -680,7 +680,7 @@
         <rating>4.75</rating>
         <url>https://en.wikipedia.org/wiki/Life,_the_Universe_and_Everything</url>
         <notes description="Kindle highlights">Life, the Universe and Everything (Douglas Adams).md</notes>
-        <comments>I particularly liked the part where Arthur discovered he could fly.</comments>
+        <comments lang="en">I particularly liked the part where Arthur discovered he could fly.</comments>
         <image>Life, the Universe and Everything.jpg</image>
     </book>
     <book>
@@ -691,7 +691,7 @@
         <rating>3.5</rating>
         <url>https://fr.wikipedia.org/wiki/Capitale_de_la_douleur</url>
         <notes description="Kindle highlights">Capitale de la douleur (Paul Éluard).md</notes>
-        <comments>C'est certainement très bon, mais ça ne m'a absolument pas touché. Je dois manquer des clés nécessaires pour comprendre ce genre de poésie.</comments>
+        <comments lang="fr">C'est certainement très bon, mais ça ne m'a absolument pas touché. Je dois manquer des clés nécessaires pour comprendre ce genre de poésie.</comments>
         <image>Capitale de la douleur.jpg</image>
     </book>
     <book>
@@ -702,7 +702,7 @@
         <rating>4.5</rating>
         <url>https://fr.wikipedia.org/wiki/Une_rencontre</url>
         <notes description="Kindle highlights">Une rencontre (Milan Kundera).md</notes>
-        <comments><i>Une rencontre</i> ou <i>Si Milan Kundera avait un blog</i>... Kundera parle de compositeurs, peintres et écrivains/romanciers qui l'ont influencé. C'est toujours très bien écrit, mais ça m'a moins touché, ne connaissant pas la plupart des artistes qu'il mentionne.</comments>
+        <comments lang="fr"><i>Une rencontre</i> ou <i>Si Milan Kundera avait un blog</i>... Kundera parle de compositeurs, peintres et écrivains/romanciers qui l'ont influencé. C'est toujours très bien écrit, mais ça m'a moins touché, ne connaissant pas la plupart des artistes qu'il mentionne.</comments>
         <image>Une rencontre.jpg</image>
     </book>
     <book>
@@ -713,7 +713,7 @@
         <rating>4.75</rating>
         <url>https://books.google.com/books?id=2cq2ywEACAAJ</url>
         <notes description="Kindle highlights">David Whyte - Essentials (David Whyte).md</notes>
-        <comments>I discovered David Whyte in February 2020. I liked his discussion with Sam Harris on the Making Sense podcast. This is the kind of poetry I like. I think.</comments>
+        <comments lang="en">I discovered David Whyte in February 2020. I liked his discussion with Sam Harris on the Making Sense podcast. This is the kind of poetry I like. I think.</comments>
         <image>David Whyte - Essentials.jpg</image>
     </book>
     <book>
@@ -724,7 +724,7 @@
         <rating>5.25</rating>
         <url>https://fr.wikipedia.org/wiki/Jacques_le_Fataliste_et_son_ma%C3%AEtre</url>
         <notes description="Kindle highlights">Jacques le Fataliste et son maître (Denis Diderot).md</notes>
-        <comments>C'est un hasard, mais c'est une œuvre très similaire à <i>Candide</i>, à savoir un "classique pas du tout ennuyeux", très libre dans sa structure (interruptions répétées des récits, discussions imaginaires entre l'auteur et le lecteur, etc.). On est encore relativement proche de Rabelais. Ça se lit très facilement. C'est à la fois léger et intelligent.</comments>
+        <comments lang="fr">C'est un hasard, mais c'est une œuvre très similaire à <i>Candide</i>, à savoir un "classique pas du tout ennuyeux", très libre dans sa structure (interruptions répétées des récits, discussions imaginaires entre l'auteur et le lecteur, etc.). On est encore relativement proche de Rabelais. Ça se lit très facilement. C'est à la fois léger et intelligent.</comments>
         <image>Jacques le Fataliste et son maître.jpg</image>
     </book>
     <book>
@@ -735,7 +735,7 @@
         <rating>4.0</rating>
         <url>https://en.wikipedia.org/wiki/The_Great_Gatsby</url>
         <notes description="Kindle highlights">The Great Gatsby (F. Scott Fitzgerald).md</notes>
-        <comments>I saw the 2013 movie and really liked it. The book is a classic, but it didn't manage to impress me as much.</comments>
+        <comments lang="en">I saw the 2013 movie and really liked it. The book is a classic, but it didn't manage to impress me as much.</comments>
         <image>The Great Gatsby.jpg</image>
     </book>
     <book>
@@ -747,7 +747,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/Madame_Bovary</url>
         <notes description="Kindle highlights">Madame Bovary (Gustave Flaubert).md</notes>
-        <comments>Un vrai classique, au sens où je me l'imagine. Comme <i>Candide</i>, je ne me souviens pas avoir étudié ce livre durant mes études. Je suis content de l'avoir lu avec le recul probablement nécessaire pour l'apprécier. Les longues descriptions typiques de Flaubert ne m'ont pas dérangé. Au contraire, j'ai trouvé son style plutôt impressionnant. Je ne m'étonne pas que l'écriture de cette œuvre ait nécessité plus de quatre ans de la vie de Flaubert.</comments>
+        <comments lang="fr">Un vrai classique, au sens où je me l'imagine. Comme <i>Candide</i>, je ne me souviens pas avoir étudié ce livre durant mes études. Je suis content de l'avoir lu avec le recul probablement nécessaire pour l'apprécier. Les longues descriptions typiques de Flaubert ne m'ont pas dérangé. Au contraire, j'ai trouvé son style plutôt impressionnant. Je ne m'étonne pas que l'écriture de cette œuvre ait nécessité plus de quatre ans de la vie de Flaubert.</comments>
         <image>Madame Bovary.jpg</image>
     </book>
     <book>
@@ -758,7 +758,7 @@
         <rating>5.0</rating>
         <url>https://en.wikipedia.org/wiki/And_Then_There_Were_None</url>
         <notes description="Kindle highlights">And Then There Were None (Agatha Christie).md</notes>
-        <comments>Crime novels are not my cup of tea and I'm not sure I will ever read another Agatha Christie books in my life, but I had a lot of fun reading <i>And Then There Were None</i>.</comments>
+        <comments lang="en">Crime novels are not my cup of tea and I'm not sure I will ever read another Agatha Christie books in my life, but I had a lot of fun reading <i>And Then There Were None</i>.</comments>
         <image>And Then There Were None.jpg</image>
     </book>
     <book>
@@ -769,7 +769,7 @@
         <rating>5.25</rating>
         <url>https://fr.wikipedia.org/wiki/Candide</url>
         <notes description="Kindle highlights">Candide (Voltaire).md</notes>
-        <comments>Un texte qui se lit très facilement. Je ne me souviens pas l'avoir étudié durant mes études, mais j'ai eu beaucoup de plaisir à le lire. Je le classerais dans la catégorie "classiques pas du tout ennuyeux".</comments>
+        <comments lang="fr">Un texte qui se lit très facilement. Je ne me souviens pas l'avoir étudié durant mes études, mais j'ai eu beaucoup de plaisir à le lire. Je le classerais dans la catégorie "classiques pas du tout ennuyeux".</comments>
         <image>Candide.jpg</image>
     </book>
     <book>
@@ -780,7 +780,7 @@
         <rating>4.5</rating>
         <url>https://fr.wikipedia.org/wiki/La_Lenteur</url>
         <notes description="Kindle highlights">La lenteur (Milan Kundera).md</notes>
-        <comments>J'avais déjà lu ce livre, mais je ne me souvenais absolument pas de l'histoire, à part la scène de la piscine. Kundera mène une réflexion sur le monde moderne et, en particulier, sur le rôle des <i>mass media</i> (c'était avant l'apparition d'internet) et celui de la vitesse / de la lenteur dans l'oubli / la mémoire et l'Histoire. Il fait un parallèle avec <a href="https://fr.wikipedia.org/wiki/Point_de_lendemain"><i>Point de lendemain</i></a> de Vivant Denon, démystifie un peu l'épicurisme (qui parle de plaisirs simples, pas de débauche, comme on pourrait le croire) et condamne ces "danseurs" qui font ce qu'on a appelé bien plus tard du <a href="https://en.wikipedia.org/wiki/Virtue_signalling"><i>virtue signalling</i></a>.</comments>
+        <comments lang="fr">J'avais déjà lu ce livre, mais je ne me souvenais absolument pas de l'histoire, à part la scène de la piscine. Kundera mène une réflexion sur le monde moderne et, en particulier, sur le rôle des <i>mass media</i> (c'était avant l'apparition d'internet) et celui de la vitesse / de la lenteur dans l'oubli / la mémoire et l'Histoire. Il fait un parallèle avec <a href="https://fr.wikipedia.org/wiki/Point_de_lendemain"><i>Point de lendemain</i></a> de Vivant Denon, démystifie un peu l'épicurisme (qui parle de plaisirs simples, pas de débauche, comme on pourrait le croire) et condamne ces "danseurs" qui font ce qu'on a appelé bien plus tard du <a href="https://en.wikipedia.org/wiki/Virtue_signalling"><i>virtue signalling</i></a>.</comments>
         <image>La Lenteur.jpg</image>
     </book>
     <book>
@@ -791,7 +791,7 @@
         <rating>4.5</rating>
         <url>https://books.google.com/books?id=g7OxpwAACAAJ</url>
         <notes description="Kindle highlights">How to Worry Less about Money (John Armstrong).md</notes>
-        <comments>Not a self-help book. Like <i>The Consolations of Philosophy</i>, it's a book that uses philosophy to give us a new perspective on a topic.</comments>
+        <comments lang="en">Not a self-help book. Like <i>The Consolations of Philosophy</i>, it's a book that uses philosophy to give us a new perspective on a topic.</comments>
         <image>How to Worry Less about Money.jpg</image>
     </book>
     <book>
@@ -801,7 +801,7 @@
         <publishingyear>2019</publishingyear>
         <rating>4.5</rating>
         <url>https://books.google.com/books?id=AWKSDwAAQBAJ</url>
-        <comments>Prince died a few months after starting to work on this project. It is what it is and I must say that Dan Piepenbring did a great job with what he had.</comments>
+        <comments lang="en">Prince died a few months after starting to work on this project. It is what it is and I must say that Dan Piepenbring did a great job with what he had.</comments>
         <image>The Beautiful Ones.jpg</image>
     </book>
     <book>
@@ -812,7 +812,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/L%27Art_du_roman</url>
         <notes description="Kindle highlights">L'art du roman (Milan Kundera).md</notes>
-        <comments>Un regard critique et sophistiqué de l'auteur sur son oeuvre, sur la structure de ses romans, sur le rôle du roman en général, sur le lien entre l'écriture et la musique, sur l'exercice compliqué de la traduction, etc.</comments>
+        <comments lang="fr">Un regard critique et sophistiqué de l'auteur sur son oeuvre, sur la structure de ses romans, sur le rôle du roman en général, sur le lien entre l'écriture et la musique, sur l'exercice compliqué de la traduction, etc.</comments>
         <image>L'Art du roman.jpg</image>
     </book>
     <book>
@@ -824,7 +824,7 @@
         <rating>4.5</rating>
         <url>https://books.google.com/books?id=Ny96Z7N_ihsC</url>
         <notes description="Kindle highlights">Self-Therapy (Jay Earley).md</notes>
-        <comments>At first, IFS kind of sounded like woo to me, but after a while, it started to make sense. I think I like this approach. It's almost like an algorithm. It's also somewhat related to meditation in general and to loving kindness meditation in particular. I'm going to try it.</comments>
+        <comments lang="en">At first, IFS kind of sounded like woo to me, but after a while, it started to make sense. I think I like this approach. It's almost like an algorithm. It's also somewhat related to meditation in general and to loving kindness meditation in particular. I'm going to try it.</comments>
         <image>Self-Therapy.jpg</image>
     </book>
     <book>
@@ -835,7 +835,7 @@
         <rating>4.0</rating>
         <url>https://fr.wikipedia.org/wiki/Po%C3%A8mes_saturniens</url>
         <notes description="Kindle highlights">Poèmes saturniens (Paul Verlaine).md</notes>
-        <comments>Je n'ai pas accroché. Je crois qu'il va falloir que je m'éloigne un peu des classiques pour que je trouve de la poésie qui me touche vraiment.</comments>
+        <comments lang="fr">Je n'ai pas accroché. Je crois qu'il va falloir que je m'éloigne un peu des classiques pour que je trouve de la poésie qui me touche vraiment.</comments>
         <image>Poèmes saturniens.jpg</image>
     </book>
     <book>
@@ -845,7 +845,7 @@
         <publishingyear>1915</publishingyear>
         <rating>5.25</rating>
         <url>https://fr.wikipedia.org/wiki/La_M%C3%A9tamorphose</url>
-        <comments>J'avais lu des extraits de ce livre en allemand il y a 25 ans, mais je crois ne l'avoir jamais lu en entier jusqu'à présent. Il s'agit ici de la première traduction, celle d'Alexandre Vialatte (apparemment problématique, mais tant pis). <i>La Métamorphose</i> est un texte très prenant, à la fois triste et révoltant, qui nous invite à un peu plus d'humanité.</comments>
+        <comments lang="fr">J'avais lu des extraits de ce livre en allemand il y a 25 ans, mais je crois ne l'avoir jamais lu en entier jusqu'à présent. Il s'agit ici de la première traduction, celle d'Alexandre Vialatte (apparemment problématique, mais tant pis). <i>La Métamorphose</i> est un texte très prenant, à la fois triste et révoltant, qui nous invite à un peu plus d'humanité.</comments>
         <image>La Métamorphose.jpg</image>
     </book>
     <book>
@@ -857,7 +857,7 @@
         <rating>4.75</rating>
         <url>https://books.google.com/books?id=4lB8DAAAQBAJ</url>
         <notes description="Kindle highlights">Happy (Derren Brown).md</notes>
-        <comments>A pretty good book about stoicism (mainly) and death. Reading <i>A Guide to the Good Life</i> by William B. Irvine was what led me to stoicism as a philosophy of life. <i>Happy</i> takes all those ideas from stoicism and confronts them with real life. It could have been shorter, but it's full of good advice. I guess it's a self-help book, but in the good sense of the word. Realizing that you can't control everything, that you have to prepare for death (both others' and your own), etc. is hard. So, yes, being happy is hard work. You can't just "think positively". That won't work. Bad things will happen. All the time. You have to learn how to react accordingly. The only thing I didn't agree with was Brown's argument that immortality would necessarily be boring. It kind of contradicts the fact that you can learn to not find anything boring (e.g. meditation). But this is a minor point.</comments>
+        <comments lang="en">A pretty good book about stoicism (mainly) and death. Reading <i>A Guide to the Good Life</i> by William B. Irvine was what led me to stoicism as a philosophy of life. <i>Happy</i> takes all those ideas from stoicism and confronts them with real life. It could have been shorter, but it's full of good advice. I guess it's a self-help book, but in the good sense of the word. Realizing that you can't control everything, that you have to prepare for death (both others' and your own), etc. is hard. So, yes, being happy is hard work. You can't just "think positively". That won't work. Bad things will happen. All the time. You have to learn how to react accordingly. The only thing I didn't agree with was Brown's argument that immortality would necessarily be boring. It kind of contradicts the fact that you can learn to not find anything boring (e.g. meditation). But this is a minor point.</comments>
         <image>Happy.jpg</image>
     </book>
     <book>
@@ -868,7 +868,7 @@
         <rating>5.0</rating>
         <url>https://en.wikipedia.org/wiki/The_Restaurant_at_the_End_of_the_Universe</url>
         <notes description="Kindle highlights">The Restaurant at the End of the Universe (Douglas Adams).md</notes>
-        <comments>A good sequel to <i>The Hitchhiker's Guide to the Galaxy</i>.</comments>
+        <comments lang="en">A good sequel to <i>The Hitchhiker's Guide to the Galaxy</i>.</comments>
         <image>The Restaurant at the End of the Universe.jpg</image>
     </book>
     <book>
@@ -880,7 +880,7 @@
         <rating>4.5</rating>
         <url>https://books.google.com/books?id=k4hRuwEACAAJ</url>
         <notes description="Kindle highlights">Conscious (Annaka Harris).md</notes>
-        <comments>A good summary of the problem of consciousness. And, yes, panpsychism is probably worth investigating.</comments>
+        <comments lang="en">A good summary of the problem of consciousness. And, yes, panpsychism is probably worth investigating.</comments>
         <image>Conscious.jpg</image>
     </book>
     <book>
@@ -891,7 +891,7 @@
         <rating>4.0</rating>
         <url>https://en.wikipedia.org/wiki/The_Consolations_of_Philosophy</url>
         <notes description="Kindle highlights">The Consolations of Philosophy (Alain de Botton).md</notes>
-        <comments>I was familiar with Alain de Botton's YouTube videos (<a href="https://www.youtube.com/user/schooloflifechannel">The School of Life</a>). I've never been completely convinced by his approach. Is this self-help? Pop philosophy? Something else? I don't know. I'm still not convinced.</comments>
+        <comments lang="en">I was familiar with Alain de Botton's YouTube videos (<a href="https://www.youtube.com/user/schooloflifechannel">The School of Life</a>). I've never been completely convinced by his approach. Is this self-help? Pop philosophy? Something else? I don't know. I'm still not convinced.</comments>
         <image>The Consolations of Philosophy.jpg</image>
     </book>
     <book>
@@ -902,7 +902,7 @@
         <rating>5.0</rating>
         <url>https://en.wikipedia.org/wiki/The_Ones_Who_Walk_Away_from_Omelas</url>
         <notes description="Kindle highlights">The Ones Who Walk Away from Omelas (Ursula K. Le Guin).md</notes>
-        <comments>A very short text. I read it after listening to the Very Bad Wizards episode about it. The vagueness of the story reminds me a bit of Jorge Luis Borges.</comments>
+        <comments lang="en">A very short text. I read it after listening to the Very Bad Wizards episode about it. The vagueness of the story reminds me a bit of Jorge Luis Borges.</comments>
         <image>The Ones Who Walk Away from Omelas.jpg</image>
     </book>
     <book>
@@ -913,7 +913,7 @@
         <rating>4.0</rating>
         <url>https://books.google.com/books?id=aOlMDwAAQBAJ</url>
         <notes description="Kindle highlights">It Doesn't Have to Be Crazy at Work (Jason Fried &amp; David Heinemeier Hansson).md</notes>
-        <comments>Not bad. It's like a collection of blog posts. Or a big advertisement for Basecamp. Anyway, a lot of the advice found in this book should be common sense. But it's not, unfortunately.</comments>
+        <comments lang="en">Not bad. It's like a collection of blog posts. Or a big advertisement for Basecamp. Anyway, a lot of the advice found in this book should be common sense. But it's not, unfortunately.</comments>
         <image>It Doesn't Have to Be Crazy at Work.jpg</image>
     </book> 
     <book>
@@ -925,7 +925,7 @@
         <rating>4.0</rating>
         <url>https://fr.wikipedia.org/wiki/Eccl%C3%A9siaste</url>
         <notes description="Kindle highlights">L'Ecclésiaste (Ernest Renan).md</notes>
-        <comments>Texte original et étude/commentaire d'Ernest Renan. Le livre en lui-même, faisant partie de la Bible, est court. Le commentaire est nettement plus long, mais pas vraiment "à mon goût". <a href="https://sites.libsyn.com/474285/episode-160-everything-is-meaningless-the-book-of-ecclesiastes">L'approche irrévérencieuse de Dave et Tamler du podcast Very Bad Wizards</a> correspondait plus à ma sensibilité (athée, donc).</comments>
+        <comments lang="fr">Texte original et étude/commentaire d'Ernest Renan. Le livre en lui-même, faisant partie de la Bible, est court. Le commentaire est nettement plus long, mais pas vraiment "à mon goût". <a href="https://sites.libsyn.com/474285/episode-160-everything-is-meaningless-the-book-of-ecclesiastes">L'approche irrévérencieuse de Dave et Tamler du podcast Very Bad Wizards</a> correspondait plus à ma sensibilité (athée, donc).</comments>
         <image>L'Ecclésiaste.jpg</image>
     </book> 
     <book>
@@ -936,7 +936,7 @@
         <rating>4.5</rating>
         <url>https://fr.wikipedia.org/wiki/Le_Livre_du_rire_et_de_l%27oubli</url>
         <notes description="Kindle highlights">Le Livre du rire et de l'oubli (Milan Kundera).md</notes>
-        <comments>Un livre de Kundera plus inégal, pour moi. On y trouve toujours des passages géniaux et ce mélange entre la fiction, l'essai et l'autobiographie. Et puis, il y a des moments plus confus. Plus étranges. Comme le passage de l'île aux enfants. Je crois que je comprends les éléments allégoriques, mais ça reste malsain. Tout du moins en contraste avec le reste du livre.</comments>
+        <comments lang="fr">Un livre de Kundera plus inégal, pour moi. On y trouve toujours des passages géniaux et ce mélange entre la fiction, l'essai et l'autobiographie. Et puis, il y a des moments plus confus. Plus étranges. Comme le passage de l'île aux enfants. Je crois que je comprends les éléments allégoriques, mais ça reste malsain. Tout du moins en contraste avec le reste du livre.</comments>
         <image>Le Livre du rire et de l'oubli.jpg</image>
     </book>
     <book>
@@ -948,7 +948,7 @@
         <rating>4.75</rating>
         <url>https://en.wikipedia.org/wiki/Why_We_Sleep</url>
         <notes description="Kindle highlights">Why We Sleep (Matthew Walker).md</notes>
-        <comments>Summary: we should all sleep more. Lack of sleep is bad for... pretty much everything. See also <a href="https://medlineplus.gov/magazine/issues/summer12/articles/summer12pg20.html">Tips for Getting a Good Night's Sleep</a>. 2021-04-05: see <a href="https://guzey.com/books/why-we-sleep/">Matthew Walker's "Why We Sleep" Is Riddled with Scientific and Factual Errors</a>.</comments>
+        <comments lang="en">Summary: we should all sleep more. Lack of sleep is bad for... pretty much everything. See also <a href="https://medlineplus.gov/magazine/issues/summer12/articles/summer12pg20.html">Tips for Getting a Good Night's Sleep</a>. 2021-04-05: see <a href="https://guzey.com/books/why-we-sleep/">Matthew Walker's "Why We Sleep" Is Riddled with Scientific and Factual Errors</a>.</comments>
         <image>Why We Sleep.jpg</image>
     </book>
     <book>
@@ -959,7 +959,7 @@
         <rating>5.25</rating>
         <url>https://fr.wikipedia.org/wiki/Voyage_au_bout_de_la_nuit</url>
         <notes description="Kindle highlights">Voyage au bout de la nuit (Céline).md</notes>
-        <comments>Un classique, sur lequel tout a été écrit, par moments un peu difficile à lire à cause du langage parlé (peu de ponctuation, phrases longues, etc.). Il est difficile de ne pas se laisser emmener dans ce voyage un peu fou, souvent sombre, du narrateur, Bardamu, ce anti-héros auquel on finit par s'attacher - un peu, parfois.</comments>
+        <comments lang="fr">Un classique, sur lequel tout a été écrit, par moments un peu difficile à lire à cause du langage parlé (peu de ponctuation, phrases longues, etc.). Il est difficile de ne pas se laisser emmener dans ce voyage un peu fou, souvent sombre, du narrateur, Bardamu, ce anti-héros auquel on finit par s'attacher - un peu, parfois.</comments>
         <image>Voyage au bout de la nuit.jpg</image>
     </book>
     <book>
@@ -971,7 +971,7 @@
         <rating>5.0</rating>
         <url>https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind</url>
         <notes description="Kindle highlights">Sapiens (Yuval Noah Harari).md</notes>
-        <comments>I really enjoyed <i>Homo Deus</i> and since it looks like half of the world has already read <i>Sapiens</i>, I had to read it as well! This is not your usual history book. Harari is strongly opinionated. I'm still bothered by his use of some words (e.g. "religion" for "ideology"), but liked the book nevertheless. It's a bit oversimplistic at times (it especially struck me at the end of the book, where Harari is talking about genetic algorithms and computer viruses), but overall I liked Harari's high-level approach to the subject. For reference: <a href="https://danielmiessler.com/projects/reading/summary-sapiens/">Daniel Miessler's summary of the book</a>.</comments>
+        <comments lang="en">I really enjoyed <i>Homo Deus</i> and since it looks like half of the world has already read <i>Sapiens</i>, I had to read it as well! This is not your usual history book. Harari is strongly opinionated. I'm still bothered by his use of some words (e.g. "religion" for "ideology"), but liked the book nevertheless. It's a bit oversimplistic at times (it especially struck me at the end of the book, where Harari is talking about genetic algorithms and computer viruses), but overall I liked Harari's high-level approach to the subject. For reference: <a href="https://danielmiessler.com/projects/reading/summary-sapiens/">Daniel Miessler's summary of the book</a>.</comments>
         <image>Sapiens.jpg</image>
     </book>
     <book>
@@ -983,7 +983,7 @@
         <rating>5.0</rating>
         <url>https://books.google.com?id=P4f8CwAAQBAJ</url>
         <notes description="Kindle highlights">Ethics in the Real World (Peter Singer).md</notes>
-        <comments>This is the first book by Peter Singer that I've read. It's probably not his best or most well-known book, but I wanted something recent, that was not completely about effective altruism or animal rights (I'm already convinced in both cases), and that would show me how he thinks. As an introduction to his work, I think it's a great book. It's also very easy to read, as it's composed of 82 independent essays (grouped by theme).</comments>
+        <comments lang="en">This is the first book by Peter Singer that I've read. It's probably not his best or most well-known book, but I wanted something recent, that was not completely about effective altruism or animal rights (I'm already convinced in both cases), and that would show me how he thinks. As an introduction to his work, I think it's a great book. It's also very easy to read, as it's composed of 82 independent essays (grouped by theme).</comments>
         <image>Ethics in the Real World.png</image>
     </book>
     <book>
@@ -995,7 +995,7 @@
         <rating>5.0</rating>
         <url>https://books.google.com?id=3vk5DwAAQBAJ</url>
         <notes description="Kindle highlights">How to Change Your Mind (Michael Pollan).md</notes>
-        <comments><i>The Psychedelic Explorer's Guide</i> was disappointing. This book is way better. It's good journalism. Apart from a tiny bit of quantum mysticism (?) at the end, I found it very critical, informative, and easy to read. The structure of the book is really clear (probably as much as the structure of <i>The Psychedelic Explorer's Guide</i> was confusing). It mentions recent studies, but always from a critical angle. Psychedelics are probably not a panacea, but there really is something to them. We need more research, as soon as possible. We have lost enough time since the late 60s. I'm personally especially curious about microdosing: does it work or is it just a placebo?</comments>
+        <comments lang="en"><i>The Psychedelic Explorer's Guide</i> was disappointing. This book is way better. It's good journalism. Apart from a tiny bit of quantum mysticism (?) at the end, I found it very critical, informative, and easy to read. The structure of the book is really clear (probably as much as the structure of <i>The Psychedelic Explorer's Guide</i> was confusing). It mentions recent studies, but always from a critical angle. Psychedelics are probably not a panacea, but there really is something to them. We need more research, as soon as possible. We have lost enough time since the late 60s. I'm personally especially curious about microdosing: does it work or is it just a placebo?</comments>
         <image>How to Change Your Mind.jpg</image>
     </book>
     <book>
@@ -1006,7 +1006,7 @@
         <rating>4.75</rating>
         <url>https://en.wikipedia.org/wiki/The_Last_Lecture</url>
         <notes description="Kindle highlights">The Last Lecture (Randy Pausch &amp; Jeffrey Zaslow).md</notes>
-        <comments>According to my notes, I watched the lecture on July 26, 2008. Ten years ago; I would have sworn that it was only 5-7 years ago! Still according to my notes, I found the lecture "interesting" and "it made me think a little". I was apparently happy that Randy Pausch didn't make any mention of religion (I was in my "God Delusion phase" at the time, I guess). The book is a kind of a making-of. In 2018, I don't know what to make of it. It's moving. It's kind of impressive (Pausch died three months after the book was published). It's somewhat inspiring. I guess the way Pausch lived his life and especially the end of it is a reminder that life is short (again...) and that we should live our life accordingly.</comments>
+        <comments lang="en">According to my notes, I watched the lecture on July 26, 2008. Ten years ago; I would have sworn that it was only 5-7 years ago! Still according to my notes, I found the lecture "interesting" and "it made me think a little". I was apparently happy that Randy Pausch didn't make any mention of religion (I was in my "God Delusion phase" at the time, I guess). The book is a kind of a making-of. In 2018, I don't know what to make of it. It's moving. It's kind of impressive (Pausch died three months after the book was published). It's somewhat inspiring. I guess the way Pausch lived his life and especially the end of it is a reminder that life is short (again...) and that we should live our life accordingly.</comments>
         <image>The Last Lecture.jpg</image>
     </book>
     <book>
@@ -1017,7 +1017,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/De_la_bri%C3%A8vet%C3%A9_de_la_vie</url>
         <notes description="Kindle highlights">De la brièveté de la vie (Sénèque).md</notes>
-        <comments>Version Presses Électroniques de France. Traducteur inconnu. Un court essai écrit en 49 (il y a 1969 ans !), mais qui est toujours d'actualité (esclavagisme et orgies romaines mis à part). J'imagine que la traduction fait beaucoup, mais le texte semble vraiment beaucoup plus récent.</comments>
+        <comments lang="fr">Version Presses Électroniques de France. Traducteur inconnu. Un court essai écrit en 49 (il y a 1969 ans !), mais qui est toujours d'actualité (esclavagisme et orgies romaines mis à part). J'imagine que la traduction fait beaucoup, mais le texte semble vraiment beaucoup plus récent.</comments>
         <image>De la brièveté de la vie.jpg</image>
     </book>
     <book>
@@ -1028,7 +1028,7 @@
         <rating>4.5</rating>
         <url>https://fr.wikipedia.org/wiki/Risibles_Amours</url>
         <notes description="Kindle highlights">Risibles Amours (Milan Kundera).md</notes>
-        <comments>Publié originellement en 1970. Cette traduction a été revue par Kundera. Il s'agit d'un recueil de textes datant d'avant son premier roman. Je ne sais pas si je l'aurais deviné, mais, le sachant, cela a teinté un peu ma lecture et je dois admettre que j'ai moins aimé ces textes que les romans avec lesquels je suis déjà familier. Je n'ai pas retrouvé le Kundera que j'aime bien et qui mêle avec habileté la fiction, ses connaissance de l'histoire, de l'art et de la musique. On a parfois de la peine à voir la limite entre roman et essai, et c'est ce qui me plaît en général chez lui. C'est beaucoup moins le cas dans ce recueil.</comments>
+        <comments lang="fr">Publié originellement en 1970. Cette traduction a été revue par Kundera. Il s'agit d'un recueil de textes datant d'avant son premier roman. Je ne sais pas si je l'aurais deviné, mais, le sachant, cela a teinté un peu ma lecture et je dois admettre que j'ai moins aimé ces textes que les romans avec lesquels je suis déjà familier. Je n'ai pas retrouvé le Kundera que j'aime bien et qui mêle avec habileté la fiction, ses connaissance de l'histoire, de l'art et de la musique. On a parfois de la peine à voir la limite entre roman et essai, et c'est ce qui me plaît en général chez lui. C'est beaucoup moins le cas dans ce recueil.</comments>
         <image>Risibles Amour.jpg</image>
     </book>
     <book>
@@ -1040,7 +1040,7 @@
         <rating>4.75</rating>
         <url>https://books.google.com?id=WIg2DwAAQBAJ</url>
         <notes description="Kindle highlights">Lost Connections (Johann Hari).md</notes>
-        <comments>I don't know if many books have been written before about the "non-biochemical" causes of depression and anxiety, but this book gives a far more plausible explanation of depression than the chemical imbalance theory. Antidepressants don't work well (or at all, in many cases), so we need a new way to look at things. We can't always fix our problems by taking pills. Hari gives us at least seven solutions or, rather, potential avenues to explore. They're not quick hacks. They're difficult to implement. Some of them will probably come from larger societal changes and not from individual efforts. I will have to process my notes and see if I can actually do something actionable from them.</comments>
+        <comments lang="en">I don't know if many books have been written before about the "non-biochemical" causes of depression and anxiety, but this book gives a far more plausible explanation of depression than the chemical imbalance theory. Antidepressants don't work well (or at all, in many cases), so we need a new way to look at things. We can't always fix our problems by taking pills. Hari gives us at least seven solutions or, rather, potential avenues to explore. They're not quick hacks. They're difficult to implement. Some of them will probably come from larger societal changes and not from individual efforts. I will have to process my notes and see if I can actually do something actionable from them.</comments>
         <image>Lost Connections.jpg</image>
     </book>
     <book>
@@ -1052,7 +1052,7 @@
         <rating>4.0</rating>
         <url>https://books.google.com?id=CftkAwAAQBAJ</url>
         <notes description="Kindle highlights">The Psychedelic Explorer's Guide (James Fadiman).md</notes>
-        <comments>An uneven book. It's a collection of texts written by Fadiman, as well as other persons. It doesn't have a clear structure (at least to me). Fadiman believes in God. Not in a personal god, probably, but it's still a bit unsettling. A large part of the book is about the spiritual/mystical aspect of psychedelics. The part about microdosing was far more intriguing. Many studies about psychedelics were done in the 50s/60s and their quality probably leaves a lot to be desired. We need better books about this topic.</comments>
+        <comments lang="en">An uneven book. It's a collection of texts written by Fadiman, as well as other persons. It doesn't have a clear structure (at least to me). Fadiman believes in God. Not in a personal god, probably, but it's still a bit unsettling. A large part of the book is about the spiritual/mystical aspect of psychedelics. The part about microdosing was far more intriguing. Many studies about psychedelics were done in the 50s/60s and their quality probably leaves a lot to be desired. We need better books about this topic.</comments>
         <image>The Psychedelic Explorer's Guide.jpg</image>
     </book>
     <book>
@@ -1063,7 +1063,7 @@
         <rating>4.0</rating>
         <url>https://books.google.com?id=5ZJBDwAAQBAJ</url>
         <notes description="Kindle highlights">The Library of Babel and Other Stories (Jorge Luis Borges).md</notes>
-        <comments>I got this collection mainly to read <a href="https://en.wikipedia.org/wiki/The_Library_of_Babel">"The Library of Babel"</a>, so that I could listen to the <i>Borges' Babylon</i> episode of Very Bad Wizards. I'll just link to <a href="http://olivier.bruchez.name/podcasts#2018-07-31">my review of the episode</a>. To sum it up: I'm not a fan of Borges (yet). After that, I also read <a href="https://en.wikipedia.org/wiki/The_Garden_of_Forking_Paths">"The Garden of Forking Paths"</a>, from <i>Collected Fictions</i>. I'm still not convinced...</comments>
+        <comments lang="en">I got this collection mainly to read <a href="https://en.wikipedia.org/wiki/The_Library_of_Babel">"The Library of Babel"</a>, so that I could listen to the <i>Borges' Babylon</i> episode of Very Bad Wizards. I'll just link to <a href="http://olivier.bruchez.name/podcasts#2018-07-31">my review of the episode</a>. To sum it up: I'm not a fan of Borges (yet). After that, I also read <a href="https://en.wikipedia.org/wiki/The_Garden_of_Forking_Paths">"The Garden of Forking Paths"</a>, from <i>Collected Fictions</i>. I'm still not convinced...</comments>
         <image>The Library of Babel and Other Stories.jpg</image>
     </book>
     <book>
@@ -1075,7 +1075,7 @@
         <rating>5.0</rating>
         <url>https://books.google.com?id=C9qctAEACAAJ</url>
         <notes description="Kindle highlights">Summary - The 4-Hour Body (Millionaire Mindset Publishing).md</notes>
-        <comments>I'm rating the summary, here, not the original book by Timothy Ferriss. This is the first time I read a non-free summary of a book since my studies. Conclusion: I'm glad I didn't read the way longer book by Timothy Ferriss (<a href="https://en.wikipedia.org/wiki/The_4-Hour_Body"><i>The 4-Hour Body</i></a>). There are a few interesting pieces of information, maybe even some that will lead me to change something in my life, but this summary confirms what I have been thinking for quite some time: Tim and I are not trying to optimize the same things in our lives; Tim is interested in maximizing performance (and book sales); I'm interested in maximizing health/happiness. Does having more muscle or being able to run a marathon lead to happiness? For some people, certainly. For me? I'm not so sure.</comments>
+        <comments lang="en">I'm rating the summary, here, not the original book by Timothy Ferriss. This is the first time I read a non-free summary of a book since my studies. Conclusion: I'm glad I didn't read the way longer book by Timothy Ferriss (<a href="https://en.wikipedia.org/wiki/The_4-Hour_Body"><i>The 4-Hour Body</i></a>). There are a few interesting pieces of information, maybe even some that will lead me to change something in my life, but this summary confirms what I have been thinking for quite some time: Tim and I are not trying to optimize the same things in our lives; Tim is interested in maximizing performance (and book sales); I'm interested in maximizing health/happiness. Does having more muscle or being able to run a marathon lead to happiness? For some people, certainly. For me? I'm not so sure.</comments>
         <image>Summary - The 4-Hour Body.jpg</image>
     </book>
     <book>
@@ -1087,7 +1087,7 @@
         <rating>4.5</rating>
         <url>https://en.wikipedia.org/wiki/Quiet:_The_Power_of_Introverts_in_a_World_That_Can%27t_Stop_Talking</url>
         <notes description="Kindle highlights">Quiet (Susan Cain).md</notes>
-        <comments>This book will probably help me accept the fact that I am introverted and that it's okay, that I don't have to completely change the way I behave. The book itself is rather good, not great. It would have benefited from less "case studies" (i.e. anecdotes) and a more theoretical approach.</comments>
+        <comments lang="en">This book will probably help me accept the fact that I am introverted and that it's okay, that I don't have to completely change the way I behave. The book itself is rather good, not great. It would have benefited from less "case studies" (i.e. anecdotes) and a more theoretical approach.</comments>
         <image>Quiet.jpg</image>
     </book>
     <book>
@@ -1098,7 +1098,7 @@
         <rating>3.0</rating>
         <url>https://books.google.com?id=_JMSAQAAMAAJ</url>
         <notes description="Kindle highlights">Middle Age (Christopher Hamilton).md</notes>
-        <comments>This is a book about Hamilton's personal experience, with a lot of quotes, which touches a bit on middle age. It's not uninteresting, but it was not what I expected.</comments>
+        <comments lang="en">This is a book about Hamilton's personal experience, with a lot of quotes, which touches a bit on middle age. It's not uninteresting, but it was not what I expected.</comments>
         <image>Middle Age.jpg</image>
     </book>
     <book>
@@ -1110,7 +1110,7 @@
         <rating>4.75</rating>
         <url>https://en.wikipedia.org/wiki/Life_3.0</url>
         <notes description="Kindle highlights">Life 3.0 (Max Tegmark).md</notes>
-        <comments>Having read five books by Ray Kurzweil, I'm quite familiar with artificial intelligence and its consequences. This book focuses on the dangers of AI. Kurzweil was (still is?) an optimist, so it's important to think about what needs to be done, concretely, to make sure we create friendly AIs. To many, it will sound like an exercise in futility (like worrying about overpopulation on Mars, according to Andrew Ng), but I'm now convinced that this is something we really need to get right. And I'm happy that very intelligent people have already been thinking about this problem for years.</comments>
+        <comments lang="en">Having read five books by Ray Kurzweil, I'm quite familiar with artificial intelligence and its consequences. This book focuses on the dangers of AI. Kurzweil was (still is?) an optimist, so it's important to think about what needs to be done, concretely, to make sure we create friendly AIs. To many, it will sound like an exercise in futility (like worrying about overpopulation on Mars, according to Andrew Ng), but I'm now convinced that this is something we really need to get right. And I'm happy that very intelligent people have already been thinking about this problem for years.</comments>
         <image>Life 3.0.jpg</image>
     </book>
     <book>
@@ -1120,7 +1120,7 @@
         <publishingyear>1857</publishingyear>
         <rating>4.25</rating>
         <url>https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal</url>
-        <comments>Un classique de la poésie. Objectivement, je vois pourquoi il s'agit d'un classique, surtout si on le replace dans le contexte de son époque, mais je ne peux pas dire que beaucoup des poèmes de ce recueil m'aient vraiment touché. Dans un autre style, <i>Paroles</i> de Prévert m'avait paru nettement plus accessible. Cela dit, je n'y connais rien en poésie et il ne s'agit que du deuxième recueil que je lis depuis mes études.</comments>
+        <comments lang="fr">Un classique de la poésie. Objectivement, je vois pourquoi il s'agit d'un classique, surtout si on le replace dans le contexte de son époque, mais je ne peux pas dire que beaucoup des poèmes de ce recueil m'aient vraiment touché. Dans un autre style, <i>Paroles</i> de Prévert m'avait paru nettement plus accessible. Cela dit, je n'y connais rien en poésie et il ne s'agit que du deuxième recueil que je lis depuis mes études.</comments>
         <image>Les Fleurs du mal.jpg</image>
     </book>
     <book>
@@ -1131,7 +1131,7 @@
         <rating>4.75</rating>
         <url>https://fr.wikipedia.org/wiki/Le_Rideau</url>
         <notes description="Kindle highlights">Le Rideau (Milan Kundera).md</notes>
-        <comments>J'ai toujours du plaisir à me plonger dans les essais de Kundera, même si je suis parfois dépassé par toutes les références à des auteurs ou compositeurs qui me sont inconnus. Il a toutefois une manière éclairante de mettre en contexte l'art du roman, ce qui rend ce mode d'expression unique, ce qui le fait traverser les frontières, au-delà des cultures soi-disant nationales. J'aime aussi sa façon de faire des parallèles avec d'autres formes d'art et en particulier avec la musique. Au final, Kundera défend la singularité du roman qui est selon lui seul à pouvoir aussi bien rendre intelligible le monde qui nous entoure, les sociétés, les époques, les évènements historiques, etc., beaucoup plus en interrogeant le monde, la psychologie des personnages, qu'en donnant des réponses toutes faites faisant référence à des systèmes de pensée préexistants.</comments>
+        <comments lang="fr">J'ai toujours du plaisir à me plonger dans les essais de Kundera, même si je suis parfois dépassé par toutes les références à des auteurs ou compositeurs qui me sont inconnus. Il a toutefois une manière éclairante de mettre en contexte l'art du roman, ce qui rend ce mode d'expression unique, ce qui le fait traverser les frontières, au-delà des cultures soi-disant nationales. J'aime aussi sa façon de faire des parallèles avec d'autres formes d'art et en particulier avec la musique. Au final, Kundera défend la singularité du roman qui est selon lui seul à pouvoir aussi bien rendre intelligible le monde qui nous entoure, les sociétés, les époques, les évènements historiques, etc., beaucoup plus en interrogeant le monde, la psychologie des personnages, qu'en donnant des réponses toutes faites faisant référence à des systèmes de pensée préexistants.</comments>
         <image>Le Rideau.jpg</image>
     </book>
     <book>
@@ -1143,7 +1143,7 @@
         <rating>4.0</rating>
         <url>https://books.google.com?id=SKNajwEACAAJ</url>
         <notes description="Kindle highlights">The Social Skills Guidebook (Chris MacLeod).md</notes>
-        <comments>Probably the kind of book I should have read twenty years ago. I'm shy. I've always seen it as a handicap. This book contains good "tips", but I guess they can only go so far in improving one's natural tendencies (personality, genes, etc.).</comments>
+        <comments lang="en">Probably the kind of book I should have read twenty years ago. I'm shy. I've always seen it as a handicap. This book contains good "tips", but I guess they can only go so far in improving one's natural tendencies (personality, genes, etc.).</comments>
         <image>The Social Skills Guidebook.jpg</image>
     </book>
     <book>
@@ -1154,7 +1154,7 @@
         <rating>4.5</rating>
         <url>https://fr.wikipedia.org/wiki/La_F%C3%AAte_de_l%27insignifiance</url>
         <notes description="Kindle highlights">La Fête de l'insignifiance (Milan Kundera).md</notes>
-        <comments>L'un des livres les plus courts que j'aie lu ces dernières années. Le langage est plus familier que dans les premiers livres de Kundera. Ses thèmes fétiches sont présents : les relations hommes-femmes (du point de vue de l'homme), l'histoire, le communisme, l'humour, etc. Je vais faire une comparaison incongrue, mais ce roman m'a rappelé <i>Lapinot</i> de Trondheim, où l'histoire est secondaire et où ce sont bien les discussions entre les personnages qui sont importantes.</comments>
+        <comments lang="fr">L'un des livres les plus courts que j'aie lu ces dernières années. Le langage est plus familier que dans les premiers livres de Kundera. Ses thèmes fétiches sont présents : les relations hommes-femmes (du point de vue de l'homme), l'histoire, le communisme, l'humour, etc. Je vais faire une comparaison incongrue, mais ce roman m'a rappelé <i>Lapinot</i> de Trondheim, où l'histoire est secondaire et où ce sont bien les discussions entre les personnages qui sont importantes.</comments>
         <image>La Fête de l'insignifiance.jpg</image>
     </book>
     <book>
@@ -1166,7 +1166,7 @@
         <rating>4.5</rating>
         <url>https://books.google.com/books?id=nw8WQwAACAAJ</url>
         <notes description="Kindle highlights">The Expectant Father (Armin A. Brott &amp; Jennifer Ash).md</notes>
-        <comments>A bestseller. A bit too US-centric at times, but this was expected. I skipped some parts about insurances, college savings plans, etc. I guess the rest was pretty good for that kind of books. I'll see in April/May whether it's actually useful or not...</comments>
+        <comments lang="en">A bestseller. A bit too US-centric at times, but this was expected. I skipped some parts about insurances, college savings plans, etc. I guess the rest was pretty good for that kind of books. I'll see in April/May whether it's actually useful or not...</comments>
         <image>The Expectant Father.jpg</image>
     </book>
     <book>
@@ -1177,7 +1177,7 @@
         <rating>5.0</rating>
         <url>https://books.google.com/books?id=MrE5DwAAQBAJ</url>
         <notes description="Kindle highlights">Prince and the Purple Rain Era Studio Sessions - 1983 and 1984 (Duane Tudhal).md</notes>
-        <comments>I didn't think I would enjoy this book as much as I did. I consider myself a harcore Prince fan. I followed him since 1989. His death in 2016 was a traumatic event. There's not much I don't know about his work and in particular about his studio work (official and unofficial). Or so I thought. Tudhal spent more than twenty years doing research for this book (and upcoming books in the same series, I hope), interviewing musicians, engineers, etc. The structure of the book is very clever. It's basically a chronological list of studio sessions, rehearsals, concerts, and major events/releases, but interspersed with relevant bits of interviews, technical details, etc. The list approach really talks to the geek in me and the interviews from different people that were there at the time (1983-84) tell a coherent story. In summary, Prince was a really special musician. I already knew that. We won't see anybody like him again, at least for a very long time. But now I really have a sense of how much time he spent in the studio, days in a row, often all night long (a lot of sessions lasting until 5-6 AM!). That's really impressive. What's also impressive is that some engineers and musicians worked with him in those conditions, some of them answering the phone in the middle of the night and coming to the studio when Prince needed them. Prince had to record music when it was in his head. He was a really hard-working artist.</comments>
+        <comments lang="en">I didn't think I would enjoy this book as much as I did. I consider myself a harcore Prince fan. I followed him since 1989. His death in 2016 was a traumatic event. There's not much I don't know about his work and in particular about his studio work (official and unofficial). Or so I thought. Tudhal spent more than twenty years doing research for this book (and upcoming books in the same series, I hope), interviewing musicians, engineers, etc. The structure of the book is very clever. It's basically a chronological list of studio sessions, rehearsals, concerts, and major events/releases, but interspersed with relevant bits of interviews, technical details, etc. The list approach really talks to the geek in me and the interviews from different people that were there at the time (1983-84) tell a coherent story. In summary, Prince was a really special musician. I already knew that. We won't see anybody like him again, at least for a very long time. But now I really have a sense of how much time he spent in the studio, days in a row, often all night long (a lot of sessions lasting until 5-6 AM!). That's really impressive. What's also impressive is that some engineers and musicians worked with him in those conditions, some of them answering the phone in the middle of the night and coming to the studio when Prince needed them. Prince had to record music when it was in his head. He was a really hard-working artist.</comments>
         <image>Prince and the Purple Rain Era Studio Sessions - 1983 and 1984.jpg</image>
     </book>
     <book>
@@ -1188,7 +1188,7 @@
         <rating>4.75</rating>
         <url>https://fr.wikipedia.org/wiki/Paroles_(Pr%C3%A9vert)</url>
         <notes description="Kindle highlights">Paroles (Jacques Prevert).md</notes>
-        <comments>Le premier recueil de poèmes que j'ai lu depuis très longtemps (depuis les études, en fait). Je n'avais jamais rien lu de Prévert et ne savais pas à quoi m'attendre. J'ai été agréablement surpris par le côté absurde de ses poèmes. Et par son côté antimilitariste et anticlérical. D'un point de vue plus terre à terre, j'ai apprécié pouvoir lire un livre de manière plus découpée. Il n'y a pas vraiment de continuité, hors des thèmes, entre chaque poème. Cela permet de lire un autre livre en parallèle, par exemple. Ce recueil me motive à lire plus de poésie.</comments>
+        <comments lang="fr">Le premier recueil de poèmes que j'ai lu depuis très longtemps (depuis les études, en fait). Je n'avais jamais rien lu de Prévert et ne savais pas à quoi m'attendre. J'ai été agréablement surpris par le côté absurde de ses poèmes. Et par son côté antimilitariste et anticlérical. D'un point de vue plus terre à terre, j'ai apprécié pouvoir lire un livre de manière plus découpée. Il n'y a pas vraiment de continuité, hors des thèmes, entre chaque poème. Cela permet de lire un autre livre en parallèle, par exemple. Ce recueil me motive à lire plus de poésie.</comments>
         <image>Paroles.jpg</image>
     </book>
     <book>
@@ -1200,7 +1200,7 @@
         <rating>4.5</rating>
         <url>https://en.wikipedia.org/wiki/What_If%3F:_Serious_Scientific_Answers_to_Absurd_Hypothetical_Questions</url>
         <notes description="Kindle highlights">What If (Randall Munroe).md</notes>
-        <comments>Not a bad book, but I must admit that, after a while, the concept (explained in the subtitle - "serious scientific answers to absurd hypothetical questions") gets a bit repetitive. But, yes, some parts were funny and I even learnt some things (and already forgot many of them!).</comments>
+        <comments lang="en">Not a bad book, but I must admit that, after a while, the concept (explained in the subtitle - "serious scientific answers to absurd hypothetical questions") gets a bit repetitive. But, yes, some parts were funny and I even learnt some things (and already forgot many of them!).</comments>
         <image>What If.jpg</image>
     </book>
     <book>
@@ -1212,7 +1212,7 @@
         <rating>4.5</rating>
         <url>https://books.google.com/books?id=HdO7iH2Sz6IC</url>
         <notes description="Kindle highlights">Keith Jarrett's The Koln Concert (Peter Elsdon).md</notes>
-        <comments>It's difficult to judge this book fairly, because I'm not a musician and a couple of chapters are pretty technical. That being said, I'm a Keith Jarrett fan, so it was interesting to read about <i>The Köln Concert</i> in several contexts: jazz in general, the 1970s, Keith Jarrett's other solo albums (<i>Facing You</i> in particular), other pianists' solo recordings (e.g. Chick Corea's), Keith Jarrett's 1975 solo tour, etc. The more "philosophical" discussions such as what it means to improvise (vs compose), what it means for a live performance to be released as an album, etc. were also quite illuminating.</comments>
+        <comments lang="en">It's difficult to judge this book fairly, because I'm not a musician and a couple of chapters are pretty technical. That being said, I'm a Keith Jarrett fan, so it was interesting to read about <i>The Köln Concert</i> in several contexts: jazz in general, the 1970s, Keith Jarrett's other solo albums (<i>Facing You</i> in particular), other pianists' solo recordings (e.g. Chick Corea's), Keith Jarrett's 1975 solo tour, etc. The more "philosophical" discussions such as what it means to improvise (vs compose), what it means for a live performance to be released as an album, etc. were also quite illuminating.</comments>
         <image>Keith Jarrett's The Köln Concert.jpg</image>
     </book>
     <book>
@@ -1224,7 +1224,7 @@
         <rating>5.25</rating>
         <url>https://en.wikipedia.org/wiki/Homo_Deus:_A_Brief_History_of_Tomorrow</url>
         <notes description="Kindle highlights">Homo Deus (Yuval Noah Harari).md</notes>
-        <comments>This is a book I really liked. I heard Yuval Noah Harari on <a href="http://olivier.bruchez.name/podcasts#2017-03-27">Sam Harris' podcast in March 2017</a>. And then I kept hearing about people reading <i>Sapiens</i> or <i>Homo Deus</i>, so I <em>knew</em> I had to read one of his books... I had completely forgotten about it, but Harari is a vegan, an atheist, and meditates a lot, so I can easily relate to a lot of what he has to say. He also starts his book by mentioning Ray Kurzweil, Aubrey de Grey, and Steven Pinker, people I'm very familiar with, so I was hooked from the very beginning. Now I don't agree with everything he says. This is something I had already noticed during his discussion with Sam Harris, but he uses some words very loosely. For example, he seems to use the word "religion" for "philosophy" and "ideology". I understand why he's doing it, but it doesn't make his point clearer, in my opinion. Just for reference, the word "science" (and related) appears 317 times in the book, "religion" appears 211 times, and "philosophy" appears only 27 times. He also seems to support the <a href="https://en.wikipedia.org/wiki/Non-overlapping_magisteria">non-overlapping magisteria (NOMA)</a> view. I clearly don't agree with him on these points. Contrary to Kurzweil, he knows a lot about history and psychology, so he has quite a different point of view about our future. Whereas Kurzweil is very enthusiastic about uploading our minds to machines and living in virtual worlds, Harari is encouraging us to think about the relationship between intelligence and consciousness, the source of our values (in a world without gods and afterlife), and about how society and politics will work in such a future. Also for reference: <a href="https://danielmiessler.com/projects/reading/summary-homo-deus/">Daniel Miessler's summary of the book</a>.</comments>
+        <comments lang="en">This is a book I really liked. I heard Yuval Noah Harari on <a href="http://olivier.bruchez.name/podcasts#2017-03-27">Sam Harris' podcast in March 2017</a>. And then I kept hearing about people reading <i>Sapiens</i> or <i>Homo Deus</i>, so I <em>knew</em> I had to read one of his books... I had completely forgotten about it, but Harari is a vegan, an atheist, and meditates a lot, so I can easily relate to a lot of what he has to say. He also starts his book by mentioning Ray Kurzweil, Aubrey de Grey, and Steven Pinker, people I'm very familiar with, so I was hooked from the very beginning. Now I don't agree with everything he says. This is something I had already noticed during his discussion with Sam Harris, but he uses some words very loosely. For example, he seems to use the word "religion" for "philosophy" and "ideology". I understand why he's doing it, but it doesn't make his point clearer, in my opinion. Just for reference, the word "science" (and related) appears 317 times in the book, "religion" appears 211 times, and "philosophy" appears only 27 times. He also seems to support the <a href="https://en.wikipedia.org/wiki/Non-overlapping_magisteria">non-overlapping magisteria (NOMA)</a> view. I clearly don't agree with him on these points. Contrary to Kurzweil, he knows a lot about history and psychology, so he has quite a different point of view about our future. Whereas Kurzweil is very enthusiastic about uploading our minds to machines and living in virtual worlds, Harari is encouraging us to think about the relationship between intelligence and consciousness, the source of our values (in a world without gods and afterlife), and about how society and politics will work in such a future. Also for reference: <a href="https://danielmiessler.com/projects/reading/summary-homo-deus/">Daniel Miessler's summary of the book</a>.</comments>
         <image>Homo Deus.jpg</image>
     </book>
     <book>
@@ -1236,7 +1236,7 @@
         <rating>5.0</rating>
         <url>https://books.google.com/books?id=yQ59JV_9AfIC</url>
         <notes description="Kindle highlights">A Guide to the Good Life (William B. Irvine).md</notes>
-        <comments>This very book convinced me that: 1) I really need a philosophy of life 2) stoicism is a good option 3) I'm already doing a lot of things correctly (according to stoicism). These next few months, I hope to "implement" stoicism in a bit more practical and conscious way (using reminders, etc.).</comments>
+        <comments lang="en">This very book convinced me that: 1) I really need a philosophy of life 2) stoicism is a good option 3) I'm already doing a lot of things correctly (according to stoicism). These next few months, I hope to "implement" stoicism in a bit more practical and conscious way (using reminders, etc.).</comments>
         <image>A Guide to the Good Life.jpg</image>
     </book>
     <book>
@@ -1247,7 +1247,7 @@
         <rating>4.5</rating>
         <url>https://fr.wikipedia.org/wiki/Microm%C3%A9gas</url>
         <notes description="Kindle highlights">Micromegas (Voltaire).md</notes>
-        <comments>Je liste <i>Migromégas</i> ici comme livre. Il s'agit plutôt d'un conte. Un conte philosophique, selon Wikipedia. Est-ce également de la science-fiction ? On y parle de science, de visiteurs de Sirus et de Saturne. Donc je dirais que oui, mais l'idée première est bel et bien de "remettre l'être humain à sa place". Il n'est pas le centre de l'univers. L'humour est également présent dans ce conte et il est difficile de ne pas penser en tout cas un peu aux géants de Rabelais.</comments>
+        <comments lang="fr">Je liste <i>Migromégas</i> ici comme livre. Il s'agit plutôt d'un conte. Un conte philosophique, selon Wikipedia. Est-ce également de la science-fiction ? On y parle de science, de visiteurs de Sirus et de Saturne. Donc je dirais que oui, mais l'idée première est bel et bien de "remettre l'être humain à sa place". Il n'est pas le centre de l'univers. L'humour est également présent dans ce conte et il est difficile de ne pas penser en tout cas un peu aux géants de Rabelais.</comments>
         <image>Micromégas.jpg</image>
     </book>
     <book>
@@ -1258,7 +1258,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/La_Plaisanterie</url>
         <notes description="Kindle highlights">La Plaisanterie (Milan Kundera).md</notes>
-        <comments>Il n'y a pas grand-chose que je puisse dire à propos de ce roman qui n'ait pas été déjà dit mille fois. J'aime beaucoup Kundera. <i>La Plaisanterie</i> est son premier roman, que je n'avais pas encore lu. Il s'agissait ici de la traduction française revue par Kundera lui-même. J'ai beaucoup aimé le récit à la première personne, les personnages devenant tour à tour narrateur et leur histoire se rejoignant à la fin. Amour, politique, communisme, tradition, modernisme, vengeance, jeunesse, maturité, musique, etc. Les thèmes sont multiples et il est difficile de ne pas se laisser entraîner par les personnages de ce roman.</comments>
+        <comments lang="fr">Il n'y a pas grand-chose que je puisse dire à propos de ce roman qui n'ait pas été déjà dit mille fois. J'aime beaucoup Kundera. <i>La Plaisanterie</i> est son premier roman, que je n'avais pas encore lu. Il s'agissait ici de la traduction française revue par Kundera lui-même. J'ai beaucoup aimé le récit à la première personne, les personnages devenant tour à tour narrateur et leur histoire se rejoignant à la fin. Amour, politique, communisme, tradition, modernisme, vengeance, jeunesse, maturité, musique, etc. Les thèmes sont multiples et il est difficile de ne pas se laisser entraîner par les personnages de ce roman.</comments>
         <image>La Plaisanterie.jpg</image>
     </book>
     <book>
@@ -1269,7 +1269,7 @@
         <rating>5.0</rating>
         <url>https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy_(novel)</url>
         <notes description="Kindle highlights">The Hitchhiker's Guide to the Galaxy (Douglas Adams).md</notes>
-        <comments>Another classic. But of course very different from <i>Nineteen Eighty-Four</i>, which I read two months ago. This is the first book by Douglas Adams that I read. His style is surprising, in a good way. This is definitely not "serious" science fiction, which I feared would lessen my interest, but it didn't.</comments>
+        <comments lang="en">Another classic. But of course very different from <i>Nineteen Eighty-Four</i>, which I read two months ago. This is the first book by Douglas Adams that I read. His style is surprising, in a good way. This is definitely not "serious" science fiction, which I feared would lessen my interest, but it didn't.</comments>
         <image>The Hitchhiker's Guide to the Galaxy.jpg</image>
     </book>
     <book>
@@ -1280,7 +1280,7 @@
         <rating>4.0</rating>
         <url>https://books.google.com/books?id=_eoPB9zLXFoC</url>
         <notes description="Kindle highlights">Meaning in Life and Why It Matters (Susan Wolf).md</notes>
-        <comments>I'm not sure I'm convinced by Wolf's argument: "In arguing that meaningfulness is a distinctive dimension of a good life, different from both happiness and moral goodness, and that the concept of meaningfulness is essentially tied to a commitment to objective distinctions in value, I have tried to show the importance of keeping the vocabulary of meaningfulness and value alive, and of not assimilating or reducing these terms to others that we are more comfortable with in both philosophy and popular culture." I will be very (too) brief, but, intuitively, I would say that Wolf's concept of meaningfulness looks like a kind of mix between self-interest and morality, not a distinct dimension. Of course, it's still important to have a concept of a "meaningful life" and Wolf at least tries to give a definition of what "meaningfulness" is in that context, but I'm not sure this book helped me clarify anything. On the contrary, I would say it made me a bit more confused than before.</comments>
+        <comments lang="en">I'm not sure I'm convinced by Wolf's argument: "In arguing that meaningfulness is a distinctive dimension of a good life, different from both happiness and moral goodness, and that the concept of meaningfulness is essentially tied to a commitment to objective distinctions in value, I have tried to show the importance of keeping the vocabulary of meaningfulness and value alive, and of not assimilating or reducing these terms to others that we are more comfortable with in both philosophy and popular culture." I will be very (too) brief, but, intuitively, I would say that Wolf's concept of meaningfulness looks like a kind of mix between self-interest and morality, not a distinct dimension. Of course, it's still important to have a concept of a "meaningful life" and Wolf at least tries to give a definition of what "meaningfulness" is in that context, but I'm not sure this book helped me clarify anything. On the contrary, I would say it made me a bit more confused than before.</comments>
         <image>Meaning in Life and Why It Matters.gif</image>
     </book>
     <book>
@@ -1291,7 +1291,7 @@
         <rating>5.25</rating>
         <url>https://en.wikipedia.org/wiki/Nineteen_Eighty-Four</url>
         <notes description="Kindle highlights">Nineteen Eighty-Four (George Orwell).md</notes>
-        <comments>A classic. The more the story progresses, the more it becomes captivating. The ending chapters grab you by the guts, in a kind of crescendo. Many people say that "Nineteen Eighty-Four" is very relevant today, because, according to them, we're living in a society of surveillance (think Facebook, the NSA, surveillance cameras, etc.), but, for me, what strikes me the most is the similarity between the constant lies of the Party and the constant lies of people such as Donald Trump. Of course, <a href="https://en.wikipedia.org/wiki/Fake_news">fake news</a> is not a new phenomenon, but it is starting to look more and more like it is described in "Nineteen Eighty-Four".</comments>
+        <comments lang="en">A classic. The more the story progresses, the more it becomes captivating. The ending chapters grab you by the guts, in a kind of crescendo. Many people say that "Nineteen Eighty-Four" is very relevant today, because, according to them, we're living in a society of surveillance (think Facebook, the NSA, surveillance cameras, etc.), but, for me, what strikes me the most is the similarity between the constant lies of the Party and the constant lies of people such as Donald Trump. Of course, <a href="https://en.wikipedia.org/wiki/Fake_news">fake news</a> is not a new phenomenon, but it is starting to look more and more like it is described in "Nineteen Eighty-Four".</comments>
         <image>Nineteen Eighty-Four.jpg</image>
     </book>
     <book>
@@ -1302,7 +1302,7 @@
         <rating>4.0</rating>
         <url>https://books.google.com/books?id=lYAPkAEACAAJ</url>
         <notes description="Kindle highlights">Life in Light of Death (James A. Lindsay).md</notes>
-        <comments>I agree with the main message of this book. Life is short. We will die. Really die. No heaven, no persistence of a soul, no resurrection, no reincarnation (the author is an atheist). Even if we manage to live longer and/or to upload our minds to machines, <a href="https://en.wikipedia.org/wiki/Future_of_Earth#Solar_evolution">Earth will be destroyed by the Sun at some point in the future</a>. And even if we manage to move to another planetary system and/or galaxy, <a href="https://en.wikipedia.org/wiki/Ultimate_fate_of_the_universe">the universe will most probably die as well</a>. Our time is limited. We have to make the most out of it. Mainly by being kind, being with our loved ones, etc. The message is simple. Almost cheesy. This is not a "how-to" book. This is merely a warning. A reminder. I'm not sure I really learned anything. Also, the part of the book about ethical vegetarianism was pretty bad/baffling: the author seems to completely underestimate the suffering of animals in factory farms and doesn't address the environmental impact of meat.</comments>
+        <comments lang="en">I agree with the main message of this book. Life is short. We will die. Really die. No heaven, no persistence of a soul, no resurrection, no reincarnation (the author is an atheist). Even if we manage to live longer and/or to upload our minds to machines, <a href="https://en.wikipedia.org/wiki/Future_of_Earth#Solar_evolution">Earth will be destroyed by the Sun at some point in the future</a>. And even if we manage to move to another planetary system and/or galaxy, <a href="https://en.wikipedia.org/wiki/Ultimate_fate_of_the_universe">the universe will most probably die as well</a>. Our time is limited. We have to make the most out of it. Mainly by being kind, being with our loved ones, etc. The message is simple. Almost cheesy. This is not a "how-to" book. This is merely a warning. A reminder. I'm not sure I really learned anything. Also, the part of the book about ethical vegetarianism was pretty bad/baffling: the author seems to completely underestimate the suffering of animals in factory farms and doesn't address the environmental impact of meat.</comments>
         <image>Life in Light of Death.jpg</image>
     </book>
     <book>
@@ -1314,7 +1314,7 @@
         <rating>4.75</rating>
         <url>https://books.google.com/books?id=yng_CwAAQBAJ</url>
         <notes description="Kindle highlights">The Subtle Art of Not Giving a Fuck (Mark Manson).md</notes>
-        <comments>A welcome reminder that we should care less about many things. And care more about what we value the most. This is not a revolutionary way of looking at things, but a refreshing, less serious perspective on what meditation already taught me. Daniel Miessler has <a href="https://danielmiessler.com/projects/reading/summary-subtle-art-not-giving-fk/">a summary of the book on his site</a>.</comments>
+        <comments lang="en">A welcome reminder that we should care less about many things. And care more about what we value the most. This is not a revolutionary way of looking at things, but a refreshing, less serious perspective on what meditation already taught me. Daniel Miessler has <a href="https://danielmiessler.com/projects/reading/summary-subtle-art-not-giving-fk/">a summary of the book on his site</a>.</comments>
         <image>The Subtle Art of Not Giving a Fuck.jpg</image>
     </book>
     <book>
@@ -1326,7 +1326,7 @@
         <rating>3.5</rating>
         <url>https://books.google.com/books?id=QVhFBgAAQBAJ</url>
         <notes description="Kindle highlights">Disparaitre de soi (David Le Breton).md</notes>
-        <comments>Un sujet intriguant (disparition volontaire ou involontaire de son identité, de ses responsabilités, etc.). Un livre malheureusement un peu répétitif. Je m'attendais aussi à une analyse plus éclairante du rôle de la technologie dans nos sociétés.</comments>
+        <comments lang="fr">Un sujet intriguant (disparition volontaire ou involontaire de son identité, de ses responsabilités, etc.). Un livre malheureusement un peu répétitif. Je m'attendais aussi à une analyse plus éclairante du rôle de la technologie dans nos sociétés.</comments>
         <image>Disparaître de soi.jpg</image>
     </book>
     <book>
@@ -1386,7 +1386,7 @@
         <publishingyear>2015</publishingyear>
         <rating>4.0</rating>
         <url>http://www.peace.ax/images/stories/pdf/Christophe_Barbey_non-militarisation.pdf</url>
-        <comments>More of a working paper than a book, but received as a printed book, so I'm including it here.</comments>
+        <comments lang="en">More of a working paper than a book, but received as a printed book, so I'm including it here.</comments>
         <image>Non-militarisation - countries without armies.jpg</image>
     </book>
     <book>
@@ -1558,7 +1558,7 @@
         <publishingyear>1534</publishingyear>
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/Gargantua</url>
-        <comments>See comments for "Pantagruel".</comments>
+        <comments lang="en">See comments for "Pantagruel".</comments>
         <notes description="Kindle highlights">Gargantua (Francois Rabelais).md</notes>
         <image>Gargantua.jpg</image>
     </book>
@@ -1569,7 +1569,7 @@
         <publishingyear>1988</publishingyear>
         <rating>3.0</rating>
         <url>https://fr.wikipedia.org/wiki/L%27Alchimiste</url>
-        <comments>French translation of <i>O Alquimista" by Jean Orecchioni</i>.</comments>
+        <comments lang="en">French translation of <i>O Alquimista" by Jean Orecchioni</i>.</comments>
         <image>L'Alchimiste.jpg</image>
     </book>
     <book>
@@ -1700,7 +1700,7 @@
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/Pantagruel</url>
         <notes description="Kindle highlights">Pantagruel (Francois Rabelais).md</notes>
-        <comments>Middle French version, so quite a difficult read. Difficult to rate.</comments>
+        <comments lang="en">Middle French version, so quite a difficult read. Difficult to rate.</comments>
         <image>Pantagruel.jpg</image>
     </book>
     <book>
@@ -1721,7 +1721,7 @@
         <rating>5.5</rating>
         <url>https://en.wikipedia.org/wiki/The_Selfish_Gene</url>
         <notes description="Kindle highlights">The Selfish Gene (Richard Dawkins).md</notes>
-        <comments>30th Anniversary edition.</comments>
+        <comments lang="en">30th Anniversary edition.</comments>
         <image>The Selfish Gene.jpg</image>
     </book>
 	<book>
@@ -1741,7 +1741,7 @@
         <publishingyear>1952</publishingyear>
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/Le_Vieil_Homme_et_la_Mer</url>
-        <comments>French translation of "The Old Man and the Sea" by Jean Dutourd.</comments>
+        <comments lang="en">French translation of "The Old Man and the Sea" by Jean Dutourd.</comments>
         <image>Le Vieil Homme et la Mer.jpg</image>
     </book>
 	<book>
@@ -2303,7 +2303,7 @@
         <publishingyear>1927</publishingyear>
         <rating/>
         <url>https://fr.wikipedia.org/wiki/L%27Am%C3%A9rique</url>
-        <comments>Read in 1995 or 1996.</comments>
+        <comments lang="en">Read in 1995 or 1996.</comments>
         <image>L'Amérique.jpg</image>
     </book>
     <book>

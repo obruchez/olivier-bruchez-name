@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ballets created="2026-09-26">
-  <introduction>A list of ballets I've seen.</introduction>
+  <introduction lang="en">A list of ballets I've seen.</introduction>
   <!--
     <company></company>
     <piece>
@@ -30,7 +30,7 @@
       <composer>Mikis Theodorakis</composer>
     </piece>
     <rating>5.0</rating>
-    <comments>Deux pièces récentes et contemporaines (dont une création mondiale, et <i>Real Love</i> sur des musiques de Depeche Mode), puis <i>7 danses grecques</i>, définitivement dans un autre style.</comments>
+    <comments lang="fr">Deux pièces récentes et contemporaines (dont une création mondiale, et <i>Real Love</i> sur des musiques de Depeche Mode), puis <i>7 danses grecques</i>, définitivement dans un autre style.</comments>
     <image>Béjart Ballet Lausanne 2026.png</image>
     <!--
 	Soirée « Carte blanche à Julien Favreau » (directeur artistique du Béjart Ballet Lausanne depuis 2024).
@@ -59,7 +59,7 @@
       <composer>Richard Wagner</composer>
     </piece>
     <rating>5.25</rating>
-    <comments>Un superbe ballet de l'Opéra national du Rhin. Je crois bien que ça n'était que le second ballet que je voyais de toute ma vie, mais j'ai été très impressionné. Chaque tableau introduisait une sorte de monde à part. Dans certains d'entre eux, les mouvements se répétaient jusqu'à devenir hypnotiques. Dans d'autres, les figures tenaient presque de l'acrobatie. Je ne suis pas certain d'avoir <i>compris</i> l'histoire ou le message, mais j'ai définitivement été <i>touché</i> par ce que j'ai vu.</comments>
+    <comments lang="fr">Un superbe ballet de l'Opéra national du Rhin. Je crois bien que ça n'était que le second ballet que je voyais de toute ma vie, mais j'ai été très impressionné. Chaque tableau introduisait une sorte de monde à part. Dans certains d'entre eux, les mouvements se répétaient jusqu'à devenir hypnotiques. Dans d'autres, les figures tenaient presque de l'acrobatie. Je ne suis pas certain d'avoir <i>compris</i> l'histoire ou le message, mais j'ai définitivement été <i>touché</i> par ce que j'ai vu.</comments>
     <image>Chaplin.jpg</image>
     <!--
 	Direction artistique du Ballet de l'Opéra national du Rhin : Bruno Bouché. Décors et costumes : Paul Zoller. Musique enregistrée.
@@ -76,7 +76,7 @@
       <composer>Wolfgang Amadeus Mozart</composer>
     </piece>
     <rating>4.75</rating>
-    <comments>Mon premier ballet, vu avec des amis. Musique facile à apprécier (Queen, Mozart). Le temps a passé vite. J'ai aimé la partie danse, alors même que c'était un univers qui m'était complètement étranger.</comments>
+    <comments lang="fr">Mon premier ballet, vu avec des amis. Musique facile à apprécier (Queen, Mozart). Le temps a passé vite. J'ai aimé la partie danse, alors même que c'était un univers qui m'était complètement étranger.</comments>
     <image>Le Presbytère.jpg</image>
     <!--
 	Aussi appelé « Ballet for Life ». Costumes : Gianni Versace. Créé à la Salle Métropole, Lausanne, le 15.12.1996.
