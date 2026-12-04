@@ -1,13 +1,13 @@
-@(page: Page)
+@(page: Page)(implicit language: Language)
 
 <footer class="site-footer">
   <span>&copy; @Footer.copyrightYears Olivier Bruchez</span>
   @Some(page.fetchables).filter(_.size == 1).filter(_ => page != Sitemap.cv).map(_.head).filter(_.sourceUrl.getProtocol.startsWith("http")).map { fetchable =>
-    <a href="@fetchable.sourceUrl.toString">Source data for this page</a>
+    <a href="@fetchable.sourceUrl.toString">@Ui("footer.data")</a>
   }
-  <a href="@routes.Application.feed">Feed</a>
-  <a href="https://github.com/obruchez/olivier-bruchez-name">Source code</a>
+  <a href="@routes.Application.feed">@Ui("footer.feed")</a>
+  <a href="https://github.com/obruchez/olivier-bruchez-name">@Ui("footer.code")</a>
   @util.Configuration.analyticsMeasurementId.map { _ =>
-    <span>Visits are counted with <a href="https://policies.google.com/technologies/partner-sites">Google Analytics</a>, which uses cookies. You can <a href="https://tools.google.com/dlpage/gaoptout">opt out</a>.</span>
+    <span>@Html(Ui("footer.analytics", "https://policies.google.com/technologies/partner-sites", "https://tools.google.com/dlpage/gaoptout"))</span>
   }
 </footer>

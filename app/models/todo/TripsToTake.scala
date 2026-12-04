@@ -6,7 +6,7 @@ import models.lists.Trips
 import scala.util._
 import util._
 
-case class TripsToTake(override val introduction: Option[Introduction], content: HtmlContent)
+case class TripsToTake(override val introductions: Localized[Introduction], content: HtmlContent)
     extends Cacheable
 
 object TripsToTake extends Fetchable {

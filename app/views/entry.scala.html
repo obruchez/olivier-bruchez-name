@@ -1,16 +1,25 @@
-@(item: ListItem, rating: Option[Double] = None, comments: Option[HtmlContent] = None, description: Option[HtmlContent] = None, ratingNote: Html = Html(""))(title: Html)(details: Html)
+@(page: Page, item: ListItem, rating: Option[Double] = None, comments: Text = Localized.empty, description: Text = Localized.empty, ratingNote: Html = Html(""))(title: Html)(details: Html)(implicit language: Language)
 
 @import util.Date._
+
+@* A comment or a description, in the language of the page when it exists in it. Its language is
+   declared when it is another one; a machine translation carries a discreet mark that leads to
+   the original. *@
+@notes(text: Text, cssClass: String) = {
+  @text.in(language).map { version =>
+    <div class="entry-notes @cssClass" @version.foreignTo(language).map { other => lang="@other.code" }>@version.value.html@if(version.automatic) {@text.original.flatMap(_.language).filter(_ != language).map { original => <a class="auto-translation" href="@original.url(page.path)@item.itemSlug.map { slug =>#@slug}" hreflang="@original.code" title="@Ui("translation.auto." + original.code)">@Ui("translation.mark")</a>}}</div>
+  }
+}
 
 <article class="entry" @item.itemSlug.map { slug => id="@slug" }>
   <div class="entry-date">
     @if(!item.date.emptyDate) {
       @item.itemSlug match {
         case Some(slug) => {
-          <a href="#@slug" title="Link to this entry"><time datetime="@item.date.isoString">@item.date.shortEnglishString(withYear = item.next)</time></a>
+          <a href="#@slug" title="@Ui("entry.link")"><time datetime="@item.date.isoString">@item.date.shortString(withYear = item.next)</time></a>
         }
         case None => {
-          <time datetime="@item.date.isoString">@item.date.shortEnglishString(withYear = item.next)</time>
+          <time datetime="@item.date.isoString">@item.date.shortString(withYear = item.next)</time>
         }
       }
     }
@@ -19,7 +28,7 @@
     case Some(image) => {
       @item.imageUrl match {
         case Some(url) => {
-          <a class="entry-cover-link" href="@url" title="See this photo in its album"><img class="entry-cover" src="@routes.CoversController.cover(image)" alt="Photo: @util.Strings.plainText(title.body)" loading="lazy" decoding="async"></a>
+          <a class="entry-cover-link" href="@url" title="@Ui("entry.album")"><img class="entry-cover" src="@routes.CoversController.cover(image)" alt="@Ui("entry.photo", util.Strings.plainText(title.body))" loading="lazy" decoding="async"></a>
         }
         case None => {
           <img class="entry-cover" src="@routes.CoversController.cover(image)" alt="" loading="lazy" decoding="async">
@@ -34,9 +43,9 @@
   <div class="entry-body">
     <h3 class="entry-title">@title</h3>
     @if(details.body.trim.nonEmpty) { <div class="entry-details">@details</div> }
-    @comments.map { comments => <div class="entry-notes">@comments.html</div> }
+    @notes(comments, "")
     @* The publisher's description of the item, set apart from my own comments *@
-    @description.map { description => <div class="entry-notes entry-description">@description.html</div> }
+    @notes(description, "entry-description")
   </div>
   @* The note is something else that ranks the item, shown under my own rating *@
   <div class="entry-rating">@views.html.rating(rating)@ratingNote</div>

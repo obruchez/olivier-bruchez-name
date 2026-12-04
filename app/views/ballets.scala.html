@@ -1,19 +1,19 @@
 @import models.lists.{Ballet, Ballets}
 
-@(ballets: Ballets)
+@(ballets: Ballets)(implicit language: Language)
 
 @pieceCredits(ballet: Ballet) = @{
-  ballet.company.map("Company" -> _).toSeq ++
+  ballet.company.map(Ui("credits.company") -> _).toSeq ++
     ballet.pieces.flatMap { piece =>
       val prefix = if (ballet.pieces.size > 1) s"${piece.name}, " else ""
-      (if (piece.choreographers.isEmpty) Seq() else Seq(s"${prefix}choreography".capitalize -> piece.choreographers.mkString(", "))) ++
-        (if (piece.composers.isEmpty) Seq() else Seq(s"${prefix}music".capitalize -> piece.composers.mkString(", ")))
+      (if (piece.choreographers.isEmpty) Seq() else Seq(s"$prefix${Ui("credits.choreography")}".capitalize -> piece.choreographers.mkString(", "))) ++
+        (if (piece.composers.isEmpty) Seq() else Seq(s"$prefix${Ui("credits.music")}".capitalize -> piece.composers.mkString(", ")))
     } ++
-    (if (ballet.dancers.isEmpty) Seq() else Seq("Dancers" -> ballet.dancers.mkString(", ")))
+    (if (ballet.dancers.isEmpty) Seq() else Seq(Ui("credits.dancers") -> ballet.dancers.mkString(", ")))
 }
 
 @item(ballet: Ballet) = {
-  @entry(ballet, ballet.rating, ballet.comments) {
+  @entry(Sitemap.ballets, ballet, ballet.rating, ballet.comments) {
     @ballet.pieces.map(_.name).mkString(" / ")
   } {
     <p>@ballet.location</p>

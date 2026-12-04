@@ -33,7 +33,7 @@ case class Opera(
     directors: Seq[String],
     performers: Seq[Performer],
     rating: Option[Double],
-    comments: Option[HtmlContent],
+    comments: Text,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
@@ -56,13 +56,13 @@ object Opera {
       directors = Parsing.nonEmptyTexts(rootNode \ "director"),
       performers = (rootNode \ "musician").map(Performer(_).get),
       rating = Parsing.ratingFromString((rootNode \ "rating").text),
-      comments = Parsing.commentsFromNodeChildren((rootNode \ "comments").headOption)
+      comments = Parsing.textFromNodes(rootNode \ "comments")
     )
   }
 }
 
 case class Operas(
-    override val introduction: Option[Introduction],
+    override val introductions: Localized[Introduction],
     override val listItems: Seq[Opera]
 ) extends Cacheable
 
@@ -82,7 +82,7 @@ object Operas extends Fetchable {
 
   def apply(rootNode: Node): Try[Operas] = Try {
     val operasNode = (rootNode \\ "operas").head
-    val introduction = Parsing.introductionFromNode(operasNode).get
+    val introduction = Parsing.introductionsFromNode(operasNode).get
     val operasSeq = (operasNode \ "opera").map(node =>
       Opera(node).get.copy(image = Parsing.imageFromNode(node, "operas"))
     )

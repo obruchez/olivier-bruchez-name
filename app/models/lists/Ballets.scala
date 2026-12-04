@@ -27,7 +27,7 @@ case class Ballet(
     pieces: Seq[BalletPiece],
     dancers: Seq[String],
     rating: Option[Double],
-    comments: Option[HtmlContent],
+    comments: Text,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
@@ -54,7 +54,7 @@ object Ballet {
       pieces = (rootNode \ "piece").map(BalletPiece(_).get),
       dancers = Parsing.nonEmptyTexts(rootNode \ "dancer"),
       rating = Parsing.ratingFromString((rootNode \ "rating").text),
-      comments = Parsing.commentsFromNodeChildren((rootNode \ "comments").headOption)
+      comments = Parsing.textFromNodes(rootNode \ "comments")
     )
   }
 
@@ -67,7 +67,7 @@ object Ballet {
 }
 
 case class Ballets(
-    override val introduction: Option[Introduction],
+    override val introductions: Localized[Introduction],
     override val listItems: Seq[Ballet]
 ) extends Cacheable
 
@@ -87,7 +87,7 @@ object Ballets extends Fetchable {
 
   def apply(rootNode: Node): Try[Ballets] = Try {
     val balletsNode = (rootNode \\ "ballets").head
-    val introduction = Parsing.introductionFromNode(balletsNode).get
+    val introduction = Parsing.introductionsFromNode(balletsNode).get
     val balletsSeq = (balletsNode \ "ballet").map(node =>
       Ballet(node).get.copy(image = Parsing.imageFromNode(node, "ballets"))
     )

@@ -18,7 +18,7 @@ case class ComedyShow(
     authors: Seq[String],
     directors: Seq[String],
     rating: Option[Double],
-    comments: Option[HtmlContent],
+    comments: Text,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
@@ -50,13 +50,13 @@ object ComedyShow {
       authors = Parsing.nonEmptyTexts(rootNode \ "author"),
       directors = Parsing.nonEmptyTexts(rootNode \ "director"),
       rating = Parsing.ratingFromString((rootNode \ "rating").text),
-      comments = Parsing.commentsFromNodeChildren((rootNode \ "comments").headOption)
+      comments = Parsing.textFromNodes(rootNode \ "comments")
     )
   }
 }
 
 case class ComedyShows(
-    override val introduction: Option[Introduction],
+    override val introductions: Localized[Introduction],
     override val listItems: Seq[ComedyShow]
 ) extends Cacheable
 
@@ -76,7 +76,7 @@ object ComedyShows extends Fetchable {
 
   def apply(rootNode: Node): Try[ComedyShows] = Try {
     val comedyShowsNode = (rootNode \\ "comedyshows").head
-    val introduction = Parsing.introductionFromNode(comedyShowsNode).get
+    val introduction = Parsing.introductionsFromNode(comedyShowsNode).get
     val comedyShowsSeq = (comedyShowsNode \ "comedyshow").map(node =>
       ComedyShow(node).get.copy(image = Parsing.imageFromNode(node, "comedyshows"))
     )

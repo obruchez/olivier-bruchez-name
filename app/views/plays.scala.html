@@ -1,19 +1,19 @@
 @import models.lists.{Play, Plays}
 
-@(plays: Plays)
+@(plays: Plays)(implicit language: Language)
 
 @playCredits(item: Play) = @{
   Seq(
-    "Author" -> item.authors,
-    "Director" -> item.directors,
-    "Adaptation" -> item.adaptations,
-    "Translation" -> item.translations,
-    "Actors" -> item.actors
+    Ui("credits.author") -> item.authors,
+    Ui("credits.director") -> item.directors,
+    Ui("credits.adaptation") -> item.adaptations,
+    Ui("credits.translation") -> item.translations,
+    Ui("credits.actors") -> item.actors
   ).filter(_._2.nonEmpty).map { case (role, names) => role -> names.mkString(", ") }
 }
 
 @row(item: Play) = {
-  @entry(item, item.rating, item.comments) {
+  @entry(Sitemap.plays, item, item.rating, item.comments) {
     @item.name
   } {
     <p>@item.location</p>

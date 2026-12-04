@@ -19,7 +19,7 @@ object LifePrinciple {
 }
 
 case class LifePrinciples(
-    override val introduction: Option[Introduction],
+    override val introductions: Localized[Introduction],
     lifePrinciples: Seq[LifePrinciple]
 ) extends Cacheable {
   def indexFromColumnNumber(columnNumber: Int, columnCount: Int): Int =
@@ -42,7 +42,7 @@ object LifePrinciples extends Fetchable {
 
   def apply(rootNode: Node): Try[LifePrinciples] = Try {
     val lifePrinciplesNode = (rootNode \\ "lifeprinciples").head
-    val introduction = Parsing.introductionFromNode(lifePrinciplesNode).get
+    val introduction = Parsing.introductionsFromNode(lifePrinciplesNode).get
     val lifePrinciplesSeq = (lifePrinciplesNode \\ "lifeprinciple").map(LifePrinciple(_).get)
 
     LifePrinciples(introduction, lifePrinciplesSeq)

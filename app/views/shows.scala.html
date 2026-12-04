@@ -1,9 +1,9 @@
 @import models.lists.{Show, Shows}
 
-@(shows: Shows)
+@(shows: Shows)(implicit language: Language)
 
 @item(show: Show) = {
-  @entry(show, comments = show.comments) {
+  @entry(Sitemap.shows, show, comments = show.comments) {
     <a href="@show.url.toString">@show.name</a>
   } {
     @show.series.map { _ =>

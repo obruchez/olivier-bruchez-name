@@ -1,19 +1,19 @@
 @import models.lists.{Comic, Comics}
 
-@(comics: Comics)
+@(comics: Comics)(implicit language: Language)
 
 @authors(comic: Comic) = @{
   val distinctAuthors = Seq(comic.writer, comic.artist, comic.colorist).flatten.distinct
   if (distinctAuthors.size >= 2)
-    comic.writer.map("Writer" -> _).toSeq ++
-      comic.artist.map("Artist" -> _).toSeq ++
-      comic.colorist.map("Colorist" -> _).toSeq
+    comic.writer.map(Ui("credits.writer") -> _).toSeq ++
+      comic.artist.map(Ui("credits.artist") -> _).toSeq ++
+      comic.colorist.map(Ui("credits.colorist") -> _).toSeq
   else
-    distinctAuthors.map("By" -> _)
+    distinctAuthors.map(Ui("credits.by") -> _)
 }
 
 @item(comic: Comic) = {
-  @entry(comic, comments = comic.comments) {
+  @entry(Sitemap.comics, comic, comments = comic.comments) {
     @if(comic.volume.isEmpty) {
       @* A one-off album: the series name is all there is *@
       @comic.seriesUrl match {
@@ -31,7 +31,7 @@
       <p>@comic.seriesUrl match {
         case Some(url) => {<a href="@url.toString">@series</a>}
         case None => {@series}
-      }@comic.volumeNumber.map { number =>, volume @number}</p>
+      }@comic.volumeNumber.map { number =>, @Ui("comics.volume", number)}</p>
     }
     @credits(authors(comic))
   }

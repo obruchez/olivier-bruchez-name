@@ -1,9 +1,9 @@
 @import models.lists.{Exhibition, Exhibitions}
 
-@(exhibitions: Exhibitions)
+@(exhibitions: Exhibitions)(implicit language: Language)
 
 @item(exhibition: Exhibition) = {
-  @entry(exhibition, exhibition.rating, exhibition.comments) {
+  @entry(Sitemap.exhibitions, exhibition, exhibition.rating, exhibition.comments) {
     @exhibition.name
   } {
     <p>@exhibition.museum</p>

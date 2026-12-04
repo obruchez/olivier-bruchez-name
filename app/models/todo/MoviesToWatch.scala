@@ -6,7 +6,7 @@ import models.lists.Movies
 import scala.util._
 import util._
 
-case class MoviesToWatch(override val introduction: Option[Introduction], content: HtmlContent)
+case class MoviesToWatch(override val introductions: Localized[Introduction], content: HtmlContent)
     extends Cacheable
 
 object MoviesToWatch extends Fetchable {

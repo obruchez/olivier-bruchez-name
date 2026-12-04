@@ -15,6 +15,9 @@ abstract class ListItem(
 
   def noDate: Boolean = date.emptyDate
 
+  /** The item in one line. Only the items that are worded differently in French say so here. */
+  def representation(implicit language: Language): HtmlContent = shortRepresentation
+
   /** Planned for a known day in the future (a booked concert, a trip): kept out of the list itself
     * and announced on the home page.
     */
@@ -67,7 +70,7 @@ object ListItems {
   extension (listItems: Seq[ListItem]) {
     def withUrls(page: Page): Seq[ListItem] =
       listItems.map { listItem =>
-        listItem.withUrl(listItem.itemSlug.map(itemSlug => Slug.withBaseUrl(page.url, itemSlug)))
+        listItem.withUrl(listItem.itemSlug.map(itemSlug => Slug.withBaseUrl(page.path, itemSlug)))
       }
   }
 }

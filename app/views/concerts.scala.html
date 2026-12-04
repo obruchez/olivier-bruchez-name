@@ -1,6 +1,6 @@
 @import models.lists.{Concert, Concerts, Musician, NormalConcert}
 
-@(concerts: Concerts)
+@(concerts: Concerts)(implicit language: Language)
 
 @lineUp(concert: Concert) = @{
   // The line-up only adds something if it says more than the title already does
@@ -12,7 +12,7 @@
 }
 
 @item(concert: Concert) = {
-  @entry(concert, concert.rating, concert.comments) {
+  @entry(Sitemap.concerts, concert, concert.rating, concert.comments) {
     @Musician.musiciansSummary(concert.band, concert.musicians, concert.event)@if(concert.concertType != NormalConcert) {<span class="entry-subtitle"> (@concert.concertType.id)</span>}
   } {
     @Some(lineUp(concert)).filter(_.nonEmpty).map { lineUp => <p>@lineUp</p> }

@@ -1,9 +1,9 @@
-@(path: String)
+@(path: String)(implicit language: Language)
 
 @* The path places the page in the site: /blog/... keeps "Blog" selected in the menu *@
-@main(Page("Page not found", path)) {
+@main(Page(Label.Key("page.notfound"), path)) {
   <div class="prose">
-    <p>There is nothing at this address. The page may have moved or may never have existed.</p>
-    <p>You can go back to the <a href="@Sitemap.home.url">home page</a>, or look in the <a href="@Sitemap.blog.url">blog</a> or in the <a href="@Sitemap.lists.url">lists</a>.</p>
+    <p>@Ui("notfound.text")</p>
+    <p>@Html(Ui("notfound.links", Sitemap.home.url, Sitemap.blog.url, Sitemap.lists.url))</p>
   </div>
 }

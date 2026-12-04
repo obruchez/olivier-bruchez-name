@@ -34,7 +34,7 @@ case class MarkdownContent(lines: Seq[String]) extends FileContent(FileType.Mark
     HtmlContent(html).withNonBreakingSpaces
   }
 
-  def toIntroductionAndMainContent: Try[(Option[Introduction], HtmlContent)] = Try {
+  def toIntroductionAndMainContent: Try[(Localized[Introduction], HtmlContent)] = Try {
     val withoutHeadingTitle = this.withoutHeadingTitle
 
     val indexOfContent = withoutHeadingTitle.lines.indexWhere(_.startsWith("## "))
@@ -56,9 +56,12 @@ case class MarkdownContent(lines: Seq[String]) extends FileContent(FileType.Mark
         .withCssClassAddedToHeadings(heading = "h2", cssClass = MarkdownContent.HeadlineClass)
 
     (
-      introductionHtmlOption.map { html =>
-        Introduction(shortVersion = HtmlContent.fromNonHtmlString(""), fullVersion = html)
-      },
+      Localized(introductionHtmlOption.toSeq.map { html =>
+        Version(
+          Introduction(shortVersion = HtmlContent.fromNonHtmlString(""), fullVersion = html),
+          language = None
+        )
+      }),
       contentHtml
     )
   }

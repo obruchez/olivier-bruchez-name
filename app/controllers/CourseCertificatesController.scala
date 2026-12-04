@@ -11,15 +11,18 @@ import scala.concurrent.{ExecutionContext, Future}
 class CourseCertificatesController @Inject() (implicit
     ec: ExecutionContext,
     val controllerComponents: ControllerComponents
-) extends BaseController {
-  def courseCertificate(slug: String) = Action.async { (request: Request[AnyContent]) =>
+) extends BaseController
+    with LanguageSupport {
+  def courseCertificate(slug: String) = Action.async { implicit request =>
     for {
       courses <- Cache.get(Courses)
       result <- resultFromSlug(courses, slug, request.path)
     } yield result
   }
 
-  private def resultFromSlug(courses: Courses, slug: String, path: String): Future[Result] =
+  private def resultFromSlug(courses: Courses, slug: String, path: String)(implicit
+      language: Language
+  ): Future[Result] =
     courses.certificateFromSlug(slug) match {
       case Some(certificate) =>
         val page = courses.pageFromCertificate(certificate)
@@ -40,8 +43,8 @@ class CourseCertificatesController @Inject() (implicit
       val course = courses.listItems.find(_.certificate.contains(courseCertificate)).get
 
       Page(
-        title = course.name,
-        url = routes.CourseCertificatesController.courseCertificate(courseCertificate.slug).url,
+        label = Label.Fixed(course.name),
+        path = routes.CourseCertificatesController.courseCertificate(courseCertificate.slug).url,
         fetchables = Seq(courseCertificate.fileSource)
       )
     }

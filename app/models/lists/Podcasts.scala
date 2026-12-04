@@ -15,9 +15,9 @@ case class Podcast(
     episodeName: String,
     episodeUrl: Option[URL],
     episodeNumber: Option[Int],
-    comments: Option[HtmlContent],
+    comments: Text,
     // What the podcast says about the episode, as opposed to what I think of it
-    description: Option[HtmlContent] = None,
+    description: Text = Localized.empty,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
@@ -47,14 +47,14 @@ object Podcast {
       episodeName = episodeNode.text.trim,
       episodeUrl = Option((episodeNode \@ "url").trim).filter(_.nonEmpty).map(Url.parse),
       episodeNumber = Option((episodeNode \@ "number").trim).filter(_.nonEmpty).map(_.toInt),
-      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption),
-      description = Parsing.commentsFromNodeChildren((rootNode \\ "description").headOption)
+      comments = Parsing.textFromNodes(rootNode \\ "comments"),
+      description = Parsing.textFromNodes(rootNode \\ "description")
     )
   }
 }
 
 case class Podcasts(
-    override val introduction: Option[Introduction],
+    override val introductions: Localized[Introduction],
     override val listItems: Seq[Podcast]
 ) extends Cacheable
 
@@ -74,7 +74,7 @@ object Podcasts extends Fetchable {
 
   def apply(rootNode: Node): Try[Podcasts] = Try {
     val podcastsNode = (rootNode \\ "podcasts").head
-    val introduction = Parsing.introductionFromNode(podcastsNode).get
+    val introduction = Parsing.introductionsFromNode(podcastsNode).get
     val podcastsSeq = (podcastsNode \\ "podcast").map(node =>
       Podcast(node).get.copy(image = Parsing.imageFromNode(node, "podcasts"))
     )

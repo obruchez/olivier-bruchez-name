@@ -13,7 +13,7 @@ case class Trip(
     to: Partial,
     place: String,
     pictures: Seq[Pictures],
-    comments: Option[HtmlContent],
+    comments: Text,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
@@ -21,11 +21,20 @@ case class Trip(
     override val imageUrl: Option[String] = None
 ) extends ListItem(
       date = from,
-      HtmlContent.fromNonHtmlString(s"${Date.intervalEnglishString(from, to)}: $place"),
+      HtmlContent.fromNonHtmlString(
+        s"${Date.intervalString(from, to)(using Language.English)}: $place"
+      ),
       itemSlug,
       itemUrl
     ) {
   type T = Trip
+
+  override def representation(implicit language: Language): HtmlContent =
+    language match {
+      case Language.English => shortRepresentation
+      case Language.French  =>
+        HtmlContent.fromNonHtmlString(s"${Date.intervalString(from, to)}\u00a0: $place")
+    }
 
   override def withNext(next: Boolean): Trip = copy(next = next)
   override def withSlug(slug: Option[String]): Trip = copy(itemSlug = slug)
@@ -39,13 +48,15 @@ object Trip {
       to = Parsing.dateFromString((rootNode \\ "to").text).get,
       place = (rootNode \\ "place").text,
       pictures = Parsing.picturesFromNode(rootNode),
-      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption)
+      comments = Parsing.textFromNodes(rootNode \\ "comments")
     )
   }
 }
 
-case class Trips(override val introduction: Option[Introduction], override val listItems: Seq[Trip])
-    extends Cacheable
+case class Trips(
+    override val introductions: Localized[Introduction],
+    override val listItems: Seq[Trip]
+) extends Cacheable
 
 object Trips extends Fetchable {
   type C = Trips
@@ -63,7 +74,7 @@ object Trips extends Fetchable {
 
   def apply(rootNode: Node): Try[Trips] = Try {
     val tripsNode = (rootNode \\ "trips").head
-    val introduction = Parsing.introductionFromNode(tripsNode).get
+    val introduction = Parsing.introductionsFromNode(tripsNode).get
     val tripsSeq = (tripsNode \\ "trip").map(node =>
       Trip(node).get.copy(
         image = Parsing.imageFromNode(node, "trips"),

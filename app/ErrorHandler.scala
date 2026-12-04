@@ -1,3 +1,4 @@
+import models.Language
 import play.api.http.DefaultHttpErrorHandler
 import play.api.mvc.{RequestHeader, Result, Results}
 import play.api.routing.Router
@@ -17,5 +18,7 @@ class ErrorHandler @Inject() (
     router: Provider[Router]
 ) extends DefaultHttpErrorHandler(environment, configuration, sourceMapper, router) {
   override protected def onNotFound(request: RequestHeader, message: String): Future[Result] =
-    Future.successful(Results.NotFound(views.html.notFound(request.path)))
+    Future.successful(
+      Results.NotFound(views.html.notFound(request.path)(using Language.of(request)))
+    )
 }

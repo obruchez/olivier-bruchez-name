@@ -1,12 +1,12 @@
 @import models.lists.{Book, BookNotes, Books}
 
-@(books: Books)
+@(books: Books)(implicit language: Language)
 
 @item(book: Book) = {
-  @entry(book, book.rating, book.comments) {
+  @entry(Sitemap.books, book, book.rating, book.comments) {
     <a href="@book.url.toString">@book.title</a>@book.subtitle.map { subtitle =><span class="entry-subtitle">: @subtitle</span>}
   } {
-    <p>@book.author, @book.year@book.notes.map { notes =>, <a href="@routes.BookNotesController.bookNotes(notes.slug)">@notes.linkText</a>}</p>
+    <p>@book.author, @book.year@book.notes.map { notes =>, <a href="@language.url(routes.BookNotesController.bookNotes(notes.slug))">@notes.linkText</a>}</p>
   }
 }
 

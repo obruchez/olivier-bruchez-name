@@ -1,8 +1,8 @@
-@(contacts: Contacts)
+@(contacts: Contacts)(implicit language: Language)
 
 @main(Sitemap.contacts, description = contacts.introduction.map(introduction => util.Strings.description(introduction.fullVersion.htmlString))) {
-  @contacts.introduction.map { introduction =>
-    <div class="lead-in"><p>@introduction.fullVersion.html</p></div>
+  @contacts.introductions.in(language).map { introduction =>
+    <div class="lead-in"><p @introduction.foreignTo(language).map { other => lang="@other.code" }>@introduction.value.fullVersion.html</p></div>
   }
 
   <dl class="contact-list">

@@ -18,7 +18,7 @@ case class Comic(
     volume: String,
     volumeNumber: Option[Int],
     volumeUrl: Option[URL],
-    comments: Option[HtmlContent],
+    comments: Text,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
@@ -53,13 +53,13 @@ object Comic {
       volume = volumeNode.text.trim,
       volumeNumber = Option((volumeNode \@ "number").trim).filter(_.nonEmpty).map(_.toInt),
       volumeUrl = Option((volumeNode \@ "url").trim).filter(_.nonEmpty).map(Url.parse),
-      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption)
+      comments = Parsing.textFromNodes(rootNode \\ "comments")
     )
   }
 }
 
 case class Comics(
-    override val introduction: Option[Introduction],
+    override val introductions: Localized[Introduction],
     override val listItems: Seq[Comic]
 ) extends Cacheable
 
@@ -79,7 +79,7 @@ object Comics extends Fetchable {
 
   def apply(rootNode: Node): Try[Comics] = Try {
     val comicsNode = (rootNode \\ "comics").head
-    val introduction = Parsing.introductionFromNode(comicsNode).get
+    val introduction = Parsing.introductionsFromNode(comicsNode).get
     val comicsSeq = (comicsNode \\ "comic").map(node =>
       Comic(node).get.copy(image = Parsing.imageFromNode(node, "comics"))
     )

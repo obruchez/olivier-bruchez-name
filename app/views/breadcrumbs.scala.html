@@ -1,9 +1,9 @@
-@(page: Page)
+@(page: Page)(implicit language: Language)
 
 @defining(controllers.Breadcrumbs.links(page)) { links =>
   @* Only worth showing below the top level: Home / Section / Page *@
   @if(links.size > 2) {
-    <nav aria-label="Breadcrumb">
+    <nav aria-label="@Ui("main.breadcrumb")">
       <ol class="crumbs">
         @links.init.map { link =>
           <li>@link.url match {

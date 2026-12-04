@@ -1,6 +1,6 @@
 package models.statistics
 
-import models.ListItem
+import models.{Language, ListItem}
 import models.lists._
 import org.joda.time.{Days, LocalDate}
 import util.Date._
@@ -61,7 +61,9 @@ object YearlyReview {
     * @param withCompany
     *   also says who the movies were seen with
     */
-  def figure(items: Seq[ListItem], year: Int, withCompany: Boolean = false): YearFigure = {
+  def figure(items: Seq[ListItem], year: Int, withCompany: Boolean = false)(implicit
+      language: Language
+  ): YearFigure = {
     // Oldest first: the order in which the year went
     val ofYear = itemsOfYear(items, year).reverse
     YearFigure(
@@ -86,7 +88,7 @@ object YearlyReview {
       None
 
   // Plays and musicals are judged apart, so that a musical does not hide the best play of the year
-  private def bests(ofYear: Seq[ListItem]): Seq[Best] = {
+  private def bests(ofYear: Seq[ListItem])(implicit language: Language): Seq[Best] = {
     val (musicals, others) = ofYear.partition {
       case play: Play => play.musical
       case _          => false
@@ -100,7 +102,9 @@ object YearlyReview {
 
   // Only what really left a mark: the entries with the highest rating of the year, if that rating
   // is high enough. The first ones of the year are named, the others counted.
-  private def best(label: String, ofYear: Seq[ListItem]): Option[Best] = {
+  private def best(label: String, ofYear: Seq[ListItem])(implicit
+      language: Language
+  ): Option[Best] = {
     val rated = ofYear.flatMap(item => rating(item).map(item -> _))
 
     rated.map(_._2).maxOption.filter(_ >= MinimumBestRating).map { highest =>
@@ -128,7 +132,7 @@ object YearlyReview {
     }
 
   // Shorter than in the lists: the place and the author are left out
-  private def title(item: ListItem): String =
+  private def title(item: ListItem)(implicit language: Language): String =
     item match {
       case ballet: Ballet         => Ballet.summary(ballet.company, ballet.pieces)
       case book: Book             => book.title

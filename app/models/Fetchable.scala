@@ -19,7 +19,11 @@ object Introduction {
 
 trait Cacheable {
   // def sizeInBytes: Int
-  def introduction: Option[Introduction] = None
+  def introductions: Localized[Introduction] = Localized.empty
+
+  /** The introduction to show on a page in `language`. */
+  def introduction(implicit language: Language): Option[Introduction] =
+    introductions.in(language).map(_.value)
   def listItems: Seq[ListItem] = Seq()
   def listItemUrlsFromListItemSlugs: Boolean = true
   def subFetchables: Seq[Fetchable] = Seq()

@@ -5,7 +5,7 @@ import util._
 import java.net.URL
 import scala.util._
 
-case class SeenOnTv(override val introduction: Option[Introduction], content: HtmlContent)
+case class SeenOnTv(override val introductions: Localized[Introduction], content: HtmlContent)
     extends Cacheable
 
 object SeenOnTv extends Fetchable {

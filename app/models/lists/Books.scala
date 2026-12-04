@@ -13,18 +13,19 @@ case class BookNotes(description: Option[String], url: URL, slug: String) {
   def fileSource: FileSource =
     FileSource(name = description.getOrElse(BookNotes.DefaultDescription), sourceUrl = url)
 
-  /** The description as it reads in the middle of a line: in lower case, except for names. */
-  def linkText: String =
-    description
-      .getOrElse(BookNotes.DefaultDescription)
-      .split(" ")
-      .map(word => if (BookNotes.Names(word)) word else word.toLowerCase)
-      .mkString(" ")
+  /** The description as it reads in the middle of a line ("Kindle highlights", "handwritten
+    * notes"), from the texts of the interface when it is a known one: "notes.kindle-highlights".
+    */
+  def linkText(implicit language: Language): String = {
+    val known = description.getOrElse(BookNotes.DefaultDescription)
+    val key = "notes." + Slug.slugFromString(known)
+
+    if (Ui.has(key)) Ui(key) else known.toLowerCase
+  }
 }
 
 object BookNotes {
   val DefaultDescription = "Notes"
-  private val Names = Set("Kindle")
 
   def apply(rootNode: Node, author: String, title: String): Try[Option[BookNotes]] = Try {
     Option(rootNode.text.trim).filter(_.nonEmpty) map { url =>
@@ -44,7 +45,7 @@ case class Book(
     subtitle: Option[String],
     year: Int,
     rating: Option[Double],
-    comments: Option[HtmlContent],
+    comments: Text,
     url: URL,
     notes: Option[BookNotes],
     override val itemSlug: Option[String] = None,
@@ -73,15 +74,17 @@ object Book {
       subtitle = Option((rootNode \\ "subtitle").text.trim).filter(_.nonEmpty),
       year = (rootNode \\ "publishingyear").text.trim.toInt,
       rating = Parsing.ratingFromString((rootNode \\ "rating").text),
-      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption),
+      comments = Parsing.textFromNodes(rootNode \\ "comments"),
       url = Url.parse((rootNode \\ "url").text.trim),
       notesOption
     )
   }
 }
 
-case class Books(override val introduction: Option[Introduction], override val listItems: Seq[Book])
-    extends Cacheable {
+case class Books(
+    override val introductions: Localized[Introduction],
+    override val listItems: Seq[Book]
+) extends Cacheable {
   def notesFromSlug(slug: String): Option[BookNotes] =
     listItems.find(_.notes.exists(_.slug == slug)).flatMap(_.notes)
 
@@ -108,7 +111,7 @@ object Books extends Fetchable {
 
   def apply(rootNode: Node): Try[Books] = Try {
     val booksNode = (rootNode \\ "books").head
-    val introduction = Parsing.introductionFromNode(booksNode).get
+    val introduction = Parsing.introductionsFromNode(booksNode).get
     val booksSeq = (booksNode \\ "book").map(node =>
       Book(node).get.copy(image = Parsing.imageFromNode(node, "books"))
     )

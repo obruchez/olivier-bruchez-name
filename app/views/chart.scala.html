@@ -1,4 +1,4 @@
-@(slug: String, title: String, kind: String, labels: Seq[String], series: Seq[(String, Seq[Double])], note: Option[String] = None)
+@(slug: String, title: String, kind: String, labels: Seq[String], series: Seq[(String, Seq[Double])], note: Option[String] = None)(implicit language: Language)
 
 @import play.api.libs.json.Json
 
@@ -9,12 +9,13 @@
   <div class="chart-frame">
     <canvas class="chart" role="img" aria-label="@title"
       data-kind="@kind"
+      data-range-label="@Ui("stats.range")"
       data-labels="@Json.toJson(labels).toString"
       data-series="@Json.toJson(series.map(s => Json.obj("name" -> s._1, "values" -> s._2))).toString"></canvas>
   </div>
   @note.map { note => <p class="stat-note">@note</p> }
   <details class="stat-data">
-    <summary>Show the numbers</summary>
+    <summary>@Ui("stats.numbers")</summary>
     <table>
       <thead><tr><th scope="col"></th>@series.map { s => <th scope="col">@s._1</th> }</tr></thead>
       <tbody>

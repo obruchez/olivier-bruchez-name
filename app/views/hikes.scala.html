@@ -1,9 +1,9 @@
 @import models.lists.{Hike, Hikes}
 
-@(hikes: Hikes)
+@(hikes: Hikes)(implicit language: Language)
 
 @item(hike: Hike) = {
-  @entry(hike) {
+  @entry(Sitemap.hikes, hike) {
     @hike.place
   } {
     @pictures(hike.pictures, hike.place)

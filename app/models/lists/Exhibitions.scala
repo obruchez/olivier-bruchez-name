@@ -14,7 +14,7 @@ case class Exhibition(
     museum: String,
     rating: Option[Double],
     pictures: Seq[Pictures],
-    comments: Option[HtmlContent],
+    comments: Text,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
@@ -35,13 +35,13 @@ object Exhibition {
       museum = (rootNode \\ "museum").text.trim,
       rating = Parsing.ratingFromString((rootNode \\ "rating").text),
       pictures = Parsing.picturesFromNode(rootNode),
-      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption)
+      comments = Parsing.textFromNodes(rootNode \\ "comments")
     )
   }
 }
 
 case class Exhibitions(
-    override val introduction: Option[Introduction],
+    override val introductions: Localized[Introduction],
     override val listItems: Seq[Exhibition]
 ) extends Cacheable
 
@@ -61,7 +61,7 @@ object Exhibitions extends Fetchable {
 
   def apply(rootNode: Node): Try[Exhibitions] = Try {
     val exhibitionsNode = (rootNode \\ "exhibitions").head
-    val introduction = Parsing.introductionFromNode(exhibitionsNode).get
+    val introduction = Parsing.introductionsFromNode(exhibitionsNode).get
     val exhibitionsSeq = (exhibitionsNode \\ "exhibition").map(node =>
       Exhibition(node).get.copy(image = Parsing.imageFromNode(node, "exhibitions"))
     )

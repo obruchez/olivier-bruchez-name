@@ -2,6 +2,7 @@ import actors.{Cache, Master}
 import com.google.inject.AbstractModule
 import controllers.Sitemap
 import models.Fetchable
+import play.api.i18n.MessagesApi
 import play.api.inject.ApplicationLifecycle
 import play.api.{Configuration, Environment, Logging, Mode}
 import util.Thumbnails
@@ -21,9 +22,11 @@ class Module extends AbstractModule {
 class Startup @Inject() (
     configuration: Configuration,
     environment: Environment,
-    lifecycle: ApplicationLifecycle
+    lifecycle: ApplicationLifecycle,
+    messagesApi: MessagesApi
 ) extends Logging {
   util.Configuration.configuration = configuration
+  models.Ui.messagesApi = messagesApi
 
   Master.start()
 

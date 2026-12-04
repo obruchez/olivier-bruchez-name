@@ -1,9 +1,9 @@
 @import models.lists.{Crash, Crashes}
 
-@(crashes: Crashes)
+@(crashes: Crashes)(implicit language: Language)
 
 @item(crash: Crash) = {
-  @entry(crash, comments = crash.comments) {
+  @entry(Sitemap.crashes, crash, comments = crash.comments) {
     @crash.manufacturer @crash.model
   } { }
 }

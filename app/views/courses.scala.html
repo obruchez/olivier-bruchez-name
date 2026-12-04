@@ -1,12 +1,12 @@
 @import models.lists.{Course, CourseCertificate, Courses}
 
-@(courses: Courses)
+@(courses: Courses)(implicit language: Language)
 
 @item(course: Course) = {
-  @entry(course) {
+  @entry(Sitemap.courses, course) {
     <a href="@course.url.toString">@course.name</a>
   } {
-    <p>@course.provider, @course.instructor@course.certificate.map { certificate =>, <a href="@routes.CourseCertificatesController.courseCertificate(certificate.slug)">@certificate.description.getOrElse(CourseCertificate.DefaultDescription).toLowerCase</a>}</p>
+    <p>@course.provider, @course.instructor@course.certificate.map { certificate =>, <a href="@routes.CourseCertificatesController.courseCertificate(certificate.slug)">@certificate.linkText</a>}</p>
   }
 }
 

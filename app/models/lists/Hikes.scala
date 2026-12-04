@@ -35,8 +35,10 @@ object Hike {
   }
 }
 
-case class Hikes(override val introduction: Option[Introduction], override val listItems: Seq[Hike])
-    extends Cacheable
+case class Hikes(
+    override val introductions: Localized[Introduction],
+    override val listItems: Seq[Hike]
+) extends Cacheable
 
 object Hikes extends Fetchable {
   type C = Hikes
@@ -54,7 +56,7 @@ object Hikes extends Fetchable {
 
   def apply(rootNode: Node): Try[Hikes] = Try {
     val hikesNode = (rootNode \\ "hikes").head
-    val introduction = Parsing.introductionFromNode(hikesNode).get
+    val introduction = Parsing.introductionsFromNode(hikesNode).get
     val hikesSeq = (hikesNode \\ "hike").map(node =>
       Hike(node).get.copy(
         image = Parsing.imageFromNode(node, "hikes"),

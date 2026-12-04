@@ -1,13 +1,13 @@
 @import models.about.Worldview
 
-@(worldview: Worldview)
+@(worldview: Worldview)(implicit language: Language)
 
 @main(page = controllers.Sitemap.worldview, description = worldview.introduction.map(introduction => util.Strings.description(introduction.shortVersion.htmlString))) {
-  @worldview.introduction.map { introduction =>
-    <div class="lead-in"><p>@introduction.fullVersion.html</p></div>
+  @worldview.introductions.in(language).map { introduction =>
+    <div class="lead-in"><p @introduction.foreignTo(language).map { other => lang="@other.code" }>@introduction.value.fullVersion.html</p></div>
   }
 
-  <div lang="fr">
+  <div @if(language != Language.French) {lang="fr"}>
     @toc("Sommaire") {
       <ol>
         @worldview.worldviewCategories.map { worldviewCategory =>

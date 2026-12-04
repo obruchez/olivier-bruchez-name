@@ -1,18 +1,23 @@
 package controllers
 
-import models.Page
+import models.{Language, Page}
 import util.Strings
 
 object Breadcrumbs {
-  case class Link(name: String, url: Option[String]) {
-    def isHome: Boolean = name == Sitemap.home.title
-  }
+
+  /** A step of the trail: its name and its address, both in the language of the page. */
+  case class Link(name: String, url: Option[String], isHome: Boolean)
 
   object Link {
-    def apply(page: Page): Link = Link(name = page.title, url = Option(page.url).filter(_.nonEmpty))
+    def apply(page: Page)(implicit language: Language): Link =
+      Link(
+        name = page.title,
+        url = Option(page.path).filter(_.nonEmpty).map(_ => page.url),
+        isHome = page == Sitemap.home
+      )
   }
 
-  def links(page: Page): Seq[Link] = shortenIfTooLong {
+  def links(page: Page)(implicit language: Language): Seq[Link] = shortenIfTooLong {
     withHome {
       val linksFromSitemap = this.linksFromSitemap(page, noUrlForLastLink = true)
 
@@ -23,11 +28,13 @@ object Breadcrumbs {
     }
   }
 
-  private def linksFromSitemap(page: Page, noUrlForLastLink: Boolean): Seq[Link] = {
+  private def linksFromSitemap(page: Page, noUrlForLastLink: Boolean)(implicit
+      language: Language
+  ): Seq[Link] = {
     def linksFromSitemap(pageToTest: Page, acc: Seq[Link] = Seq()): Seq[Link] = {
       val currentLink = Link(pageToTest)
 
-      if (pageToTest.url == page.url) {
+      if (pageToTest.path == page.path) {
         acc :+ (if (noUrlForLastLink) currentLink.copy(url = None) else currentLink)
       } else {
         val childAcc = if (pageToTest == Sitemap.root) acc else acc :+ currentLink
@@ -42,9 +49,9 @@ object Breadcrumbs {
     linksFromSitemap(pageToTest = Sitemap.root)
   }
 
-  private def linksFromUrl(page: Page): Seq[Link] = {
+  private def linksFromUrl(page: Page)(implicit language: Language): Seq[Link] = {
     def linksFromUrl(urlToTest: String): Seq[Link] =
-      Sitemap.pageByUrl(urlToTest) match {
+      Sitemap.pageByPath(urlToTest) match {
         case Some(sitemapPage) =>
           // The root of the sitemap has no name: it is not a step of the trail
           linksFromSitemap(sitemapPage, noUrlForLastLink = false).filter(_.name.nonEmpty)
@@ -56,10 +63,10 @@ object Breadcrumbs {
             linksFromUrl(urlToTest.substring(0, slashIndex))
       }
 
-    linksFromUrl(page.url) :+ Link(page).copy(url = None)
+    linksFromUrl(page.path) :+ Link(page).copy(url = None)
   }
 
-  private def withHome(links: Seq[Link]): Seq[Link] =
+  private def withHome(links: Seq[Link])(implicit language: Language): Seq[Link] =
     if (links.headOption.exists(_.isHome)) links else Link(Sitemap.home) +: links
 
   private def shortenIfTooLong(links: Seq[Link]): Seq[Link] = {

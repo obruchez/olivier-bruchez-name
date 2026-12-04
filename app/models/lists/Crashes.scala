@@ -12,7 +12,7 @@ case class Crash(
     override val date: Partial,
     manufacturer: String,
     model: String,
-    comments: Option[HtmlContent],
+    comments: Text,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false
@@ -35,13 +35,13 @@ object Crash {
       date = Parsing.dateFromString((rootNode \\ "date").text).get,
       manufacturer = (rootNode \\ "manufacturer").text.trim,
       model = (rootNode \\ "model").text.trim,
-      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption)
+      comments = Parsing.textFromNodes(rootNode \\ "comments")
     )
   }
 }
 
 case class Crashes(
-    override val introduction: Option[Introduction],
+    override val introductions: Localized[Introduction],
     override val listItems: Seq[Crash]
 ) extends Cacheable
 
@@ -61,7 +61,7 @@ object Crashes extends Fetchable {
 
   def apply(rootNode: Node): Try[Crashes] = Try {
     val crashesNode = (rootNode \\ "crashes").head
-    val introduction = Parsing.introductionFromNode(crashesNode).get
+    val introduction = Parsing.introductionsFromNode(crashesNode).get
     val crashesSeq = (crashesNode \\ "crash").map(Crash(_).get)
 
     Crashes(introduction, crashesSeq.withSlugs.withNextFlags)

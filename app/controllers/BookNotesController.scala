@@ -14,15 +14,18 @@ class BookNotesController @Inject() (implicit
     ec: ExecutionContext,
     val controllerComponents: ControllerComponents
 ) extends BaseController
+    with LanguageSupport
     with Logging {
-  def bookNotes(slug: String) = Action.async { (request: Request[AnyContent]) =>
+  def bookNotes(slug: String) = Action.async { implicit request =>
     for {
       books <- Cache.get(Books)
       result <- resultFromSlug(books, slug, request.path)
     } yield result
   }
 
-  private def resultFromSlug(books: Books, slug: String, path: String): Future[Result] =
+  private def resultFromSlug(books: Books, slug: String, path: String)(implicit
+      language: Language
+  ): Future[Result] =
     books.notesFromSlug(slug) match {
       case Some(notes) =>
         val page = books.pageFromNotes(notes)
@@ -34,7 +37,7 @@ class BookNotesController @Inject() (implicit
                 Ok(views.html.markdown(page, introduction = None, htmlContent))
               case Failure(throwable) =>
                 // The details go to the log, not to the visitor
-                logger.error(s"Could not render the notes of ${page.url}", throwable)
+                logger.error(s"Could not render the notes of ${page.path}", throwable)
                 InternalServerError(views.html.error(page))
             }
 
@@ -48,18 +51,18 @@ class BookNotesController @Inject() (implicit
     }
 
   implicit class BooksOps(books: Books) {
-    def pageFromNotes(bookNotes: BookNotes): Page = {
+    def pageFromNotes(bookNotes: BookNotes)(implicit language: Language): Page = {
       val book = books.listItems.find(_.notes.contains(bookNotes)).get
       val bookWithSameTitleCount = books.listItems.count(_.title == book.title)
       val pageTitle =
         if (bookWithSameTitleCount > 1)
-          s"${book.author} - ${book.title} (${bookNotes.description.getOrElse(BookNotes.DefaultDescription)})"
+          s"${book.author} - ${book.title} (${bookNotes.linkText.capitalize})"
         else
-          s"${book.title} (${bookNotes.description.getOrElse(BookNotes.DefaultDescription)})"
+          s"${book.title} (${bookNotes.linkText.capitalize})"
 
       Page(
-        title = pageTitle,
-        url = routes.BookNotesController.bookNotes(bookNotes.slug).url,
+        label = Label.Fixed(pageTitle),
+        path = routes.BookNotesController.bookNotes(bookNotes.slug).url,
         fetchables = Seq(bookNotes.fileSource)
       )
     }

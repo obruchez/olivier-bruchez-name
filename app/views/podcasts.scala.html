@@ -1,9 +1,9 @@
 @import models.lists.{Podcast, Podcasts}
 
-@(podcasts: Podcasts)
+@(podcasts: Podcasts)(implicit language: Language)
 
 @item(podcast: Podcast) = {
-  @entry(podcast, comments = podcast.comments, description = podcast.description) {
+  @entry(Sitemap.podcasts, podcast, comments = podcast.comments, description = podcast.description) {
     @podcast.episodeUrl match {
       case Some(url) => { <a href="@url.toString">@podcast.episodeName</a> }
       case None => { @podcast.episodeName }
@@ -12,7 +12,7 @@
     <p>@podcast.url match {
       case Some(url) => {<a href="@url.toString">@podcast.name</a>}
       case None => {@podcast.name}
-    }@podcast.episodeNumber.map { number =>, episode @number}</p>
+    }@podcast.episodeNumber.map { number =>, @Ui("podcasts.episode", number)}</p>
   }
 }
 

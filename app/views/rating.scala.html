@@ -1,8 +1,8 @@
-@(rating: Option[Double])
+@(rating: Option[Double])(implicit language: Language)
 
 @rating.map { rating =>
   @defining(BigDecimal(rating).underlying.stripTrailingZeros.toPlainString) { value =>
-    <span class="rating" role="img" aria-label="Rated @value out of 5" style="--rating: @value">
+    <span class="rating" role="img" aria-label="@Ui("rating.label", value)" style="--rating: @value">
       <span class="rating-stars" aria-hidden="true"></span>
       <span class="rating-value" aria-hidden="true">@value</span>
     </span>

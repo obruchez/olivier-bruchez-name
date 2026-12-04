@@ -1,4 +1,4 @@
-@(credits: Seq[(String, String)])
+@(credits: Seq[(String, String)])(implicit language: Language)
 
 @* Role / names pairs (author, director, cast...) under an entry title *@
 @if(credits.nonEmpty) {

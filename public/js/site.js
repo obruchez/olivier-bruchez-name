@@ -18,7 +18,8 @@
     var clear = document.createElement("button");
     clear.type = "button";
     clear.className = "filter-clear";
-    clear.setAttribute("aria-label", "Clear the filter");
+    // The texts come from the page, which has them in its language
+    clear.setAttribute("aria-label", input.dataset.clearLabel || "Clear the filter");
     clear.textContent = "\u00d7";
     clear.hidden = true;
     field.appendChild(clear);
@@ -266,7 +267,7 @@
                     var items = Chart.defaults.plugins.legend.labels.generateLabels(chart);
                     items[0].fillStyle = accent;
                     items[0].strokeStyle = accent;
-                    items[1].text = "Lowest to highest";
+                    items[1].text = canvas.dataset.rangeLabel || "Lowest to highest";
                     items[1].lineWidth = 0;
                     return items;
                   }
@@ -476,7 +477,19 @@
     }
   }
 
+  // ---------- Language ----------
+
+  // The link to the other language leads to the same place in the page (#2026, ?label=music)
+  function setUpLanguageSwitch() {
+    var link = document.querySelector(".language-switch");
+    if (!link) return;
+    link.addEventListener("click", function () {
+      link.href = link.pathname + location.search + location.hash;
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
+    setUpLanguageSwitch();
     replaceBrokenCovers();
     setUpComments();
     setUpPlaylists();

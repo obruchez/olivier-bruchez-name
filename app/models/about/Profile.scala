@@ -1,7 +1,7 @@
 package models.about
 
 import java.net.URL
-import models.{Cacheable, Fetchable, Introduction}
+import models.{Cacheable, Fetchable, Introduction, Localized}
 import scala.util.Try
 import scala.xml.{Node, XML}
 import util._
@@ -41,8 +41,10 @@ object ProfileList {
   }
 }
 
-case class Profile(override val introduction: Option[Introduction], profileLists: Seq[ProfileList])
-    extends Cacheable {
+case class Profile(
+    override val introductions: Localized[Introduction],
+    profileLists: Seq[ProfileList]
+) extends Cacheable {
 
   /** @param partNumber
     *   0-based part number (maximum value can be partCount - 1)
@@ -94,7 +96,7 @@ object Profile extends Fetchable {
 
   def apply(rootNode: Node): Try[Profile] = Try {
     val profileNode = (rootNode \\ "profile").head
-    val introduction = Parsing.introductionFromNode(profileNode).get
+    val introduction = Parsing.introductionsFromNode(profileNode).get
     val profileListsSeq = (rootNode \\ "list").map(ProfileList(_).get)
 
     Profile(introduction, profileListsSeq)

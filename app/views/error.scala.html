@@ -1,5 +1,5 @@
-@(page: Page)
+@(page: Page)(implicit language: Language)
 
 @main(page) {
-  <p>This page could not be displayed.</p>
+  <p>@Ui("error.text")</p>
 }

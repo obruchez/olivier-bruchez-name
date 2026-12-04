@@ -13,7 +13,7 @@ case class Article(
     title: String,
     subtitle: Option[String],
     url: Option[URL],
-    comments: Option[HtmlContent],
+    comments: Text,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false
@@ -34,13 +34,13 @@ object Article {
       title = titleNode.text.trim,
       subtitle = Option((rootNode \\ "subtitle").text.trim).filter(_.nonEmpty),
       url = Option((titleNode \@ "url").trim).filter(_.nonEmpty).map(Url.parse),
-      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption)
+      comments = Parsing.textFromNodes(rootNode \\ "comments")
     )
   }
 }
 
 case class Articles(
-    override val introduction: Option[Introduction],
+    override val introductions: Localized[Introduction],
     override val listItems: Seq[Article]
 ) extends Cacheable
 
@@ -60,7 +60,7 @@ object Articles extends Fetchable {
 
   def apply(rootNode: Node): Try[Articles] = Try {
     val articlesNode = (rootNode \\ "articles").head
-    val introduction = Parsing.introductionFromNode(articlesNode).get
+    val introduction = Parsing.introductionsFromNode(articlesNode).get
     val articlesSeq = (articlesNode \\ "article").map(Article(_).get)
 
     Articles(introduction, articlesSeq.withSlugs.withNextFlags)

@@ -1,22 +1,22 @@
-@(pdfSize: Int, wordSize: Int)
+@(pdfSize: Int, wordSize: Int)(implicit language: Language)
 
-@size(bytes: Int) = @{ s"${math.round(bytes / 1024.0)} KB" }
+@size(bytes: Int) = @{ Ui("cv.size", math.round(bytes / 1024.0)) }
 
-@main(Sitemap.cv, description = Some("Olivier Bruchez's CV, as a PDF to read on screen or as a Word document.")) {
+@main(Sitemap.cv, description = Some(Ui("cv.description"))) {
   <div class="lead-in">
-    <p>My CV, in English, in two formats.</p>
+    <p>@Ui("cv.text")</p>
   </div>
 
   <ul class="index-list">
     <li>
-      <a class="index-title" href="@Sitemap.pdfCv.url">Read the CV</a>
+      <a class="index-title" href="@Sitemap.pdfCv.url">@Ui("cv.read")</a>
       <span class="index-count">PDF, @size(pdfSize)</span>
-      <p class="index-note">Opens in your browser, to read on screen or to print.</p>
+      <p class="index-note">@Ui("cv.read.note")</p>
     </li>
     <li>
-      <a class="index-title" href="@Sitemap.wordCv.url">Download the CV</a>
+      <a class="index-title" href="@Sitemap.wordCv.url">@Ui("cv.download")</a>
       <span class="index-count">Word, @size(wordSize)</span>
-      <p class="index-note">The same CV as an editable document.</p>
+      <p class="index-note">@Ui("cv.download.note")</p>
     </li>
   </ul>
 }

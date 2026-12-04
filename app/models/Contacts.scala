@@ -19,7 +19,7 @@ object Contact {
   }
 }
 
-case class Contacts(override val introduction: Option[Introduction], contacts: Seq[Contact])
+case class Contacts(override val introductions: Localized[Introduction], contacts: Seq[Contact])
     extends Cacheable
 
 object Contacts extends Fetchable {
@@ -38,7 +38,7 @@ object Contacts extends Fetchable {
 
   def apply(rootNode: Node): Try[Contacts] = Try {
     val contactsNode = (rootNode \\ "contacts").head
-    val introduction = Parsing.introductionFromNode(contactsNode).get
+    val introduction = Parsing.introductionsFromNode(contactsNode).get
     val contactsSeq = (contactsNode \\ "contact").map(Contact(_).get)
 
     Contacts(introduction, contactsSeq)

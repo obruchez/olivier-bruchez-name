@@ -7,18 +7,45 @@ import scala.util.Try
 import scala.xml.{Node, NodeSeq}
 
 object Parsing {
-  def introductionFromNode(node: Node): Try[Option[Introduction]] = Try {
-    val introductions = (node \\ "introduction").map { introductionNode =>
-      MarkdownContent(introductionNode.text).toHtmlContent.get
+
+  /** The introduction of a list in each language it exists in. Several `introduction` elements in
+    * the same language are the paragraphs of one introduction.
+    */
+  def introductionsFromNode(node: Node): Try[Localized[Introduction]] = Try {
+    val paragraphs = (node \\ "introduction").map { introductionNode =>
+      (
+        languageOfNode(introductionNode),
+        isAutomatic(introductionNode),
+        MarkdownContent(introductionNode.text).toHtmlContent.get
+      )
     }
 
-    val shortVersionOption = introductions.headOption
-    val fullVersion = HtmlContent.fromHtmlString(introductions.map(_.htmlString).mkString(" "))
+    Localized(paragraphs.map(_._1).distinct.map { language =>
+      val ofLanguage = paragraphs.filter(_._1 == language)
 
-    shortVersionOption.map(shortVersion =>
-      Introduction(shortVersion = shortVersion, fullVersion = fullVersion)
-    )
+      Version(
+        Introduction(
+          shortVersion = ofLanguage.head._3,
+          fullVersion = HtmlContent.fromHtmlString(ofLanguage.map(_._3.htmlString).mkString(" "))
+        ),
+        language,
+        automatic = ofLanguage.exists(_._2)
+      )
+    })
   }
+
+  /** The language a text is marked with: lang="en" or lang="fr". */
+  def languageOfNode(node: Node): Option[Language] = Language.fromCode(node \@ "lang")
+
+  /** True for a machine translation: translation="auto". */
+  def isAutomatic(node: Node): Boolean = (node \@ "translation").trim == "auto"
+
+  /** A comment or a description (elements of the same name) in each language it exists in. */
+  def textFromNodes(nodes: NodeSeq): Text =
+    Localized(nodes.flatMap { node =>
+      commentsFromString(node.child.mkString)
+        .map(Version(_, languageOfNode(node), isAutomatic(node)))
+    })
 
   def picturesFromNode(node: Node): Seq[Pictures] =
     (node \\ "pictures").map { pictures =>
@@ -46,14 +73,6 @@ object Parsing {
 
   def commentsFromString(string: String): Option[HtmlContent] =
     Option(string).map(_.trim).filter(_.nonEmpty).map(HtmlContent(_))
-
-  def commentsFromNodeChildren(nodeOption: Option[Node]): Option[HtmlContent] =
-    nodeOption match {
-      case None =>
-        None
-      case Some(node) =>
-        commentsFromString(node.child.mkString)
-    }
 
   def nonEmptyTexts(nodes: NodeSeq): Seq[String] =
     nodes.map(_.text.trim).filter(_.nonEmpty)

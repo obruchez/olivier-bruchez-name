@@ -29,7 +29,7 @@ case class Movie(
     otherTitles: Seq[Title],
     version: Option[Locale],
     rating: Option[Double],
-    comments: Option[HtmlContent],
+    comments: Text,
     url: Option[URL],
     // Who the movie was seen with ("wife", "son"), or "alone": in the data, not shown in the list
     company: Seq[String] = Seq(),
@@ -75,7 +75,7 @@ object Movie {
       version =
         Option((rootNode \\ "version").text.trim).filter(_.nonEmpty).map(Locale.forLanguageTag(_)),
       rating = Parsing.ratingFromString((rootNode \\ "rating").text),
-      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption),
+      comments = Parsing.textFromNodes(rootNode \\ "comments"),
       url = Option((rootNode \\ "url").text.trim).filter(_.nonEmpty).map(Url.parse),
       company = (rootNode \ "with").map(_.text.trim).filter(_.nonEmpty),
       genres = (rootNode \ "genre").map(_.text.trim).filter(_.nonEmpty),
@@ -87,7 +87,7 @@ object Movie {
 }
 
 case class Movies(
-    override val introduction: Option[Introduction],
+    override val introductions: Localized[Introduction],
     override val listItems: Seq[Movie]
 ) extends Cacheable
 
@@ -107,7 +107,7 @@ object Movies extends Fetchable {
 
   def apply(rootNode: Node): Try[Movies] = Try {
     val moviesNode = (rootNode \\ "movies").head
-    val introduction = Parsing.introductionFromNode(moviesNode).get
+    val introduction = Parsing.introductionsFromNode(moviesNode).get
     val moviesSeq = (moviesNode \\ "movie").map(node =>
       Movie(node).get.copy(image = Parsing.imageFromNode(node, "movies"))
     )

@@ -1,13 +1,13 @@
 @import models.lists.{Trip, Trips}
 @import util.Date._
 
-@(trips: Trips)
+@(trips: Trips)(implicit language: Language)
 
 @item(trip: Trip) = {
-  @entry(trip, comments = trip.comments) {
+  @entry(Sitemap.trips, trip, comments = trip.comments) {
     @trip.place
   } {
-    <p>@trip.from.intervalEnglishString(trip.to)</p>
+    <p>@trip.from.intervalString(trip.to)</p>
     @pictures(trip.pictures, trip.place)
   }
 }

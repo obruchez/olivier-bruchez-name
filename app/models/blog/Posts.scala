@@ -44,9 +44,14 @@ case class Post(
   override def withSlug(slug: Option[String]): Post = copy(itemSlug = slug)
   override def withUrl(url: Option[String]): Post = copy(itemUrl = url)
 
+  /** Its address in English; see Language.url for the other one. */
   def url: String = routes.BlogPostsController.blogPost(path).url
 
-  def page: Page = Page(title, url)
+  /** The language the post is written in, when it is not the one of the page that shows it. */
+  def foreignTo(language: Language): Option[Language] =
+    Language.fromCode(this.language).filter(_ != language)
+
+  def page: Page = Page(Label.Fixed(title), url)
 
   def fileSource: FileSource =
     FileSource(name = title, sourceUrl = Configuration.baseUrlWithFile(s"blog/$path.md").get)

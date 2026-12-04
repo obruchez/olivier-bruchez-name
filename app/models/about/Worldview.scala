@@ -53,7 +53,7 @@ object WorldviewCategory {
 }
 
 case class Worldview(
-    override val introduction: Option[Introduction],
+    override val introductions: Localized[Introduction],
     worldviewCategories: Seq[WorldviewCategory],
     references: Seq[HtmlContent]
 ) extends Cacheable {
@@ -77,7 +77,7 @@ object Worldview extends Fetchable {
 
   def apply(rootNode: Node): Try[Worldview] = Try {
     val worldviewNode = (rootNode \\ "worldview").head
-    val introduction = Parsing.introductionFromNode(worldviewNode).get
+    val introduction = Parsing.introductionsFromNode(worldviewNode).get
 
     val worldviewCategories = (worldviewNode \\ "category").map(WorldviewCategory(_).get)
 

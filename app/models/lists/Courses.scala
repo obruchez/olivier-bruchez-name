@@ -11,6 +11,14 @@ import util._
 case class CourseCertificate(description: Option[String], url: URL, slug: String) {
   def fileSource: FileSource =
     FileSource(name = description.getOrElse(BookNotes.DefaultDescription), sourceUrl = url)
+
+  /** The description as it reads in the middle of a line; see BookNotes.linkText. */
+  def linkText(implicit language: Language): String = {
+    val known = description.getOrElse(CourseCertificate.DefaultDescription)
+    val key = "notes." + Slug.slugFromString(known)
+
+    if (Ui.has(key)) Ui(key) else known.toLowerCase
+  }
 }
 
 object CourseCertificate {
@@ -65,7 +73,7 @@ object Course {
 }
 
 case class Courses(
-    override val introduction: Option[Introduction],
+    override val introductions: Localized[Introduction],
     override val listItems: Seq[Course]
 ) extends Cacheable {
   def certificateFromSlug(slug: String): Option[CourseCertificate] =
@@ -94,7 +102,7 @@ object Courses extends Fetchable {
 
   def apply(rootNode: Node): Try[Courses] = Try {
     val coursesNode = (rootNode \\ "courses").head
-    val introduction = Parsing.introductionFromNode(coursesNode).get
+    val introduction = Parsing.introductionsFromNode(coursesNode).get
     val coursesSeq = (coursesNode \\ "course").map(node =>
       Course(node).get.copy(image = Parsing.imageFromNode(node, "courses"))
     )

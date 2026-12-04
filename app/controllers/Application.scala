@@ -19,7 +19,8 @@ object Application
 class Application @Inject() (implicit
     ec: ExecutionContext,
     val controllerComponents: ControllerComponents
-) extends BaseController {
+) extends BaseController
+    with LanguageSupport {
   private def cacheables(pages: Seq[Page]): Future[Seq[(Page, Cacheable)]] =
     Future.sequence(
       for {
@@ -40,7 +41,7 @@ class Application @Inject() (implicit
         .take(count)
     }
 
-  def home = Action.async {
+  def home = Action.async { implicit request =>
     for {
       // The latest entry of each list, unless the list has been left alone for a year
       latest <- lately(count = Int.MaxValue, maxPerList = 1)
@@ -76,8 +77,11 @@ class Application @Inject() (implicit
     }
   }
 
-  // Atom feed of the same selection as the "Lately" section of the home page, only longer
+  // Atom feed of the same selection as the "Lately" section of the home page, only longer. There is
+  // one feed, in English, whatever the language of the page it is linked from.
   def feed = Action.async { (request: Request[AnyContent]) =>
+    implicit val language: Language = Language.English
+
     lately(count = 50, maxPerList = 10).map { items =>
       def atomDate(item: ListItem): String = {
         val iso = item.date.isoString
@@ -96,8 +100,8 @@ class Application @Inject() (implicit
         }</updated>
           {
           items.map { case (page, item) =>
-            val url = absoluteUrl(request, item.itemUrl.getOrElse(page.url))
-            val kind = Sitemap.listInfos.get(page).fold(page.title)(_.itemName)
+            val url = absoluteUrl(request, item.itemUrl.getOrElse(page.path))
+            val kind = Sitemap.itemName(page)
             <entry>
               <title>{
               s"$kind: ${org.jsoup.Jsoup.parse(item.shortRepresentation.htmlString).text()}"
@@ -116,74 +120,100 @@ class Application @Inject() (implicit
     }
   }
 
-  def profile = Action.async { Cache.get(Profile).map(profile => Ok(views.html.profile(profile))) }
+  def profile = Action.async { implicit request =>
+    Cache.get(Profile).map(profile => Ok(views.html.profile(profile)))
+  }
 
-  def about = Action.async {
+  def about = Action.async { implicit request =>
     Page.summariesFromPages(Sitemap.about.children).map { summaries =>
       Ok(views.html.menu(Sitemap.about, summaries))
     }
   }
 
-  def lifePrinciples = Action.async {
+  def lifePrinciples = Action.async { implicit request =>
     Cache.get(LifePrinciples).map(lifePrinciples => Ok(views.html.lifeprinciples(lifePrinciples)))
   }
 
-  def worldview = Action.async {
+  def worldview = Action.async { implicit request =>
     Cache.get(Worldview).map(worldview => Ok(views.html.worldview(worldview)))
   }
 
-  def lists = Action.async {
+  def lists = Action.async { implicit request =>
     Page.summariesFromPages(Sitemap.lists.children).map { summaries =>
       Ok(views.html.menu(Sitemap.lists, summaries))
     }
   }
 
   // The lists used to live under "Lifelogging"
-  def lifelogging = Action { MovedPermanently(routes.Application.lists.url) }
+  def lifelogging = Action { (request: Request[AnyContent]) =>
+    MovedPermanently(Language.of(request).url(routes.Application.lists))
+  }
 
-  def articles = Action.async {
+  def articles = Action.async { implicit request =>
     Cache.get(Articles).map(articles => Ok(views.html.articles(articles)))
   }
 
-  def ballets = Action.async { Cache.get(Ballets).map(ballets => Ok(views.html.ballets(ballets))) }
+  def ballets = Action.async { implicit request =>
+    Cache.get(Ballets).map(ballets => Ok(views.html.ballets(ballets)))
+  }
 
-  def books = Action.async { Cache.get(Books).map(books => Ok(views.html.books(books))) }
+  def books = Action.async { implicit request =>
+    Cache.get(Books).map(books => Ok(views.html.books(books)))
+  }
 
-  def comedyShows = Action.async {
+  def comedyShows = Action.async { implicit request =>
     Cache.get(ComedyShows).map(comedyShows => Ok(views.html.comedyshows(comedyShows)))
   }
 
-  def comics = Action.async { Cache.get(Comics).map(comics => Ok(views.html.comics(comics))) }
+  def comics = Action.async { implicit request =>
+    Cache.get(Comics).map(comics => Ok(views.html.comics(comics)))
+  }
 
-  def concerts = Action.async {
+  def concerts = Action.async { implicit request =>
     Cache.get(Concerts).map(concerts => Ok(views.html.concerts(concerts)))
   }
 
-  def courses = Action.async { Cache.get(Courses).map(courses => Ok(views.html.courses(courses))) }
+  def courses = Action.async { implicit request =>
+    Cache.get(Courses).map(courses => Ok(views.html.courses(courses)))
+  }
 
-  def crashes = Action.async { Cache.get(Crashes).map(crashes => Ok(views.html.crashes(crashes))) }
+  def crashes = Action.async { implicit request =>
+    Cache.get(Crashes).map(crashes => Ok(views.html.crashes(crashes)))
+  }
 
-  def exhibitions = Action.async {
+  def exhibitions = Action.async { implicit request =>
     Cache.get(Exhibitions).map(exhibitions => Ok(views.html.exhibitions(exhibitions)))
   }
 
-  def hikes = Action.async { Cache.get(Hikes).map(hikes => Ok(views.html.hikes(hikes))) }
+  def hikes = Action.async { implicit request =>
+    Cache.get(Hikes).map(hikes => Ok(views.html.hikes(hikes)))
+  }
 
-  def movies = Action.async { Cache.get(Movies).map(movies => Ok(views.html.movies(movies))) }
+  def movies = Action.async { implicit request =>
+    Cache.get(Movies).map(movies => Ok(views.html.movies(movies)))
+  }
 
-  def operas = Action.async { Cache.get(Operas).map(operas => Ok(views.html.operas(operas))) }
+  def operas = Action.async { implicit request =>
+    Cache.get(Operas).map(operas => Ok(views.html.operas(operas)))
+  }
 
-  def plays = Action.async { Cache.get(Plays).map(plays => Ok(views.html.plays(plays))) }
+  def plays = Action.async { implicit request =>
+    Cache.get(Plays).map(plays => Ok(views.html.plays(plays)))
+  }
 
-  def podcasts = Action.async {
+  def podcasts = Action.async { implicit request =>
     Cache.get(Podcasts).map(podcasts => Ok(views.html.podcasts(podcasts)))
   }
 
-  def shows = Action.async { Cache.get(Shows).map(shows => Ok(views.html.shows(shows))) }
+  def shows = Action.async { implicit request =>
+    Cache.get(Shows).map(shows => Ok(views.html.shows(shows)))
+  }
 
-  def trips = Action.async { Cache.get(Trips).map(trips => Ok(views.html.trips(trips))) }
+  def trips = Action.async { implicit request =>
+    Cache.get(Trips).map(trips => Ok(views.html.trips(trips)))
+  }
 
-  def statistics = Action.async {
+  def statistics = Action.async { implicit request =>
     for {
       ballets <- Cache.get(Ballets)
       books <- Cache.get(Books)
@@ -208,25 +238,25 @@ class Application @Inject() (implicit
     } yield Ok(views.html.statistics(statistics))
   }
 
-  def seenOnTv = Action.async {
+  def seenOnTv = Action.async { implicit request =>
     Cache.get(SeenOnTv) map { seenOnTv =>
       Ok(views.html.markdown(Sitemap.seenOnTv, seenOnTv.introduction, seenOnTv.content))
     }
   }
 
-  def votes = Action.async {
+  def votes = Action.async { implicit request =>
     Cache.get(Votes) map { votes =>
       Ok(views.html.markdown(Sitemap.votes, votes.introduction, votes.content))
     }
   }
 
-  def booksToRead = Action.async {
+  def booksToRead = Action.async { implicit request =>
     Cache.get(BooksToRead) map { booksToRead =>
       Ok(views.html.markdown(Sitemap.booksToRead, booksToRead.introduction, booksToRead.content))
     }
   }
 
-  def moviesToWatch = Action.async {
+  def moviesToWatch = Action.async { implicit request =>
     Cache.get(MoviesToWatch) map { moviesToWatch =>
       Ok(
         views.html
@@ -235,18 +265,22 @@ class Application @Inject() (implicit
     }
   }
 
-  def tripsToTake = Action.async {
+  def tripsToTake = Action.async { implicit request =>
     Cache.get(TripsToTake) map { tripsToTake =>
       Ok(views.html.markdown(Sitemap.tripsToTake, tripsToTake.introduction, tripsToTake.content))
     }
   }
 
   // There used to be a page with just the two links
-  def projects = Action { Ok(views.html.menu(Sitemap.projects, Map.empty)) }
+  def projects = Action { (request: Request[AnyContent]) =>
+    Ok(views.html.menu(Sitemap.projects, Map.empty)(using Language.of(request)))
+  }
 
-  def entombed = Action { Ok(views.html.entombed()) }
+  def entombed = Action { (request: Request[AnyContent]) =>
+    Ok(views.html.entombed()(using Language.of(request)))
+  }
 
-  def cv = Action.async {
+  def cv = Action.async { implicit request =>
     for {
       pdfCv <- Cache.get(PdfCv)
       wordCv <- Cache.get(WordCv)
@@ -258,7 +292,7 @@ class Application @Inject() (implicit
     )
   }
 
-  def pdfCv = Action.async {
+  def pdfCv = Action.async { implicit request =>
     Cache.get(PdfCv) map { pdfCv =>
       // "inline": shown by the browser, with a proper name if the visitor then saves it
       Ok(pdfCv.binaryContent.content)
@@ -267,7 +301,7 @@ class Application @Inject() (implicit
     }
   }
 
-  def wordCv = Action.async {
+  def wordCv = Action.async { implicit request =>
     Cache.get(WordCv) map { wordCv =>
       Ok(wordCv.binaryContent.content)
         .as(wordCv.binaryContent.fileType.mimeType)
@@ -275,13 +309,13 @@ class Application @Inject() (implicit
     }
   }
 
-  def blogPosts = Action.async {
+  def blogPosts = Action.async { implicit request =>
     Cache.get(Posts) map { posts =>
       Ok(views.html.blogPosts(Sitemap.blog, posts.listItems))
     }
   }
 
-  def contacts = Action.async {
+  def contacts = Action.async { implicit request =>
     Cache.get(Contacts).map(contacts => Ok(views.html.contacts(contacts)))
   }
 
@@ -304,12 +338,31 @@ class Application @Inject() (implicit
 
   def sitemapXml = Action.async { (request: Request[AnyContent]) =>
     Cache.get(Posts).map { posts =>
-      val pageUrls = Sitemap.root.children.flatMap(page => page +: page.children).map(_.url)
-      val yearUrls = models.statistics.YearlyReview.years.map(routes.YearsController.year(_).url)
-      val urls = (pageUrls ++ yearUrls ++ posts.listItems.map(_.url)).distinct
+      val pagePaths = Sitemap.root.children.flatMap(page => page +: page.children).map(_.path)
+      val yearPaths = models.statistics.YearlyReview.years.map(routes.YearsController.year(_).url)
+      val paths = (pagePaths ++ yearPaths ++ posts.listItems.map(_.url)).distinct
+      // A page is listed once per language, each time with the addresses of all its versions
       val xml =
-        <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-          {urls.map(url => <url><loc>{absoluteUrl(request, url)}</loc></url>)}
+        <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+          {
+          paths.flatMap { path =>
+            if (Language.hasLanguages(path))
+              Language.values.toSeq.map { language =>
+                <url>
+                  <loc>{absoluteUrl(request, language.url(path))}</loc>
+                  {
+                  Language.values.toSeq.map(version =>
+                    <xhtml:link rel="alternate" hreflang={version.code} href={
+                      absoluteUrl(request, version.url(path))
+                    }/>
+                  )
+                }
+                </url>
+              }
+            else
+              Seq(<url><loc>{absoluteUrl(request, path)}</loc></url>)
+          }
+        }
         </urlset>
 
       Ok("""<?xml version="1.0" encoding="UTF-8"?>""" + "\n" + xml.toString).as("application/xml")

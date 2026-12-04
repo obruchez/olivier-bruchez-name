@@ -22,14 +22,15 @@ object YearlyReviews {
     */
   case class Row(page: Page, url: String, unit: Option[String], figure: YearFigure)
 
-  def page(year: Int): Page = Page(s"$year in review", routes.YearsController.year(year).url)
+  def page(year: Int): Page =
+    Page(Label.Fixed(s"$year in review"), routes.YearsController.year(year).url)
 
   // The lists, grouped as in their index
-  val listGroups: Seq[(String, Seq[Page])] =
+  val listGroups: Seq[(Label, Seq[Page])] =
     for {
       group <- Sitemap.lists.groupChildren
-      title <- group.title
-      pages = group.pages.filter(Sitemap.listInfos.contains)
+      title <- group.label
+      pages = group.pages.filter(Sitemap.listKeys.contains)
       if pages.nonEmpty
     } yield title -> pages
 
@@ -64,7 +65,8 @@ object YearlyReviews {
 class YearsController @Inject() (implicit
     ec: ExecutionContext,
     val controllerComponents: ControllerComponents
-) extends BaseController {
+) extends BaseController
+    with LanguageSupport {
   import YearlyReviews._
 
   // The entries of each list, with their addresses
@@ -78,7 +80,7 @@ class YearsController @Inject() (implicit
       )
       .map(_.toMap)
 
-  def index = Action.async {
+  def index = Action.async { implicit request =>
     listItems.map { items =>
       val counts = YearlyReview.years.map { year =>
         year -> indexPages.map { page =>
@@ -90,7 +92,7 @@ class YearsController @Inject() (implicit
     }
   }
 
-  def year(year: Int) = Action.async { (request: Request[AnyContent]) =>
+  def year(year: Int) = Action.async { implicit request =>
     if (YearlyReview.years.contains(year))
       for {
         items <- listItems

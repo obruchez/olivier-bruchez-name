@@ -1,21 +1,21 @@
 @import models.blog.Post
 @import models.statistics.{OtherFigure, OtherFigures, YearlyReview}
 
-@(page: Page, year: Int, years: Seq[Int], groups: Seq[(String, Seq[YearlyReviews.Row])], others: Seq[OtherFigure], post: Option[Post], query: String = "")
+@(page: Page, year: Int, years: Seq[Int], groups: Seq[(Label, Seq[YearlyReviews.Row])], others: Seq[OtherFigure], post: Option[Post], query: String = "")(implicit language: Language)
 
 @main(page, description = Some(s"$year in numbers, drawn from the lists: what I read, watched, listened to and visited that year.")) {
   <div class="lead-in">
     <p>@year in numbers, drawn from the lists.@if(year == YearlyReview.currentYear) { The year is not over: these numbers still change.} else { The small numbers compare with @{year - 1}.}</p>
-    @post.map { post => <p>On the blog: <a href="@post.url" lang="@post.language">@post.title</a>.</p> }
+    @post.map { post => <p>On the blog: <a href="@language.url(post.url)" lang="@post.language">@post.title</a>.</p> }
   </div>
 
   <nav class="page-nav year-nav" aria-label="Years">
-    @years.map { other => <a href="@routes.YearsController.year(other)@query" @if(other == year) {aria-current="page"}>@other</a> }
+    @years.map { other => <a href="@language.url(routes.YearsController.year(other))@query" @if(other == year) {aria-current="page"}>@other</a> }
   </nav>
 
   @groups.map { case (title, rows) =>
     <section class="home-section">
-      <h2>@title</h2>
+      <h2>@title.in(language)</h2>
       <dl class="now-list review-list">
         @rows.map { row =>
           <div>

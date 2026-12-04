@@ -1,0 +1,230 @@
+# Texts of the interface in English. The same keys are in conf/messages (English) and conf/messages.fr (French).
+# An apostrophe is written twice (''); {0}, {1}... stand for values given by the page.
+
+# Site
+site.description = Olivier Bruchez''s personal website: who I am, what I think, and the lists of everything I read, watch, listen to and visit.
+language.name = English
+main.skip = Skip to content
+main.menu = Menu
+main.navigation = Site navigation
+main.close = Close menu
+main.nav = Main
+main.breadcrumb = Breadcrumb
+theme.label = Theme
+theme.auto = Auto
+theme.light = Light
+theme.dark = Dark
+footer.data = Source data for this page
+footer.feed = Feed
+footer.code = Source code
+footer.analytics = Visits are counted with <a href="{0}">Google Analytics</a>, which uses cookies. You can <a href="{1}">opt out</a>.
+notfound.text = There is nothing at this address. The page may have moved or may never have existed.
+notfound.links = You can go back to the <a href="{0}">home page</a>, or look in the <a href="{1}">blog</a> or in the <a href="{2}">lists</a>.
+error.text = This page could not be displayed.
+
+# Titles of the pages
+page.home = Home
+page.about = About
+page.profile = Profile
+page.lifeprinciples = Life principles
+page.worldview = Worldview
+page.blog = Blog
+page.posts = Posts
+page.lists = Lists
+page.articles = Articles
+page.ballets = Ballets
+page.books = Books
+page.comedyshows = Comedy shows
+page.comics = Comics
+page.concerts = Concerts
+page.courses = Courses
+page.crashes = Crashes
+page.exhibitions = Exhibitions
+page.hikes = Hikes
+page.movies = Movies
+page.operas = Operas
+page.plays = Plays
+page.podcasts = Podcasts
+page.shows = TV shows
+page.trips = Trips
+page.bookstoread = Books to read
+page.moviestowatch = Movies to watch
+page.tripstotake = Trips to take
+page.statistics = Statistics
+page.years = Yearly reviews
+page.seenontv = Seen on TV
+page.votes = Votes
+page.cv = CV / résumé
+page.pdfcv = PDF
+page.wordcv = Word
+page.projects = Projects
+page.entombed = Entombed
+page.contacts = Contacts
+page.notfound = Page not found
+note.entombed = A platform game written for the Atari ST in 1991, ported to Scala. Play it in your browser.
+note.years = Each year since 2007 in numbers, drawn from the lists.
+
+# Home page
+home.photo = Lac de Louvie, above the Val de Bagnes, with snowy peaks behind it
+home.hello = Hello, I''m Olivier.
+home.text = I live in Switzerland with my wife and son. Music is a big part of my life, and so are science, technology and philosophy, among other things. I work in software, keep lists of nearly everything, and go to the mountains to recharge whenever I can.
+home.blog = From the blog
+home.posts = All posts
+home.now = Right now
+home.upcoming = Upcoming
+home.lately = Lately
+home.lists = All the lists
+
+# Index of the lists
+lists.text = I keep lists of nearly everything I read, watch, listen to and visit. I started the first ones in 2000; their oldest entries go back to the 1980s.
+lists.latest = Latest
+group.media = Read, watched, listened to
+group.live = Seen live
+group.outdoors = Outdoors and travel
+group.other = Everything else
+group.todo = Still to do
+group.numbers = In numbers
+
+# What one item of a list is called
+item.articles = Article
+item.ballets = Ballet
+item.books = Book
+item.comedyshows = Comedy show
+item.comics = Comic
+item.concerts = Concert
+item.courses = Course
+item.crashes = Crash
+item.exhibitions = Exhibition
+item.hikes = Hike
+item.movies = Movie
+item.operas = Opera
+item.plays = Play
+item.podcasts = Podcast
+item.shows = TV show
+item.trips = Trip
+
+# How the items of a list that have no date yet are introduced (next.default when the list has no text of its own)
+next.default = Next
+next.articles = Currently reading
+next.ballets = Upcoming ballets
+next.books = Currently reading
+next.comedyshows = Upcoming comedy shows
+next.comics = Currently reading
+next.concerts = Upcoming concerts
+next.courses = Currently taking
+next.movies = Currently watching
+next.operas = Upcoming operas
+next.plays = Upcoming plays
+next.podcasts = Currently listening to
+next.shows = Currently watching
+next.trips = Upcoming trips
+
+# A list and its entries
+list.entries.one = entry
+list.entries.other = entries
+list.since = since
+list.filter = Filter this list
+list.clear = Clear the filter
+list.years = Years
+list.empty = Nothing in this list matches your filter.
+list.undated = Undated
+entry.link = Link to this entry
+entry.album = See this photo in its album
+entry.photo = Photo: {0}
+rating.label = Rated {0} out of 5
+pictures.one = Pictures
+pictures.many = Pictures:
+translation.mark = translated
+translation.auto.en = Automatically translated from English. See the original.
+translation.auto.fr = Automatically translated from French. See the original.
+
+# Details of the entries
+movies.theater = seen at {0}
+movies.home = seen at home
+movies.version = {0} version
+podcasts.episode = episode {0}
+comics.volume = volume {0}
+shows.season = season {0}
+shows.series = series {0}
+credits.actors = Actors
+credits.adaptation = Adaptation
+credits.artist = Artist
+credits.author = Author
+credits.by = By
+credits.choreography = choreography
+credits.colorist = Colorist
+credits.company = Company
+credits.composer = Composer
+credits.dancers = Dancers
+credits.director = Director
+credits.music = music
+credits.opening = Opening act
+credits.translation = Translation
+credits.with = With
+credits.writer = Writer
+
+# Notes of a book and certificate of a course, as they read in the middle of a line: notes.<description in the data>
+notes.notes = notes
+notes.kindle-highlights = Kindle highlights
+notes.handwritten-notes = handwritten notes
+notes.certificate = certificate
+notes.statement-of-accomplishment = statement of accomplishment
+
+# Blog
+blog.description = Posts written since September 2006, mostly in French, about books, music, technology, meditation and more.
+blog.text = I have been writing here, mostly in French, since September 2006. There is a <a href="{0}">feed</a> of the posts.
+blog.posts.one = post
+blog.posts.other = posts
+blog.filter = Filter the posts
+blog.labels = All {0} labels
+blog.empty = No post matches your filter.
+post.writtenin.en = Written in English
+post.writtenin.fr = Written in French
+post.comments = Show comments
+post.nav = Posts
+post.older = Older
+post.newer = Newer
+
+# CV
+cv.description = Olivier Bruchez''s CV, as a PDF to read on screen or as a Word document.
+cv.text = My CV, in English, in two formats.
+cv.read = Read the CV
+cv.read.note = Opens in your browser, to read on screen or to print.
+cv.download = Download the CV
+cv.download.note = The same CV as an editable document.
+cv.size = {0} KB
+
+# Statistics. In the titles of the charts, {0} is what one item is called ("Movie") and {1} the title of the list ("Movies")
+stats.description = A few numbers drawn from the lists: who and what comes up most often, and how the ratings evolve.
+stats.text = A few numbers drawn from the lists. Ratings go from 0 to 5.
+stats.sections = Sections
+stats.distribution = {0} ratings (distribution)
+stats.evolution = {0} ratings (evolution)
+stats.evolution.note = The line is the yearly average; the band runs from the lowest to the highest rating of the year.
+stats.counts = {0} counts
+stats.count = Count
+stats.average = Average
+stats.lowest = Lowest
+stats.highest = Highest
+stats.range = Lowest to highest
+stats.numbers = Show the numbers
+stats.more.one = {0} more with 1 entry.
+stats.more.other = {0} more with {1} entries or fewer.
+stats.venues.note = Venues are counted at most once per day.
+stats.rank.balletcompanies = Most seen ballet companies
+stats.rank.choreographers = Most seen ballet choreographers
+stats.rank.bookauthors = Most read book authors
+stats.rank.comedians = Most seen comedians
+stats.rank.comedyvenues = Most visited comedy venues
+stats.rank.concertartists = Most seen concert artists
+stats.rank.concertartists.main = Most seen concert artists (main musicians only)
+stats.rank.concertvenues = Most visited concert venues
+stats.rank.movies = Most seen movies
+stats.rank.moviedirectors = Most seen movie directors
+stats.rank.operacomposers = Most seen opera composers
+stats.rank.operahouses = Most visited opera houses
+stats.rank.playauthors = Most seen play authors
+stats.rank.playdirectors = Most seen play directors
+stats.rank.playactors = Most seen play actors
+stats.rank.theatres = Most visited theatres
+stats.rank.podcasts = Most listened to podcasts

@@ -1,10 +1,10 @@
 @import models.about.Profile
 
-@(profile: Profile)
+@(profile: Profile)(implicit language: Language)
 
 @main(page = controllers.Sitemap.profile, description = profile.introduction.map(introduction => util.Strings.description(introduction.fullVersion.htmlString))) {
-  @profile.introduction.map { introduction =>
-    <div class="lead-in"><p>@introduction.fullVersion.html</p></div>
+  @profile.introductions.in(language).map { introduction =>
+    <div class="lead-in"><p @introduction.foreignTo(language).map { other => lang="@other.code" }>@introduction.value.fullVersion.html</p></div>
   }
 
   <div class="profile-lists">

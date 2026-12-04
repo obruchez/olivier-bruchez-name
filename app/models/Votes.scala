@@ -5,7 +5,7 @@ import util._
 import java.net.URL
 import scala.util._
 
-case class Votes(override val introduction: Option[Introduction], content: HtmlContent)
+case class Votes(override val introductions: Localized[Introduction], content: HtmlContent)
     extends Cacheable {
 
   /** How many days there was a vote on, year by year. The days are read in the titles ("Votation

@@ -8,142 +8,145 @@ import models.lists._
 import models.todo.{BooksToRead, MoviesToWatch, TripsToTake}
 
 object Sitemap {
-  // Public name of the section that groups all the lists (formerly "Lifelogging")
-  val ListsTitle = "Lists"
+  // The titles of the pages are texts of the interface: "page.movies" is "Movies" or "Films"
+  val home = Page("page.home", routes.Application.home)
 
-  val home = Page("Home", routes.Application.home.url)
-
-  val profile = Page(Profile, routes.Application.profile)
-  val lifePrinciples = Page(LifePrinciples, routes.Application.lifePrinciples)
-  val worldview = Page(Worldview, routes.Application.worldview)
+  val profile = Page("page.profile", Profile, routes.Application.profile)
+  val lifePrinciples =
+    Page("page.lifeprinciples", LifePrinciples, routes.Application.lifePrinciples)
+  val worldview = Page("page.worldview", Worldview, routes.Application.worldview)
 
   val about = Page(
-    "About",
+    "page.about",
     routes.Application.about,
     groupChildren = singlePageGroup(profile, lifePrinciples, worldview)
   )
 
-  val articles = Page(Articles, routes.Application.articles)
-  val ballets = Page(Ballets, routes.Application.ballets)
-  val books = Page(Books, routes.Application.books)
-  val comedyShows = Page(ComedyShows, routes.Application.comedyShows)
-  val comics = Page(Comics, routes.Application.comics)
-  val concerts = Page(Concerts, routes.Application.concerts)
-  val courses = Page(Courses, routes.Application.courses)
-  val crashes = Page(Crashes, routes.Application.crashes)
-  val exhibitions = Page(Exhibitions, routes.Application.exhibitions)
-  val hikes = Page(Hikes, routes.Application.hikes)
-  val movies = Page(Movies, routes.Application.movies)
-  val operas = Page(Operas, routes.Application.operas)
-  val plays = Page(Plays, routes.Application.plays)
-  val podcasts = Page(Podcasts, routes.Application.podcasts)
-  val shows = Page(Shows, routes.Application.shows)
-  val trips = Page(Trips, routes.Application.trips)
+  val articles = Page("page.articles", Articles, routes.Application.articles)
+  val ballets = Page("page.ballets", Ballets, routes.Application.ballets)
+  val books = Page("page.books", Books, routes.Application.books)
+  val comedyShows = Page("page.comedyshows", ComedyShows, routes.Application.comedyShows)
+  val comics = Page("page.comics", Comics, routes.Application.comics)
+  val concerts = Page("page.concerts", Concerts, routes.Application.concerts)
+  val courses = Page("page.courses", Courses, routes.Application.courses)
+  val crashes = Page("page.crashes", Crashes, routes.Application.crashes)
+  val exhibitions = Page("page.exhibitions", Exhibitions, routes.Application.exhibitions)
+  val hikes = Page("page.hikes", Hikes, routes.Application.hikes)
+  val movies = Page("page.movies", Movies, routes.Application.movies)
+  val operas = Page("page.operas", Operas, routes.Application.operas)
+  val plays = Page("page.plays", Plays, routes.Application.plays)
+  val podcasts = Page("page.podcasts", Podcasts, routes.Application.podcasts)
+  val shows = Page("page.shows", Shows, routes.Application.shows)
+  val trips = Page("page.trips", Trips, routes.Application.trips)
 
-  val booksToRead = Page(BooksToRead, routes.Application.booksToRead)
-  val moviesToWatch = Page(MoviesToWatch, routes.Application.moviesToWatch)
-  val tripsToTake = Page(TripsToTake, routes.Application.tripsToTake)
+  val booksToRead = Page("page.bookstoread", BooksToRead, routes.Application.booksToRead)
+  val moviesToWatch = Page("page.moviestowatch", MoviesToWatch, routes.Application.moviesToWatch)
+  val tripsToTake = Page("page.tripstotake", TripsToTake, routes.Application.tripsToTake)
 
-  val statistics = Page("Statistics", routes.Application.statistics)
-  val years = Page("Yearly reviews", routes.YearsController.index)
+  val statistics = Page("page.statistics", routes.Application.statistics)
+  val years = Page("page.years", routes.YearsController.index)
 
   val lists = Page(
-    ListsTitle,
+    "page.lists",
     routes.Application.lists,
     groupChildren = Seq(
       PageGroup(
         Seq(articles, books, comics, movies, podcasts, shows),
-        title = Some("Read, watched, listened to")
+        label = Some(Label.Key("group.media"))
       ),
       PageGroup(
         Seq(ballets, comedyShows, concerts, exhibitions, operas, plays),
-        title = Some("Seen live")
+        label = Some(Label.Key("group.live"))
       ),
-      PageGroup(Seq(hikes, trips), title = Some("Outdoors and travel")),
-      PageGroup(Seq(courses, crashes), title = Some("Everything else")),
-      PageGroup(Seq(booksToRead, moviesToWatch, tripsToTake), title = Some("Still to do")),
-      PageGroup(Seq(statistics, years), title = Some("In numbers"))
+      PageGroup(Seq(hikes, trips), label = Some(Label.Key("group.outdoors"))),
+      PageGroup(Seq(courses, crashes), label = Some(Label.Key("group.other"))),
+      PageGroup(
+        Seq(booksToRead, moviesToWatch, tripsToTake),
+        label = Some(Label.Key("group.todo"))
+      ),
+      PageGroup(Seq(statistics, years), label = Some(Label.Key("group.numbers")))
     )
   )
 
-  val entombed = Page("Entombed", routes.Application.entombed)
+  val entombed = Page("page.entombed", routes.Application.entombed)
 
   val projects = Page(
-    "Projects",
+    "page.projects",
     routes.Application.projects,
     groupChildren = singlePageGroup(entombed)
   )
 
-  val votes = Page(Votes, routes.Application.votes)
+  val votes = Page("page.votes", Votes, routes.Application.votes)
 
-  val pdfCv = Page(PdfCv, routes.Application.pdfCv)
-  val wordCv = Page(WordCv, routes.Application.wordCv)
+  val pdfCv = Page("page.pdfcv", PdfCv, routes.Application.pdfCv)
+  val wordCv = Page("page.wordcv", WordCv, routes.Application.wordCv)
 
   val cv = Page(
-    "CV / résumé",
+    "page.cv",
     routes.Application.cv,
     groupChildren = singlePageGroup(pdfCv, wordCv)
   )
 
   // Shown under the title of pages that have no introduction of their own
-  val pageNotes: Map[Page, String] = Map(
-    entombed -> "A platform game written for the Atari ST in 1991, ported to Scala. Play it in your browser.",
-    years -> "Each year since 2007 in numbers, drawn from the lists."
-  )
+  val pageNotes: Map[Page, String] = Map(entombed -> "note.entombed", years -> "note.years")
 
-  val blog = Page("Blog", routes.Application.blogPosts)
+  val blog = Page("page.blog", routes.Application.blogPosts)
 
-  val contacts = Page(Contacts, routes.Application.contacts)
+  val contacts = Page("page.contacts", Contacts, routes.Application.contacts)
 
   val root = Page(
-    title = "",
-    url = "",
+    label = Label.Fixed(""),
+    path = "",
     groupChildren = singlePageGroup(home, about, blog, lists, votes, cv, projects, contacts)
   )
 
   val posts = Page(
-    title = "Posts",
-    url = Posts.sourceUrl.toString,
+    label = Label.Key("page.posts"),
+    path = Posts.sourceUrl.toString,
     fetchables = Seq(Posts),
     groupChildren = Seq()
   )
 
-  val seenOnTv = Page(SeenOnTv, routes.Application.seenOnTv)
+  val seenOnTv = Page("page.seenontv", SeenOnTv, routes.Application.seenOnTv)
 
   val nonRootPages = Seq(posts, seenOnTv)
 
-  /** What a single item of a list is called, and how its not-yet-dated items are introduced. */
-  case class ListInfo(itemName: String, nextItemsTitle: Option[String] = None)
-
-  val listInfos: Map[Page, ListInfo] = Map(
-    articles -> ListInfo("Article", Some("Currently reading")),
-    ballets -> ListInfo("Ballet", Some("Upcoming ballets")),
-    books -> ListInfo("Book", Some("Currently reading")),
-    comedyShows -> ListInfo("Comedy show", Some("Upcoming comedy shows")),
-    comics -> ListInfo("Comic", Some("Currently reading")),
-    concerts -> ListInfo("Concert", Some("Upcoming concerts")),
-    courses -> ListInfo("Course", Some("Currently taking")),
-    crashes -> ListInfo("Crash"),
-    exhibitions -> ListInfo("Exhibition"),
-    hikes -> ListInfo("Hike"),
-    movies -> ListInfo("Movie", Some("Currently watching")),
-    operas -> ListInfo("Opera", Some("Upcoming operas")),
-    plays -> ListInfo("Play", Some("Upcoming plays")),
-    podcasts -> ListInfo("Podcast", Some("Currently listening to")),
-    shows -> ListInfo("TV show", Some("Currently watching")),
-    trips -> ListInfo("Trip", Some("Upcoming trips"))
+  // The lists, with the name their texts are filed under: "item.movies" is what one item is called
+  // ("Movie"), "next.movies" how the items without a date yet are introduced ("Currently watching")
+  val listKeys: Map[Page, String] = Map(
+    articles -> "articles",
+    ballets -> "ballets",
+    books -> "books",
+    comedyShows -> "comedyshows",
+    comics -> "comics",
+    concerts -> "concerts",
+    courses -> "courses",
+    crashes -> "crashes",
+    exhibitions -> "exhibitions",
+    hikes -> "hikes",
+    movies -> "movies",
+    operas -> "operas",
+    plays -> "plays",
+    podcasts -> "podcasts",
+    shows -> "shows",
+    trips -> "trips"
   )
+
+  /** What a single item of the list is called ("Movie"); the title of the page if it is no list. */
+  def itemName(page: Page)(implicit language: Language): String =
+    listKeys.get(page).fold(page.title)(key => Ui(s"item.$key"))
 
   // Lists whose images are not upright covers or posters: photos (landscape), artworks (square)
   val coverShapes: Map[Page, String] =
     Map(hikes -> "has-photos", trips -> "has-photos", podcasts -> "has-squares")
 
-  def nextItemsTitle(page: Page): String =
-    listInfos.get(page).flatMap(_.nextItemsTitle).getOrElse("Next")
+  def nextItemsTitle(page: Page)(implicit language: Language): String =
+    listKeys.get(page).map(key => s"next.$key").filter(Ui.has).fold(Ui("next.default"))(Ui(_))
 
-  def pageByUrl(url: String): Option[Page] = {
+  /** The page of the sitemap at this path (the path of the page in English). */
+  def pageByPath(path: String): Option[Page] = {
     def pageByUrl(pageToTest: Page): Option[Page] =
-      if (pageToTest.url == url)
+      if (pageToTest.path == path)
         Some(pageToTest)
       else if (pageToTest.children.isEmpty)
         None
@@ -159,10 +162,10 @@ object Sitemap {
   /** True if `page` is `section` itself, one of its descendants, or a page nested under one. */
   def inSection(section: Page, page: Page): Boolean =
     if (section == home)
-      page.url == home.url
+      page.path == home.path
     else
-      section.url == page.url ||
-      page.url.startsWith(section.url + "/") ||
+      section.path == page.path ||
+      page.path.startsWith(section.path + "/") ||
       section.children.exists(inSection(_, page))
 
   // The numbers of the yearly reviews belong to no page of their own

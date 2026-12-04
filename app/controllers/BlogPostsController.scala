@@ -15,14 +15,19 @@ class BlogPostsController @Inject() (implicit
     ec: ExecutionContext,
     val controllerComponents: ControllerComponents
 ) extends BaseController
+    with LanguageSupport
     with Logging {
   import BlogPostsController._
 
-  def blogPost(path: String) = Action.async { (request: Request[AnyContent]) =>
+  def blogPost(path: String) = Action.async { implicit request =>
     // Blogger's addresses end with ".html": same path here, without it
     if (path.endsWith(".html"))
       Future.successful(
-        MovedPermanently(routes.BlogPostsController.blogPost(path.stripSuffix(".html")).url)
+        MovedPermanently(
+          Language
+            .of(request)
+            .url(routes.BlogPostsController.blogPost(path.stripSuffix(".html")))
+        )
       )
     else
       Cache.get(Posts).flatMap { posts =>
@@ -34,24 +39,11 @@ class BlogPostsController @Inject() (implicit
                 // The list is most recent first
                 val newer = posts.listItems.lift(index - 1)
                 val older = posts.listItems.lift(index + 1)
-                // Disqus knows a post that came from Blogger by the address it had there
-                val canonicalUrl = s"https://${request.host}${post.url}"
-                val commentsUrl = post.originalUrl.getOrElse(canonicalUrl)
-                // The AI influence level is given in the reader's language rather than the post's
-                val french = request.acceptLanguages.headOption.exists(_.language == "fr")
-                Ok(
-                  views.html
-                    .blogPost(
-                      post.page,
-                      post,
-                      html,
-                      newer,
-                      older,
-                      canonicalUrl,
-                      commentsUrl,
-                      french
-                    )
-                ).withHeaders(VARY -> ACCEPT_LANGUAGE)
+                // Disqus knows a post that came from Blogger by the address it had there, and any
+                // other post by its address in English: one thread of comments for both languages
+                val commentsUrl =
+                  post.originalUrl.getOrElse(s"https://${request.host}${post.url}")
+                Ok(views.html.blogPost(post.page, post, html, newer, older, commentsUrl))
               case None =>
                 InternalServerError(views.html.error(post.page))
             }

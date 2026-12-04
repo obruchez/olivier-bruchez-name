@@ -1,0 +1,230 @@
+# Texts of the interface in French. The same keys are in conf/messages (English) and conf/messages.fr (French).
+# An apostrophe is written twice (''); {0}, {1}... stand for values given by the page.
+
+# Site
+site.description = Le site personnel d''Olivier Bruchez : qui je suis, ce que je pense, et les listes de tout ce que je lis, regarde, écoute et visite.
+language.name = Français
+main.skip = Aller au contenu
+main.menu = Menu
+main.navigation = Navigation du site
+main.close = Fermer le menu
+main.nav = Principale
+main.breadcrumb = Fil d''Ariane
+theme.label = Thème
+theme.auto = Auto
+theme.light = Clair
+theme.dark = Sombre
+footer.data = Données sources de cette page
+footer.feed = Flux
+footer.code = Code source
+footer.analytics = Les visites sont comptées avec <a href="{0}">Google Analytics</a>, qui utilise des cookies. Vous pouvez <a href="{1}">vous y opposer</a>.
+notfound.text = Il n''y a rien à cette adresse. La page a peut-être été déplacée, ou n''a jamais existé.
+notfound.links = Vous pouvez revenir à l''<a href="{0}">accueil</a>, ou chercher dans le <a href="{1}">blog</a> ou dans les <a href="{2}">listes</a>.
+error.text = Cette page n''a pas pu être affichée.
+
+# Titles of the pages
+page.home = Accueil
+page.about = À propos
+page.profile = Profil
+page.lifeprinciples = Principes de vie
+page.worldview = Vision du monde
+page.blog = Blog
+page.posts = Billets
+page.lists = Listes
+page.articles = Articles
+page.ballets = Ballets
+page.books = Livres
+page.comedyshows = Spectacles d''humour
+page.comics = Bandes dessinées
+page.concerts = Concerts
+page.courses = Cours
+page.crashes = Pannes de disques
+page.exhibitions = Expositions
+page.hikes = Randonnées
+page.movies = Films
+page.operas = Opéras
+page.plays = Pièces de théâtre
+page.podcasts = Podcasts
+page.shows = Séries TV
+page.trips = Voyages
+page.bookstoread = Livres à lire
+page.moviestowatch = Films à voir
+page.tripstotake = Voyages à faire
+page.statistics = Statistiques
+page.years = Bilans annuels
+page.seenontv = Vu à la télévision
+page.votes = Votations
+page.cv = CV
+page.pdfcv = PDF
+page.wordcv = Word
+page.projects = Projets
+page.entombed = Entombed
+page.contacts = Contact
+page.notfound = Page introuvable
+note.entombed = Un jeu de plateforme écrit pour l''Atari ST en 1991, porté en Scala. Jouez-y dans votre navigateur.
+note.years = Chaque année depuis 2007 en chiffres, tirés des listes.
+
+# Home page
+home.photo = Le lac de Louvie, au-dessus du val de Bagnes, avec des sommets enneigés à l''arrière-plan
+home.hello = Bonjour, je suis Olivier.
+home.text = Je vis en Suisse avec ma femme et mon fils. La musique occupe une grande place dans ma vie, tout comme la science, la technologie et la philosophie, entre autres. Je travaille dans le logiciel, je tiens des listes de presque tout, et je vais à la montagne pour me ressourcer dès que je peux.
+home.blog = Sur le blog
+home.posts = Tous les billets
+home.now = En ce moment
+home.upcoming = À venir
+home.lately = Dernièrement
+home.lists = Toutes les listes
+
+# Index of the lists
+lists.text = Je tiens des listes de presque tout ce que je lis, regarde, écoute et visite. J''ai commencé les premières en 2000 ; leurs entrées les plus anciennes remontent aux années 1980.
+lists.latest = Dernière entrée
+group.media = Lu, vu, écouté
+group.live = Spectacles et expositions
+group.outdoors = Plein air et voyages
+group.other = Tout le reste
+group.todo = À faire
+group.numbers = En chiffres
+
+# What one item of a list is called
+item.articles = Article
+item.ballets = Ballet
+item.books = Livre
+item.comedyshows = Spectacle d''humour
+item.comics = Bande dessinée
+item.concerts = Concert
+item.courses = Cours
+item.crashes = Panne
+item.exhibitions = Exposition
+item.hikes = Randonnée
+item.movies = Film
+item.operas = Opéra
+item.plays = Pièce de théâtre
+item.podcasts = Podcast
+item.shows = Série TV
+item.trips = Voyage
+
+# How the items of a list that have no date yet are introduced (next.default when the list has no text of its own)
+next.default = À venir
+next.articles = En cours de lecture
+next.ballets = Ballets à venir
+next.books = En cours de lecture
+next.comedyshows = Spectacles d''humour à venir
+next.comics = En cours de lecture
+next.concerts = Concerts à venir
+next.courses = En cours
+next.movies = En cours de visionnage
+next.operas = Opéras à venir
+next.plays = Pièces à venir
+next.podcasts = En cours d''écoute
+next.shows = En cours de visionnage
+next.trips = Voyages à venir
+
+# A list and its entries
+list.entries.one = entrée
+list.entries.other = entrées
+list.since = depuis
+list.filter = Filtrer cette liste
+list.clear = Effacer le filtre
+list.years = Années
+list.empty = Rien dans cette liste ne correspond à votre filtre.
+list.undated = Sans date
+entry.link = Lien vers cette entrée
+entry.album = Voir cette photo dans son album
+entry.photo = Photo : {0}
+rating.label = Note : {0} sur 5
+pictures.one = Photos
+pictures.many = Photos :
+translation.mark = traduit
+translation.auto.en = Traduit automatiquement de l''anglais. Voir l''original.
+translation.auto.fr = Traduit automatiquement du français. Voir l''original.
+
+# Details of the entries
+movies.theater = {0}
+movies.home = vu à la maison
+movies.version = en {0}
+podcasts.episode = épisode {0}
+comics.volume = tome {0}
+shows.season = saison {0}
+shows.series = série {0}
+credits.actors = Comédiens
+credits.adaptation = Adaptation
+credits.artist = Dessin
+credits.author = Auteur
+credits.by = Par
+credits.choreography = chorégraphie
+credits.colorist = Couleurs
+credits.company = Compagnie
+credits.composer = Compositeur
+credits.dancers = Danseurs
+credits.director = Mise en scène
+credits.music = musique
+credits.opening = Première partie
+credits.translation = Traduction
+credits.with = Avec
+credits.writer = Scénario
+
+# Notes of a book and certificate of a course, as they read in the middle of a line: notes.<description in the data>
+notes.notes = notes
+notes.kindle-highlights = surlignages Kindle
+notes.handwritten-notes = notes manuscrites
+notes.certificate = certificat
+notes.statement-of-accomplishment = attestation de réussite
+
+# Blog
+blog.description = Billets écrits depuis septembre 2006, surtout en français, sur les livres, la musique, la technologie, la méditation et plus encore.
+blog.text = J''écris ici, surtout en français, depuis septembre 2006. Il existe un <a href="{0}">flux</a> des billets.
+blog.posts.one = billet
+blog.posts.other = billets
+blog.filter = Filtrer les billets
+blog.labels = Les {0} libellés
+blog.empty = Aucun billet ne correspond à votre filtre.
+post.writtenin.en = Écrit en anglais
+post.writtenin.fr = Écrit en français
+post.comments = Afficher les commentaires
+post.nav = Billets
+post.older = Plus ancien
+post.newer = Plus récent
+
+# CV
+cv.description = Le CV d''Olivier Bruchez, en PDF à lire à l''écran ou en document Word.
+cv.text = Mon CV, en anglais, en deux formats.
+cv.read = Lire le CV
+cv.read.note = S''ouvre dans votre navigateur, pour le lire à l''écran ou l''imprimer.
+cv.download = Télécharger le CV
+cv.download.note = Le même CV en document modifiable.
+cv.size = {0} ko
+
+# Statistics. In the titles of the charts, {0} is what one item is called ("Movie") and {1} the title of the list ("Movies")
+stats.description = Quelques chiffres tirés des listes : qui et quoi revient le plus souvent, et comment les notes évoluent.
+stats.text = Quelques chiffres tirés des listes. Les notes vont de 0 à 5.
+stats.sections = Sections
+stats.distribution = {1} : répartition des notes
+stats.evolution = {1} : évolution des notes
+stats.evolution.note = La ligne est la moyenne annuelle ; la bande va de la note la plus basse à la plus haute de l''année.
+stats.counts = {1} : nombre par an
+stats.count = Nombre
+stats.average = Moyenne
+stats.lowest = Minimum
+stats.highest = Maximum
+stats.range = Du minimum au maximum
+stats.numbers = Afficher les chiffres
+stats.more.one = {0} autres avec 1 entrée.
+stats.more.other = {0} autres avec {1} entrées ou moins.
+stats.venues.note = Une salle compte au plus une fois par jour.
+stats.rank.balletcompanies = Compagnies de ballet les plus vues
+stats.rank.choreographers = Chorégraphes les plus vus
+stats.rank.bookauthors = Auteurs les plus lus
+stats.rank.comedians = Humoristes les plus vus
+stats.rank.comedyvenues = Salles d''humour les plus fréquentées
+stats.rank.concertartists = Artistes les plus vus en concert
+stats.rank.concertartists.main = Artistes les plus vus en concert (musiciens principaux seulement)
+stats.rank.concertvenues = Salles de concert les plus fréquentées
+stats.rank.movies = Films les plus vus
+stats.rank.moviedirectors = Réalisateurs les plus vus
+stats.rank.operacomposers = Compositeurs d''opéra les plus vus
+stats.rank.operahouses = Opéras les plus fréquentés
+stats.rank.playauthors = Auteurs de théâtre les plus vus
+stats.rank.playdirectors = Metteurs en scène les plus vus
+stats.rank.playactors = Comédiens les plus vus
+stats.rank.theatres = Théâtres les plus fréquentés
+stats.rank.podcasts = Podcasts les plus écoutés

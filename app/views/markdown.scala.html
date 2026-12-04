@@ -1,6 +1,6 @@
 @import models.{HtmlContent, Introduction}
 
-@(page: Page, introduction: Option[Introduction], content: HtmlContent)
+@(page: Page, introduction: Option[Introduction], content: HtmlContent)(implicit language: Language)
 
 @main(page, description = introduction.map(introduction => util.Strings.description(introduction.fullVersion.htmlString))) {
   @introduction.map { introduction =>

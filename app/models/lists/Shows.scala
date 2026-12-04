@@ -15,14 +15,16 @@ case class Show(
     series: Option[String],
     seriesUrl: Option[URL],
     seriesType: Option[SeriesType],
-    comments: Option[HtmlContent],
+    comments: Text,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
     override val image: Option[String] = None
 ) extends ListItem(
       date,
-      HtmlContent.fromNonHtmlString(name + SeriesType.fullTitleSuffix(series, seriesType)),
+      HtmlContent.fromNonHtmlString(
+        name + SeriesType.fullTitleSuffix(series, seriesType)(using Language.English)
+      ),
       itemSlug,
       itemUrl
     ) {
@@ -32,7 +34,10 @@ case class Show(
   override def withSlug(slug: Option[String]): Show = copy(itemSlug = slug)
   override def withUrl(url: Option[String]): Show = copy(itemUrl = url)
 
-  val standAloneSeriesString =
+  override def representation(implicit language: Language): HtmlContent =
+    HtmlContent.fromNonHtmlString(name + SeriesType.fullTitleSuffix(series, seriesType))
+
+  def standAloneSeriesString(implicit language: Language): String =
     (for {
       series <- this.series
       seriesType = this.seriesType.getOrElse(CustomSeries)
@@ -51,13 +56,15 @@ object Show {
       series = Option(seriesNode.text.trim).filter(_.nonEmpty),
       seriesUrl = Option((seriesNode \@ "url").trim).filter(_.nonEmpty).map(Url.parse),
       seriesType = SeriesType.fromString((seriesNode \@ "type").trim),
-      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption)
+      comments = Parsing.textFromNodes(rootNode \\ "comments")
     )
   }
 }
 
-case class Shows(override val introduction: Option[Introduction], override val listItems: Seq[Show])
-    extends Cacheable
+case class Shows(
+    override val introductions: Localized[Introduction],
+    override val listItems: Seq[Show]
+) extends Cacheable
 
 object Shows extends Fetchable {
   type C = Shows
@@ -75,7 +82,7 @@ object Shows extends Fetchable {
 
   def apply(rootNode: Node): Try[Shows] = Try {
     val showsNode = (rootNode \\ "shows").head
-    val introduction = Parsing.introductionFromNode(showsNode).get
+    val introduction = Parsing.introductionsFromNode(showsNode).get
     val showsSeq = (showsNode \\ "show").map(node =>
       Show(node).get.copy(image = Parsing.imageFromNode(node, "shows"))
     )
@@ -85,27 +92,27 @@ object Shows extends Fetchable {
 }
 
 sealed abstract class SeriesType(val id: String) {
-  def fullTitleSuffix(seriesValue: String): String
-  def standAloneString(seriesValue: String): String
+  def fullTitleSuffix(seriesValue: String)(implicit language: Language): String
+  def standAloneString(seriesValue: String)(implicit language: Language): String
 }
 
 case object CustomSeries extends SeriesType("custom") {
-  override def fullTitleSuffix(seriesValue: String): String =
+  override def fullTitleSuffix(seriesValue: String)(implicit language: Language): String =
     s" ($seriesValue)"
-  override def standAloneString(seriesValue: String): String =
+  override def standAloneString(seriesValue: String)(implicit language: Language): String =
     seriesValue
 }
 case object Season extends SeriesType("season") {
-  override def fullTitleSuffix(seriesValue: String): String =
-    s" (season $seriesValue)"
-  override def standAloneString(seriesValue: String): String =
-    s"Season $seriesValue"
+  override def fullTitleSuffix(seriesValue: String)(implicit language: Language): String =
+    s" (${Ui("shows.season", seriesValue)})"
+  override def standAloneString(seriesValue: String)(implicit language: Language): String =
+    Ui("shows.season", seriesValue).capitalize
 }
 case object Series extends SeriesType("series") {
-  override def fullTitleSuffix(seriesValue: String): String =
-    s" (series $seriesValue)"
-  override def standAloneString(seriesValue: String): String =
-    s"Series $seriesValue"
+  override def fullTitleSuffix(seriesValue: String)(implicit language: Language): String =
+    s" (${Ui("shows.series", seriesValue)})"
+  override def standAloneString(seriesValue: String)(implicit language: Language): String =
+    Ui("shows.series", seriesValue).capitalize
 }
 
 object SeriesType {
@@ -116,7 +123,9 @@ object SeriesType {
     seriesTypes.find(_.id.toLowerCase == stringLC)
   }
 
-  def fullTitleSuffix(seriesOption: Option[String], seriesTypeOption: Option[SeriesType]): String =
+  def fullTitleSuffix(seriesOption: Option[String], seriesTypeOption: Option[SeriesType])(implicit
+      language: Language
+  ): String =
     (for {
       series <- seriesOption
       seriesType = seriesTypeOption.getOrElse(CustomSeries)

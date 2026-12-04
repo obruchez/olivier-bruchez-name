@@ -1,39 +1,37 @@
 @import models.statistics._
 
-@(statistics: Statistics)
+@(statistics: Statistics)(implicit language: Language)
 
 @scripts = {
   <script defer src="@util.Asset.url("vendor/chartjs/chart.umd.min.js")"></script>
 }
 
+@* The anchors are the same in both languages: they come from the English titles *@
 @slug(title: String) = @{ title.split("[ \\(\\)]").filter(_.nonEmpty).map(_.toLowerCase).mkString("-") }
 
-@rank(values: Seq[(Int, String)], title: String, threshold: Int, note: Option[String] = None) = {
-  @ranking(slug(title), title, values, threshold, note)
+@rank(values: Seq[(Int, String)], key: String, threshold: Int, note: Option[String] = None) = {
+  @ranking(slug(Ui(key)(using Language.English)), Ui(key), values, threshold, note)
 }
 
-@ratingsDistribution(ratings: Seq[(String, Int)], entity: String) = {
-  @defining(s"$entity ratings (distribution)") { title =>
-    @chart(slug(title), title, "bars", ratings.map(_._1), Seq("Count" -> ratings.map(_._2.toDouble)))
-  }
+@* The title of a chart about a list: "Ballet ratings (distribution)", "Ballets : répartition des notes" *@
+@title(key: String, list: Page)(version: Language) = @{ Ui(key, Sitemap.itemName(list)(using version), list.title(using version))(using version) }
+
+@ratingsDistribution(ratings: Seq[(String, Int)], list: Page) = {
+  @chart(slug(title("stats.distribution", list)(Language.English)), title("stats.distribution", list)(language), "bars", ratings.map(_._1), Seq(Ui("stats.count") -> ratings.map(_._2.toDouble)))
 }
 
-@ratingsEvolution(ratings: Seq[(String, MinAvgMax)], entity: String) = {
-  @defining(s"$entity ratings (evolution)") { title =>
-    @chart(
-      slug(title),
-      title,
-      "range",
-      ratings.map(_._1),
-      Seq("Average" -> ratings.map(_._2.avg), "Lowest" -> ratings.map(_._2.min), "Highest" -> ratings.map(_._2.max)),
-      Some("The line is the yearly average; the band runs from the lowest to the highest rating of the year."))
-  }
+@ratingsEvolution(ratings: Seq[(String, MinAvgMax)], list: Page) = {
+  @chart(
+    slug(title("stats.evolution", list)(Language.English)),
+    title("stats.evolution", list)(language),
+    "range",
+    ratings.map(_._1),
+    Seq(Ui("stats.average") -> ratings.map(_._2.avg), Ui("stats.lowest") -> ratings.map(_._2.min), Ui("stats.highest") -> ratings.map(_._2.max)),
+    Some(Ui("stats.evolution.note")))
 }
 
-@yearlyCounts(counts: Seq[(String, Int)], entity: String) = {
-  @defining(s"$entity counts") { title =>
-    @chart(slug(title), title, "bars", counts.map(_._1), Seq("Count" -> counts.map(_._2.toDouble)))
-  }
+@yearlyCounts(counts: Seq[(String, Int)], list: Page) = {
+  @chart(slug(title("stats.counts", list)(Language.English)), title("stats.counts", list)(language), "bars", counts.map(_._1), Seq(Ui("stats.count") -> counts.map(_._2.toDouble)))
 }
 
 @* A list needs a few entries before its numbers say anything *@
@@ -41,14 +39,14 @@
 
 @sections = @{
   Seq(
-    ("ballets", "Ballets", statistics.balletYearlyCounts),
-    ("books", "Books", statistics.bookYearlyCounts),
-    ("comedy-shows", "Comedy shows", statistics.comedyShowYearlyCounts),
-    ("concerts", "Concerts", statistics.concertYearlyCounts),
-    ("movies", "Movies", statistics.movieYearlyCounts),
-    ("operas", "Operas", statistics.operaYearlyCounts),
-    ("plays", "Plays", statistics.playYearlyCounts),
-    ("podcasts", "Podcasts", statistics.podcastYearlyCounts)
+    ("ballets", Sitemap.ballets.title, statistics.balletYearlyCounts),
+    ("books", Sitemap.books.title, statistics.bookYearlyCounts),
+    ("comedy-shows", Sitemap.comedyShows.title, statistics.comedyShowYearlyCounts),
+    ("concerts", Sitemap.concerts.title, statistics.concertYearlyCounts),
+    ("movies", Sitemap.movies.title, statistics.movieYearlyCounts),
+    ("operas", Sitemap.operas.title, statistics.operaYearlyCounts),
+    ("plays", Sitemap.plays.title, statistics.playYearlyCounts),
+    ("podcasts", Sitemap.podcasts.title, statistics.podcastYearlyCounts)
   )
 }
 
@@ -63,87 +61,87 @@
   }
 }
 
-@main(Sitemap.statistics, scripts = scripts, description = Some("A few numbers drawn from the lists: who and what comes up most often, and how the ratings evolve.")) {
-  <div class="lead-in"><p>A few numbers drawn from the lists. Ratings go from 0 to 5.</p></div>
+@main(Sitemap.statistics, scripts = scripts, description = Some(Ui("stats.description"))) {
+  <div class="lead-in"><p>@Ui("stats.text")</p></div>
 
-  <nav class="page-nav page-nav-sticky year-nav" aria-label="Sections">@sections.filter(shown).map { case (id, title, _) => <a href="#@id">@title</a> }</nav>
+  <nav class="page-nav page-nav-sticky year-nav" aria-label="@Ui("stats.sections")">@sections.filter(shown).map { case (id, title, _) => <a href="#@id">@title</a> }</nav>
 
-  @section("ballets", "Ballets") {
+  @section("ballets", Sitemap.ballets.title) {
     <div class="stat-grid">
-      @rank(statistics.mostSeenBalletCompanies, "Most seen ballet companies", 1)
-      @rank(statistics.mostSeenBalletChoreographers, "Most seen ballet choreographers", 1)
-      @ratingsDistribution(statistics.balletRatingsDistribution, "Ballet")
-      @ratingsEvolution(statistics.balletRatingsEvolution, "Ballet")
-      @yearlyCounts(statistics.balletYearlyCounts, "Ballet")
+      @rank(statistics.mostSeenBalletCompanies, "stats.rank.balletcompanies", 1)
+      @rank(statistics.mostSeenBalletChoreographers, "stats.rank.choreographers", 1)
+      @ratingsDistribution(statistics.balletRatingsDistribution, Sitemap.ballets)
+      @ratingsEvolution(statistics.balletRatingsEvolution, Sitemap.ballets)
+      @yearlyCounts(statistics.balletYearlyCounts, Sitemap.ballets)
     </div>
   }
 
-  @section("books", "Books") {
+  @section("books", Sitemap.books.title) {
     <div class="stat-grid">
-      @rank(statistics.mostReadBookAuthors, "Most read book authors", 2)
-      @ratingsDistribution(statistics.bookRatingsDistribution, "Book")
-      @ratingsEvolution(statistics.bookRatingsEvolution, "Book")
-      @yearlyCounts(statistics.bookYearlyCounts, "Book")
+      @rank(statistics.mostReadBookAuthors, "stats.rank.bookauthors", 2)
+      @ratingsDistribution(statistics.bookRatingsDistribution, Sitemap.books)
+      @ratingsEvolution(statistics.bookRatingsEvolution, Sitemap.books)
+      @yearlyCounts(statistics.bookYearlyCounts, Sitemap.books)
     </div>
   }
 
-  @section("comedy-shows", "Comedy shows") {
+  @section("comedy-shows", Sitemap.comedyShows.title) {
     <div class="stat-grid">
-      @rank(statistics.mostSeenComedians, "Most seen comedians", 2)
-      @rank(statistics.mostVisitedComedyVenues, "Most visited comedy venues", 2)
-      @ratingsDistribution(statistics.comedyShowRatingsDistribution, "Comedy show")
-      @ratingsEvolution(statistics.comedyShowRatingsEvolution, "Comedy show")
-      @yearlyCounts(statistics.comedyShowYearlyCounts, "Comedy show")
+      @rank(statistics.mostSeenComedians, "stats.rank.comedians", 2)
+      @rank(statistics.mostVisitedComedyVenues, "stats.rank.comedyvenues", 2)
+      @ratingsDistribution(statistics.comedyShowRatingsDistribution, Sitemap.comedyShows)
+      @ratingsEvolution(statistics.comedyShowRatingsEvolution, Sitemap.comedyShows)
+      @yearlyCounts(statistics.comedyShowYearlyCounts, Sitemap.comedyShows)
     </div>
   }
 
-  @section("concerts", "Concerts") {
+  @section("concerts", Sitemap.concerts.title) {
     <div class="stat-grid">
-      @rank(statistics.mostSeenConcertArtists(mainMusiciansOnly = false), "Most seen concert artists", 6)
-      @rank(statistics.mostSeenConcertArtists(mainMusiciansOnly = true), "Most seen concert artists (main musicians only)", 4)
-      @rank(statistics.mostVisitedConcertVenues, "Most visited concert venues", 3, Some("Venues are counted at most once per day."))
-            @ratingsDistribution(statistics.concertRatingsDistribution, "Concert")
-      @ratingsEvolution(statistics.concertRatingsEvolution, "Concert")
-      @yearlyCounts(statistics.concertYearlyCounts, "Concert")
+      @rank(statistics.mostSeenConcertArtists(mainMusiciansOnly = false), "stats.rank.concertartists", 6)
+      @rank(statistics.mostSeenConcertArtists(mainMusiciansOnly = true), "stats.rank.concertartists.main", 4)
+      @rank(statistics.mostVisitedConcertVenues, "stats.rank.concertvenues", 3, Some(Ui("stats.venues.note")))
+            @ratingsDistribution(statistics.concertRatingsDistribution, Sitemap.concerts)
+      @ratingsEvolution(statistics.concertRatingsEvolution, Sitemap.concerts)
+      @yearlyCounts(statistics.concertYearlyCounts, Sitemap.concerts)
     </div>
   }
 
-  @section("movies", "Movies") {
+  @section("movies", Sitemap.movies.title) {
     <div class="stat-grid">
-      @rank(statistics.mostSeenMovies, "Most seen movies", 2)
-      @rank(statistics.mostSeenMovieDirectors, "Most seen movie directors", 4)
-      @ratingsDistribution(statistics.movieRatingsDistribution, "Movie")
-      @ratingsEvolution(statistics.movieRatingsEvolution, "Movie")
-      @yearlyCounts(statistics.movieYearlyCounts, "Movie")
+      @rank(statistics.mostSeenMovies, "stats.rank.movies", 2)
+      @rank(statistics.mostSeenMovieDirectors, "stats.rank.moviedirectors", 4)
+      @ratingsDistribution(statistics.movieRatingsDistribution, Sitemap.movies)
+      @ratingsEvolution(statistics.movieRatingsEvolution, Sitemap.movies)
+      @yearlyCounts(statistics.movieYearlyCounts, Sitemap.movies)
     </div>
   }
 
-  @section("operas", "Operas") {
+  @section("operas", Sitemap.operas.title) {
     <div class="stat-grid">
-      @rank(statistics.mostSeenOperaComposers, "Most seen opera composers", 2)
-      @rank(statistics.mostVisitedOperaHouses, "Most visited opera houses", 1)
-      @ratingsDistribution(statistics.operaRatingsDistribution, "Opera")
-      @ratingsEvolution(statistics.operaRatingsEvolution, "Opera")
-      @yearlyCounts(statistics.operaYearlyCounts, "Opera")
+      @rank(statistics.mostSeenOperaComposers, "stats.rank.operacomposers", 2)
+      @rank(statistics.mostVisitedOperaHouses, "stats.rank.operahouses", 1)
+      @ratingsDistribution(statistics.operaRatingsDistribution, Sitemap.operas)
+      @ratingsEvolution(statistics.operaRatingsEvolution, Sitemap.operas)
+      @yearlyCounts(statistics.operaYearlyCounts, Sitemap.operas)
     </div>
   }
 
-  @section("plays", "Plays") {
+  @section("plays", Sitemap.plays.title) {
     <div class="stat-grid">
-      @rank(statistics.mostSeenPlayAuthors, "Most seen play authors", 2)
-      @rank(statistics.mostSeenPlayDirectors, "Most seen play directors", 2)
-      @rank(statistics.mostSeenPlayActors, "Most seen play actors", 3)
-      @rank(statistics.mostVisitedPlayTheatre, "Most visited theatres", 2)
-      @ratingsDistribution(statistics.playRatingsDistribution, "Play")
-      @ratingsEvolution(statistics.playRatingsEvolution, "Play")
-      @yearlyCounts(statistics.playYearlyCounts, "Play")
+      @rank(statistics.mostSeenPlayAuthors, "stats.rank.playauthors", 2)
+      @rank(statistics.mostSeenPlayDirectors, "stats.rank.playdirectors", 2)
+      @rank(statistics.mostSeenPlayActors, "stats.rank.playactors", 3)
+      @rank(statistics.mostVisitedPlayTheatre, "stats.rank.theatres", 2)
+      @ratingsDistribution(statistics.playRatingsDistribution, Sitemap.plays)
+      @ratingsEvolution(statistics.playRatingsEvolution, Sitemap.plays)
+      @yearlyCounts(statistics.playYearlyCounts, Sitemap.plays)
     </div>
   }
 
-  @section("podcasts", "Podcasts") {
+  @section("podcasts", Sitemap.podcasts.title) {
     <div class="stat-grid">
-      @rank(statistics.mostListenedToPodcasts, "Most listened to podcasts", 2)
-      @yearlyCounts(statistics.podcastYearlyCounts, "Podcast")
+      @rank(statistics.mostListenedToPodcasts, "stats.rank.podcasts", 2)
+      @yearlyCounts(statistics.podcastYearlyCounts, Sitemap.podcasts)
     </div>
   }
 }

@@ -1,9 +1,9 @@
 @import models.lists.{Article, Articles}
 
-@(articles: Articles)
+@(articles: Articles)(implicit language: Language)
 
 @item(article: Article) = {
-  @entry(article, comments = article.comments) {
+  @entry(Sitemap.articles, article, comments = article.comments) {
     @article.url match {
       case Some(url) => { <a href="@url.toString">@article.title</a> }
       case None => { @article.title }

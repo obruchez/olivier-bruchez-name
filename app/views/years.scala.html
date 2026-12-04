@@ -1,4 +1,4 @@
-@(page: Page, columns: Seq[Page], counts: Seq[(Int, Seq[Int])])
+@(page: Page, columns: Seq[Page], counts: Seq[(Int, Seq[Int])])(implicit language: Language)
 
 @main(page, description = Some("Each year since 2007 in numbers, drawn from the lists: movies, books, concerts, exhibitions, plays, TV shows, podcasts, hikes and trips.")) {
   <div class="lead-in">
@@ -16,7 +16,7 @@
       <tbody>
         @counts.map { case (year, values) =>
           <tr>
-            <th scope="row"><a href="@routes.YearsController.year(year)">@year</a></th>
+            <th scope="row"><a href="@language.url(routes.YearsController.year(year))">@year</a></th>
             @* A list that has nothing for a year, often because it started later: left empty *@
             @values.map { value => <td>@if(value > 0) {@value}</td> }
           </tr>

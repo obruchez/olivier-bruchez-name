@@ -6,7 +6,7 @@ import models.lists.Books
 import scala.util._
 import util._
 
-case class BooksToRead(override val introduction: Option[Introduction], content: HtmlContent)
+case class BooksToRead(override val introductions: Localized[Introduction], content: HtmlContent)
     extends Cacheable
 
 object BooksToRead extends Fetchable {

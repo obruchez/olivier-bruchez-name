@@ -19,7 +19,9 @@ object Musician {
     )
   }
 
-  def musicians(bandOption: Option[String], musicians: Seq[Musician]): String =
+  def musicians(bandOption: Option[String], musicians: Seq[Musician])(implicit
+      language: Language
+  ): String =
     bandOption.map(_ + (if (musicians.nonEmpty) ": " else "")).getOrElse("") +
       (musicians.zipWithIndex map { case (musician, index) =>
         val separator = Concerts.commaOrAnd(index = index, totalCount = musicians.size)
@@ -30,7 +32,7 @@ object Musician {
       bandOption: Option[String],
       musicians: Seq[Musician],
       eventOption: Option[String]
-  ): String =
+  )(implicit language: Language): String =
     bandOption match {
       case Some(band) =>
         band
@@ -52,19 +54,24 @@ case class Concert(
     band: Option[String],
     musicians: Seq[Musician],
     rating: Option[Double],
-    comments: Option[HtmlContent],
+    comments: Text,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false
 ) extends ListItem(
       date,
       HtmlContent.fromNonHtmlString(
-        s"${Musician.musiciansSummary(band, musicians, event)} - $location"
+        s"${Musician.musiciansSummary(band, musicians, event)(using Language.English)} - $location"
       ),
       itemSlug,
       itemUrl
     ) {
   type T = Concert
+
+  override def representation(implicit language: Language): HtmlContent =
+    HtmlContent.fromNonHtmlString(
+      s"${Musician.musiciansSummary(band, musicians, event)} - $location"
+    )
 
   override def withNext(next: Boolean): Concert = copy(next = next)
   override def withSlug(slug: Option[String]): Concert = copy(itemSlug = slug)
@@ -83,13 +90,13 @@ object Concert {
       band = Option((rootNode \\ "group").text.trim).filter(_.nonEmpty),
       musicians = musicans,
       rating = Parsing.ratingFromString((rootNode \\ "rating").text),
-      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption)
+      comments = Parsing.textFromNodes(rootNode \\ "comments")
     )
   }
 }
 
 case class Concerts(
-    override val introduction: Option[Introduction],
+    override val introductions: Localized[Introduction],
     override val listItems: Seq[Concert]
 ) extends Cacheable
 
@@ -109,15 +116,19 @@ object Concerts extends Fetchable {
 
   def apply(rootNode: Node): Try[Concerts] = Try {
     val concertsNode = (rootNode \\ "concerts").head
-    val introduction = Parsing.introductionFromNode(concertsNode).get
+    val introduction = Parsing.introductionsFromNode(concertsNode).get
     val concertsSeq = (concertsNode \\ "concert").map(Concert(_).get)
 
     Concerts(introduction, concertsSeq.withSlugs.withNextFlags)
   }
 
-  def commaOrAnd(index: Int, totalCount: Int): String =
+  // "A, B, and C", in French "A, B et C"
+  def commaOrAnd(index: Int, totalCount: Int)(implicit language: Language): String =
     if (index == totalCount - 2)
-      if (totalCount == 2) " and " else ", and "
+      language match {
+        case Language.English => if (totalCount == 2) " and " else ", and "
+        case Language.French  => " et "
+      }
     else if (index < totalCount - 2)
       ", "
     else

@@ -1,11 +1,12 @@
-@(page: Page, scripts: Html = Html(""), canonicalUrl: Option[String] = None, description: Option[String] = None, image: Option[String] = None, article: Boolean = false)(content: Html)
+@(page: Page, scripts: Html = Html(""), description: Option[String] = None, image: Option[String] = None, article: Boolean = false)(content: Html)(implicit language: Language)
 
-@siteDescription = @{ "Olivier Bruchez's personal website: who I am, what I think, and the lists of everything I read, watch, listen to and visit." }
-@pageDescription = @{ description.map(_.trim).filter(_.nonEmpty).getOrElse(siteDescription) }
+@pageDescription = @{ description.map(_.trim).filter(_.nonEmpty).getOrElse(Ui("site.description")) }
 @pageTitle = @{ if (page == Sitemap.home) "Olivier Bruchez" else page.title }
+@* The address of this page in a given language *@
+@absoluteUrl(version: Language) = @{ util.Configuration.siteUrl + version.url(page.path) }
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="@language.code">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,13 +14,20 @@
   <meta name="description" content="@pageDescription">
   <meta name="author" content="Olivier Bruchez">
   <meta name="color-scheme" content="light dark">
-  @for(url <- canonicalUrl) {<link rel="canonical" href="@url">}
+  <link rel="canonical" href="@absoluteUrl(language)">
+  @* The same page in the other language: search engines then show each visitor the right one *@
+  @if(Language.hasLanguages(page.path)) {
+    @Language.values.map { version =>
+      <link rel="alternate" hreflang="@version.code" href="@absoluteUrl(version)">
+    }
+    <link rel="alternate" hreflang="x-default" href="@absoluteUrl(Language.Default)">
+  }
   @* What a link to this page looks like when it is shared (Open Graph) *@
   <meta property="og:site_name" content="Olivier Bruchez">
   <meta property="og:type" content="@if(article) {article} else {website}">
   <meta property="og:title" content="@pageTitle">
   <meta property="og:description" content="@pageDescription">
-  <meta property="og:url" content="@canonicalUrl.getOrElse(util.Configuration.siteUrl + page.url)">
+  <meta property="og:url" content="@absoluteUrl(language)">
   @* Only the pages that have an image of their own (home page, blog posts) *@
   @image.map { image =>
     <meta property="og:image" content="@util.Configuration.siteUrl@image">
@@ -43,26 +51,32 @@
   }
 </head>
 <body>
-  <a class="visually-hidden-focusable skip-link" href="#content">Skip to content</a>
+  <a class="visually-hidden-focusable skip-link" href="#content">@Ui("main.skip")</a>
 
   <header class="topbar d-lg-none">
     <a class="site-name" href="@Sitemap.home.url"><img class="site-photo" src="@util.Asset.url("img/profile.jpg")" width="256" height="256" alt="">Olivier Bruchez</a>
-    <button class="menu-button" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar">Menu</button>
+    <button class="menu-button" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar">@Ui("main.menu")</button>
   </header>
 
   <div class="layout">
-    <div class="sidebar offcanvas-lg offcanvas-start" tabindex="-1" id="sidebar" aria-label="Site navigation">
+    <div class="sidebar offcanvas-lg offcanvas-start" tabindex="-1" id="sidebar" aria-label="@Ui("main.navigation")">
       <div class="sidebar-inner">
         <div class="sidebar-head">
           <a class="site-name" href="@Sitemap.home.url"><img class="site-photo" src="@util.Asset.url("img/profile.jpg")" width="256" height="256" alt="">Olivier Bruchez</a>
           @* Drawn here: Bootstrap's own close button gets its cross from a data: image, which the CSP forbids *@
-          <button type="button" class="menu-close d-lg-none" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="Close menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+          <button type="button" class="menu-close d-lg-none" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="@Ui("main.close")"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
         </div>
         @navigation(page)
-        <div class="theme-switch" role="group" aria-label="Theme" hidden>
-          <button type="button" data-theme-choice="auto">Auto</button>
-          <button type="button" data-theme-choice="light">Light</button>
-          <button type="button" data-theme-choice="dark">Dark</button>
+        <div class="sidebar-foot">
+          @* The same page in the other language, named in that language *@
+          @defining(language.other) { other =>
+            <a class="language-switch" href="@other.url(page.path)" lang="@other.code" hreflang="@other.code">@Ui("language.name")(using other)</a>
+          }
+          <div class="theme-switch" role="group" aria-label="@Ui("theme.label")" hidden>
+            <button type="button" data-theme-choice="auto">@Ui("theme.auto")</button>
+            <button type="button" data-theme-choice="light">@Ui("theme.light")</button>
+            <button type="button" data-theme-choice="dark">@Ui("theme.dark")</button>
+          </div>
         </div>
       </div>
     </div>

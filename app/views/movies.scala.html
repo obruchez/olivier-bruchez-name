@@ -1,14 +1,15 @@
 @import models.lists.{Movie, Movies}
 
-@(movies: Movies)
+@(movies: Movies)(implicit language: Language)
 
-@language(locale: java.util.Locale) = @{ locale.getDisplayName(java.util.Locale.ENGLISH) }
+@* The name of a language, in the language of the page: "French", "français" *@
+@languageName(locale: java.util.Locale) = @{ locale.getDisplayName(language.locale) }
 
 @* The director and the theater are unknown for part of the oldest entries *@
 @facts(movie: Movie) = @{
   val director = Some(movie.director.trim).filter(_.nonEmpty)
-  val seen = movie.theater.fold(theater => Some(theater.trim).filter(_.nonEmpty).map(theater => s"seen at $theater"), _ => Some("seen at home"))
-  val version = movie.version.map(version => s"${language(version)} version")
+  val seen = movie.theater.fold(theater => Some(theater.trim).filter(_.nonEmpty).map(theater => Ui("movies.theater", theater)), _ => Some(Ui("movies.home")))
+  val version = movie.version.map(version => Ui("movies.version", languageName(version)))
   val parts = Seq(director, seen, version).flatten
   parts.headOption.map(_.capitalize).toSeq ++ parts.drop(1)
 }
@@ -26,13 +27,13 @@
 }
 
 @item(movie: Movie) = {
-  @entry(movie, movie.rating, movie.comments, ratingNote = top250(movie)) {
+  @entry(Sitemap.movies, movie, movie.rating, movie.comments, ratingNote = top250(movie)) {
     @movie.url match {
       case Some(url) => { <a href="@url.toString">@movie.title</a> }
       case None => { @movie.title }
     }
   } {
-    @movie.otherTitles.map { title => <p><em>@title.title</em> (@language(title.locale))</p> }
+    @movie.otherTitles.map { title => <p><em lang="@title.locale.toLanguageTag">@title.title</em> (@languageName(title.locale))</p> }
     @Some(facts(movie)).filter(_.nonEmpty).map { facts => <p>@facts.mkString(", ")</p> }
   }
 }

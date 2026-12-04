@@ -1,16 +1,16 @@
 @import models.lists.{ComedyShow, ComedyShows}
 
-@(comedyShows: ComedyShows)
+@(comedyShows: ComedyShows)(implicit language: Language)
 
 @showCredits(comedyShow: ComedyShow) = @{
-  (if (comedyShow.group.nonEmpty && comedyShow.comedians.nonEmpty) Seq("With" -> comedyShow.comedians.mkString(", ")) else Seq()) ++
-    (if (comedyShow.openingActs.isEmpty) Seq() else Seq("Opening act" -> comedyShow.openingActs.mkString(", "))) ++
-    (if (comedyShow.authors.isEmpty) Seq() else Seq("Author" -> comedyShow.authors.mkString(", "))) ++
-    (if (comedyShow.directors.isEmpty) Seq() else Seq("Director" -> comedyShow.directors.mkString(", ")))
+  (if (comedyShow.group.nonEmpty && comedyShow.comedians.nonEmpty) Seq(Ui("credits.with") -> comedyShow.comedians.mkString(", ")) else Seq()) ++
+    (if (comedyShow.openingActs.isEmpty) Seq() else Seq(Ui("credits.opening") -> comedyShow.openingActs.mkString(", "))) ++
+    (if (comedyShow.authors.isEmpty) Seq() else Seq(Ui("credits.author") -> comedyShow.authors.mkString(", "))) ++
+    (if (comedyShow.directors.isEmpty) Seq() else Seq(Ui("credits.director") -> comedyShow.directors.mkString(", ")))
 }
 
 @item(comedyShow: ComedyShow) = {
-  @entry(comedyShow, comedyShow.rating, comedyShow.comments) {
+  @entry(Sitemap.comedyShows, comedyShow, comedyShow.rating, comedyShow.comments) {
     @comedyShow.group.getOrElse(comedyShow.comedians.mkString(", "))@comedyShow.name.filter(_.nonEmpty).map { name =><span class="entry-subtitle">: @name</span>}
   } {
     <p>@comedyShow.location</p>

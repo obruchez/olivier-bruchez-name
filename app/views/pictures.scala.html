@@ -1,12 +1,12 @@
-@(pictures: Seq[Pictures], place: String)
+@(pictures: Seq[Pictures], place: String)(implicit language: Language)
 
 @* A single album without a title of its own is the album of the entry: naming it would repeat the title above *@
 @pictures match {
   case Seq() => {}
   case Seq(only) if only.title.forall(_ == place) => {
-    <p><a href="@only.url.toString">Pictures</a></p>
+    <p><a href="@only.url.toString">@Ui("pictures.one")</a></p>
   }
   case _ => {
-    <p>Pictures: @pictures.zipWithIndex.map { case (pictures, index) =>@if(index > 0) {, }<a href="@pictures.url.toString">@pictures.title.getOrElse(place)</a>}</p>
+    <p>@Ui("pictures.many") @pictures.zipWithIndex.map { case (pictures, index) =>@if(index > 0) {, }<a href="@pictures.url.toString">@pictures.title.getOrElse(place)</a>}</p>
   }
 }

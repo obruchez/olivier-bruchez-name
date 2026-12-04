@@ -1,11 +1,13 @@
-@()
+@()(implicit language: Language)
 
 @scripts = {
   @* Built from https://github.com/obruchez/entombed (sbt site), copied as is *@
   <script defer src="@util.Asset.url("vendor/entombed/main.js")"></script>
 }
 
+@* The page of the game only exists in English *@
 @main(Sitemap.entombed, scripts = scripts) {
+  <div @if(language != Language.English) {lang="en"}>
   <div class="lead-in">
     <p>A platform game written for the Atari ST by Nick Concannon in 1991, which I ported to Scala 3. It runs right here, in your browser. You need a keyboard or a gamepad.</p>
   </div>
@@ -54,4 +56,5 @@
     </dl>
     <p class="more">Entombed © 1991 Nick Concannon (freeware). The source code of the port is <a href="https://github.com/obruchez/entombed">on GitHub</a>.</p>
   </section>
+  </div>
 }

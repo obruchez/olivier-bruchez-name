@@ -18,7 +18,7 @@ case class Play(
     translations: Seq[String],
     actors: Seq[String],
     rating: Option[Double],
-    comments: Option[HtmlContent],
+    comments: Text,
     // A musical, and not a play in the narrow sense
     musical: Boolean = false,
     override val itemSlug: Option[String] = None,
@@ -45,14 +45,16 @@ object Play {
       translations = Parsing.nonEmptyTexts(rootNode \\ "translation"),
       actors = (rootNode \\ "actor").map(_.text.trim),
       rating = Parsing.ratingFromString((rootNode \\ "rating").text),
-      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption),
+      comments = Parsing.textFromNodes(rootNode \\ "comments"),
       musical = (rootNode \ "type").exists(_.text.trim == "musical")
     )
   }
 }
 
-case class Plays(override val introduction: Option[Introduction], override val listItems: Seq[Play])
-    extends Cacheable
+case class Plays(
+    override val introductions: Localized[Introduction],
+    override val listItems: Seq[Play]
+) extends Cacheable
 
 object Plays extends Fetchable {
   type C = Plays
@@ -70,7 +72,7 @@ object Plays extends Fetchable {
 
   def apply(rootNode: Node): Try[Plays] = Try {
     val playsNode = (rootNode \\ "plays").head
-    val introduction = Parsing.introductionFromNode(playsNode).get
+    val introduction = Parsing.introductionsFromNode(playsNode).get
     val playsSeq = (playsNode \\ "play").map(node =>
       Play(node).get.copy(image = Parsing.imageFromNode(node, "plays"))
     )
