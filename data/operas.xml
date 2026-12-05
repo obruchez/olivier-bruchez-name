@@ -7,6 +7,83 @@
     <musician inst=""></musician>
   -->
   <opera>
+    <date>2027-04-30</date>
+    <location>Opéra de Lausanne, Lausanne, Switzerland</location>
+    <name>Pelléas et Mélisande</name>
+    <composer>Claude Debussy</composer>
+    <director>Emmanuelle Bastet</director>
+    <musician inst="vocals">Jonathan McGovern</musician>
+    <musician inst="vocals">Tamara Bounazou</musician>
+    <musician inst="vocals">Damien Pass</musician>
+    <musician inst="vocals">Patrick Bolleire</musician>
+    <musician inst="vocals">Marie-Laure Garnier</musician>
+    <musician inst="vocals">Brenda Poupard</musician>
+    <musician inst="vocals">Olivier Gourdy</musician>
+    <musician inst="orchestra">Orchestre de Chambre de Lausanne</musician>
+    <musician inst="choir">Chœur de l'Opéra de Lausanne</musician>
+    <musician inst="conductor">Laurent Campellone</musician>
+    <musician inst="choir director">Guillaume Rault</musician>
+    <rating></rating>
+    <comments lang="fr"></comments>
+    <image>Pelléas et Mélisande.jpg</image>
+    <!--
+	Scénographie et costumes : Tim Northam | Lumières : François Thouret
+	Rôles : Jonathan McGovern (Pelléas), Tamara Bounazou (Mélisande), Damien Pass (Golaud), Patrick Bolleire (Arkel), Marie-Laure Garnier (Geneviève), Brenda Poupard (Yniold), Olivier Gourdy (Le Docteur).
+	Image : visuel de saison de l'Opéra de Lausanne.
+    -->
+  </opera>
+  <opera>
+    <date>2027-03-12</date>
+    <location>Opéra de Lausanne, Lausanne, Switzerland</location>
+    <name>Les Capulet et les Montaigu</name>
+    <composer>Vincenzo Bellini</composer>
+    <director>Joe Hill-Gibbins</director>
+    <musician inst="vocals">Marie Lys</musician>
+    <musician inst="vocals">Nina van Essen</musician>
+    <musician inst="vocals">Julien Dran</musician>
+    <musician inst="vocals">Manuel Fuentes</musician>
+    <musician inst="vocals">Nicola Ulivieri</musician>
+    <musician inst="orchestra">Orchestre de Chambre de Lausanne</musician>
+    <musician inst="choir">Chœur de l'Opéra de Lausanne</musician>
+    <musician inst="conductor">Diego Ceretta</musician>
+    <musician inst="choir director">Jacopo Facchini</musician>
+    <rating></rating>
+    <comments lang="fr"></comments>
+    <image>Les Capulet et les Montaigu.jpg</image>
+    <!--
+	Titre original : I Capuleti e i Montecchi.
+	Décors et costumes : Rosanna Vize | Lumières : James Farncombe
+	Rôles : Marie Lys (Giulietta), Nina van Essen (Romeo), Julien Dran (Tebaldo), Manuel Fuentes (Lorenzo), Nicola Ulivieri (Capelio).
+	Image : visuel de saison de l'Opéra de Lausanne.
+    -->
+  </opera>
+  <opera>
+    <date>2027-01-29</date>
+    <location>Opéra de Lausanne, Lausanne, Switzerland</location>
+    <name>Le Cochon enchanté</name>
+    <composer>Jonathan Dove</composer>
+    <director>Joan Mompart</director>
+    <musician inst="vocals">Emma Delannoy</musician>
+    <musician inst="vocals">Lisa Tourniaire</musician>
+    <musician inst="vocals">Julia Deit-Ferrand</musician>
+    <musician inst="vocals">Carine Séchaye</musician>
+    <musician inst="vocals">Maxence Billiemaz</musician>
+    <musician inst="vocals">Ambroise Divaret</musician>
+    <musician inst="vocals">Vincent Casagrande</musician>
+    <musician inst="vocals">Joshua Morris</musician>
+    <musician inst="orchestra">Musiciens de l'HEMU et de la HEM</musician>
+    <musician inst="conductor">Anthony Fournier</musician>
+    <rating></rating>
+    <comments lang="fr"></comments>
+    <image>Le Cochon enchanté.jpg</image>
+    <!--
+	Opéra jeune public, pour la première fois en français. Livret d'Alasdair Middleton, d'après le conte roumain « Le Cochon enchanté » et le conte irlandais « L'Ours brun de Norvège ».
+	Scénographie : Cristian Taraborrelli | Costumes : Séverine Besson | Lumières : Luc Gendroz | Vidéo : Brian Tornay
+	Rôles : Emma Delannoy (Mab, Adélaïde), Lisa Tourniaire (Dot, Le Jour), Julia Deit-Ferrand (Flora), Carine Séchaye (Le Livre du destin, La Vieille Femme, Mme Vent du Nord), Maxence Billiemaz (Le Roi de l'Est, Lune), Ambroise Divaret (Le Roi de l'Ouest, Soleil), Vincent Casagrande (Le Roi Hildebrand, M. Vent du Nord), Joshua Morris (Pig, le Cochon).
+	Image : visuel de saison de l'Opéra de Lausanne.
+    -->
+  </opera>
+  <opera>
     <date>2026-11-25</date>
     <location>Opéra de Lausanne, Lausanne, Switzerland</location>
     <name>Agrippina</name>
