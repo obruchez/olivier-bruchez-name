@@ -12,6 +12,31 @@
     <comments></comments>
   </concert>
   <concert>
+    <date>2027-05-11</date>
+    <location>Théâtre de Beaulieu, Lausanne, Switzerland</location>
+    <event>L'OCL fête Beethoven</event>
+    <musician inst="piano" main="true">Martha Argerich</musician>
+    <musician inst="conductor, violin" main="true">Renaud Capuçon</musician>
+    <musician inst="cello" main="true">Gautier Capuçon</musician>
+    <musician inst="orchestra">Orchestre de Chambre de Lausanne</musician>
+    <rating></rating>
+    <comments></comments>
+    <!-- L'OCL fête Beethoven n°2. Programme : Beethoven, Triple Concerto en do majeur, op. 56 ; Symphonie n°5 en do mineur, op. 67. -->
+  </concert>
+  <concert>
+    <date>2026-12-08</date>
+    <location>Les Docks, Lausanne, Switzerland</location>
+    <musician inst="guitar" main="true">Cory Wong</musician>
+    <musician inst="guitar">Mark Lettieri</musician>
+    <musician inst="guitar">Ariel Posen</musician>
+    <musician inst="keyboards">Kevin Gastonguay</musician>
+    <musician inst="bass">Henrik Linder</musician>
+    <musician inst="drums">Louis Cato</musician>
+    <rating></rating>
+    <comments></comments>
+    <!-- Tournée "The Fretboard Odyssey" ; musiciens annoncés par la salle, instruments à confirmer -->
+  </concert>
+  <concert>
     <date>2026-11-04</date>
     <location>Métropole, Lausanne, Switzerland</location>
     <event>Les Découvertes de l'OCL</event>
