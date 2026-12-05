@@ -9,6 +9,100 @@
     <actor></actor>
   -->
   <play>
+    <date>2027-03-02</date>
+    <location>Théâtre Kléber-Méleau, Renens, Switzerland</location>
+    <name>Fusées</name>
+    <director>Jeanne Candel</director>
+    <actor>?</actor>
+    <rating></rating>
+    <comments lang="fr"></comments>
+    <image kind="stage-photo" credit="Jean-Louis Fernandez" url="https://www.tkm.ch/representation/fusees/">Fusées.jpg</image>
+    <!--
+	Mise en scène et scénographie : Jeanne Candel | Collaboration artistique : Marion Bois
+	Avec (en alternance) : Margot Alexandre, Suzanne Ben Zakoun, Vladislav Galard, Sarah Le Picard, Jan Peters, Marc Plas, Claudine Simon
+	Lumière : Vincent Perhirin | Costumes : Constant Chiassai-Polin, assisté de Sarah Barzic
+	Production : La vie brève, Théâtre de l'Aquarium, Paris | Co-accueil avec Le Petit Théâtre de Lausanne
+    -->
+  </play>
+  <play>
+    <date>2027-01-31</date>
+    <location>Petit Théâtre, Lausanne, Switzerland</location>
+    <name>Dégueu</name>
+    <author>Antoine Courvoisier</author>
+    <director>Antoine Courvoisier</director>
+    <actor>Delphine Barut</actor>
+    <actor>Antoine Courvoisier</actor>
+    <actor>Angelo Dell'Aquila</actor>
+    <actor>Clea Eden</actor>
+    <actor>Charlotte Filou</actor>
+    <rating></rating>
+    <comments lang="fr"></comments>
+    <image kind="stage-photo" credit="Ariane Catton Balabeau" url="https://lepetittheatre.ch/spectacle/degueu/">Dégueu.jpg</image>
+    <!--
+	Production : Cie Mokett
+	Mise en scène collective, chapeautée par Antoine Courvoisier
+	Scénographie : Cornélius Spaeter | Costumes : Eléonore Cassaigneau | Son et musique : Olivier Gabus | Lumière : Gaël Chapuis
+    -->
+  </play>
+  <play>
+    <date>2027-01-22</date>
+    <location>Théâtre Kléber-Méleau, Renens, Switzerland</location>
+    <name>Le Carnaval des animaux</name>
+    <author>Cécile Toulouse</author>
+    <author>Yannick Avel Cochand</author>
+    <director>Julio Arozarena</director>
+    <actor>Benjamin Brooklain</actor>
+    <actor>Gabriele Ernandes</actor>
+    <actor>Carlota Fijo</actor>
+    <actor>Sofia Gaspare</actor>
+    <actor>Thomas Got</actor>
+    <actor>Maena Iafare</actor>
+    <actor>Fanny Vaucher</actor>
+    <actor>Jean-François Chapuisat</actor>
+    <actor>Sandra Gavin</actor>
+    <actor>Amanny Kasongo</actor>
+    <actor>Natacha Steiner</actor>
+    <actor>Isabelle Narr</actor>
+    <actor>Camille Rouge</actor>
+    <actor>Yannick Avel Cochand</actor>
+    <rating></rating>
+    <comments lang="fr"></comments>
+    <image kind="stage-photo" credit="Lauren Pasche" url="https://www.tkm.ch/representation/le-carnaval-des-animaux/">Le Carnaval des animaux.jpg</image>
+    <!--
+	Danse, musique, théâtre (accueil). Cie Julio Arozarena, en collaboration avec la Cie Zappar. Composition : Camille Saint-Saëns.
+	Chorégraphie et mise en scène : Julio Arozarena | Appui en dramaturgie et scénographie : Yannick Avel Cochand | Musique originale : Annick Rody | Texte : Cécile Toulouse, Yannick Avel Cochand
+	Masques, décors et accessoires : Isabelle Barthélémy | Costumes et accessoires : Raphaëlle Weber | Création lumière et direction technique : Francis Mannaert
+	Interprètes à la création. Danse : Benjamin Brooklain, Gabriele Ernandes, Carlota Fijo, Sofia Gaspare, Thomas Got, Maena Iafare, Fanny Vaucher. Peuple Lumière : Jean-François Chapuisat (le bouquetin), Sandra Gavin (le loup), Amanny Kasongo (le renard), Natacha Steiner (l'aigle), Isabelle Narr (le cerf-biche), Camille Rouge (la chouette). Le conteur : Yannick Avel Cochand.
+    -->
+  </play>
+  <play>
+    <date>2026-12-20</date>
+    <location>Petit Théâtre, Lausanne, Switzerland</location>
+    <name>Le Dernier Yéti</name>
+    <author>Nicolas Yazgi</author>
+    <director>Julie Burnier</director>
+    <director>Fred Ozier</director>
+    <actor>Julie Burnier</actor>
+    <actor>Pascal Hunziker</actor>
+    <actor>Fred Ozier</actor>
+    <actor>Igaëlle Venegas</actor>
+    <actor>Damiel Bachmann</actor>
+    <rating></rating>
+    <comments lang="fr"></comments>
+    <image kind="stage-photo" credit="Philippe Pache" url="https://lepetittheatre.ch/spectacle/le-dernier-yeti/">Le Dernier Yéti.jpg</image>
+    <!--
+	Création-coproduction : Cie Pied de Biche, Le Petit Théâtre de Lausanne et Théâtre de Grand-Champ (spectacle créé au Petit Théâtre de Lausanne le 2 décembre 2026)
+	Collaboration artistique : Coralie Vollichard
+	Jeu, manipulation et chant : Julie Burnier, Pascal Hunziker, Fred Ozier et Igaëlle Venegas, et Damiel Bachmann
+	Scénographie : Anna Jones
+	Costumes et marionnettes : Anna Jones et Georgina Redfern, assistée de Jenna Franklin
+	Accessoires, marionnettes et construction décor : Atelier Antilope (Damiel Bachmann, Léo Bachmann et Léo Piccirelli)
+	Musique et son : Renaud Delay
+	Lumière : Antoine Friderici
+	Régie : Guillaume Gex
+    -->
+  </play>
+  <play>
     <date>2026-12-04</date>
     <location>Théâtre Barnabé, Servion, Switzerland</location>
     <name>Sister Act</name>
