@@ -9,6 +9,46 @@
     <actor></actor>
   -->
   <play>
+    <date>2026-12-04</date>
+    <location>Théâtre Barnabé, Servion, Switzerland</location>
+    <name>Sister Act</name>
+    <author>Cheri Steinkellner</author>
+    <author>Bill Steinkellner</author>
+    <director>Noam Perakis</director>
+    <actor>Tyssa</actor>
+    <actor>David Ban</actor>
+    <actor>Leila Carter</actor>
+    <actor>Aurélie Simon</actor>
+    <actor>Stéphane Moesching</actor>
+    <actor>Gilles Guenat</actor>
+    <actor>Célia Chaillet</actor>
+    <actor>Grégory Deck</actor>
+    <actor>Mado Sierro</actor>
+    <actor>Noam Perakis</actor>
+    <actor>Kim Nicolas</actor>
+    <actor>Francis Rossier</actor>
+    <actor>Myriam Kuhn</actor>
+    <actor>Delphine Indermühle</actor>
+    <actor>Maurine Carillat</actor>
+    <actor>Caroline Zbinden</actor>
+    <actor>Alexia Robert</actor>
+    <actor>Chloé Ndiaye</actor>
+    <actor>Yudy Wolf</actor>
+    <actor>Séverin Bussy</actor>
+    <actor>Aurore Vuataz</actor>
+    <rating>4.25</rating>
+    <comments lang="fr">Vu avec notre fils de 8 ans, qui était peut-être un peu trop jeune pour ce spectacle. J'ai été moins convaincu que les dernières fois.</comments>
+    <image kind="stage-photo" production="other" credit="Jean-Pierre Vicario" url="https://barnabe.ch/cafe-theatre-barnabe/sister-act/">Sister Act.jpg</image>
+    <!--
+	Comédie musicale, nouvelle production de la Compagnie Broadway (dès le 13 novembre 2026).
+	Musique : Alan Menken | Paroles : Glenn Slater | Livret : Cheri Steinkellner et Bill Steinkellner | Ajouts dans le livret : Douglas Carter Beane | D'après le film Sister Act de Touchstone Pictures, écrit par Joseph Howard
+	Mise en scène et direction artistique : Noam Perakis | Direction musicale : Vincent Kessi et Olivier Kessi | Direction vocale : Céline Rey et Kevin Dozot | Costumes : Elodie Belin, Nora Angéloz | Direction technique : Florian Zaramella | Décors : Corentin Meige, Michal Dráb, Linda Boshung, Charline Henry, Diane Muller, Gilles Meystre | Création son : Westage, Benoît Boulian | Création lumières : Mario Torchio
+	Orchestre : Swiss Broadway Orchestra, direction Vincent Kessi et Olivier Kessi
+	Présenté en accord avec Music Theatre International (www.mtishows.eu) et l'Agence Drama, Paris (www.dramaparis.com)
+	Image : photo de la production 2019-2020 du même théâtre (légende du site : « Sister Act, Café-Théâtre Barnabé, 2020 / Jean-Pierre Vicario / 2026: Teuqram »)
+    -->
+  </play>
+  <play>
     <date>2026-10-08</date>
     <location>Théâtre Kléber-Méleau, Renens, Switzerland</location>
     <name>La Visite de la vieille dame</name>
