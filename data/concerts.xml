@@ -2,6 +2,16 @@
 <concerts created="2000-04-01">
   <introduction lang="en">A list of concerts I've been to.</introduction>
   <concert>
+    <date>2027-06-12</date>
+    <location>Jeunes-Rives, Neuchâtel, Switzerland</location>
+    <event>Festi'neuch</event>
+    <group>Angine de Poitrine</group>
+    <musician inst="guitar, bass">Khn de Poitrine</musician>
+    <musician inst="drums">Klek de Poitrine</musician>
+    <rating></rating>
+    <comments></comments>
+  </concert>
+  <concert>
     <date>2026-11-04</date>
     <location>Métropole, Lausanne, Switzerland</location>
     <event>Les Découvertes de l'OCL</event>
