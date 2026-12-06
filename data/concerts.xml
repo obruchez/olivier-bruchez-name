@@ -2,6 +2,15 @@
 <concerts created="2000-04-01">
   <introduction lang="en">A list of concerts I've been to.</introduction>
   <concert>
+    <date>2027-07-29</date>
+    <location>Église de Verbier, Verbier, Switzerland</location>
+    <event>Verbier Festival</event>
+    <musician inst="piano">Brad Mehldau</musician>
+    <rating></rating>
+    <comments></comments>
+    <!-- Concert solo annoncé par le festival sous le titre « Improvisation », 19h30 -->
+  </concert>
+  <concert>
     <date>2027-06-12</date>
     <location>Jeunes-Rives, Neuchâtel, Switzerland</location>
     <event>Festi'neuch</event>
@@ -22,6 +31,15 @@
     <rating></rating>
     <comments></comments>
     <!-- L'OCL fête Beethoven n°2. Programme : Beethoven, Triple Concerto en do majeur, op. 56 ; Symphonie n°5 en do mineur, op. 67. -->
+  </concert>
+  <concert>
+    <date>2027-03-26</date>
+    <location>Marians Jazzroom, Bern, Switzerland</location>
+    <event>Internationales Jazzfestival Bern</event>
+    <musician inst="alto saxophone" main="true">Kenny Garrett</musician>
+    <rating></rating>
+    <comments></comments>
+    <!-- Programme « Sounds From The Ancestors », premier concert de la soirée (19h30) ; la salle annonce « Kenny Garrett, sax plus 4 musicians », musiciens et instruments à compléter -->
   </concert>
   <concert>
     <date>2026-12-08</date>
