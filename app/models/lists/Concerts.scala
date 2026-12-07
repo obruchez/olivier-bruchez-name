@@ -35,7 +35,8 @@ object Musician {
       case Some(band) =>
         band
       case None =>
-        val mainMusicians = musicians.filter(_.main)
+        // A musician alone on stage is the main one, marked or not
+        val mainMusicians = if (musicians.size == 1) musicians else musicians.filter(_.main)
         if (mainMusicians.isEmpty)
           eventOption.getOrElse(this.musicians(bandOption = None, musicians))
         else
