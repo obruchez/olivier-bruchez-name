@@ -2,6 +2,14 @@
 <podcasts created="2016-05-10">
   <introduction lang="en">A list of podcasts I've listened to.</introduction>
   <podcast>
+    <date>2026-12-08</date>
+    <name url="https://www.franceinter.fr/emissions/grand-bien-vous-fasse">Grand bien vous fasse !</name>
+    <episode url="https://www.radiofrance.fr/franceinter/podcasts/grand-bien-vous-fasse/grand-bien-vous-fasse-du-mardi-01-decembre-2026-6843601">Comment prendre soin de nos amitiés ?</episode>
+    <description lang="fr">Il est commun d'entendre des conseils pour maintenir son couple en bonne santé, mais qu'en est-il de ses relations amicales ? Aujourd'hui, Grand bien vous fasse ! s'intéresse aux amitiés et à la manière dont nous pouvons les choyer.</description>
+    <comments lang="fr">En gros : se voir souvent, "sans chichi", éviter de tomber dans la <i>catch-up culture</i>, laisser tomber les préjugés sur ce que devrait être une amitié, prendre les choses comme elles sont.</comments>
+    <image>Grand bien vous fasse !.jpg</image>
+  </podcast>
+  <podcast>
     <date>2026-12-02</date>
     <name url="https://www.youtube.com/@LeFuturologue">Le Futurologue</name>
     <episode url="https://www.youtube.com/watch?v=SOaOrUp0PnM">Et si tout le monde se trompait sur l’IA ?</episode>
