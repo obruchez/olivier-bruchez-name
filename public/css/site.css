@@ -217,6 +217,25 @@ blockquote {
   text-decoration-thickness: 1px;
 }
 
+/* The profile photo: above the name in the menu, small and next to it in the top bar */
+.site-name {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.site-photo {
+  flex: none;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--rule);
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .topbar {
   position: sticky;
   top: 0;
@@ -231,7 +250,15 @@ blockquote {
 }
 
 .topbar .site-name {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.7rem;
   font-size: 1.2rem;
+}
+
+.topbar .site-photo {
+  width: 1.75rem;
+  height: 1.75rem;
 }
 
 .menu-button {
