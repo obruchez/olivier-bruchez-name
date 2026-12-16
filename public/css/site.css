@@ -217,11 +217,11 @@ blockquote {
   text-decoration-thickness: 1px;
 }
 
-/* The profile photo: above the name in the menu, small and next to it in the top bar */
+/* The profile photo: above the name and centred in the menu, small and next to the name in the top bar */
 .site-name {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
   gap: 0.9rem;
 }
 
@@ -272,8 +272,11 @@ blockquote {
   font-weight: 500;
 }
 
+/* Out of the flow, in the top right corner, so that the photo and the name stay centred */
 .menu-close {
-  flex: none;
+  position: absolute;
+  top: 0;
+  right: 0;
   display: grid;
   place-items: center;
   width: 2rem;
@@ -327,10 +330,9 @@ blockquote {
 }
 
 .sidebar-head {
+  position: relative;
   display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1rem;
+  justify-content: center;
 }
 
 .content {
@@ -495,9 +497,10 @@ blockquote {
 /* At the bottom of the sidebar */
 .theme-switch {
   display: flex;
+  justify-content: center;
   gap: 0.15rem;
   margin: -2rem -1.75rem 0;
-  padding: 0.8rem 1.75rem 1.1rem 2.35rem;
+  padding: 0.8rem 1.75rem 1.1rem;
   border-top: 1px solid var(--rule);
   font-family: var(--sans);
   font-size: 0.85rem;
