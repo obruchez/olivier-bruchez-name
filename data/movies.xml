@@ -3,13 +3,13 @@
   <introduction lang="en">A list of movies I've seen.</introduction>
   <!-- Add rating to IMDb -->
   <movie>
-    <date></date>
+    <date>2026-12-15</date>
     <theater home="true"/>
     <director>Woody Allen</director>
     <title>Radio Days</title>
     <url>https://www.imdb.com/title/tt0093818/</url>
-    <rating></rating>
-    <comments></comments>
+    <rating>4.5</rating>
+    <comments lang="fr">J'ai eu ma période de fascination par rapport à la radio, lorsque j'étais enfant. C'est un thème qui m'est cher. Je suis un peu moins touché par la période, i.e. la Seconde Guerre mondiale.</comments>
     <image>Radio Days.jpg</image>
   </movie>
   <movie>
