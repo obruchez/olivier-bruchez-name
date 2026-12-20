@@ -2354,7 +2354,7 @@
   </concert>
   <concert>
     <date>2009-07-11</date>
-    <location>KKL, Lucerne, Switzerland</location>
+    <location>Konzertsaal, KKL Luzern, Lucerne, Switzerland</location>
     <musician inst="piano" main="true">Keith Jarrett</musician>
     <musician inst="bass">Gary Peacock</musician>
     <musician inst="drums">Jack DeJohnette</musician>
@@ -2783,8 +2783,7 @@
   </concert>
   <concert>
     <date>2006-07-16</date>
-    <location>Kultur- und Kongresszentrum Luzern, Luzern, Switzerland</location>
-    <event/>
+    <location>Konzertsaal, KKL Luzern, Lucerne, Switzerland</location>
     <musician inst="piano">Keith Jarrett</musician>
     <rating>5.25</rating>
     <comments/>
@@ -3631,7 +3630,7 @@
   </concert>
   <concert>
     <date>2002-03-17</date>
-    <location>Kaufleuten, Zurich, Switzerland</location>
+    <location>Kaufleuten, Zürich, Switzerland</location>
     <musician inst="bass guitar, bass clarinet, soprano sax" main="true">Marcus Miller</musician>
     <musician inst="guitar">Dean Brown</musician>
     <musician inst="drums">Poogie Bell</musician>
