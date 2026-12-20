@@ -3,6 +3,26 @@
   <introduction lang="en">A list of movies I've seen.</introduction>
   <!-- Add rating to IMDb -->
   <movie>
+    <date></date>
+    <theater home="true"/>
+    <director>Nick Hamm</director>
+    <title>The Hole</title>
+    <url>https://www.imdb.com/title/tt0242527/</url>
+    <rating></rating>
+    <comments lang="fr"></comments>
+    <image>The Hole.jpg</image>
+  </movie>
+  <movie>
+    <date>2026-12-18</date>
+    <theater home="true"/>
+    <director>Denis Villeneuve</director>
+    <title>Arrival</title>
+    <url>https://www.imdb.com/title/tt2543164/</url>
+    <rating>5.25</rating>
+    <comments lang="fr">Vu au cinéma il y a exactement 10 ans ! C'est clairement un des tout grands films de science-fiction. La bande-son, en particulier, est excellente.</comments>
+    <image>Arrival.jpg</image>
+  </movie>
+  <movie>
     <date>2026-12-15</date>
     <theater home="true"/>
     <director>Woody Allen</director>
