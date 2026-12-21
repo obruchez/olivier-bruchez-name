@@ -2,6 +2,14 @@
 <podcasts created="2016-05-10">
   <introduction lang="en">A list of podcasts I've listened to.</introduction>
   <podcast>
+    <date>2026-12-21</date>
+    <name url="https://www.arteradio.com/emission/vivons-heureux-avant-la-fin-du-monde">Vivons heureux avant la fin du monde : des idées pour repenser nos modèles de société</name>
+    <episode url="https://www.arteradio.com/son/comment-demonter-la-broyeuse-capitaliste">Comment démonter la broyeuse capitaliste ? : manuel pour débutants</episode>
+    <description lang="fr">Pourquoi Marx nous aide encore à comprendre le capitalisme.</description>
+    <comments lang="fr">Un peu trop à gauche pour moi dans les raisonnements par moments, mais sinon globalement d'accord qu'il manque un volant ou un levier de vitesses au capitalisme.</comments>
+    <image>Vivons heureux avant la fin du monde - des idées pour repenser nos modèles de société.jpg</image>
+  </podcast>
+  <podcast>
     <date>2026-12-16</date>
     <name url="https://podcast.ausha.co/violet">Violet - Le Podcast sur Prince et le Minneapolis Sound</name>
     <episode url="https://podcast.ausha.co/violet/3121-expanded">3121 Expanded : Noir, Impair et Gagne</episode>
