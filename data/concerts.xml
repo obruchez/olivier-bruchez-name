@@ -2319,7 +2319,7 @@
   </concert>
   <concert>
     <date>2009-10-16</date>
-    <location>Tonhalle, Zürich, Switzerland</location>
+    <location>Tonhalle, Zurich, Switzerland</location>
     <musician inst="piano">Keith Jarrett</musician>
     <rating>5.0</rating>
     <comments/>
@@ -3138,7 +3138,7 @@
   </concert> 
   <concert>
     <date>2005-05-04</date>
-    <location>Kaufleuten, Zürich, Switzerland</location>
+    <location>Kaufleuten, Zurich, Switzerland</location>
     <musician inst="bass, bass clarinet, saxophone" main="true">Marcus Miller</musician>
     <musician inst="guitar">Dean Brown</musician>
     <musician inst="saxophone">Keith Anderson</musician>
@@ -3490,7 +3490,7 @@
   </concert>
   <concert>
     <date>2002-10-30</date>
-    <location>Hallenstadion, Zürich, Switzerland</location>
+    <location>Hallenstadion, Zurich, Switzerland</location>
     <musician inst="vocals, guitar, bass, keyboards, drums" main="true">Prince</musician>
     <musician inst="drums">John Blackwell</musician>
     <musician inst="bass, vocals">Rhonda Smith</musician>
@@ -3502,7 +3502,7 @@
   </concert>
   <concert>
     <date>2002-10-30</date>
-    <location>Hallenstadion, Zürich, Switzerland</location>
+    <location>Hallenstadion, Zurich, Switzerland</location>
     <type>Soundcheck</type>
     <musician inst="vocals, guitar, bass, keyboards, drums" main="true">Prince</musician>
     <musician inst="drums">John Blackwell</musician>
@@ -3630,7 +3630,7 @@
   </concert>
   <concert>
     <date>2002-03-17</date>
-    <location>Kaufleuten, Zürich, Switzerland</location>
+    <location>Kaufleuten, Zurich, Switzerland</location>
     <musician inst="bass guitar, bass clarinet, soprano sax" main="true">Marcus Miller</musician>
     <musician inst="guitar">Dean Brown</musician>
     <musician inst="drums">Poogie Bell</musician>
@@ -3879,7 +3879,7 @@
   </concert>
   <concert>
     <date>1998-08-23</date>
-    <location>Hallenstadion, Zürich, Switzerland</location>
+    <location>Hallenstadion, Zurich, Switzerland</location>
     <musician inst="vocals, guitar" main="true">Prince</musician>
     <musician inst="keyboards">Morris Hayes</musician>
     <musician inst="drums">Kirk Johnson</musician>
@@ -3890,7 +3890,7 @@
   </concert>
   <concert>
     <date>1998-08-23</date>
-    <location>Hallenstadion, Zürich, Switzerland</location>
+    <location>Hallenstadion, Zurich, Switzerland</location>
     <musician inst="bass" main="true">Larry Graham</musician>
     <musician inst="keyboards">Morris Hayes</musician>
     <musician inst="drums">Kirk Johnson</musician>
@@ -3904,7 +3904,7 @@
   </concert>
   <concert>
     <date>1998-08-23</date>
-    <location>Hallenstadion, Zürich, Switzerland</location>
+    <location>Hallenstadion, Zurich, Switzerland</location>
     <musician inst="vocals" main="true">Chaka Khan</musician>
     <musician inst="drums">Kirk Johnson</musician>
     <musician inst="vocals">Penny Ford</musician>
