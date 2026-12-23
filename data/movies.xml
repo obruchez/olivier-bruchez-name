@@ -5,11 +5,31 @@
   <movie>
     <date></date>
     <theater home="true"/>
+    <director>Ti West</director>
+    <title>X</title>
+    <url>https://www.imdb.com/title/tt13560574/</url>
+    <rating></rating>
+    <comments lang="fr"></comments>
+    <image>X.jpg</image>
+  </movie>
+  <movie>
+    <date>2026-12-22</date>
+    <theater home="true"/>
+    <director>Steven Spielberg</director>
+    <title>E.T. the Extra-Terrestrial</title>
+    <url>https://www.imdb.com/title/tt0083866/</url>
+    <rating>4.75</rating>
+    <comments lang="fr">Vu en 2021 et cette fois-ci, avec notre fils. Un film toujours aussi émouvant.</comments>
+    <image>E.T. the Extra-Terrestrial.jpg</image>
+  </movie>
+  <movie>
+    <date>2026-12-22</date>
+    <theater home="true"/>
     <director>Nick Hamm</director>
     <title>The Hole</title>
     <url>https://www.imdb.com/title/tt0242527/</url>
-    <rating></rating>
-    <comments lang="fr"></comments>
+    <rating>4.0</rating>
+    <comments lang="fr">Vu en 2001 au cinéma. Ça n'est pas mauvais et il y a Thora Birch, ainsi que Keira Knightley. Ça reste un film pour adolescents / jeunes adultes.</comments>
     <image>The Hole.jpg</image>
   </movie>
   <movie>
