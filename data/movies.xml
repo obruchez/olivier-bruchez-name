@@ -3,13 +3,13 @@
   <introduction lang="en">A list of movies I've seen.</introduction>
   <!-- Add rating to IMDb -->
   <movie>
-    <date></date>
+    <date>2026-12-23</date>
     <theater home="true"/>
     <director>Ti West</director>
     <title>X</title>
     <url>https://www.imdb.com/title/tt13560574/</url>
-    <rating></rating>
-    <comments lang="fr"></comments>
+    <rating>3.5</rating>
+    <comments lang="fr">Très prédictible. Et je ne suis définitivement pas fan du genre gore.</comments>
     <image>X.jpg</image>
   </movie>
   <movie>
