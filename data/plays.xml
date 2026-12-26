@@ -7,6 +7,7 @@
     <adaptation></adaptation>
     <translation></translation>
     <actor></actor>
+    <type>musical</type>
   -->
   <play>
     <date>2027-03-02</date>
@@ -106,6 +107,7 @@
     <date>2026-12-04</date>
     <location>Théâtre Barnabé, Servion, Switzerland</location>
     <name>Sister Act</name>
+    <type>musical</type>
     <author>Cheri Steinkellner</author>
     <author>Bill Steinkellner</author>
     <director>Noam Perakis</director>
@@ -275,6 +277,7 @@
     <date>2026-05-24</date>
     <location>Théâtre Mogador, Paris, France</location>
     <name>Le Roi Lion</name>
+    <type>musical</type>
     <author>Roger Allers</author>
     <author>Irene Mecchi</author>
     <director>Julie Taymor</director>
@@ -331,6 +334,7 @@
     <date>2026-04-26</date>
     <location>Théâtre Barnabé, Servion, Switzerland</location>
     <name>Le grand concert de Broadway</name>
+    <type>musical</type>
     <director>Noam Perakis</director>
     <director>Gilles Guenat</director>
     <actor>Tyssa</actor>
@@ -498,6 +502,7 @@ Administration : Beatrice Cazorla
     <date>2025-12-07</date>
     <location>Théâtre Barnabé, Servion, Switzerland</location>
     <name>Jules César</name>
+    <type>musical</type>
     <author>Noam Perakis &amp; Céline Rey</author>
     <director>Noam Perakis</director>
 	<actor>Julien Opoix</actor>
@@ -656,6 +661,7 @@ Administration : Beatrice Cazorla
     <date>2025-08-24</date>
     <location>Théâtre Barnabé, Servion, Switzerland</location>
     <name>Charlie et la Chocolaterie</name>
+    <type>musical</type>
     <author>Roald Dahl</author>
     <adaptation>David Greig</adaptation>
     <director>Julien Opoix</director>
@@ -775,6 +781,7 @@ Administration : Beatrice Cazorla
     <date>2025-02-02</date>
     <location>Théâtre Barnabé, Servion, Switzerland</location>
     <name>Robin des Bois</name>
+    <type>musical</type>
     <author>Noam Perakis</author>
     <director>Noam Perakis</director>
     <actor>Giliane Béguin</actor>
@@ -1071,6 +1078,7 @@ Administration : Beatrice Cazorla
     <date>2024-09-01</date>
     <location>Temple Saint-Vincent, Montreux, Switzerland</location>
     <name>Sorcière</name>
+    <type>musical</type>
     <author>Alizé Oswald, Xavier Michel &amp; Christophe Farin</author>
     <director>Sophie Pasquet Racine</director> 
     <actor>Alizé Oswald</actor>
@@ -1349,6 +1357,7 @@ Administration : Beatrice Cazorla
     <date>2024-01-20</date>
     <location>Théâtre Barnabé, Servion, Switzerland</location>
     <name>Viva Vegas</name>
+    <type>musical</type>
     <author>Noam Perakis</author>
     <director>Noam Perakis</director>
     <actor>Giliane Béguin</actor>
@@ -1461,6 +1470,7 @@ Administration : Beatrice Cazorla
     <date>2023-12-02</date>
     <location>Théâtre du Martolet, St-Maurice, Switzerland</location>
     <name>La Petite Fille aux allumettes</name>
+    <type>musical</type>
     <author>Hans Christian Andersen</author>
     <director>David Rozen</director>
     <adaptation>Julien Salvia, Ludovic-Alexandre Vidal &amp; Anthony Michineau</adaptation>
@@ -1574,6 +1584,7 @@ Administration : Beatrice Cazorla
     <date>2023-04-16</date>
     <location>Adelphi Theatre, London, UK</location>
     <name>Back to the Future: The Musical</name>
+    <type>musical</type>
     <author>Bob Gale</author>
     <director>John Rando</director>
     <actor>Ben Joyce</actor>
@@ -1695,6 +1706,7 @@ Costumes Karine Dubois
     <date>2022-12-18</date>
     <location>Théâtre du Martolet, St-Maurice, Switzerland</location>
     <name>Pinocchio</name>
+    <type>musical</type>
     <author>Carlo Collodi</author>
     <director>Guillaume Bouchède</director>
     <adaptation>Igor De Chaillé &amp; Ely Grimaldi</adaptation>
@@ -1722,6 +1734,7 @@ Costumes Karine Dubois
     <date>2022-12-10</date>
     <location>Salle Métropole, Lausanne, Switzerland</location>
     <name>Le Livre de la Jungle</name>
+    <type>musical</type>
     <author>Rudyard Kipling</author>
     <director>Ned Grujic</director>
     <adaptation>Igor De Chaillé &amp; Ely Grimaldi</adaptation>
@@ -2096,7 +2109,8 @@ Costumes Karine Dubois
   <play>
     <date>2017-10-19</date>
     <location>Gershwin Theatre, New York, NY, USA</location>
-    <name>Wicked</name> 
+    <name>Wicked</name>
+    <type>musical</type>
     <author>Winnie Holzman &amp; Gregory Maguire</author>
     <director>Joe Mantello</director>
     <actor>Jackie Burns</actor>
@@ -2429,6 +2443,7 @@ Conception affiche :        Bram Dauw
     <date>2015-08-15</date>
     <location>Theatre Under the Stars, Vancouver, BC, Canada</location>
     <name>Hairspray</name>
+    <type>musical</type>
     <author>Mark O’Donnell &amp; Thomas Meehan</author>
     <director>Sarah Rodgers</director>
     <actor>Erin E. Walker</actor>
@@ -3085,7 +3100,8 @@ Conception affiche :        Bram Dauw
   <play>
     <date>2013-05-19</date>
     <location>Theater des Westens, Berlin, Switzerland</location>
-    <name>Tanz der Vampire</name> 
+    <name>Tanz der Vampire</name>
+    <type>musical</type>
     <author>Michael Kunze</author>
     <director>Roman Polanski</director>
     <actor>Graf von Krolock</actor>
@@ -3966,6 +3982,7 @@ Conception affiche :        Bram Dauw
     <date>2009-08-08</date>
     <location>Issert, Switzerland</location>
     <name>Un violon sur le toit</name>
+    <type>musical</type>
     <author>Joseph Stein</author>
     <director>Jean-Marc Copt</director>
     <actor>Michel Copt</actor>
@@ -4412,6 +4429,7 @@ Conception affiche :        Bram Dauw
     <date>2007-09-12</date>
     <location>Lyceum Theatre, London, UK</location>
     <name>The Lion King</name>
+    <type>musical</type>
     <author>Roger Allers &amp; Irene Mecchi</author>
     <director>Julie Taymor</director>
     <actor>Jonathan Bishop / Lorcan Odufuwa-Bolger</actor>
@@ -4579,6 +4597,7 @@ Conception affiche :        Bram Dauw
     <date>2006-06-04</date>
     <location>Théâtre Barnabé, Servion, Switzerland</location>
     <name>La Guerre Des Boutons</name>
+    <type>musical</type>
     <author>Louis Pergaud</author>
     <director>Emmanuel Samatani</director>
     <adaptation>Emmanuel Samatani</adaptation>
