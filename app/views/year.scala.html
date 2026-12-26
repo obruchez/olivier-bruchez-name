@@ -23,11 +23,11 @@
             <dd>
               <p><span class="review-count">@row.figure.count</span>@row.unit.map { unit => <span class="review-unit">@unit</span> }@row.figure.change.map { change => <span class="review-change">@OtherFigures.signed(change)</span> }</p>
               @row.figure.notes.map { note => <p class="review-note">@note</p> }
-              @if(row.figure.best.nonEmpty) {
-                <p class="review-note review-best"><span class="index-label">Best</span>@row.figure.best.zipWithIndex.map { case ((title, url), index) =>@if(index > 0) {, }@url match {
+              @row.figure.bests.map { best =>
+                <p class="review-note review-best"><span class="index-label">@best.label</span>@best.entries.zipWithIndex.map { case ((title, url), index) =>@if(index > 0) {, }@url match {
                   case Some(url) => {<a href="@url">@title</a>}
                   case None => {@title}
-                }}@if(row.figure.otherBestCount > 0) {, and <a href="@row.url">@row.figure.otherBestCount more</a>}</p>
+                }}@if(best.otherCount > 0) {, and <a href="@row.url">@best.otherCount more</a>}</p>
               }
             </dd>
           </div>

@@ -5,23 +5,31 @@ import models.lists._
 import org.joda.time.{Days, LocalDate}
 import util.Date._
 
+/** The entries of a year that left a mark.
+  *
+  * @param label
+  *   "Best", or "Best play" and "Best musical" when a list is judged in two parts
+  * @param entries
+  *   title and address
+  * @param otherCount
+  *   how many more entries have the same rating as the ones in `entries`
+  */
+case class Best(label: String, entries: Seq[(String, Option[String])], otherCount: Int)
+
 /** What one list says about one year.
   *
   * @param change
   *   difference with the year before, when the comparison means something
   * @param notes
   *   what stands out, e.g. "72 at home, 6 at the cinema or elsewhere"
-  * @param best
-  *   the entries that left a mark: title and address
-  * @param otherBestCount
-  *   how many more entries have the same rating as the ones in `best`
+  * @param bests
+  *   the entries that left a mark
   */
 case class YearFigure(
     count: Int,
     change: Option[Int] = None,
     notes: Seq[String] = Seq(),
-    best: Seq[(String, Option[String])] = Seq(),
-    otherBestCount: Int = 0
+    bests: Seq[Best] = Seq()
 )
 
 /** The review of a year, drawn from the lists. */
@@ -49,8 +57,6 @@ object YearlyReview {
   def figure(items: Seq[ListItem], year: Int): YearFigure = {
     // Oldest first: the order in which the year went
     val ofYear = itemsOfYear(items, year).reverse
-    val (best, otherBestCount) = this.best(ofYear)
-
     YearFigure(
       count = ofYear.size,
       change = change(
@@ -59,8 +65,7 @@ object YearlyReview {
         firstYear = items.filterNot(_.next).flatMap(_.date.year).minOption
       ),
       notes = notes(ofYear),
-      best = best,
-      otherBestCount = otherBestCount
+      bests = bests(ofYear)
     )
   }
 
@@ -73,20 +78,32 @@ object YearlyReview {
     else
       None
 
+  // Plays and musicals are judged apart, so that a musical does not hide the best play of the year
+  private def bests(ofYear: Seq[ListItem]): Seq[Best] = {
+    val (musicals, others) = ofYear.partition {
+      case play: Play => play.musical
+      case _          => false
+    }
+
+    if (musicals.nonEmpty)
+      Seq(best("Best play", others), best("Best musical", musicals)).flatten
+    else
+      best("Best", ofYear).toSeq
+  }
+
   // Only what really left a mark: the entries with the highest rating of the year, if that rating
   // is high enough. The first ones of the year are named, the others counted.
-  private def best(ofYear: Seq[ListItem]): (Seq[(String, Option[String])], Int) = {
+  private def best(label: String, ofYear: Seq[ListItem]): Option[Best] = {
     val rated = ofYear.flatMap(item => rating(item).map(item -> _))
 
-    rated.map(_._2).maxOption.filter(_ >= MinimumBestRating) match {
-      case Some(highest) =>
-        val best = rated.filter(_._2 == highest).map(_._1)
-        (
-          best.take(MaximumBestCount).map(item => title(item) -> item.itemUrl),
-          math.max(0, best.size - MaximumBestCount)
-        )
-      case None =>
-        (Seq(), 0)
+    rated.map(_._2).maxOption.filter(_ >= MinimumBestRating).map { highest =>
+      val best = rated.filter(_._2 == highest).map(_._1)
+
+      Best(
+        label,
+        best.take(MaximumBestCount).map(item => title(item) -> item.itemUrl),
+        math.max(0, best.size - MaximumBestCount)
+      )
     }
   }
 
