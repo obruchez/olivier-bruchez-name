@@ -129,12 +129,14 @@ object YearlyReview {
   private def notes(ofYear: Seq[ListItem]): Seq[String] = {
     val movies = ofYear.collect { case movie: Movie => movie }
     val concerts = ofYear.collect { case concert: Concert => concert }
+    val plays = ofYear.collect { case play: Play => play }
     val trips = ofYear.collect { case trip: Trip => trip }
 
     Seq(
       Option(movies).filter(_.nonEmpty).flatMap(moviePlaces),
       Option(movies).filter(_.nonEmpty).flatMap(movieDirectors),
       Option(concerts).filter(_.nonEmpty).map(concertPlaces),
+      Option(plays).filter(_.nonEmpty).flatMap(musicals),
       Option(trips)
         .filter(_.nonEmpty)
         .map(trips => (tripNights(trips).toSeq ++ tripsAbroad(trips).toSeq).mkString(", "))
@@ -176,6 +178,21 @@ object YearlyReview {
     byCount(concerts.map(concert => concert.event.getOrElse(city(concert.location))))
       .map { case (place, count) => if (count > 1) s"$place ($count)" else place }
       .mkString(", ")
+
+  // "8 plays, 2 musicals": said only for a year with musicals
+  private def musicals(plays: Seq[Play]): Option[String] = {
+    val musicals = plays.count(_.musical)
+    val others = plays.size - musicals
+
+    val parts = Seq(
+      Option(others).filter(_ > 0).map(count => if (count == 1) "1 play" else s"$count plays"),
+      Option(musicals)
+        .filter(_ > 0)
+        .map(count => if (count == 1) "1 musical" else s"$count musicals")
+    ).flatten
+
+    Option(parts.mkString(", ")).filter(_ => musicals > 0)
+  }
 
   // "Le Bourg, Lausanne, Switzerland", "House of Blues, New Orleans, LA, USA"
   private def city(location: String): String = {

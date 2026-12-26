@@ -19,6 +19,8 @@ case class Play(
     actors: Seq[String],
     rating: Option[Double],
     comments: Option[HtmlContent],
+    // A musical, and not a play in the narrow sense
+    musical: Boolean = false,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
@@ -43,7 +45,8 @@ object Play {
       translations = Parsing.nonEmptyTexts(rootNode \\ "translation"),
       actors = (rootNode \\ "actor").map(_.text.trim),
       rating = Parsing.ratingFromString((rootNode \\ "rating").text),
-      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption)
+      comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption),
+      musical = (rootNode \ "type").exists(_.text.trim == "musical")
     )
   }
 }
