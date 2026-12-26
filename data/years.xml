@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<years>
+  <year>
+    <value>2026</value>
+    <albums>18</albums>
+    <running sessions="83" km="567.25" minutes="3699.5"/>
+    <swimming sessions="4" minutes="120"/>
+    <sleep nights="358" minutes="162443"/>
+    <meditation sessions="127" minutes="709"/>
+    <colds>3</colds>
+  </year>
+  <year>
+    <value>2025</value>
+    <albums>9</albums>
+    <tracks>6192</tracks>
+    <photos>12278</photos>
+    <running sessions="66" km="233.53" minutes="1508"/>
+    <steps>2650173</steps>
+    <sleep nights="361" minutes="166716"/>
+    <meditation sessions="364" minutes="1966"/>
+    <colds>3</colds>
+  </year>
+  <year>
+    <value>2024</value>
+    <albums>10</albums>
+    <tracks>4969</tracks>
+    <photos>12126</photos>
+    <running sessions="43" km="90.7" minutes="619"/>
+    <steps>2611763</steps>
+    <sleep nights="365" minutes="169494"/>
+    <meditation sessions="369" minutes="1968"/>
+    <colds>5</colds>
+  </year>
+  <year>
+    <value>2023</value>
+    <albums>7</albums>
+    <running sessions="62" km="126.44" minutes="877"/>
+    <sleep nights="361" minutes="168738"/>
+    <meditation sessions="368" minutes="2680"/>
+    <colds>5</colds>
+  </year>
+  <year>
+    <value>2022</value>
+    <albums>13</albums>
+    <running sessions="71" km="301.25" minutes="1966"/>
+    <crosstrainer sessions="41" minutes="535"/>
+    <sleep nights="46" minutes="21593"/>
+    <meditation sessions="373" minutes="3075"/>
+    <colds>6</colds>
+  </year>
+  <year>
+    <value>2021</value>
+    <albums>3</albums>
+    <running sessions="75" km="236.39" minutes="1487"/>
+    <crosstrainer sessions="83" minutes="1653"/>
+    <meditation sessions="364" minutes="3156"/>
+    <colds>1</colds>
+  </year>
+  <year>
+    <value>2020</value>
+    <running sessions="7" km="37.36" minutes="549.5"/>
+    <crosstrainer sessions="101" minutes="1529"/>
+    <meditation sessions="338" minutes="3334"/>
+    <colds>2</colds>
+  </year>
+  <year>
+    <value>2019</value>
+    <albums>7</albums>
+    <crosstrainer sessions="91" minutes="1699"/>
+    <meditation sessions="185" minutes="1821"/>
+    <colds>7</colds>
+  </year>
+  <year>
+    <value>2018</value>
+    <albums>12</albums>
+    <tracks>4217</tracks>
+    <photos>7508</photos>
+    <crosstrainer sessions="123" minutes="2572"/>
+    <meditation sessions="140" minutes="1750"/>
+    <colds>3</colds>
+  </year>
+  <year>
+    <value>2017</value>
+    <albums>8</albums>
+    <tracks>3386</tracks>
+    <photos>18634</photos>
+    <crosstrainer sessions="127" minutes="2667"/>
+    <meditation sessions="180" minutes="2706"/>
+    <colds>3</colds>
+  </year>
+  <year>
+    <value>2016</value>
+    <albums>6</albums>
+    <tracks>3593</tracks>
+    <photos>7631</photos>
+    <crosstrainer sessions="110" minutes="2324"/>
+    <meditation sessions="210" minutes="4200"/>
+    <colds>4</colds>
+  </year>
+  <year>
+    <value>2015</value>
+    <albums>5</albums>
+    <tracks>4690</tracks>
+    <photos>8152</photos>
+    <crosstrainer sessions="72" minutes="1617"/>
+    <meditation sessions="142" minutes="2840"/>
+    <colds>3</colds>
+  </year>
+  <year>
+    <value>2014</value>
+    <albums>12</albums>
+    <tracks>3795</tracks>
+    <photos>7737</photos>
+    <crosstrainer sessions="66" minutes="1436"/>
+    <meditation sessions="149" minutes="2985"/>
+    <colds>4</colds>
+  </year>
+  <year>
+    <value>2013</value>
+    <albums>16</albums>
+    <tracks>4038</tracks>
+    <photos>8148</photos>
+    <crosstrainer sessions="47" minutes="1011"/>
+    <meditation sessions="111" minutes="2030"/>
+    <colds>5</colds>
+  </year>
+  <year>
+    <value>2012</value>
+    <albums>11</albums>
+    <tracks>4209</tracks>
+    <photos>5683</photos>
+    <crosstrainer sessions="11" minutes="220"/>
+    <colds>4</colds>
+  </year>
+  <year>
+    <value>2011</value>
+    <albums>8</albums>
+    <crosstrainer sessions="18" minutes="438"/>
+    <colds>6</colds>
+  </year>
+  <year>
+    <value>2010</value>
+    <albums>4</albums>
+    <crosstrainer sessions="32" minutes="943"/>
+    <colds>3</colds>
+  </year>
+  <year>
+    <value>2009</value>
+    <albums>7</albums>
+    <colds>4</colds>
+  </year>
+  <year>
+    <value>2008</value>
+    <albums>7</albums>
+    <colds>1</colds>
+  </year>
+  <year>
+    <value>2007</value>
+    <albums>21</albums>
+    <colds>6</colds>
+  </year>
+</years>
