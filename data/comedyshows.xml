@@ -9,6 +9,15 @@
     <director></director>
 -->
   <comedyshow>
+    <date>2026-12-11</date>
+    <location>Salle de spectacles, Renens, Switzerland</location>
+    <name>Stand Up Magic</name>
+    <comedian>Nicolas Ribs</comedian>
+    <rating>4.25</rating>
+    <comments lang="fr">Nous y sommes allés surtout pour notre fils de 8 ans, en ce moment très intéressé par la magie. Nous étions malheureusement au dernier rang. Pas idéal pour certains tours. Je classe ce spectacle de magie dans cette liste, comme il y avait une grande composante humoristique.</comments>
+    <image>Stand Up Magic.jpg</image>
+  </comedyshow>
+  <comedyshow>
     <date>2026-06-05</date>
     <location>Salle de spectacles, Epalinges, Switzerland</location>
     <name>Société Écrans</name>
