@@ -1,0 +1,58 @@
+@import models.blog.Post
+@import models.statistics.{OtherFigure, OtherFigures, YearlyReview}
+
+@(page: Page, year: Int, years: Seq[Int], groups: Seq[(String, Seq[YearlyReviews.Row])], others: Seq[OtherFigure], post: Option[Post])
+
+@main(page, description = Some(s"$year in numbers, drawn from the lists: what I read, watched, listened to and visited that year.")) {
+  <div class="lead-in">
+    <p>@year in numbers, drawn from the lists.@if(year == YearlyReview.currentYear) { The year is not over: these numbers still change.} else { The small numbers compare with @{year - 1}.}</p>
+    @post.map { post => <p>On the blog: <a href="@post.url" lang="@post.language">@post.title</a>.</p> }
+  </div>
+
+  <nav class="page-nav year-nav" aria-label="Years">
+    @years.map { other => <a href="@routes.YearsController.year(other)" @if(other == year) {aria-current="page"}>@other</a> }
+  </nav>
+
+  @groups.map { case (title, rows) =>
+    <section class="home-section">
+      <h2>@title</h2>
+      <dl class="now-list review-list">
+        @rows.map { row =>
+          <div>
+            <dt><a class="with-icon" href="@row.url">@Html(ListIcons.svg(row.page))@row.page.title</a></dt>
+            <dd>
+              <p><span class="review-count">@row.figure.count</span>@row.unit.map { unit => <span class="review-unit">@unit</span> }@row.figure.change.map { change => <span class="review-change">@OtherFigures.signed(change)</span> }</p>
+              @row.figure.notes.map { note => <p class="review-note">@note</p> }
+              @if(row.figure.best.nonEmpty) {
+                <p class="review-note review-best"><span class="index-label">Best</span>@row.figure.best.zipWithIndex.map { case ((title, url), index) =>@if(index > 0) {, }@url match {
+                  case Some(url) => {<a href="@url">@title</a>}
+                  case None => {@title}
+                }}@if(row.figure.otherBestCount > 0) {, and <a href="@row.url">@row.figure.otherBestCount more</a>}</p>
+              }
+            </dd>
+          </div>
+        }
+      </dl>
+    </section>
+  }
+
+  @if(others.nonEmpty) {
+    <section class="home-section">
+      <h2>Other numbers</h2>
+      <dl class="now-list review-list">
+        @others.map { figure =>
+          <div>
+            <dt class="review-plain">@figure.url match {
+              case Some(url) => {<a href="@url">@figure.name</a>}
+              case None => {@figure.name}
+            }</dt>
+            <dd>
+              <p><span class="review-count">@figure.value</span>@figure.unit.map { unit => <span class="review-unit">@unit</span> }@figure.change.map { change => <span class="review-change">@change</span> }</p>
+              @figure.notes.map { note => <p class="review-note">@note</p> }
+            </dd>
+          </div>
+        }
+      </dl>
+    </section>
+  }
+}

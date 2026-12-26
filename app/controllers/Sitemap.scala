@@ -45,6 +45,7 @@ object Sitemap {
   val tripsToTake = Page(TripsToTake, routes.Application.tripsToTake)
 
   val statistics = Page("Statistics", routes.Application.statistics)
+  val years = Page("Yearly reviews", routes.YearsController.index)
 
   val lists = Page(
     ListsTitle,
@@ -61,7 +62,7 @@ object Sitemap {
       PageGroup(Seq(hikes, trips), title = Some("Outdoors and travel")),
       PageGroup(Seq(courses, crashes), title = Some("Everything else")),
       PageGroup(Seq(booksToRead, moviesToWatch, tripsToTake), title = Some("Still to do")),
-      PageGroup(Seq(statistics), title = Some("In numbers"))
+      PageGroup(Seq(statistics, years), title = Some("In numbers"))
     )
   )
 
@@ -86,7 +87,8 @@ object Sitemap {
 
   // Shown under the title of pages that have no introduction of their own
   val pageNotes: Map[Page, String] = Map(
-    entombed -> "A platform game written for the Atari ST in 1991, ported to Scala. Play it in your browser."
+    entombed -> "A platform game written for the Atari ST in 1991, ported to Scala. Play it in your browser.",
+    years -> "Each year since 2007 in numbers, drawn from the lists."
   )
 
   val blog = Page("Blog", routes.Application.blogPosts)
@@ -163,8 +165,9 @@ object Sitemap {
       page.url.startsWith(section.url + "/") ||
       section.children.exists(inSection(_, page))
 
+  // The numbers of the yearly reviews belong to no page of their own
   def fetchables: Seq[Fetchable] =
-    allPages.flatMap(_.fetchables).distinct
+    (allPages.flatMap(_.fetchables) :+ Years).distinct
 
   def allPages: Seq[Page] = {
     def currentAndChildren(page: Page): Seq[Page] =

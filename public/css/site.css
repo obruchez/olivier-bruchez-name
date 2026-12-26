@@ -639,6 +639,11 @@ blockquote {
   text-decoration: underline;
 }
 
+.year-nav a[aria-current="page"] {
+  font-weight: 600;
+  color: var(--ink);
+}
+
 .list-empty {
   font-family: var(--sans);
   color: var(--muted);
@@ -1246,6 +1251,105 @@ blockquote {
   text-transform: uppercase;
   color: var(--accent);
   opacity: 0.55;
+}
+
+/* ---------- Yearly reviews ---------- */
+
+/* A line per list: its name, then how many entries the year has and what stood out */
+.review-list dt {
+  padding-top: 0.5rem;
+}
+
+/* A line without a pictogram starts where the names of the lists do */
+.review-list .review-plain {
+  padding-left: 1.9rem;
+}
+
+.review-count {
+  font-size: 1.5rem;
+  line-height: 1.3;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.review-unit,
+.review-change,
+.review-note {
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.review-unit {
+  margin-left: 0.35rem;
+}
+
+/* The difference with the year before */
+.review-change {
+  margin-left: 0.6rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.review-list dd .review-note {
+  margin-top: 0.1rem;
+  line-height: 1.45;
+}
+
+.review-best a {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
+}
+
+/* The index of the reviews: years down, lists across. It scrolls sideways on a narrow screen. */
+.review-table-frame {
+  overflow-x: auto;
+}
+
+.review-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.review-table th,
+.review-table td {
+  padding: 0.45rem 0 0.45rem 1rem;
+  border-bottom: 1px solid var(--rule);
+  font-weight: 400;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.review-table thead th {
+  border-bottom-color: var(--ink);
+  font-size: 0.8rem;
+  vertical-align: bottom;
+}
+
+.review-table thead a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.review-table thead a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.review-table th:first-child {
+  padding-left: 0;
+  text-align: left;
+}
+
+.review-table tbody th {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+}
+
+.review-table tbody th a {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
 }
 
 /* ---------- Profile, principles, worldview ---------- */

@@ -1,0 +1,149 @@
+package controllers
+
+import actors.Cache
+import models._
+import models.ListItems._
+import models.blog.{Post, Posts}
+import models.statistics.{OtherFigures, YearFigure, YearlyReview}
+import play.api.mvc._
+
+import javax.inject.Inject
+import scala.concurrent.{ExecutionContext, Future}
+
+/** What a yearly review is made of: which lists, in which order, under which names. */
+object YearlyReviews {
+
+  /** One line of a review.
+    *
+    * @param url
+    *   where the entries of the year are
+    * @param unit
+    *   what is counted, when the name of the list does not say it ("seasons" for the TV shows)
+    */
+  case class Row(page: Page, url: String, unit: Option[String], figure: YearFigure)
+
+  def page(year: Int): Page = Page(s"$year in review", routes.YearsController.year(year).url)
+
+  // The lists, grouped as in their index
+  val listGroups: Seq[(String, Seq[Page])] =
+    for {
+      group <- Sitemap.lists.groupChildren
+      title <- group.title
+      pages = group.pages.filter(Sitemap.listInfos.contains)
+      if pages.nonEmpty
+    } yield title -> pages
+
+  val listPages: Seq[Page] = listGroups.flatMap(_._2)
+
+  /** The lists compared year by year in the index of the reviews. */
+  val indexPages: Seq[Page] = {
+    import Sitemap._
+    Seq(movies, books, concerts, exhibitions, plays, shows, podcasts, hikes, trips)
+  }
+
+  private val units: Map[Page, (String, String)] = Map(
+    Sitemap.shows -> ("season", "seasons"),
+    Sitemap.podcasts -> ("episode", "episodes"),
+    Sitemap.blog -> ("post", "posts"),
+    Sitemap.votes -> ("voting day", "voting days")
+  )
+
+  def row(page: Page, url: String, figure: YearFigure): Row =
+    Row(
+      page,
+      url,
+      units.get(page).map { case (one, several) => if (figure.count == 1) one else several },
+      figure
+    )
+
+  /** The post written about a year ("2025 en chiffres"), if there is one. */
+  def post(posts: Seq[Post], year: Int): Option[Post] =
+    posts.find(post => post.labels.contains("year in review") && post.title.startsWith(s"$year"))
+}
+
+class YearsController @Inject() (implicit
+    ec: ExecutionContext,
+    val controllerComponents: ControllerComponents
+) extends BaseController {
+  import YearlyReviews._
+
+  // The entries of each list, with their addresses
+  private def listItems: Future[Map[Page, Seq[ListItem]]] =
+    Future
+      .sequence(
+        for {
+          page <- listPages
+          fetchable <- page.fetchables.headOption
+        } yield Cache.get(fetchable).map(cacheable => page -> cacheable.listItems.withUrls(page))
+      )
+      .map(_.toMap)
+
+  def index = Action.async {
+    listItems.map { items =>
+      val counts = YearlyReview.years.map { year =>
+        year -> indexPages.map { page =>
+          YearlyReview.itemsOfYear(items.getOrElse(page, Seq()), year).size
+        }
+      }
+
+      Ok(views.html.years(Sitemap.years, indexPages, counts))
+    }
+  }
+
+  def year(year: Int) = Action.async { (request: Request[AnyContent]) =>
+    if (YearlyReview.years.contains(year))
+      for {
+        items <- listItems
+        posts <- Cache.get(Posts)
+        votes <- Cache.get(Votes)
+        numbers <- Cache.get(Years)
+      } yield {
+        def voteCount(year: Int): Int = votes.dayCountsByYear.getOrElse(year, 0)
+
+        val blogRow =
+          row(
+            Sitemap.blog,
+            s"${Sitemap.blog.url}#$year",
+            YearlyReview.figure(posts.listItems, year)
+          )
+        val votesRow =
+          row(
+            Sitemap.votes,
+            Sitemap.votes.url,
+            YearFigure(
+              count = voteCount(year),
+              change = YearlyReview.change(year, voteCount, votes.dayCountsByYear.keys.minOption)
+            )
+          )
+
+        val groups =
+          listGroups.zipWithIndex
+            .map { case ((title, pages), index) =>
+              val rows = pages.map { page =>
+                row(
+                  page,
+                  s"${page.url}#$year",
+                  YearlyReview.figure(items.getOrElse(page, Seq()), year)
+                )
+              }
+              // The blog and the votes are not lists: they close the last group
+              title -> (if (index == listGroups.size - 1) rows ++ Seq(blogRow, votesRow) else rows)
+            }
+            .map { case (title, rows) => title -> rows.filter(_.figure.count > 0) }
+            .filter(_._2.nonEmpty)
+
+        Ok(
+          views.html.year(
+            YearlyReviews.page(year),
+            year,
+            YearlyReview.years,
+            groups,
+            OtherFigures(numbers.numbers, year),
+            post(posts.listItems, year)
+          )
+        )
+      }
+    else
+      Future.successful(NotFound(views.html.notFound(request.path)))
+  }
+}

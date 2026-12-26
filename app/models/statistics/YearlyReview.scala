@@ -1,0 +1,231 @@
+package models.statistics
+
+import models.ListItem
+import models.lists._
+import org.joda.time.{Days, LocalDate}
+import util.Date._
+
+/** What one list says about one year.
+  *
+  * @param change
+  *   difference with the year before, when the comparison means something
+  * @param notes
+  *   what stands out, e.g. "72 at home, 6 at the cinema or elsewhere"
+  * @param best
+  *   the entries that left a mark: title and address
+  * @param otherBestCount
+  *   how many more entries have the same rating as the ones in `best`
+  */
+case class YearFigure(
+    count: Int,
+    change: Option[Int] = None,
+    notes: Seq[String] = Seq(),
+    best: Seq[(String, Option[String])] = Seq(),
+    otherBestCount: Int = 0
+)
+
+/** The review of a year, drawn from the lists. */
+object YearlyReview {
+  // The first year with enough numbers: every movie has a rating from then on
+  val FirstYear = 2007
+
+  // Ratings are stored one point lower than they are written in the data (5.0 there is 4.0 here)
+  private val MinimumBestRating = 5.0 - 1
+  private val MaximumBestCount = 3
+  private val MinimumMoviesByDirector = 3
+
+  def currentYear: Int = (new LocalDate).getYear
+
+  /** Most recent first. */
+  def years: Seq[Int] = (FirstYear to currentYear).reverse
+
+  /** The entries of a year. Those still in progress or planned are left out. */
+  def itemsOfYear(items: Seq[ListItem], year: Int): Seq[ListItem] =
+    items.filter(item => !item.next && item.date.year.contains(year))
+
+  /** @param items
+    *   all the entries of a list, most recent first, with their addresses
+    */
+  def figure(items: Seq[ListItem], year: Int): YearFigure = {
+    // Oldest first: the order in which the year went
+    val ofYear = itemsOfYear(items, year).reverse
+    val (best, otherBestCount) = this.best(ofYear)
+
+    YearFigure(
+      count = ofYear.size,
+      change = change(
+        year,
+        itemsOfYear(items, _).size,
+        firstYear = items.filterNot(_.next).flatMap(_.date.year).minOption
+      ),
+      notes = notes(ofYear),
+      best = best,
+      otherBestCount = otherBestCount
+    )
+  }
+
+  /** The difference with the year before. Not given for the year in progress, which is not over,
+    * nor for the year the numbers start.
+    */
+  def change(year: Int, countOfYear: Int => Int, firstYear: Option[Int]): Option[Int] =
+    if (year < currentYear && firstYear.exists(_ < year))
+      Some(countOfYear(year) - countOfYear(year - 1))
+    else
+      None
+
+  // Only what really left a mark: the entries with the highest rating of the year, if that rating
+  // is high enough. The first ones of the year are named, the others counted.
+  private def best(ofYear: Seq[ListItem]): (Seq[(String, Option[String])], Int) = {
+    val rated = ofYear.flatMap(item => rating(item).map(item -> _))
+
+    rated.map(_._2).maxOption.filter(_ >= MinimumBestRating) match {
+      case Some(highest) =>
+        val best = rated.filter(_._2 == highest).map(_._1)
+        (
+          best.take(MaximumBestCount).map(item => title(item) -> item.itemUrl),
+          math.max(0, best.size - MaximumBestCount)
+        )
+      case None =>
+        (Seq(), 0)
+    }
+  }
+
+  private def rating(item: ListItem): Option[Double] =
+    item match {
+      case ballet: Ballet         => ballet.rating
+      case book: Book             => book.rating
+      case comedyShow: ComedyShow => comedyShow.rating
+      case concert: Concert       => concert.rating
+      case exhibition: Exhibition => exhibition.rating
+      case movie: Movie           => movie.rating
+      case opera: Opera           => opera.rating
+      case play: Play             => play.rating
+      case _                      => None
+    }
+
+  // Shorter than in the lists: the place and the author are left out
+  private def title(item: ListItem): String =
+    item match {
+      case ballet: Ballet         => Ballet.summary(ballet.company, ballet.pieces)
+      case book: Book             => book.title
+      case comedyShow: ComedyShow =>
+        comedyShow.name
+          .orElse(comedyShow.group)
+          .getOrElse(comedyShow.comedians.mkString(", "))
+      case concert: Concert =>
+        Musician.musiciansSummary(concert.band, concert.musicians, concert.event)
+      case exhibition: Exhibition =>
+        // "Permanent exhibition" alone says nothing: the museum is the name
+        if (exhibition.name.equalsIgnoreCase("Permanent exhibition"))
+          exhibition.museum.takeWhile(_ != ',').trim
+        else
+          exhibition.name
+      case movie: Movie => movie.title
+      case opera: Opera => opera.name
+      case play: Play   => play.name
+      case _            => org.jsoup.Jsoup.parse(item.shortRepresentation.htmlString).text()
+    }
+
+  private def notes(ofYear: Seq[ListItem]): Seq[String] = {
+    val movies = ofYear.collect { case movie: Movie => movie }
+    val concerts = ofYear.collect { case concert: Concert => concert }
+    val trips = ofYear.collect { case trip: Trip => trip }
+
+    Seq(
+      Option(movies).filter(_.nonEmpty).flatMap(moviePlaces),
+      Option(movies).filter(_.nonEmpty).flatMap(movieDirectors),
+      Option(concerts).filter(_.nonEmpty).map(concertPlaces),
+      Option(trips)
+        .filter(_.nonEmpty)
+        .map(trips => (tripNights(trips).toSeq ++ tripsAbroad(trips).toSeq).mkString(", "))
+        .filter(_.nonEmpty)
+    ).flatten
+  }
+
+  // "72 at home, 6 at the cinema or elsewhere"
+  private def moviePlaces(movies: Seq[Movie]): Option[String] = {
+    val home = movies.count(_.theater == Right(Home))
+    val planes = movies.count(_.theater.left.exists(_.toLowerCase.contains("flight")))
+    val known =
+      movies.count(movie => movie.theater.isRight || movie.theater.left.exists(_.nonEmpty))
+    val elsewhere = known - home - planes
+
+    val parts = Seq(
+      Option(home).filter(_ > 0).map(count => s"$count at home"),
+      Option(elsewhere).filter(_ > 0).map(count => s"$count at the cinema or elsewhere"),
+      Option(planes).filter(_ > 0).map(count => s"$count on a plane")
+    ).flatten
+
+    // Said only when it is known for every movie of the year
+    Option(parts.mkString(", ")).filter(_ => known == movies.size && parts.size > 1)
+  }
+
+  // "7 by Paul Thomas Anderson, 6 by Darren Aronofsky"
+  private def movieDirectors(movies: Seq[Movie]): Option[String] = {
+    val directors = movies.flatMap(_.director.split("[,&]")).map(_.trim).filter(_.nonEmpty)
+    val mostSeen =
+      byCount(directors).filter(_._2 >= MinimumMoviesByDirector).map { case (director, count) =>
+        s"$count by $director"
+      }
+
+    Option(mostSeen.mkString(", ")).filter(_.nonEmpty)
+  }
+
+  // "Cully Jazz Festival (4), Geneva (3)": the festival when there is one, the city otherwise
+  private def concertPlaces(concerts: Seq[Concert]): String =
+    byCount(concerts.map(concert => concert.event.getOrElse(city(concert.location))))
+      .map { case (place, count) => if (count > 1) s"$place ($count)" else place }
+      .mkString(", ")
+
+  // "Le Bourg, Lausanne, Switzerland", "House of Blues, New Orleans, LA, USA"
+  private def city(location: String): String = {
+    val parts = location.split(",").map(_.trim).filter(_.nonEmpty).toSeq
+    // The country, and before it the state or province, written as a code
+    val beforeCountry = parts.dropRight(1)
+    val withoutState =
+      if (beforeCountry.lastOption.exists(_.matches("[A-Z]{2}"))) beforeCountry.dropRight(1)
+      else beforeCountry
+
+    withoutState.lastOption.orElse(parts.lastOption).getOrElse(location)
+  }
+
+  // "32 nights away"
+  private def tripNights(trips: Seq[Trip]): Option[String] = {
+    val nights = trips.flatMap { trip =>
+      for {
+        from <- localDate(trip.from.isoString)
+        to <- localDate(trip.to.isoString)
+      } yield Days.daysBetween(from, to).getDays
+    }.sum
+
+    Option(nights)
+      .filter(_ > 0)
+      .map(count => if (count == 1) "1 night away" else s"$count nights away")
+  }
+
+  // "4 abroad": a trip counts as soon as one of its places is in another country
+  private def tripsAbroad(trips: Seq[Trip]): Option[String] =
+    Option(trips.count(trip => countries(trip.place).exists(_ != "Switzerland")))
+      .filter(_ > 0)
+      .map(count => s"$count abroad")
+
+  // "Basel, Switzerland / Europa-Park (Rust), Germany", "Croatia / Venice, Italy", "Iceland"
+  private def countries(place: String): Seq[String] = {
+    val places = place.split("/").map(_.trim).filter(_.nonEmpty).toSeq
+    val afterCommas = places.filter(_.contains(",")).map(_.split(",").last.trim)
+
+    // Without a comma anywhere, the place is the country itself
+    if (afterCommas.nonEmpty) afterCommas else places
+  }
+
+  private def localDate(isoString: String): Option[LocalDate] =
+    Option(isoString)
+      .filter(_.length == 10)
+      .flatMap(string => scala.util.Try(LocalDate.parse(string)).toOption)
+
+  // Most frequent first, then in alphabetical order
+  private def byCount(strings: Seq[String]): Seq[(String, Int)] =
+    strings.groupBy(identity).toSeq.map { case (string, all) => string -> all.size }.sortBy {
+      case (string, count) => (-count, string)
+    }
+}

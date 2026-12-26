@@ -6,7 +6,27 @@ import java.net.URL
 import scala.util._
 
 case class Votes(override val introduction: Option[Introduction], content: HtmlContent)
-    extends Cacheable
+    extends Cacheable {
+
+  /** How many days there was a vote on, year by year. The days are read in the titles ("Votation
+    * fédérale du 29 novembre 2026"): a federal and a cantonal vote on the same day count once.
+    */
+  lazy val dayCountsByYear: Map[Int, Int] = {
+    import scala.jdk.CollectionConverters._
+
+    val days = org.jsoup.Jsoup
+      .parse(content.htmlString)
+      .select("h2")
+      .eachText()
+      .asScala
+      .toSeq
+      .flatMap(Votes.Day.findFirstMatchIn(_))
+      .map(day => day.group(1) -> day.group(2).toInt)
+      .distinct
+
+    days.groupBy(_._2).map { case (year, daysOfYear) => year -> daysOfYear.size }
+  }
+}
 
 object Votes extends Fetchable {
   type C = Votes
@@ -21,6 +41,9 @@ object Votes extends Fetchable {
       markdownContent <- MarkdownContent(url)
       (introduction, content) <- markdownContent.toIntroductionAndMainContent
     } yield Votes(introduction, withMarkedAnswers(content))
+
+  // "29 novembre 2026", "1er mars 2026"
+  private val Day = """(\d{1,2}(?:er)?\s+\p{L}+\s+(\d{4}))""".r
 
   // "Oui. Résultat : non (54.79%)." right after a question: my vote and the outcome, marked up so
   // that they can be told apart from the question at a glance

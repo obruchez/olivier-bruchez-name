@@ -42,6 +42,9 @@ GET        /tripstotake                      controllers.Application.tripsToTake
 
 GET        /statistics                       controllers.Application.statistics
 
+GET        /years                            controllers.YearsController.index
+GET        /years/:year                      controllers.YearsController.year(year: Int)
+
 GET        /seenontv                         controllers.Application.seenOnTv
 
 GET        /cv                               controllers.Application.cv

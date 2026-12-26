@@ -19,7 +19,10 @@ object ListIcons {
     Sitemap.plays -> """<path d="M5 4h14v7a7 7 0 0 1-14 0z"/><path d="M8.5 9h2M13.5 9h2M9 13c1.5 1.8 4.5 1.8 6 0"/>""",
     Sitemap.podcasts -> """<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="6.5" rx="1.5"/><rect x="16.5" y="14" width="4.5" height="6.5" rx="1.5"/>""",
     Sitemap.shows -> """<rect x="3" y="7" width="18" height="12" rx="1.5"/><path d="M8 3l4 4 4-4M8 22h8"/>""",
-    Sitemap.trips -> """<rect x="4" y="8" width="16" height="12" rx="1.5"/><path d="M9 8V5h6v3M9 8v12M15 8v12"/>"""
+    Sitemap.trips -> """<rect x="4" y="8" width="16" height="12" rx="1.5"/><path d="M9 8V5h6v3M9 8v12M15 8v12"/>""",
+    // Not lists, but they have a line in the yearly reviews
+    Sitemap.blog -> """<path d="M4 20l1-4.5L16.5 4l3.5 3.5L8.5 19z"/><path d="M14 6.5l3.5 3.5"/>""",
+    Sitemap.votes -> """<rect x="4" y="4" width="16" height="16" rx="1.5"/><path d="M8 12.5l3 3 5-6.5"/>"""
   )
 
   def svg(page: Page): String =

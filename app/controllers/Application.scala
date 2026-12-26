@@ -305,7 +305,8 @@ class Application @Inject() (implicit
   def sitemapXml = Action.async { (request: Request[AnyContent]) =>
     Cache.get(Posts).map { posts =>
       val pageUrls = Sitemap.root.children.flatMap(page => page +: page.children).map(_.url)
-      val urls = (pageUrls ++ posts.listItems.map(_.url)).distinct
+      val yearUrls = models.statistics.YearlyReview.years.map(routes.YearsController.year(_).url)
+      val urls = (pageUrls ++ yearUrls ++ posts.listItems.map(_.url)).distinct
       val xml =
         <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
           {urls.map(url => <url><loc>{absoluteUrl(request, url)}</loc></url>)}
