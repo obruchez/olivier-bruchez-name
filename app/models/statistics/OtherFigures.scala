@@ -7,12 +7,15 @@ import java.util.Locale
 
 /** One line of a yearly review for a number that no list holds.
   *
+  * @param key
+  *   names the figure, and its pictogram: "albums", "sleep"
   * @param value
   *   as shown: "6,192", "7 h 42"
   * @param change
   *   difference with the year before, as shown: "+1,223", "−2 min"
   */
 case class OtherFigure(
+    key: String,
     name: String,
     value: String,
     unit: Option[String] = None,
@@ -63,6 +66,7 @@ object OtherFigures {
         None
 
     def count(
+        key: String,
         name: String,
         value: YearNumbers => Option[Int],
         notes: Int => Seq[String] = _ => Seq(),
@@ -70,6 +74,7 @@ object OtherFigures {
     ): Option[OtherFigure] =
       numbers.get(year).flatMap(value).map { count =>
         OtherFigure(
+          key,
           name,
           number(count.toLong),
           change = change(value).map(signed),
@@ -79,6 +84,7 @@ object OtherFigures {
       }
 
     def activity(
+        key: String,
         name: String,
         value: YearNumbers => Option[Activity],
         one: String,
@@ -86,6 +92,7 @@ object OtherFigures {
     ): Option[OtherFigure] =
       numbers.get(year).flatMap(value).map { activity =>
         OtherFigure(
+          key,
           name,
           number(activity.sessions.toLong),
           unit = Some(plural(activity.sessions.toLong, one, several)),
@@ -113,6 +120,7 @@ object OtherFigures {
         val hours = math.round(sleep.minutes / sleep.nights * daysInYear(year) / 60)
 
         OtherFigure(
+          "sleep",
           "Sleep",
           s"${minutes / 60} h ${"%02d".format(minutes % 60)}",
           unit = Some("a night"),
@@ -122,25 +130,32 @@ object OtherFigures {
       }
 
     Seq(
-      count("Albums bought", _.albums),
+      count("albums", "Albums bought", _.albums),
       count(
+        "tracks",
         "Tracks listened to",
         _.tracks,
         url = Some(s"https://www.last.fm/user/obruchez/library?from=$year-01-01&to=$year-12-31")
       ),
-      count("Photos taken", _.photos, url = Some("https://www.flickr.com/photos/bruchez/")),
-      activity("Running", _.running, "run", "runs"),
-      activity("Swimming", _.swimming, "session", "sessions"),
-      activity("Crosstrainer", _.crosstrainer, "session", "sessions"),
       count(
+        "photos",
+        "Photos taken",
+        _.photos,
+        url = Some("https://www.flickr.com/photos/bruchez/")
+      ),
+      activity("running", "Running", _.running, "run", "runs"),
+      activity("swimming", "Swimming", _.swimming, "session", "sessions"),
+      activity("crosstrainer", "Crosstrainer", _.crosstrainer, "session", "sessions"),
+      count(
+        "steps",
         "Steps",
         _.steps,
         notes =
           steps => if (over) Seq(s"${number(steps.toLong / daysInYear(year))} a day") else Seq()
       ),
       sleep,
-      activity("Meditation", _.meditation, "session", "sessions"),
-      count("Colds", _.colds)
+      activity("meditation", "Meditation", _.meditation, "session", "sessions"),
+      count("colds", "Colds", _.colds)
     ).flatten
   }
 }

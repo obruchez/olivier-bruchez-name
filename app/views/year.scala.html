@@ -42,9 +42,9 @@
       <dl class="now-list review-list">
         @others.map { figure =>
           <div>
-            <dt class="review-plain">@figure.url match {
-              case Some(url) => {<a href="@url">@figure.name</a>}
-              case None => {@figure.name}
+            <dt>@figure.url match {
+              case Some(url) => {<a class="with-icon" href="@url">@Html(ListIcons.other(figure.key))@figure.name</a>}
+              case None => {<span class="with-icon">@Html(ListIcons.other(figure.key))@figure.name</span>}
             }</dt>
             <dd>
               <p><span class="review-count">@figure.value</span>@figure.unit.map { unit => <span class="review-unit">@unit</span> }@figure.change.map { change => <span class="review-change">@change</span> }</p>

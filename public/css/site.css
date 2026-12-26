@@ -1260,11 +1260,6 @@ blockquote {
   padding-top: 0.5rem;
 }
 
-/* A line without a pictogram starts where the names of the lists do */
-.review-list .review-plain {
-  padding-left: 1.9rem;
-}
-
 .review-count {
   font-size: 1.5rem;
   line-height: 1.3;
