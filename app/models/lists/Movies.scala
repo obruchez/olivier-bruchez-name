@@ -28,6 +28,8 @@ case class Movie(
     company: Seq[String] = Seq(),
     // The genres of IMDb ("Animation", "Sci-Fi"): in the data, not shown in the list
     genres: Seq[String] = Seq(),
+    // The rank in the IMDb top 250 when the movie was seen: in the data, not shown in the list
+    top250: Option[Int] = None,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
@@ -70,7 +72,8 @@ object Movie {
       comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption),
       url = Option((rootNode \\ "url").text.trim).filter(_.nonEmpty).map(Url.parse),
       company = (rootNode \ "with").map(_.text.trim).filter(_.nonEmpty),
-      genres = (rootNode \ "genre").map(_.text.trim).filter(_.nonEmpty)
+      genres = (rootNode \ "genre").map(_.text.trim).filter(_.nonEmpty),
+      top250 = (rootNode \ "top250").headOption.flatMap(_.text.trim.toIntOption)
     )
   }
 }

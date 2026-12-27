@@ -160,6 +160,7 @@ object YearlyReview {
       Option(movies).filter(_.nonEmpty).flatMap(moviePlaces),
       Option(movies).filter(_.nonEmpty).flatMap(movieDirectors),
       Option(movies).filter(_.nonEmpty).flatMap(movieGenres),
+      Option(movies).filter(_.nonEmpty).flatMap(moviesOfTop250),
       Option(movies).filter(_ => withCompany).flatMap(movieCompany),
       Option(concerts).filter(_.nonEmpty).map(concertPlaces),
       Option(plays).filter(_.nonEmpty).flatMap(musicals),
@@ -209,6 +210,12 @@ object YearlyReview {
     Option((mostSeen ++ animation).map { case (genre, count) => s"$genre ($count)" }.mkString(", "))
       .filter(_.nonEmpty)
   }
+
+  // "6 from the IMDb top 250": the movies that were in the list when they were seen
+  private def moviesOfTop250(movies: Seq[Movie]): Option[String] =
+    Option(movies.count(_.top250.nonEmpty))
+      .filter(_ > 0)
+      .map(count => s"$count from the IMDb top 250")
 
   // "39 alone, 14 with wife and son, 7 with wife": said only on request, and for a year with tags
   private def movieCompany(movies: Seq[Movie]): Option[String] = {
