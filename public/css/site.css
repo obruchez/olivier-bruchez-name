@@ -412,8 +412,10 @@ blockquote {
   border-left-color: var(--accent);
 }
 
+/* A thin rule runs along the open submenu, a little to the right of the first letter of the section */
 .subnav {
-  margin: 0.15rem 0 0.6rem 0.85rem;
+  margin: 0.15rem 0 0.6rem 1.25rem;
+  border-left: 1px solid var(--rule);
   font-size: 0.92rem;
 }
 
@@ -421,9 +423,10 @@ blockquote {
   margin-top: 0.55rem;
 }
 
+/* The line of the current page is centred on the rule: 2px on 1px, so half a pixel on each side */
 .subnav a {
-  padding-top: 0.24rem;
-  padding-bottom: 0.24rem;
+  margin-left: -1.5px;
+  padding: 0.24rem 0 0.24rem calc(0.85rem + 0.5px);
 }
 
 .subnav li.active > a {
