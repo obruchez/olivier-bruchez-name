@@ -5,6 +5,7 @@
   <movie>
     <date>2026-12-23</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ti West</director>
     <title>X</title>
     <url>https://www.imdb.com/title/tt13560574/</url>
@@ -15,6 +16,8 @@
   <movie>
     <date>2026-12-22</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Steven Spielberg</director>
     <title>E.T. the Extra-Terrestrial</title>
     <url>https://www.imdb.com/title/tt0083866/</url>
@@ -25,6 +28,7 @@
   <movie>
     <date>2026-12-22</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Nick Hamm</director>
     <title>The Hole</title>
     <url>https://www.imdb.com/title/tt0242527/</url>
@@ -35,6 +39,7 @@
   <movie>
     <date>2026-12-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Denis Villeneuve</director>
     <title>Arrival</title>
     <url>https://www.imdb.com/title/tt2543164/</url>
@@ -45,6 +50,7 @@
   <movie>
     <date>2026-12-15</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Woody Allen</director>
     <title>Radio Days</title>
     <url>https://www.imdb.com/title/tt0093818/</url>
@@ -55,6 +61,7 @@
   <movie>
     <date>2026-12-02</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Woody Allen</director>
     <title>Love and Death</title>
     <url>https://www.imdb.com/title/tt0073312/</url>
@@ -65,6 +72,8 @@
   <movie>
     <date>2026-11-27</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Gary Trousdale &amp; Kirk Wise</director>
     <title>Beauty and the Beast</title>
     <title language="fr">La Belle et la Bête</title>
@@ -77,6 +86,7 @@
   <movie>
     <date>2026-11-24</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Woody Allen</director>
     <title>Broadway Danny Rose</title>
     <url>https://www.imdb.com/title/tt0087003/</url>
@@ -87,6 +97,7 @@
   <movie>
     <date>2026-11-20</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Woody Allen</director>
     <title>Hannah and Her Sisters</title>
     <url>https://www.imdb.com/title/tt0091167/</url>
@@ -97,6 +108,7 @@
   <movie>
     <date>2026-11-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ryûsuke Hamaguchi</director>
     <title>Drive My Car</title>
     <title language="ja">Doraibu mai kâ</title>
@@ -108,6 +120,8 @@
   <movie>
     <date>2026-11-13</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Domee Shi</director>
     <title>Turning Red</title>
     <title language="fr">Alerte rouge</title>
@@ -120,6 +134,8 @@
   <movie>
     <date>2026-10-25</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Jared Bush &amp; Byron Howard</director>
     <title>Encanto</title>
     <title language="fr">Encanto : La Fantastique Famille Madrigal</title>
@@ -132,6 +148,7 @@
   <movie>
     <date>2026-10-22</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Louis Malle</director>
     <title>My Dinner with Andre</title>
     <url>https://www.imdb.com/title/tt0082783/</url>
@@ -142,6 +159,7 @@
   <movie>
     <date>2026-10-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Alain Resnais</director>
     <title>Hiroshima, mon amour</title>
     <url>https://www.imdb.com/title/tt0052893/</url>
@@ -152,6 +170,7 @@
   <movie>
     <date>2026-10-20</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Apichatpong Weerasethakul</director>
     <title>Uncle Boonmee Who Can Recall His Past Lives</title>
     <title language="th">Loong Boonmee Raleuk Chaat</title>
@@ -163,6 +182,7 @@
   <movie>
     <date>2026-10-19</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Woody Allen</director>
     <title>Stardust Memories</title>
     <url>https://www.imdb.com/title/tt0081554/</url>
@@ -173,6 +193,7 @@
   <movie>
     <date>2026-10-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Andrei Tarkovsky</director>
     <title>Solyaris</title>
     <title language="en">Solaris</title>
@@ -184,6 +205,7 @@
   <movie>
     <date>2026-10-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Woody Allen</director>
     <title>Zelig</title>
     <url>https://www.imdb.com/title/tt0086637/</url>
@@ -194,6 +216,7 @@
   <movie>
     <date>2026-10-16</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Alain Resnais</director>
     <title>L'Année dernière à Marienbad</title>
     <url>https://www.imdb.com/title/tt0054632/</url>
@@ -204,6 +227,7 @@
   <movie>
     <date>2026-10-15</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ingmar Bergman</director>
     <title>Vargtimmen</title>
     <title language="en">Hour of the Wolf</title>
@@ -215,6 +239,7 @@
   <movie>
     <date>2026-10-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Federico Fellini</director>
     <title>8½</title>
     <url>https://www.imdb.com/title/tt0056801/</url>
@@ -225,6 +250,7 @@
   <movie>
     <date>2026-10-13</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Jean Cocteau</director>
     <title>Orphée</title>
     <url>https://www.imdb.com/title/tt0041719/</url>
@@ -235,6 +261,7 @@
   <movie>
     <date>2026-10-10</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Woody Allen</director>
     <title>Crimes and Misdemeanors</title>
     <url>https://www.imdb.com/title/tt0097123/</url>
@@ -245,6 +272,7 @@
   <movie>
     <date>2026-10-05</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>John Huston</director>
     <title>The Maltese Falcon</title>
     <url>https://www.imdb.com/title/tt0033870/</url>
@@ -255,6 +283,7 @@
   <movie>
     <date>2026-09-27</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Joachim Trier</director>
     <title>Affeksjonsverdi</title>
     <title language="en">Sentimental Value</title>
@@ -266,6 +295,7 @@
   <movie>
     <date>2026-09-19</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Kirk Jones</director>
     <title>I Swear</title>
     <url>https://www.imdb.com/title/tt31514146/</url>
@@ -276,6 +306,7 @@
   <movie>
     <date>2026-09-15</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Alfred Hitchcock</director>
     <title>Notorious</title>
     <url>https://www.imdb.com/title/tt0038787/</url>
@@ -286,6 +317,7 @@
   <movie>
     <date>2026-09-11</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Woody Allen</director>
     <title>The Purple Rose of Cairo</title>
     <url>https://www.imdb.com/title/tt0089853/</url>
@@ -296,6 +328,7 @@
   <movie>
     <date>2026-09-07</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Brice Cauvin</director>
     <title>De particulier à particulier</title>
     <title language="en">Hotel Harabati</title>
@@ -307,6 +340,7 @@
   <movie>
     <date>2026-09-05</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>David Fincher</director>
     <title>The Social Network</title>
     <url>https://www.imdb.com/title/tt1285016/</url>
@@ -317,6 +351,7 @@
   <movie>
     <date>2026-09-04</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Dominik Moll</director>
     <title>Lemming</title>
     <url>https://www.imdb.com/title/tt0415932/</url>
@@ -327,6 +362,7 @@
   <movie>
     <date>2026-08-22</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Cédric Klapisch</director>
     <title>La Venue de l'avenir</title>
     <url>https://www.imdb.com/title/tt31411349/</url>
@@ -337,6 +373,7 @@
   <movie>
     <date>2026-08-20</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Howard Hawks</director>
     <title>His Girl Friday</title>
     <url>https://www.imdb.com/title/tt0032599/</url>
@@ -347,6 +384,8 @@
   <movie>
     <date>2026-08-15</date>
     <theater>Théâtre du Jorat, Mézières</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Charlie Chaplin</director>
     <title>The Gold Rush</title>
     <url>https://www.imdb.com/title/tt0015864/</url>
@@ -357,6 +396,7 @@
   <movie>
     <date>2026-08-13</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Preston Sturges</director>
     <title>Sullivan's Travels</title>
     <url>https://www.imdb.com/title/tt0034240/</url>
@@ -367,6 +407,7 @@
   <movie>
     <date>2026-08-12</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Curry Barker</director>
     <title>Obsession</title>
     <url>https://www.imdb.com/title/tt37287335/</url>
@@ -377,6 +418,8 @@
   <movie>
     <date>2026-08-08</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Christian Desmares &amp; Franck Ekinci</director>
     <title>Avril et le Monde truqué</title>
     <url>https://www.imdb.com/title/tt3422078/</url>
@@ -387,6 +430,7 @@
   <movie>
     <date>2026-08-06</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Kane Parsons</director>
     <title>Backrooms</title>
     <url>https://www.imdb.com/title/tt26657236/</url>
@@ -397,6 +441,8 @@
   <movie>
     <date>2026-08-05</date>
     <theater>Pathé Annecy, Annecy</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Andrew Stanton</director>
     <title>Toy Story 5</title>
     <version>fr</version>
@@ -408,6 +454,7 @@
   <movie>
     <date>2026-07-29</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Éric Rohmer</director>
     <title>Le genou de Claire</title>
     <url>https://www.imdb.com/title/tt0065772/</url>
@@ -418,6 +465,9 @@
   <movie>
     <date>2026-07-28</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
+    <with>friends</with>
     <director>Isao Takahata</director>
     <title>Pompoko</title>
     <title language="ja">Heisei tanuki gassen ponpoko</title>
@@ -431,6 +481,8 @@
   <movie>
     <date>2026-07-24</date>
     <theater>Cinéma de Verbier, Verbier</theater>
+    <with>dad</with>
+    <with>mum</with>
     <director>Louis Malle</director>
     <title>Ascenseur pour l'échafaud</title>
     <url>https://www.imdb.com/title/tt0051378/</url>
@@ -441,6 +493,7 @@
   <movie>
     <date>2026-07-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Phil Lord &amp; Christopher Miller</director>
     <title>Project Hail Mary</title>
     <url>https://www.imdb.com/title/tt12042730/</url>
@@ -451,6 +504,8 @@
   <movie>
     <date>2026-06-07</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Enrico Casarosa</director>
     <title>Luca</title>
     <version>fr</version>
@@ -462,6 +517,8 @@
   <movie>
     <date>2026-05-15</date>
     <theater>Pathé Flon, Lausanne</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Daniel Chong</director>
     <title>Hoppers</title>
     <title language="fr">Jumpers</title>
@@ -474,6 +531,8 @@
   <movie>
     <date>2026-05-13</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Chris Columbus</director>
     <title>Harry Potter and the Chamber of Secrets</title>
     <title language="fr">Harry Potter et la Chambre des secrets</title>
@@ -486,6 +545,7 @@
   <movie>
     <date>2026-05-09</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Alfonso Cuarón</director>
     <title>Children of Men</title>
     <url>https://www.imdb.com/title/tt0206634/</url>
@@ -496,6 +556,9 @@
   <movie>
     <date>2026-03-15</date>
     <theater>Vortex, Lausanne</theater>
+    <with>wife</with>
+    <with>son</with>
+    <with>friends</with>
     <director>Marcel Barelli</director>
     <title>Mary Anning</title>
     <url>https://www.imdb.com/title/tt36639995/</url>
@@ -506,6 +569,8 @@
   <movie>
     <date>2026-03-06</date>
     <theater>Théâtre Barnabé, Servion</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Buster Keaton</director>
     <title>Go West</title>
     <title lang="fr">Ma vache et moi</title>
@@ -517,6 +582,7 @@
   <movie>
     <date>2026-03-05</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Hal Ashby</director>
     <title>Harold and Maude</title>
     <url>https://www.imdb.com/title/tt0067185/</url>
@@ -527,6 +593,8 @@
   <movie>
     <date>2026-03-01</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Chris Columbus</director>
     <title>Home Alone</title>
     <title language="fr">Maman, j'ai raté l'avion !</title>
@@ -539,6 +607,7 @@
   <movie>
     <date>2026-02-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Louis Malle</director>
     <title>Black Moon</title>
     <url>https://www.imdb.com/title/tt0072709/</url>
@@ -549,6 +618,8 @@
   <movie>
     <date>2026-02-14</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Alain Chabat</director>
     <title>Astérix &amp; Obélix : Mission Cléopâtre</title>
     <url>https://www.imdb.com/title/tt0250223/</url>
@@ -559,6 +630,7 @@
   <movie>
     <date>2026-02-12</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Jim Abrahams, David Zucker &amp; Jerry Zucker</director>
     <title>Airplane!</title>
     <url>https://www.imdb.com/title/tt0080339/</url>
@@ -569,6 +641,7 @@
   <movie>
     <date>2026-02-09</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Lowery</director>
     <title>A Ghost Story</title>
     <url>https://www.imdb.com/title/tt6265828/</url>
@@ -579,6 +652,7 @@
   <movie>
     <date>2026-02-04</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Robin Hardy</director>
     <title>The Wicker Man</title>
     <url>https://www.imdb.com/title/tt0070917/</url>
@@ -589,6 +663,7 @@
   <movie>
     <date>2026-01-31</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Mike Flanagan</director>
     <title>The Life of Chuck</title>
     <url>https://www.imdb.com/title/tt12908150/</url>
@@ -599,6 +674,7 @@
   <movie>
     <date>2026-01-28</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Philip Kaufman</director>
     <title>Invasion of the Body Snatchers</title>
     <url>https://www.imdb.com/title/tt0077745/</url>
@@ -609,6 +685,7 @@
   <movie>
     <date>2026-01-24</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Rob Reiner</director>
     <title>When Harry Met Sally...</title>
     <url>https://www.imdb.com/title/tt0098635/</url>
@@ -619,6 +696,7 @@
   <movie>
     <date>2026-01-23</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Richard Linklater</director>
     <title>Nouvelle Vague</title>
     <url>https://www.imdb.com/title/tt31688586/</url>
@@ -629,6 +707,7 @@
   <movie>
     <date>2026-01-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Paul Thomas Anderson</director>
     <title>Inherent Vice</title>
     <url>https://www.imdb.com/title/tt1791528/</url>
@@ -639,6 +718,7 @@
   <movie>
     <date>2026-01-01</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Jonathan Dayton &amp; Valerie Faris</director>
     <title>Little Miss Sunshine</title>
     <rating>5.0</rating>
@@ -649,6 +729,9 @@
   <movie>
     <date>2025-12-26</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>dad</with>
+    <with>mum</with>
     <director>Robert Zemeckis</director>
     <title>Forrest Gump</title>
     <version>fr</version>
@@ -660,6 +743,8 @@
   <movie>
     <date>2025-12-13</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Pete Docter &amp; Bob Peterson</director>
     <title>Là-haut</title>
     <title language="en">Up</title>
@@ -672,6 +757,7 @@
   <movie>
     <date>2025-12-06</date>
     <theater>Bâtiment SG, EPFL, Ecublens, Switzerland</theater>
+    <with>son</with>
     <director>Paul Grimault</director>
     <title>Le roi et l'oiseau</title>
     <url>https://www.imdb.com/fr/title/tt0079820</url>
@@ -682,6 +768,7 @@
   <movie>
     <date>2025-11-26</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Paul Thomas Anderson</director>
     <title>One Battle After Another</title>
     <url>https://www.imdb.com/title/tt30144839/</url>
@@ -692,6 +779,7 @@
   <movie>
     <date>2025-11-20</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Robert Altman</director>
     <title>Images</title>
     <url>https://www.imdb.com/title/tt0068732</url>
@@ -702,6 +790,7 @@
   <movie>
     <date>2025-11-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Jim Jarmusch</director>
     <title>Dead Man</title>
     <url>https://www.imdb.com/title/tt0112817/</url>
@@ -712,6 +801,7 @@
   <movie>
     <date>2025-11-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Nicolas Roeg</director>
     <title>Don't Look Now</title>
     <url>https://www.imdb.com/title/tt0069995/</url>
@@ -722,6 +812,7 @@
   <movie>
     <date>2025-11-03</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ida Lupino</director>
     <title>The Hitch-Hiker</title>
     <url>https://www.imdb.com/title/tt0045877/</url>
@@ -732,6 +823,8 @@
   <movie>
     <date>2025-11-01</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Chris Columbus</director>
     <title>Harry Potter and the Sorcerer's Stone</title>
     <title language="fr">Harry Potter à l'école des sorciers</title>
@@ -744,6 +837,7 @@
   <movie>
     <date>2025-10-29</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Tomas Alfredson</director>
     <title>Låt den rätte komma in</title>
     <title language="en">Let the Right One In</title>
@@ -755,6 +849,7 @@
   <movie>
     <date>2025-10-22</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Cory McAbee</director>
     <title>The American Astronaut</title>
     <url>https://www.imdb.com/title/tt0243759/</url>
@@ -765,6 +860,7 @@
   <movie>
     <date>2025-10-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Aki Kaurismäki</director>
     <title>Mies vailla menneisyyttä</title>
     <title language="en">The Man Without a Past</title>
@@ -776,6 +872,7 @@
   <movie>
     <date>2025-10-20</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Erlingur Thoroddsen</director>
     <title>Rökkur</title>
     <title language="en">Rift</title>
@@ -787,6 +884,7 @@
   <movie>
     <date>2025-10-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Gaspar Noé</director>
     <title>Climax</title>
     <url>https://www.imdb.com/title/tt8359848/</url>
@@ -797,6 +895,7 @@
   <movie>
     <date>2025-10-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Christopher Smith</director>
     <title>Triangle</title>
     <url>https://www.imdb.com/title/tt1187064/</url>
@@ -807,6 +906,7 @@
   <movie>
     <date>2025-10-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Paul Thomas Anderson</director>
     <title>Hard Eight</title>
     <url>https://www.imdb.com/title/tt0119256/</url>
@@ -817,6 +917,7 @@
   <movie>
     <date>2025-10-13</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Nicolas Gessner</director>
     <title>The Little Girl Who Lives Down the Lane</title>
     <url>https://www.imdb.com/title/tt0074806/</url>
@@ -827,6 +928,7 @@
   <movie>
     <date>2025-10-11</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Fincher</director>
     <title>Gone Girl</title>
     <url>https://www.imdb.com/title/tt2267998/</url>
@@ -837,6 +939,7 @@
   <movie>
     <date>2025-10-08</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Roman Polanski</director>
     <title>Chinatown</title>
     <url>https://www.imdb.com/title/tt0071315/</url>
@@ -847,6 +950,8 @@
   <movie>
     <date>2025-10-04</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Luc Besson</director>
     <title>Arthur and the Invisibles</title>
     <title language="fr">Arthur et les Minimoys</title>
@@ -859,6 +964,7 @@
   <movie>
     <date>2025-09-30</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Rob Reiner</director>
     <title>Misery</title>
     <url>https://www.imdb.com/title/tt0100157/</url>
@@ -869,6 +975,7 @@
   <movie>
     <date>2025-09-25</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Fincher</director>
     <title>The Game</title>
     <url>https://www.imdb.com/title/tt0119174/</url>
@@ -879,6 +986,7 @@
   <movie>
     <date>2025-09-19</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Emmanuel Carrère</director>
     <title>La Moustache</title>
     <rating>4.75</rating>
@@ -889,6 +997,7 @@
   <movie>
     <date>2025-09-10</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Jennifer Kent</director>
     <title>The Babadook</title>
     <url>https://www.imdb.com/title/tt2321549/</url>
@@ -899,6 +1008,7 @@
   <movie>
     <date>2025-09-06</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Robert Eggers</director>
     <title>The Witch</title>
     <url>https://www.imdb.com/title/tt4263482/</url>
@@ -909,6 +1019,7 @@
   <movie>
     <date>2025-09-03</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Robert Mitchell</director>
     <title>It Follows</title>
     <url>https://www.imdb.com/title/tt3235888/</url>
@@ -919,6 +1030,7 @@
   <movie>
     <date>2025-08-19</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Benedek Fliegauf</director>
     <title>Clone</title>
     <url>https://www.imdb.com/title/tt1216520/</url>
@@ -929,6 +1041,8 @@
   <movie>
     <date>2025-08-17</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Maïlys Vallade &amp; Liane-Cho Han Jin Kuang</director>
     <title>Amélie et la métaphysique des tubes</title>
     <url>https://www.imdb.com/title/tt29313285/</url>
@@ -939,6 +1053,7 @@
   <movie>
     <date>2025-08-16</date>
     <theater>Théâtre du Jorat, Mézières</theater>
+    <with>alone</with>
     <director>Clyde Bruckman &amp; Buster Keaton</director>
     <title>The General</title>
     <url>https://www.imdb.com/title/tt0017925/</url>
@@ -949,6 +1064,7 @@
   <movie>
     <date>2025-08-15</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Paul Thomas Anderson</director>
     <title>The Master</title>
     <url>https://www.imdb.com/title/tt1560747/</url>
@@ -959,6 +1075,7 @@
   <movie>
     <date>2025-08-08</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Shane Carruth</director>
     <title>Upstream Color</title>
     <url>https://www.imdb.com/title/tt2084989/</url>
@@ -969,6 +1086,7 @@
   <movie>
     <date>2025-07-30</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Nicolas Winding Refn</director>
     <title>The Neon Demon</title>
     <url>https://www.imdb.com/title/tt1974419/</url>
@@ -979,6 +1097,7 @@
   <movie>
     <date>2025-07-28</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Lucile Hadzihalilovic</director>
     <title>Innocence</title>
     <url>https://www.imdb.com/title/tt0375233/</url>
@@ -989,6 +1108,7 @@
   <movie>
     <date>2025-07-26</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Richard Sears</director>
     <title>Bottom of the World</title>
     <url>https://www.imdb.com/title/tt2337841/</url>
@@ -999,6 +1119,7 @@
   <movie>
     <date>2025-07-24</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Jonathan Glazer</director>
     <title>Under the Skin</title>
     <url>https://www.imdb.com/title/tt1441395/</url>
@@ -1009,6 +1130,7 @@
   <movie>
     <date>2025-07-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ryan Gosling</director>
     <title>Lost River</title>
     <url>https://www.imdb.com/title/tt2366608/</url>
@@ -1019,6 +1141,7 @@
   <movie>
     <date>2025-07-20</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Denis Villeneuve</director>
     <title>Enemy</title>
     <url>https://www.imdb.com/title/tt2316411/</url>
@@ -1029,6 +1152,7 @@
   <movie>
     <date>2025-07-19</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Jessica Hausner</director>
     <title>Hotel</title>
     <url>https://www.imdb.com/title/tt0415855/</url>
@@ -1039,6 +1163,7 @@
   <movie>
     <date>2025-07-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Duncan Jones</director>
     <title>Moon</title>
     <url>https://www.imdb.com/title/tt1182345/</url>
@@ -1049,6 +1174,8 @@
   <movie>
     <date>2025-07-16</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Tim Burton</director>
     <title>Charlie and the Chocolate Factory</title>
     <title language="fr">Charlie et la Chocolaterie</title>
@@ -1061,6 +1188,7 @@
   <movie>
     <date>2025-07-16</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Darren Aronofsky</director>
     <title>The Whale</title>
     <url>https://www.imdb.com/title/tt13833688/</url>
@@ -1071,6 +1199,7 @@
   <movie>
     <date>2025-07-15</date>
     <theater>Flight AC884, Air Canada</theater>
+    <with>alone</with>
     <director>Robert Zemeckis</director>
     <title>Contact</title>
     <url>https://www.imdb.com/title/tt0118884/</url>
@@ -1081,6 +1210,7 @@
   <movie>
     <date>2025-06-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Darren Aronofsky</director>
     <title>The Wrestler</title>
     <url>https://www.imdb.com/title/tt1125849/</url>
@@ -1091,6 +1221,7 @@
   <movie>
     <date>2025-06-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Darren Aronofsky</director>
     <title>Mother!</title>
     <url>https://www.imdb.com/title/tt5109784/</url>
@@ -1101,6 +1232,7 @@
   <movie>
     <date>2025-06-10</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Darren Aronofsky</director>
     <title>Requiem for a Dream</title>
     <url>https://www.imdb.com/title/tt0180093/</url>
@@ -1111,6 +1243,7 @@
   <movie>
     <date>2025-06-05</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Darren Aronofsky</director>
     <title>Black Swan</title>
     <url>https://www.imdb.com/title/tt0947798/</url>
@@ -1121,6 +1254,7 @@
   <movie>
     <date>2025-05-23</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Paul Thomas Anderson</director>
     <title>Boogie Nights</title>
     <url>https://www.imdb.com/title/tt0118749/</url>
@@ -1131,6 +1265,8 @@
   <movie>
     <date>2025-05-23</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Hayao Miyazaki</director>
     <title>Tenkû no shiro Rapyuta</title>
     <title language="fr">Le Château dans le ciel</title>
@@ -1143,6 +1279,7 @@
   <movie>
     <date>2025-05-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Paul Thomas Anderson</director>
     <title>Licorice Pizza</title>
     <url>https://www.imdb.com/title/tt11271038/</url>
@@ -1153,6 +1290,7 @@
   <movie>
     <date>2025-05-06</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Darren Aronofsky</director>
     <title>The Fountain</title>
     <url>https://www.imdb.com/title/tt0414993/</url>
@@ -1163,6 +1301,7 @@
   <movie>
     <date>2025-05-03</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>François Ozon</director>
     <title>Swimming Pool</title>
     <url>https://www.imdb.com/title/tt0324133/</url>
@@ -1173,6 +1312,7 @@
   <movie>
     <date>2025-04-30</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Paul Thomas Anderson</director>
     <title>Magnolia</title>
     <url>https://www.imdb.com/title/tt0175880/</url>
@@ -1183,6 +1323,7 @@
   <movie>
     <date>2025-04-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ivan Sen</director>
     <title>Limbo</title>
     <url>https://www.imdb.com/title/tt21833834/</url>
@@ -1193,6 +1334,7 @@
   <movie>
     <date>2025-04-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Neil Burger</director>
     <title>Limitless</title>
     <url>https://www.imdb.com/title/tt1219289/</url>
@@ -1203,6 +1345,7 @@
   <movie>
     <date>2025-04-09</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Paul Thomas Anderson</director>
     <title>Punch-Drunk Love</title>
     <url>https://www.imdb.com/title/tt0272338/</url>
@@ -1213,6 +1356,7 @@
   <movie>
     <date>2025-04-06</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Anthony Scott Burns</director>
     <title>Come True</title>
     <url>https://www.imdb.com/title/tt7026488/</url>
@@ -1223,6 +1367,7 @@
   <movie>
     <date>2025-03-31</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Lorcan Finnegan</director>
     <title>Without Name</title>
     <url>https://www.imdb.com/title/tt4708346/</url>
@@ -1233,6 +1378,7 @@
   <movie>
     <date>2025-03-28</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Aaron Schimberg</director>
     <title>A Different Man</title>
     <url>https://www.imdb.com/title/tt21097228/</url>
@@ -1243,6 +1389,7 @@
   <movie>
     <date>2025-03-24</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Stanley Kubrick</director>
     <title>Eyes Wide Shut</title>
     <url>https://www.imdb.com/title/tt0120663/</url>
@@ -1253,6 +1400,7 @@
   <movie>
     <date>2025-03-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>George Pal</director>
     <title>The Time Machine</title>
     <url>https://www.imdb.com/title/tt0054387/</url>
@@ -1263,6 +1411,7 @@
   <movie>
     <date>2025-03-13</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Byron Haskin</director>
     <title>The Power</title>
     <url>https://www.imdb.com/title/tt0063452/</url>
@@ -1273,6 +1422,8 @@
   <movie>
     <date>2025-03-08</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Chris Wedge &amp; Carlos Saldanha</director>
     <title>Ice Age</title>
     <title language="fr">L'Âge de glace</title>
@@ -1285,6 +1436,7 @@
   <movie>
     <date>2025-02-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Yorgos Lanthimos</director>
     <title>The Lobster</title>
     <url>https://www.imdb.com/title/tt3464902/</url>
@@ -1295,6 +1447,7 @@
   <movie>
     <date>2025-02-20</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>James Wan</director>
     <title>The Conjuring</title>
     <url>https://www.imdb.com/title/tt1457767/</url>
@@ -1305,6 +1458,7 @@
   <movie>
     <date>2025-02-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Mark Mylod</director>
     <title>The Menu</title>
     <url>https://www.imdb.com/title/tt9764362/</url>
@@ -1315,6 +1469,7 @@
   <movie>
     <date>2025-02-16</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>James Cameron</director>
     <title>The Abyss</title>
     <url>https://www.imdb.com/title/tt0096754/</url>
@@ -1325,6 +1480,8 @@
   <movie>
     <date>2025-02-14</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Pierre Coffin &amp; Chris Renaud</director>
     <title>Despicable Me</title>
     <title language="fr">Moi, moche et méchant</title>
@@ -1337,6 +1494,7 @@
   <movie>
     <date>2025-02-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Cédric Kahn</director>
     <title>Feux rouges</title>
     <url>https://www.imdb.com/title/tt0365190/</url>
@@ -1347,6 +1505,7 @@
   <movie>
     <date>2025-02-03</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Roy Andersson</director>
     <title>Sånger från andra våningen</title>
     <title language="en">Songs from the Second Floor</title>
@@ -1358,6 +1517,7 @@
   <movie>
     <date>2025-01-24</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Damien Chazelle</director>
     <title>La La Land</title>
     <url>https://www.imdb.com/title/tt3783958/</url>
@@ -1368,6 +1528,7 @@
   <movie>
     <date>2025-01-22</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Lawrence Michael Levine</director>
     <title>Black Bear</title>
     <url>https://www.imdb.com/title/tt9601220/</url>
@@ -1378,6 +1539,7 @@
   <movie>
     <date>2025-01-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>John Badham</director>
     <title>WarGames</title>
     <url>https://www.imdb.com/title/tt0086567/</url>
@@ -1388,6 +1550,7 @@
   <movie>
     <date>2025-01-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Robert Altman</director>
     <title>3 Women</title>
     <url>https://www.imdb.com/title/tt0075612/</url>
@@ -1398,6 +1561,7 @@
   <movie>
     <date>2025-01-15</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Jane Schoenbrun</director>
     <title>I Saw the TV Glow</title>
     <url>https://www.imdb.com/title/tt15574270/</url>
@@ -1408,6 +1572,7 @@
   <movie>
     <date>2025-01-12</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Pedro Almodóvar</director>
     <title>The Room Next Door</title>
     <url>https://www.imdb.com/title/tt29439114/</url>
@@ -1418,6 +1583,7 @@
   <movie>
     <date>2025-01-11</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Robert Mitchell</director>
     <title>Under the Silver Lake</title>
     <url>https://www.imdb.com/title/tt5691670/</url>
@@ -1428,6 +1594,7 @@
   <movie>
     <date>2025-01-04</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Peter Weir</director>
     <title>Picnic at Hanging Rock</title>
     <url>https://www.imdb.com/title/tt0073540/</url>
@@ -1438,6 +1605,9 @@
   <movie>
     <date>2025-01-04</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
+    <with>son</with>
+    <with>friends</with>
     <director>Gints Zilbalodis</director>
     <title>Flow</title>
     <url>https://www.imdb.com/title/tt4772188/</url>
@@ -1448,6 +1618,8 @@
   <movie>
     <date>2024-12-29</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Wolfgang Petersen</director>
     <title>The NeverEnding Story</title>
     <title language="fr">L'Histoire sans fin</title>
@@ -1460,6 +1632,7 @@
   <movie>
     <date>2024-12-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Cameron Crowe</director>
     <title>Almost Famous</title>
     <url>https://www.imdb.com/title/tt0181875/</url>
@@ -1470,6 +1643,7 @@
   <movie>
     <date>2024-12-23</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Jordan Peele</director>
     <title>Get Out</title>
     <url>https://www.imdb.com/title/tt5052448/</url>
@@ -1480,6 +1654,7 @@
   <movie>
     <date>2024-12-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Louisa Connolly-Burnham</director>
     <title>The Call Centre</title>
     <url>https://www.imdb.com/title/tt9730700/</url>
@@ -1490,6 +1665,7 @@
   <movie>
     <date>2024-12-16</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Robert Bresson</director>
     <title>Un condamné à mort s'est échappé</title>
     <url>https://www.imdb.com/title/tt0049902/</url>
@@ -1500,6 +1676,8 @@
   <movie>
     <date>2024-10-26</date>
     <theater>Pathé Flon, Lausanne</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Chris Sanders</director>
     <title>The Wild Robot</title>
     <title language="fr">Le Robot sauvage</title>
@@ -1512,6 +1690,7 @@
   <movie>
     <date>2024-10-19</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Alejandro Amenábar</director>
     <title>The Others</title>
     <url>https://www.imdb.com/title/tt0230600/</url>
@@ -1522,6 +1701,7 @@
   <movie>
     <date>2024-10-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Jean-Luc Godard</director>
     <title>À bout de souffle</title>
     <url>https://www.imdb.com/title/tt0053472/</url>
@@ -1532,6 +1712,7 @@
   <movie>
     <date>2024-10-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Stanley Kubrick</director>
     <title>The Shining</title>
     <url>https://www.imdb.com/title/tt0081505/</url>
@@ -1542,6 +1723,7 @@
   <movie>
     <date>2024-07-19</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Wes Anderson</director>
     <title>The Grand Budapest Hotel</title>
     <url>https://www.imdb.com/title/tt2278388/</url>
@@ -1552,6 +1734,8 @@
   <movie>
     <date>2024-06-29</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Clyde Geronimi, Wilfred Jackson &amp; Hamilton Luske</director>
     <title>Peter Pan</title>
     <version>fr</version>
@@ -1563,6 +1747,8 @@
   <movie>
     <date>2024-05-10</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Andrew Stanton</director>
     <title>WALL·E</title>
     <version>fr</version>
@@ -1574,6 +1760,7 @@
   <movie>
     <date>2024-05-05</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ruben Östlund</director>
     <title>Triangle of Sadness</title>
     <url>https://www.imdb.com/title/tt7322224/</url>
@@ -1584,6 +1771,8 @@
   <movie>
     <date>2024-05-04</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Hayao Miyazaki</director>
     <title>Mon voisin Totoro</title>
     <title language="ja">Tonari no Totoro</title>
@@ -1597,6 +1786,7 @@
   <movie>
     <date>2024-04-25</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Terry Gilliam</director>
     <title>Brazil</title>
     <url>https://www.imdb.com/title/tt0088846/</url>
@@ -1607,6 +1797,7 @@
   <movie>
     <date>2024-04-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Hal Ashby</director>
     <title>Being There</title>
     <url>https://www.imdb.com/title/tt0078841/</url>
@@ -1617,6 +1808,7 @@
   <movie>
     <date>2024-04-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Denis Villeneuve</director>
     <title>Dune: Part Two</title>
     <url>https://www.imdb.com/title/tt15239678/</url>
@@ -1627,6 +1819,7 @@
   <movie>
     <date>2024-04-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Krzysztof Kieslowski</director>
     <title>Trois couleurs : Blanc</title>
     <url>https://www.imdb.com/title/tt0111507/</url>
@@ -1637,6 +1830,7 @@
    <movie>
     <date>2024-04-01</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Andrei Tarkovsky</director>
     <title>Zerkalo</title>
     <title language="en">Mirror</title>
@@ -1648,6 +1842,7 @@
   <movie>
     <date>2024-03-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Christopher Nolan</director>
     <title>Interstellar</title>
     <url>https://www.imdb.com/title/tt0816692/</url>
@@ -1658,6 +1853,7 @@
   <movie>
     <date>2024-03-23</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Alfonso Cuarón</director>
     <title>Gravity</title>
     <url>https://www.imdb.com/title/tt1454468/</url>
@@ -1668,6 +1864,7 @@
   <movie>
     <date>2024-03-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Agnès Varda</director>
     <title>Cléo de 5 à 7</title>
     <url>https://www.imdb.com/title/tt0055852/</url>
@@ -1678,6 +1875,7 @@
   <movie>
     <date>2024-03-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Todd Field</director>
     <title>Tár</title>
     <url>https://www.imdb.com/title/tt14444726/</url>
@@ -1688,6 +1886,7 @@
   <movie>
     <date>2024-03-11</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Richard Kelly</director>
     <title>Donnie Darko</title>
     <url>https://www.imdb.com/title/tt0246578/</url>
@@ -1698,6 +1897,8 @@
   <movie>
     <date>2024-03-09</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Pete Docter &amp; Ronaldo Del Carmen</director>
     <title>Inside Out</title>
     <title language="fr">Vice Versa</title>
@@ -1710,6 +1911,7 @@
   <movie>
     <date>2024-03-08</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Andrei Tarkovsky</director>
     <title>Solyaris</title>
     <title language="en">Solaris</title>
@@ -1721,6 +1923,7 @@
   <movie>
     <date>2024-03-04</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Joel Coen &amp; Ethan Coen</director>
     <title>No Country For Old Men</title>
     <url>https://www.imdb.com/title/tt0477348/</url>
@@ -1731,6 +1934,7 @@
   <movie>
     <date>2024-03-03</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Andrei Tarkovsky</director>
     <title>Stalker</title>
     <url>https://www.imdb.com/title/tt0079944/</url>
@@ -1741,6 +1945,7 @@
   <movie>
     <date>2024-02-24</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>M. Night Shyamalan</director>
     <title>The Sixth Sense</title>
     <url>https://www.imdb.com/title/tt0167404/</url>
@@ -1751,6 +1956,8 @@
   <movie>
     <date>2024-02-24</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Clyde Geronimi, Wilfred JacksonHamilton Luske</director>
     <title>Alice in Wonderland</title>
 	<title language="fr">Alice au pays des merveilles</title>
@@ -1763,6 +1970,7 @@
   <movie>
     <date>2024-02-22</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Nishikant Kamat</director>
     <title>Drishyam</title>
     <url>https://www.imdb.com/title/tt4430212/</url>
@@ -1773,6 +1981,7 @@
   <movie>
     <date>2024-02-02</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Yorgos Lanthimos</director>
     <title>Poor Things</title>
     <url>https://www.imdb.com/title/tt14230458/</url>
@@ -1783,6 +1992,7 @@
   <movie>
     <date>2024-01-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Vidhu Vinod Chopra</director>
     <title>12th Fail</title>
     <url>https://www.imdb.com/title/tt23849204/</url>
@@ -1793,6 +2003,7 @@
   <movie>
     <date>2024-01-06</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Christopher Nolan</director>
     <title>Oppenheimer</title>
     <url>https://www.imdb.com/title/tt15398776/</url>
@@ -1803,6 +2014,7 @@
   <movie>
     <date>2023-12-30</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Takashi Yamazaki</director>
     <title>Godzilla Minus One</title>
     <url>https://www.imdb.com/title/tt23289160/</url>
@@ -1813,6 +2025,8 @@
   <movie>
     <date>2023-12-22</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Jun Falkenstein, Alex Mann &amp; Bradley Raymond</director>
     <title>Mickey's Once Upon a Christmas</title>
     <title language="fr">Mickey : Il était une fois Noël</title>
@@ -1825,6 +2039,7 @@
   <movie>
     <date>2023-11-23</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Kevin Costner</director>
     <title>Dances with Wolves</title>
     <url>https://www.imdb.com/title/tt0099348/</url>
@@ -1835,6 +2050,7 @@
   <movie>
     <date>2023-11-21</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Milos Forman</director>
     <title>Amadeus</title>
     <url>https://www.imdb.com/title/tt0086879/</url>
@@ -1845,6 +2061,7 @@
   <movie>
     <date>2023-10-20</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ari Aster</director>
     <title>Hereditary</title>
     <url>https://www.imdb.com/title/tt7784604/</url>
@@ -1855,6 +2072,7 @@
   <movie>
     <date>2023-10-19</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Brad Bird</director>
     <title>The Iron Giant</title>
     <url>https://www.imdb.com/title/tt0129167/</url>
@@ -1865,6 +2083,7 @@
   <movie>
     <date>2023-10-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Brad Bird</director>
     <title>The Incredibles</title>
     <url>https://www.imdb.com/title/tt0317705/</url>
@@ -1875,6 +2094,7 @@
   <movie>
     <date>2023-10-16</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Park Chan-wook</director>
     <title>Ah-ga-ssi</title>
     <title language="en">The Handmaiden</title>
@@ -1886,6 +2106,7 @@
   <movie>
     <date>2023-09-28</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Yann Samuell</director>
     <title>Jeux d'enfants</title>
     <url>https://www.imdb.com/title/tt0364517/</url>
@@ -1896,6 +2117,7 @@
   <movie>
     <date>2023-09-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>T.J. Gnanavel</director>
     <title>Jai Bhim</title>
     <url>https://www.imdb.com/title/tt15097216/</url>
@@ -1906,6 +2128,7 @@
   <movie>
     <date>2023-09-09</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Wes Anderson</director>
     <title>Asteroid City</title>
     <url>https://www.imdb.com/title/tt14230388/</url>
@@ -1916,6 +2139,7 @@
   <movie>
     <date>2023-09-06</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Joaquim Dos Santos, Kemp Powers &amp; Justin K. Thompson</director>
     <title>Spider-Man: Across the Spider-Verse</title>
     <url>https://www.imdb.com/title/tt9362722/</url>
@@ -1926,6 +2150,8 @@
   <movie>
     <date>2023-08-27</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Hayao Miyazaki</director>
     <title>Gake no ue no Ponyo</title>
     <title language="fr">Ponyo sur la falaise</title>
@@ -1938,6 +2164,7 @@
   <movie>
     <date>2023-07-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Çagan Irmak</director>
     <title>Babam ve Oglum</title>
     <title language="en">My Father and My Son</title>
@@ -1949,6 +2176,7 @@
   <movie>
     <date>2023-07-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Leigh Whannell</director>
     <title>The Invisible Man</title>
     <url>https://www.imdb.com/title/tt1051906/</url>
@@ -1959,6 +2187,7 @@
   <movie>
     <date>2023-06-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Louis C.K.</director>
     <title>Fourth of July</title>
     <url>https://www.imdb.com/title/tt20851874/</url>
@@ -1969,6 +2198,7 @@
   <movie>
     <date>2023-06-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Robert Wise</director>
     <title>The Sound of Music</title>
     <url>https://www.imdb.com/title/tt0059742/</url>
@@ -1979,6 +2209,7 @@
   <movie>
     <date>2023-06-22</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Alejandro G. Iñárritu</director>
     <title>Amores Perros</title>
     <url>https://www.imdb.com/title/tt0245712/</url>
@@ -1989,6 +2220,8 @@
   <movie>
     <date>2023-06-18</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
     <director>Ron Clements &amp; John Musker</director>
     <title>Aladdin</title>
     <version>fr</version>
@@ -2000,6 +2233,7 @@
   <movie>
     <date>2023-05-30</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Mathieu Kassovitz</director>
     <title>La haine</title>
     <url>https://www.imdb.com/title/tt0113247/</url>
@@ -2010,6 +2244,7 @@
   <movie>
     <date>2023-05-28</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Andrew Niccol</director>
     <title>Gattaca</title>
     <url>https://www.imdb.com/title/tt0119177/</url>
@@ -2020,6 +2255,7 @@
   <movie>
     <date>2023-05-27</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Lasse Hallström</director>
     <title>Hachi: A Dog's Tale</title>
     <url>https://www.imdb.com/title/tt1028532/</url>
@@ -2030,6 +2266,7 @@
   <movie>
     <date>2023-05-11</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>James Mangold</director>
     <title>Logan</title>
     <url>https://www.imdb.com/title/tt3315342/</url>
@@ -2040,6 +2277,8 @@
   <movie>
     <date>2023-05-07</date>
     <theater>Les Mutin.e.s, Lausanne</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Max Lang &amp; Daniel Snaddon</director>
     <title>The Snail and the Whale</title>
     <title language="fr">La Baleine et l'Escargote</title>
@@ -2052,6 +2291,8 @@
   <movie>
     <date>2023-05-07</date>
     <theater>Les Mutin.e.s, Lausanne</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Aliona Baranova</director>
     <title>Lístek</title>
     <title language="en">Lístek</title>
@@ -2063,6 +2304,7 @@
   <movie>
     <date>2023-04-11</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Fede Alvarez</director>
     <title>Don't Breathe</title>
     <url>https://www.imdb.com/title/tt4160708/</url>
@@ -2073,6 +2315,7 @@
   <movie>
     <date>2023-04-10</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Franklin J. Schaffner</director>
     <title>Planet of the Apes</title>
     <url>https://www.imdb.com/title/tt0063442/</url>
@@ -2083,6 +2326,7 @@
   <movie>
     <date>2023-04-06</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Tom McCarthy</director>
     <title>Spotlight</title>
     <url>https://www.imdb.com/title/tt1895587/</url>
@@ -2093,6 +2337,7 @@
   <movie>
     <date>2023-04-01</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Ron Howard</director>
     <title>Rush</title>
     <url>https://www.imdb.com/title/tt1979320/</url>
@@ -2103,6 +2348,7 @@
   <movie>
     <date>2023-03-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Terry George</director>
     <title>Hotel Rwanda</title>
     <url>https://www.imdb.com/title/tt0395169/</url>
@@ -2113,6 +2359,8 @@
   <movie>
     <date>2023-03-18</date>
     <theater>Cinéma Bel-Air, Yverdon</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Gottfried Mentor</director>
     <title>Lämmer</title>
     <url>https://www.imdb.com/title/tt3770036/</url>
@@ -2123,6 +2371,8 @@
   <movie>
     <date>2023-03-18</date>
     <theater>Cinéma Bel-Air, Yverdon</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Ana Chubinidze</director>
     <title>Le Petit Bonhomme de poche</title>
     <url>https://www.imdb.com/title/tt7070358/</url>
@@ -2133,6 +2383,8 @@
   <movie>
     <date>2023-03-18</date>
     <theater>Cinéma Bel-Air, Yverdon</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Yulia Aronova</director>
     <title>Eskimo</title>
     <rating>4.5</rating>
@@ -2142,6 +2394,8 @@
   <movie>
     <date>2023-03-18</date>
     <theater>Cinéma Bel-Air, Yverdon</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Sami Guellaï &amp; Mohamed Fadera</director>
     <title>Tulkou</title>
     <rating>4.75</rating>
@@ -2151,6 +2405,8 @@
   <movie>
     <date>2023-03-18</date>
     <theater>Cinéma Bel-Air, Yverdon</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Natalia Chernysheva</director>
     <title>Snežinka</title>
     <url>https://www.imdb.com/title/tt3327954/</url>
@@ -2161,6 +2417,8 @@
   <movie>
     <date>2023-03-18</date>
     <theater>Cinéma Bel-Air, Yverdon</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Sylvie Zijlmans</director>
     <title>Ik de jouwe, jij de mijne</title>
     <rating>4.0</rating>
@@ -2170,6 +2428,7 @@
   <movie>
     <date>2023-03-16</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>James Mangold</director>
     <title>Ford v Ferrari</title>
     <url>https://www.imdb.com/title/tt1950186/</url>
@@ -2180,6 +2439,7 @@
   <movie>
     <date>2023-03-09</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Mel Gibson</director>
     <title>Hacksaw Ridge</title>
     <url>https://www.imdb.com/title/tt2119532/</url>
@@ -2190,6 +2450,7 @@
   <movie>
     <date>2023-03-04</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Steve McQueen</director>
     <title>12 Years a Slave</title>
     <url>https://www.imdb.com/title/tt2024544/</url>
@@ -2200,6 +2461,7 @@
   <movie>
     <date>2023-02-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Gavin O'Connor</director>
     <title>Warrior</title>
     <url>https://www.imdb.com/title/tt1291584/</url>
@@ -2210,6 +2472,7 @@
   <movie>
     <date>2023-01-31</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Juan José Campanella</director>
     <title>El secreto de sus ojos</title>
     <title language="en">The Secret in Their Eyes</title>
@@ -2221,6 +2484,8 @@
   <movie>
     <date>2023-01-29</date>
     <theater>Cinéma d'Echallens, Echallens</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Cao Hamburger</director>
     <title>O Menino, a Favela e as Tampas de Panela</title>
     <title language="fr">Zézé</title>
@@ -2232,6 +2497,8 @@
   <movie>
     <date>2023-01-29</date>
     <theater>Cinéma d'Echallens, Echallens</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Per Carleson</director>
     <title>Kvinnokraft</title>
     <title language="en">Girl Power</title>
@@ -2243,6 +2510,8 @@
   <movie>
     <date>2023-01-29</date>
     <theater>Cinéma d'Echallens, Echallens</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Julia Ocker</director>
     <title>Zebra</title>
     <url>https://www.imdb.com/title/tt3769630/</url>
@@ -2253,6 +2522,8 @@
   <movie>
     <date>2023-01-29</date>
     <theater>Cinéma d'Echallens, Echallens</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Anna Kritskaya</director>
     <title>Dubak</title>
     <rating>4.25</rating>
@@ -2262,6 +2533,8 @@
   <movie>
     <date>2023-01-29</date>
     <theater>Cinéma d'Echallens, Echallens</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>André Leduc &amp; Bernard Longpré</director>
     <title>Monsieur Pointu</title>
     <url>https://www.imdb.com/title/tt0073402/</url>
@@ -2272,6 +2545,8 @@
   <movie>
     <date>2023-01-29</date>
     <theater>Cinéma d'Echallens, Echallens</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Borivoj Zeman &amp; Karel Zeman</director>
     <title>Vánocní sen</title>
     <title language="fr">Rêve de Noël</title>
@@ -2283,6 +2558,8 @@
   <movie>
     <date>2023-01-29</date>
     <theater>Cinéma d'Echallens, Echallens</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Auguste Lumière &amp; Louis Lumière</director>
     <title>Les Acrobates</title>
     <url>https://www.imdb.com/title/tt1188711/</url>
@@ -2293,6 +2570,7 @@
   <movie>
     <date>2023-01-12</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ron Howard</director>
     <title>A Beautiful Mind</title>
     <url>https://www.imdb.com/title/tt0268978/</url>
@@ -2303,6 +2581,7 @@
   <movie>
     <date>2023-01-02</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Mike Flanagan</director>
     <title>Doctor Sleep</title>
     <url>https://www.imdb.com/title/tt5606664/</url>
@@ -2313,6 +2592,7 @@
   <movie>
     <date>2022-12-30</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Danny Boyle</director>
     <title>28 Days Later</title>
     <url>https://www.imdb.com/title/tt0289043/</url>
@@ -2323,6 +2603,9 @@
   <movie>
     <date>2022-12-29</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>dad</with>
+    <with>mum</with>
     <director>Peter Weir</director>
     <title>The Truman Show</title>
     <version>fr</version>
@@ -2334,6 +2617,7 @@
   <movie>
     <date>2022-12-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Danny Boyle</director>
     <title>Sunshine</title>
     <url>https://www.imdb.com/title/tt0448134/</url>
@@ -2344,6 +2628,7 @@
   <movie>
     <date>2022-12-22</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Cameron Crowe</director>
     <title>Vanilla Sky</title>
     <url>https://www.imdb.com/title/tt0259711/</url>
@@ -2354,6 +2639,7 @@
   <movie>
     <date>2022-12-16</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Joseph Kosinski</director>
     <title>Top Gun: Maverick</title>
     <url>https://www.imdb.com/title/tt1745960/</url>
@@ -2364,6 +2650,7 @@
   <movie>
     <date>2022-11-23</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Gillo Pontecorvo</director>
     <title>La battaglia di Algeri</title>
     <title language="fr">La bataille d'Alger</title>
@@ -2375,6 +2662,7 @@
   <movie>
     <date>2022-11-12</date>
     <theater>Lux, Sion</theater>
+    <with>wife</with>
     <director>Lukas Dhont</director>
     <title>Close</title>
     <url>https://www.imdb.com/title/tt9660502/</url>
@@ -2385,6 +2673,8 @@
   <movie>
     <date>2022-11-05</date>
     <theater>Cinéma Bel-Air, Yverdon</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Julia Ocker</director>
     <title>Elephant</title>
     <rating>4.0</rating>
@@ -2394,6 +2684,8 @@
   <movie>
     <date>2022-11-05</date>
     <theater>Cinéma Bel-Air, Yverdon</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Roza Kolchagova</director>
     <title>Baba</title>
     <url>https://www.imdb.com/title/tt8207542/</url>
@@ -2404,6 +2696,8 @@
   <movie>
     <date>2022-11-05</date>
     <theater>Cinéma Bel-Air, Yverdon</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Lynn Gerlach &amp; Irmgard Walthert</director>
     <title>Mahlzeit</title>
     <title language="fr">Repas</title>
@@ -2415,6 +2709,8 @@
   <movie>
     <date>2022-11-05</date>
     <theater>Cinéma Bel-Air, Yverdon</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Frank Braun &amp; Claudius Gentinetta</director>
     <title>Die Seilbahn</title>
     <url>https://www.imdb.com/title/tt1233354/</url>
@@ -2425,6 +2721,8 @@
   <movie>
     <date>2022-11-05</date>
     <theater>Cinéma Bel-Air, Yverdon</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Marek Beneš</director>
     <title>Pat a Mat: Kopají bazén</title>
     <title language="fr">Pat et Mat: la piscine</title>
@@ -2436,6 +2734,8 @@
   <movie>
     <date>2022-11-05</date>
     <theater>Cinéma Bel-Air, Yverdon</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Johannes Weiland &amp; Uwe Heidschötter</director>
     <title>Der Kleine und das Biest</title>
     <title language="fr">Le Petit Garçon et le monstre</title>
@@ -2447,6 +2747,8 @@
   <movie>
     <date>2022-11-05</date>
     <theater>Cinéma Bel-Air, Yverdon</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Conor Finnegan</director>
     <title>Fluffy McCloud</title>
     <url>https://www.imdb.com/title/tt6959534/</url>
@@ -2457,6 +2759,7 @@
   <movie>
     <date>2022-10-28</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Douglas Trumbull</director>
     <title>Brainstorm</title>
     <url>https://www.imdb.com/title/tt0085271/</url>
@@ -2467,6 +2770,7 @@
   <movie>
     <date>2022-10-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Neil Marshall</director>
     <title>The Descent</title>
     <url>https://www.imdb.com/title/tt0435625/</url>
@@ -2477,6 +2781,7 @@
   <movie>
     <date>2022-10-16</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Percy Adlon</director>
     <title>Bagdad Café</title>
     <url>https://www.imdb.com/title/tt0095801/</url>
@@ -2487,6 +2792,7 @@
   <movie>
     <date>2022-10-15</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Stuart Rosenberg</director>
     <title>Cool Hand Luke</title>
     <url>https://www.imdb.com/title/tt0061512/</url>
@@ -2497,6 +2803,7 @@
   <movie>
     <date>2022-10-10</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>John Ford</director>
     <title>The Grapes of Wrath</title>
     <url>https://www.imdb.com/title/tt0032551/</url>
@@ -2507,6 +2814,7 @@
   <movie>
     <date>2022-10-05</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Oliver Stone</director>
     <title>Platoon</title>
     <url>https://www.imdb.com/title/tt0091763/</url>
@@ -2517,6 +2825,7 @@
   <movie>
     <date>2022-09-30</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>William Wyler</director>
     <title>The Best Years of Our Lives</title>
     <url>https://www.imdb.com/title/tt0036868/</url>
@@ -2527,6 +2836,7 @@
   <movie>
     <date>2022-09-23</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Jim Sheridan</director>
     <title>In the Name of the Father</title>
     <url>https://www.imdb.com/title/tt0107207/</url>
@@ -2537,6 +2847,7 @@
   <movie>
     <date>2022-09-12</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>John G. Avildsen</director>
     <title>Rocky</title>
     <url>https://www.imdb.com/title/tt0075148/</url>
@@ -2547,6 +2858,7 @@
   <movie>
     <date>2022-08-29</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Stanley Kramer</director>
     <title>Judgment at Nuremberg</title>
     <url>https://www.imdb.com/title/tt0055031/</url>
@@ -2557,6 +2869,7 @@
   <movie>
     <date>2022-08-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Damián Szifron</director>
     <title>Relatos salvajes</title>
     <url>https://www.imdb.com/title/tt3011894/</url>
@@ -2567,6 +2880,7 @@
   <movie>
     <date>2022-08-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>John Krasinski</director>
     <title>A Quiet Place Part II</title>
     <url>https://www.imdb.com/title/tt8332922/</url>
@@ -2577,6 +2891,7 @@
   <movie>
     <date>2022-08-13</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>John Krasinski</director>
     <title>A Quiet Place</title>
     <url>https://www.imdb.com/title/tt6644200/</url>
@@ -2587,6 +2902,7 @@
   <movie>
     <date>2022-07-22</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Michael Cimino</director>
     <title>The Deer Hunter</title>
     <url>https://www.imdb.com/title/tt0077416/</url>
@@ -2597,6 +2913,7 @@
   <movie>
     <date>2022-07-01</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Martin Scorsese</director>
     <title>Raging Bull</title>
     <url>https://www.imdb.com/title/tt0081398/</url>
@@ -2607,6 +2924,7 @@
   <movie>
     <date>2022-06-05</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Jon Watts</director>
     <title>Spider-Man: No Way Home</title>
     <url>https://www.imdb.com/title/tt10872600/</url>
@@ -2617,6 +2935,7 @@
   <movie>
     <date>2022-06-03</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Alfred Hitchcock</director>
     <title>Rebecca</title>
     <url>https://www.imdb.com/title/tt0032976/</url>
@@ -2627,6 +2946,7 @@
   <movie>
     <date>2022-05-24</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Dan Kwan &amp; Daniel Scheinert</director>
     <title>Everything Everywhere All at Once</title>
     <url>https://www.imdb.com/title/tt6710474/</url>
@@ -2637,6 +2957,7 @@
   <movie>
     <date>2022-05-20</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Carl Theodor Dreyer</director>
     <title>La passion de Jeanne d'Arc</title>
     <url>https://www.imdb.com/title/tt0019254/</url>
@@ -2647,6 +2968,7 @@
   <movie>
     <date>2022-05-07</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Satoshi Kon</director>
     <title>Millennium Actress</title>
     <title language="ja">Sennen joyû</title>
@@ -2658,6 +2980,7 @@
   <movie>
     <date>2022-04-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>George Miller</director>
     <title>Mad Max: Fury Road</title>
     <url>https://www.imdb.com/title/tt1392190/</url>
@@ -2668,6 +2991,7 @@
   <movie>
     <date>2022-04-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>William Wyler</director>
     <title>Ben-Hur</title>
     <url>https://www.imdb.com/title/tt0052618/</url>
@@ -2678,6 +3002,7 @@
   <movie>
     <date>2022-04-07</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Henri-Georges Clouzot</director>
     <title>Le salaire de la peur</title>
     <url>https://www.imdb.com/title/tt0046268/</url>
@@ -2688,6 +3013,7 @@
   <movie>
     <date>2022-04-02</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Denis Villeneuve</director>
     <title>Blade Runner 2049</title>
     <url>https://www.imdb.com/title/tt1856101/</url>
@@ -2698,6 +3024,7 @@
   <movie>
     <date>2022-03-25</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Bong Joon Ho</director>
     <title>Salinui chueok</title>
     <title language="en">Memories of Murder</title>
@@ -2709,6 +3036,7 @@
   <movie>
     <date>2022-03-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Lean</director>
     <title>The Bridge on the River Kwai</title>
     <url>https://www.imdb.com/title/tt0050212/</url>
@@ -2719,6 +3047,7 @@
   <movie>
     <date>2022-03-05</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ole Giæver &amp; Marte Vold</director>
     <title>Mot naturen</title>
     <title language="en">Out of Nature</title>
@@ -2730,6 +3059,7 @@
   <movie>
     <date>2022-02-23</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Lars von Trier</director>
     <title>Melancholia</title>
     <url>https://www.imdb.com/title/tt1527186/</url>
@@ -2740,6 +3070,7 @@
   <movie>
     <date>2022-02-22</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Thomas Kail</director>
     <title>Hamilton</title>
     <url>https://www.imdb.com/title/tt8503618/</url>
@@ -2750,6 +3081,7 @@
   <movie>
     <date>2022-02-11</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Danny Boyle</director>
     <title>Yesterday</title>
     <url>https://www.imdb.com/title/tt8079248/</url>
@@ -2760,6 +3092,7 @@
   <movie>
     <date>2022-02-09</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Frank Capra</director>
     <title>Mr. Smith Goes to Washington</title>
     <url>https://www.imdb.com/title/tt0031679/</url>
@@ -2770,6 +3103,7 @@
   <movie>
     <date>2022-02-04</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Denis Villeneuve</director>
     <title>Prisoners</title>
     <url>https://www.imdb.com/title/tt1392214/</url>
@@ -2780,6 +3114,7 @@
   <movie>
     <date>2022-01-28</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Alfred Hitchcock</director>
     <title>Dial M for Murder</title>
     <url>https://www.imdb.com/title/tt0046912/</url>
@@ -2790,6 +3125,7 @@
   <movie>
     <date>2022-01-22</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>John Sturges</director>
     <title>The Great Escape</title>
     <url>https://www.imdb.com/title/tt0057115/</url>
@@ -2800,6 +3136,7 @@
   <movie>
     <date>2022-01-09</date>
     <theater>Galeries, Lausanne</theater>
+    <with>son</with>
     <director>Katerina Vykhodseva</director>
     <title>Pirouette et le sapin de Noël</title>
     <url>https://www.imdb.com/title/tt9379380/</url>
@@ -2810,6 +3147,9 @@
   <movie>
     <date>2022-01-05</date>
     <theater home="true"/>
+    <with>wife</with>
+    <with>dad</with>
+    <with>mum</with>
     <director>Jean-Jacques Annaud</director>
     <title>The Name of the Rose</title>
     <url>https://www.imdb.com/title/tt0091605/</url>
@@ -2820,6 +3160,7 @@
   <movie>
     <date>2022-01-03</date>
     <theater>Lux, Sion</theater>
+    <with>wife</with>
     <director>Marie Amiguet &amp; Vincent Munier</director>
     <title>La panthère des neiges</title>
     <url>https://www.imdb.com/title/tt11937680/</url>
@@ -2830,6 +3171,7 @@
   <movie>
     <date>2021-12-20</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ingmar Bergman</director>
     <title>Höstsonaten</title>
     <title language="en">Autumn Sonata</title>
@@ -2841,6 +3183,7 @@
   <movie>
     <date>2021-12-11</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>François Truffaut</director>
     <title>Fahrenheit 451</title>
     <url>https://www.imdb.com/title/tt0060390/</url>
@@ -2851,6 +3194,7 @@
   <movie>
     <date>2021-12-01</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Elem Klimov</director>
     <title>Idi i smotri</title>
     <title language="en">Come and See</title>
@@ -2862,6 +3206,8 @@
   <movie>
     <date>2021-11-21</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
+    <with>son</with>
     <director>Isabelle Favez</director>
     <title>Zibilla</title>
     <url>https://www.imdb.com/title/tt11341136/</url>
@@ -2872,6 +3218,7 @@
   <movie>
     <date>2021-11-13</date>
     <theater>Casino, Martigny</theater>
+    <with>wife</with>
     <director>Wes Anderson</director>
     <title>The French Dispatch</title>
     <url>https://www.imdb.com/title/tt8847712/</url>
@@ -2882,6 +3229,7 @@
   <movie>
     <date>2021-10-28</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Michael Haneke</director>
     <title>Caché</title>
     <url>https://www.imdb.com/title/tt0387898/</url>
@@ -2892,6 +3240,7 @@
   <movie>
     <date>2021-10-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Richard Linklater</director>
     <title>Dazed and Confused</title>
     <url>https://www.imdb.com/title/tt0106677/</url>
@@ -2902,6 +3251,7 @@
   <movie>
     <date>2021-10-26</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Mike Judge</director>
     <title>Office Space</title>
     <url>https://www.imdb.com/title/tt0151804/</url>
@@ -2912,6 +3262,7 @@
   <movie>
     <date>2021-10-25</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Luis Buñuel</director>
     <title>Le charme discret de la bourgeoisie</title>
     <url>https://www.imdb.com/title/tt0068361/</url>
@@ -2922,6 +3273,7 @@
   <movie>
     <date>2021-10-24</date>
     <theater>Pathé Flon, Lausanne</theater>
+    <with>alone</with>
     <director>Denis Villeneuve</director>
     <title>Dune</title>
     <url>https://www.imdb.com/title/tt1160419/</url>
@@ -2932,6 +3284,7 @@
   <movie>
     <date>2021-10-23</date>
     <theater>Galeries, Lausanne</theater>
+    <with>alone</with>
     <director>Joachim Trier</director>
     <title>Verdens verste menneske</title>
     <title language="en">The Worst Person in the World</title>
@@ -2943,6 +3296,7 @@
   <movie>
     <date>2021-10-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Agnès Varda &amp; JR</director>
     <title>Visages, villages</title>
     <url>https://www.imdb.com/title/tt5598102/</url>
@@ -2953,6 +3307,7 @@
   <movie>
     <date>2021-10-19</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>John Hughes</director>
     <title>Ferris Bueller's Day Off</title>
     <url>https://www.imdb.com/title/tt0091042/</url>
@@ -2963,6 +3318,7 @@
   <movie>
     <date>2021-10-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ernst Lubitsch</director>
     <title>To Be or Not to Be</title>
     <url>https://www.imdb.com/title/tt0035446/</url>
@@ -2973,6 +3329,7 @@
   <movie>
     <date>2021-09-28</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Tomm Moore</director>
     <title>Song of the Sea</title>
     <url>https://www.imdb.com/title/tt1865505/</url>
@@ -2983,6 +3340,7 @@
   <movie>
     <date>2021-09-26</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Elia Kazan</director>
     <title>On the Waterfront</title>
     <url>https://www.imdb.com/title/tt0047296/</url>
@@ -2993,6 +3351,7 @@
   <movie>
     <date>2021-08-22</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Krzysztof Kieslowski</director>
     <title>Trois couleurs : Bleu</title>
     <url>https://www.imdb.com/title/tt0108394/</url>
@@ -3003,6 +3362,7 @@
   <movie>
     <date>2021-08-07</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Pierre-Paul Renders</director>
     <title>Thomas est amoureux</title>
     <url>https://www.imdb.com/title/tt0262826/</url>
@@ -3013,6 +3373,7 @@
   <movie>
     <date>2021-08-06</date>
     <theater>Galeries, Lausanne</theater>
+    <with>alone</with>
     <director>Chloé Zhao</director>
     <title>Nomadland</title>
     <url>https://www.imdb.com/title/tt9770150/</url>
@@ -3023,6 +3384,7 @@
   <movie>
     <date>2021-07-10</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Martin Scorsese</director>
     <title>Casino</title>
     <url>https://www.imdb.com/title/tt0112641/</url>
@@ -3033,6 +3395,7 @@
   <movie>
     <date>2021-06-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Akira Kurosawa</director>
     <title>Yojimbo</title>
     <url>https://www.imdb.com/title/tt0055630/</url>
@@ -3043,6 +3406,7 @@
   <movie>
     <date>2021-06-08</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Richard Linklater</director>
     <title>Before Midnight</title>
     <url>https://www.imdb.com/title/tt2209418/</url>
@@ -3053,6 +3417,7 @@
   <movie>
     <date>2021-06-04</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Richard Linklater</director>
     <title>Before Sunset</title>
     <url>https://www.imdb.com/title/tt0381681/</url>
@@ -3063,6 +3428,7 @@
   <movie>
     <date>2021-05-31</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Paul Thomas Anderson</director>
     <title>There Will Be Blood</title>
     <url>https://www.imdb.com/title/tt0469494/</url>
@@ -3073,6 +3439,7 @@
   <movie>
     <date>2021-05-23</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Florian Zeller</director>
     <title>The Father</title>
     <url>https://www.imdb.com/title/tt10272386/</url>
@@ -3083,6 +3450,7 @@
   <movie>
     <date>2021-05-22</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Stanley Kubrick</director>
     <title>Barry Lyndon</title>
     <url>https://www.imdb.com/title/tt0072684/</url>
@@ -3093,6 +3461,7 @@
   <movie>
     <date>2021-05-20</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Clint Eastwood</director>
     <title>Unforgiven</title>
     <url>https://www.imdb.com/title/tt0105695/</url>
@@ -3103,6 +3472,7 @@
   <movie>
     <date>2021-05-12</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Curtis Hanson</director>
     <title>L.A. Confidential</title>
     <url>https://www.imdb.com/title/tt0119488/</url>
@@ -3113,6 +3483,7 @@
   <movie>
     <date>2021-05-03</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Michael Mann</director>
     <title>Heat</title>
     <url>https://www.imdb.com/title/tt0113277/</url>
@@ -3123,6 +3494,7 @@
   <movie>
     <date>2021-04-24</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>John Huston</director>
     <title>The Treasure of the Sierra Madre</title>
     <url>https://www.imdb.com/title/tt0040897/</url>
@@ -3133,6 +3505,7 @@
   <movie>
     <date>2021-04-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Robert Eggers</director>
     <title>The Lighthouse</title>
     <url>https://www.imdb.com/title/tt7984734/</url>
@@ -3143,6 +3516,7 @@
   <movie>
     <date>2021-04-16</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Frank Capra</director>
     <title>It Happened One Night</title>
     <url>https://www.imdb.com/title/tt0025316/</url>
@@ -3153,6 +3527,7 @@
   <movie>
     <date>2021-04-07</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Steven Spielberg</director>
     <title>E.T. the Extra-Terrestrial</title>
     <url>https://www.imdb.com/title/tt0083866/</url>
@@ -3163,6 +3538,7 @@
   <movie>
     <date>2021-04-06</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Kar-Wai Wong</director>
     <title>In the Mood for Love</title>
     <url>https://www.imdb.com/title/tt0118694/</url>
@@ -3173,6 +3549,7 @@
   <movie>
     <date>2021-04-02</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>John McTiernan</director>
     <title>Die Hard</title>
     <url>https://www.imdb.com/title/tt0095016/</url>
@@ -3183,6 +3560,7 @@
   <movie>
     <date>2021-04-02</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Corina Schwingruber Ilić</director>
     <title>All Inclusive</title>
     <url>https://www.imdb.com/title/tt8958890/</url>
@@ -3193,6 +3571,7 @@
   <movie>
     <date>2021-03-24</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Andrei Tarkovsky</director>
     <title>Stalker</title>
     <url>https://www.imdb.com/title/tt0079944/</url>
@@ -3203,6 +3582,7 @@
   <movie>
     <date>2021-03-20</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Sergio Pablos &amp; Carlos Martínez López</director>
     <title>Klaus</title>
     <url>https://www.imdb.com/title/tt4729430/</url>
@@ -3213,6 +3593,7 @@
   <movie>
     <date>2021-03-11</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Majid Majidi</director>
     <title>Bacheha-Ye aseman</title>
     <title language="en">Children of Heaven</title>
@@ -3224,6 +3605,7 @@
   <movie>
     <date>2021-02-25</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Peter Farrelly</director>
     <title>Green Book</title>
     <url>https://www.imdb.com/title/tt6966692/</url>
@@ -3234,6 +3616,7 @@
   <movie>
     <date>2021-02-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>John Carpenter</director>
     <title>The Thing</title>
     <url>https://www.imdb.com/title/tt0084787/</url>
@@ -3244,6 +3627,7 @@
   <movie>
     <date>2021-02-11</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Satyajit Ray</director>
     <title>Pather Panchali</title>
     <url>https://www.imdb.com/title/tt0048473/</url>
@@ -3254,6 +3638,7 @@
   <movie>
     <date>2021-02-05</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Maja Gehrig</director>
     <title>Average Happiness</title>
     <url>https://www.imdb.com/title/tt10481922/</url>
@@ -3264,6 +3649,7 @@
   <movie>
     <date>2021-01-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Steven Spielberg</director>
     <title>Duel</title>
     <url>https://www.imdb.com/title/tt0067023/</url>
@@ -3274,6 +3660,7 @@
   <movie>
     <date>2021-01-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Akira Kurosawa</director>
     <title>Ran</title>
     <url>https://www.imdb.com/title/tt0089881/</url>
@@ -3284,6 +3671,7 @@
   <movie>
     <date>2021-01-02</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Pete Docter &amp; Kemp Powers</director>
     <title>Soul</title>
     <url>https://www.imdb.com/title/tt2948372/</url>
@@ -3294,6 +3682,7 @@
   <movie>
     <date>2020-12-28</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Michael Powell &amp; Emeric Pressburger</director>
     <title>The Red Shoes</title>
     <url>https://www.imdb.com/title/tt0040725/</url>
@@ -3304,6 +3693,7 @@
   <movie>
     <date>2020-12-15</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Chuck Jones</director>
     <title>Duck Amuck</title>
     <url>https://www.imdb.com/title/tt0045708/</url>
@@ -3314,6 +3704,7 @@
   <movie>
     <date>2020-12-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Guy Ritchie</director>
     <title>Lock, Stock and Two Smoking Barrels</title>
     <url>https://www.imdb.com/title/tt0120735/</url>
@@ -3324,6 +3715,7 @@
   <movie>
     <date>2020-12-03</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Lynch</director>
     <title>What Did Jack Do?</title>
     <url>https://www.imdb.com/title/tt11644096/</url>
@@ -3334,6 +3726,7 @@
   <movie>
     <date>2020-12-03</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Akira Kurosawa</director>
     <title>Tengoku to jigoku</title>
     <title language="en">High and Low</title>
@@ -3345,6 +3738,7 @@
   <movie>
     <date>2020-11-21</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Noah Baumbach</director>
     <title>Marriage Story</title>
     <url>https://www.imdb.com/title/tt7653254/</url>
@@ -3355,6 +3749,7 @@
   <movie>
     <date>2020-11-20</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Steven Spielberg</director>
     <title>Jaws</title>
     <url>https://www.imdb.com/title/tt0073195/</url>
@@ -3365,6 +3760,7 @@
   <movie>
     <date>2020-11-16</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Denis Villeneuve</director>
     <title>Incendies</title>
     <url>https://www.imdb.com/title/tt1255953/</url>
@@ -3375,6 +3771,7 @@
   <movie>
     <date>2020-10-30</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Francis Ford Coppola</director>
     <title>The Conversation</title>
     <url>https://www.imdb.com/title/tt0071360/</url>
@@ -3385,6 +3782,7 @@
   <movie>
     <date>2020-10-15</date>
     <theater>Galeries, Lausanne</theater>
+    <with>alone</with>
     <director>Nathan Grossman</director>
     <title>I Am Greta</title>
     <url>https://www.imdb.com/title/tt10394738/</url>
@@ -3395,6 +3793,7 @@
   <movie>
     <date>2020-10-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Don Hertzfeldt</director>
     <title>World of Tomorrow</title>
     <url>https://www.imdb.com/title/tt4171032/</url>
@@ -3405,6 +3804,7 @@
   <movie>
     <date>2020-10-12</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Don Hertzfeldt</director>
     <title>It's Such a Beautiful Day</title>
     <url>https://www.imdb.com/title/tt2396224/</url>
@@ -3415,6 +3815,7 @@
   <movie>
     <date>2020-10-10</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Sidney Lumet</director>
     <title>Network</title>
     <url>https://www.imdb.com/title/tt0074958/</url>
@@ -3425,6 +3826,7 @@
    <movie>
     <date>2020-09-30</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Steven Spielberg</director>
     <title>Jurassic Park</title>
     <url>https://www.imdb.com/title/tt0107290/</url>
@@ -3435,6 +3837,7 @@
   <movie>
     <date>2020-09-12</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Danny Boyle</director>
     <title>Trainspotting</title>
     <url>https://www.imdb.com/title/tt0117951/</url>
@@ -3445,6 +3848,7 @@
   <movie>
     <date>2020-08-22</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ingmar Bergman</director>
     <title>Persona</title>
     <url>https://www.imdb.com/title/tt0060827/</url>
@@ -3455,6 +3859,7 @@
   <movie>
     <date>2020-07-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Dziga Vertov</director>
     <title>Chelovek s kino-apparatom</title>
     <title language="en">Man with a Movie Camera</title>
@@ -3466,6 +3871,7 @@
   <movie>
     <date>2020-06-29</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Vince Gilligan</director>
     <title>El Camino: A Breaking Bad Movie</title>
     <url>https://www.imdb.com/title/tt9243946/</url>
@@ -3476,6 +3882,7 @@
   <movie>
     <date>2020-06-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Buster Keaton</director>
     <title>Sherlock Jr.</title>
     <url>https://www.imdb.com/title/tt0015324/</url>
@@ -3486,6 +3893,7 @@
   <movie>
     <date>2020-06-20</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Nora Fingscheidt</director>
     <title>Systemsprenger</title>
     <title language="fr">Benni</title>
@@ -3497,6 +3905,7 @@
   <movie>
     <date>2020-06-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Richard Linklater</director>
     <title>Waking Life</title>
     <url>https://www.imdb.com/title/tt0243017/</url>
@@ -3507,6 +3916,7 @@
   <movie>
     <date>2020-05-30</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Naoko Yamada</director>
     <title>A Silent Voice</title>
     <title language="ja">Koe no katachi</title>
@@ -3518,6 +3928,7 @@
   <movie>
     <date>2020-05-19</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ingmar Bergman</director>
     <title>Wild Strawberries</title>
     <title language="sv">Smultronstället</title>
@@ -3529,6 +3940,7 @@
   <movie>
     <date>2020-04-29</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Marcel Carné</director>
     <title>Les Enfants du Paradis</title>
     <url>https://www.imdb.com/title/tt0037674/</url>
@@ -3539,6 +3951,7 @@
   <movie>
     <date>2020-04-09</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Louie Schwartzberg</director>
     <title>Fantastic Fungi</title>
     <url>https://www.imdb.com/title/tt8258074/</url>
@@ -3549,6 +3962,7 @@
   <movie>
     <date>2020-04-05</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Billy Wilder</director>
     <title>The Apartment</title>
     <url>https://www.imdb.com/title/tt0053604/</url>
@@ -3559,6 +3973,7 @@
   <movie>
     <date>2020-04-05</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Stanley Nelson</director>
     <title>Miles Davis: Birth of the Cool</title>
     <url>https://www.imdb.com/title/tt9358200/</url>
@@ -3569,6 +3984,7 @@
   <movie>
     <date>2020-03-31</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ingmar Bergman</director>
     <title>The Seventh Seal</title>
     <title language="sv">Det sjunde inseglet</title>
@@ -3580,6 +3996,7 @@
   <movie>
     <date>2020-03-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Yasujirô Ozu</director>
     <title>Tokyo Story</title>
     <title language="ja">Tôkyô monogatari</title>
@@ -3591,6 +4008,7 @@
   <movie>
     <date>2020-03-15</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Ivan Reitman</director>
     <title>Ghostbusters</title>
     <url>https://www.imdb.com/title/tt0087332/</url>
@@ -3601,6 +4019,7 @@
   <movie>
     <date>2020-03-07</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Victor Fleming, George Cukor, Mervyn LeRoy, Norman Taurog. Richard Thorpe &amp; King Vidor</director>
     <title>The Wizard of Oz</title>
     <url>https://www.imdb.com/title/tt0032138/</url>
@@ -3611,6 +4030,7 @@
   <movie>
     <date>2020-02-25</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Clyde Bruckman &amp; Buster Keaton</director>
     <title>The General</title>
     <url>https://www.imdb.com/title/tt0017925/</url>
@@ -3621,6 +4041,7 @@
   <movie>
     <date>2020-02-22</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Marielle Heller</director>
     <title>A Beautiful Day in the Neighborhood</title>
     <url>https://www.imdb.com/title/tt3224458/</url>
@@ -3631,6 +4052,7 @@
   <movie>
     <date>2020-02-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Akira Kurosawa</director>
     <title>Rashomon</title>
     <title language="ja">Rashômon</title>
@@ -3642,6 +4064,7 @@
   <movie>
     <date>2020-02-08</date>
     <theater>Pathé Flon, Lausanne</theater>
+    <with>wife</with>
     <director>Sam Mendes</director>
     <title>1917</title>
     <url>https://www.imdb.com/title/tt8579674/</url>
@@ -3652,6 +4075,7 @@
   <movie>
     <date>2020-02-07</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Joseph L. Mankiewicz</director>
     <title>All About Eve</title>
     <url>https://www.imdb.com/title/tt0042192/</url>
@@ -3662,6 +4086,7 @@
   <movie>
     <date>2020-01-26</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>John Ford</director>
     <title>The Searchers</title>
     <url>https://www.imdb.com/title/tt0049730/</url>
@@ -3672,6 +4097,7 @@
   <movie>
     <date>2020-01-25</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Billy Wilder</director>
     <title>Some Like It Hot</title>
     <url>https://www.imdb.com/title/tt0053291/</url>
@@ -3682,6 +4108,7 @@
   <movie>
     <date>2020-01-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Carol Reed</director>
     <title>The Third Man</title>
     <url>https://www.imdb.com/title/tt0041959/</url>
@@ -3692,6 +4119,7 @@
   <movie>
     <date>2020-01-11</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Steven Spielberg</director>
     <title>Indiana Jones and the Last Crusade</title>
     <url>https://www.imdb.com/title/tt0097576/</url>
@@ -3702,6 +4130,7 @@
   <movie>
     <date>2020-01-11</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Victor Fleming, George Cukor &amp; Sam Wood</director>
     <title>Gone with the Wind</title>
     <url>https://www.imdb.com/title/tt0031381/</url>
@@ -3712,6 +4141,7 @@
   <movie>
     <date>2019-12-28</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Nadine Labaki</director>
     <title>Capernaum</title>
     <url>https://www.imdb.com/title/tt8267604/</url>
@@ -3722,6 +4152,7 @@
   <movie>
     <date>2019-12-11</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Asghar Farhadi</director>
     <title>A Separation</title>
     <title language="fa">Jodaeiye Nader az Simin</title>
@@ -3733,6 +4164,7 @@
   <movie>
     <date>2019-11-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Akira Kurosawa</director>
     <title>Ikiru</title>
     <url>https://www.imdb.com/title/tt0044741/</url>
@@ -3743,6 +4175,7 @@
   <movie>
     <date>2019-11-16</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Steven Spielberg</director>
     <title>Indiana Jones and the Temple of Doom</title>
     <url>https://www.imdb.com/title/tt0087469/</url>
@@ -3753,6 +4186,7 @@
   <movie>
     <date>2019-11-13</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Sergio Leone</director>
     <title>For a Few Dollars More</title>
     <title language="it">Per qualche dollaro in più</title>
@@ -3764,6 +4198,7 @@
   <movie>
     <date>2019-11-08</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Bobbie Peers</director>
     <title>To Plant a Flag</title>
     <url>https://www.imdb.com/title/tt8908824/</url>
@@ -3774,6 +4209,7 @@
   <movie>
     <date>2019-10-26</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Charles Chaplin</director>
     <title>The Great Dictator</title>
     <url>https://www.imdb.com/title/tt0032553/</url>
@@ -3784,6 +4220,7 @@
   <movie>
     <date>2019-10-15</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ari Aster</director>
     <title>Midsommar</title>
     <url>https://www.imdb.com/title/tt8772262/</url>
@@ -3794,6 +4231,7 @@
   <movie>
     <date>2019-10-13</date>
     <theater>Pathé Flon, Lausanne</theater>
+    <with>wife</with>
     <director>Todd Phillips</director>
     <title>Joker</title>
     <url>https://www.imdb.com/title/tt7286456/</url>
@@ -3804,6 +4242,7 @@
   <movie>
     <date>2019-10-12</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Roberto Benigni</director>
     <title>Life Is Beautiful</title>
     <title language="it">La vita è bella</title>
@@ -3815,6 +4254,7 @@
   <movie>
     <date>2019-10-09</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Bong Joon Ho</director>
     <title>Parasite</title>
     <title language="ko">Gisaengchung</title>
@@ -3826,6 +4266,7 @@
   <movie>
     <date>2019-10-02</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Masaki Kobayashi</director>
     <title>Harakiri</title>
     <title language="ja">Seppuku</title>
@@ -3837,6 +4278,7 @@
   <movie>
     <date>2019-09-23</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Brian De Palma</director>
     <title>Scarface</title>
     <url>https://www.imdb.com/title/tt0086250/</url>
@@ -3847,6 +4289,7 @@
   <movie>
     <date>2019-09-05</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Guy Ritchie</director>
     <title>Snatch</title>
     <url>https://www.imdb.com/title/tt0208092/</url>
@@ -3857,6 +4300,7 @@
   <movie>
     <date>2019-08-28</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Anthony Russo &amp; Joe Russo</director>
     <title>Avengers: Endgame</title>
     <url>https://www.imdb.com/title/tt4154796/</url>
@@ -3867,6 +4311,7 @@
   <movie>
     <date>2019-08-19</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Nitesh Tiwari</director>
     <title>Dangal</title>
     <url>https://www.imdb.com/title/tt5074352/</url>
@@ -3877,6 +4322,7 @@
   <movie>
     <date>2019-08-17</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Stanley Kubrick</director>
     <title>Full Metal Jacket</title>
     <url>https://www.imdb.com/title/tt0093058/</url>
@@ -3887,6 +4333,7 @@
   <movie>
     <date>2019-08-16</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Thomas Vinterberg</director>
     <title>The Hunt</title>
     <title language="da">Jagten</title>
@@ -3898,6 +4345,7 @@
   <movie>
     <date>2019-08-06</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Gil Karni</director>
     <title>Trip of Compassion</title>
     <url>https://www.imdb.com/title/tt7155154/</url>
@@ -3908,6 +4356,7 @@
   <movie>
     <date>2019-06-08</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Sergio Leone</director>
     <title>Once Upon a Time in America</title>
     <url>https://www.imdb.com/title/tt0087843/</url>
@@ -3918,6 +4367,7 @@
   <movie>
     <date>2019-05-25</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Harold Ramis</director>
     <title>Groundhog Day</title>
     <url>https://www.imdb.com/title/tt0107048/</url>
@@ -3928,6 +4378,7 @@
   <movie>
     <date>2019-05-18</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Quentin Tarantino</director>
     <title>Django Unchained</title>
     <url>https://www.imdb.com/title/tt1853728/</url>
@@ -3938,6 +4389,7 @@
   <movie>
     <date>2019-05-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ridley Scott</director>
     <title>Gladiator</title>
     <url>https://www.imdb.com/title/tt0172495/</url>
@@ -3948,6 +4400,7 @@
   <movie>
     <date>2019-04-27</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Quentin Tarantino &amp; Eli Roth</director>
     <title>Inglourious Basterds</title>
     <url>https://www.imdb.com/title/tt0361748/</url>
@@ -3958,6 +4411,7 @@
   <movie>
     <date>2019-04-26</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Mel Gibson</director>
     <title>Braveheart</title>
     <url>https://www.imdb.com/title/tt0112573/</url>
@@ -3968,6 +4422,7 @@
   <movie>
     <date>2019-04-15</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Jean-Pierre Jeunet</director>
     <title>Le fabuleux destin d'Amélie Poulain</title>
     <url>https://www.imdb.com/title/tt0211915/</url>
@@ -3978,6 +4433,7 @@
   <movie>
     <date>2019-04-13</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Aamir Khan &amp; Amole Gupte</director>
     <title>Like Stars on Earth</title>
     <url>https://www.imdb.com/title/tt0986264/</url>
@@ -3988,6 +4444,7 @@
   <movie>
     <date>2019-04-08</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Sam Mendes</director>
     <title>American Beauty</title>
     <url>https://www.imdb.com/title/tt0169547/</url>
@@ -3998,6 +4455,7 @@
   <movie>
     <date>2019-04-06</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Bob Persichetti, Peter Ramsey &amp; Rodney Rothman</director>
     <title>Spider-Man: Into the Spider-Verse</title>
     <url>https://www.imdb.com/title/tt4633694/</url>
@@ -4008,6 +4466,7 @@
   <movie>
     <date>2019-03-31</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Fritz Lang</director>
     <title>M</title>
     <url>https://www.imdb.com/title/tt0022100/</url>
@@ -4018,6 +4477,7 @@
   <movie>
     <date>2019-03-27</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Stanley Kubrick</director>
     <title>2001: A Space Odyssey</title>
     <url>https://www.imdb.com/title/tt0062622/</url>
@@ -4028,6 +4488,7 @@
   <movie>
     <date>2019-03-19</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Anthony Russo &amp; Joe Russo</director>
     <title>Avengers: Infinity War</title>
     <url>https://www.imdb.com/title/tt4154756/</url>
@@ -4038,6 +4499,7 @@
   <movie>
     <date>2019-03-13</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>James Cameron</director>
     <title>Aliens</title>
     <url>https://www.imdb.com/title/tt0090605/</url>
@@ -4048,6 +4510,7 @@
   <movie>
     <date>2019-03-07</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Christopher Nolan</director>
     <title>The Dark Knight Rises</title>
     <url>https://www.imdb.com/title/tt1345836/</url>
@@ -4058,6 +4521,7 @@
   <movie>
     <date>2019-03-03</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Rajkumar Hirani</director>
     <title>3 Idiots</title>
     <url>https://www.imdb.com/title/tt1187043/</url>
@@ -4068,6 +4532,7 @@
   <movie>
     <date>2019-02-28</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Chan-wook Park</director>
     <title>Oldboy</title>
     <url>https://www.imdb.com/title/tt0364569/</url>
@@ -4078,6 +4543,7 @@
   <movie>
     <date>2019-02-25</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>George Roy Hill</director>
     <title>The Sting</title>
     <url>https://www.imdb.com/title/tt0070735/</url>
@@ -4088,6 +4554,7 @@
   <movie>
     <date>2019-02-22</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Yorgos Lanthimos</director>
     <title>The Favourite</title>
     <url>https://www.imdb.com/title/tt5083738/</url>
@@ -4098,6 +4565,7 @@
   <movie>
     <date>2019-02-18</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Lean</director>
     <title>Lawrence of Arabia</title>
     <url>https://www.imdb.com/title/tt0056172/</url>
@@ -4108,6 +4576,7 @@
   <movie>
     <date>2019-02-02</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Steven Spielberg</director>
     <title>Saving Private Ryan</title>
     <url>https://www.imdb.com/title/tt0120815/</url>
@@ -4118,6 +4587,7 @@
   <movie>
     <date>2019-01-28</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Stanley Donen &amp; Gene Kelly</director>
     <title>Singin' in the Rain</title>
     <url>https://www.imdb.com/title/tt0045152/</url>
@@ -4128,6 +4598,7 @@
   <movie>
     <date>2019-01-26</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Frank Darabont</director>
     <title>The Green Mile</title>
     <url>https://www.imdb.com/title/tt0120689/</url>
@@ -4138,6 +4609,7 @@
   <movie>
     <date>2019-01-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Vittorio De Sica</director>
     <title>Bicycle Thieves</title>
     <title language="it">Ladri di biciclette</title>
@@ -4149,6 +4621,7 @@
   <movie>
     <date>2019-01-12</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Lynch</director>
     <title>Eraserhead</title>
     <url>https://www.imdb.com/title/tt0074486/</url>
@@ -4159,6 +4632,7 @@
   <movie>
     <date>2019-01-03</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Lynch</director>
     <title>The Cowboy and the Frenchman</title>
     <url>https://www.imdb.com/title/tt0190327/</url>
@@ -4169,6 +4643,7 @@
   <movie>
     <date>2019-01-03</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Lynch</director>
     <title>The Straight Story</title>
     <url>https://www.imdb.com/title/tt0166896/</url>
@@ -4179,6 +4654,7 @@
   <movie>
     <date>2018-12-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Lynch</director>
     <title>Lost Highway</title>
     <url>https://www.imdb.com/title/tt0116922/</url>
@@ -4189,6 +4665,7 @@
   <movie>
     <date>2018-12-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Lynch</director>
     <title>Blue Velvet</title>
     <url>https://www.imdb.com/title/tt0090756/</url>
@@ -4199,6 +4676,7 @@
   <movie>
     <date>2018-12-05</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Stanley Kubrick</director>
     <title>A Clockwork Orange</title>
     <url>https://www.imdb.com/title/tt0066921/</url>
@@ -4209,6 +4687,7 @@
   <movie>
     <date>2018-12-02</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Harley Cokeliss</director>
     <title>The Glitterball</title>
     <url>https://www.imdb.com/title/tt0192075/</url>
@@ -4219,6 +4698,7 @@
   <movie>
     <date>2018-11-21</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Robert Mulligan</director>
     <title>To Kill a Mockingbird</title>
     <url>https://www.imdb.com/title/tt0056592/</url>
@@ -4229,6 +4709,7 @@
   <movie>
     <date>2018-11-12</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Billy Wilder</director>
     <title>Double Indemnity</title>
     <url>https://www.imdb.com/title/tt0036775/</url>
@@ -4239,6 +4720,7 @@
   <movie>
     <date>2018-10-30</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Terry Gilliam &amp; Terry Jones</director>
     <title>Monty Python and the Holy Grail</title>
     <url>https://www.imdb.com/title/tt0071853/</url>
@@ -4249,6 +4731,7 @@
   <movie>
     <date>2018-10-23</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Billy Wilder</director>
     <title>Sunset Boulevard</title>
     <url>https://www.imdb.com/title/tt0043014/</url>
@@ -4259,6 +4742,7 @@
   <movie>
     <date>2018-10-01</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Billy Wilder</director>
     <title>Witness for the Prosecution</title>
     <url>https://www.imdb.com/title/tt0051201/</url>
@@ -4269,6 +4753,7 @@
   <movie>
     <date>2018-09-23</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Wolfgang Petersen</director>
     <title>Das Boot</title>
     <url>https://www.imdb.com/title/tt0082096/</url>
@@ -4279,6 +4764,7 @@
   <movie>
     <date>2018-08-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Martin Scorsese</director>
     <title>Taxi Driver</title>
     <url>https://www.imdb.com/title/tt0075314/</url>
@@ -4289,6 +4775,7 @@
   <movie>
     <date>2018-08-14</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Ridley Scott</director>
     <title>Blade Runner</title>
     <url>https://www.imdb.com/title/tt0083658/</url>
@@ -4299,6 +4786,7 @@
   <movie>
     <date>2018-08-08</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Alfred Hitchcock</director>
     <title>North by Northwest</title>
     <url>https://www.imdb.com/title/tt0053125/</url>
@@ -4309,6 +4797,7 @@
   <movie>
     <date>2018-07-26</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Stanley Kubrick</director>
     <title>Paths of Glory</title>
     <url>https://www.imdb.com/title/tt0050825/</url>
@@ -4319,6 +4808,7 @@
   <movie>
     <date>2018-07-19</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Giuseppe Tornatore</director>
     <title>Nuovo Cinema Paradiso</title>
     <url>https://www.imdb.com/title/tt0095765/</url>
@@ -4329,6 +4819,7 @@
   <movie>
     <date>2018-07-06</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Orson Welles</director>
     <title>Citizen Kane</title>
     <url>https://www.imdb.com/title/tt0033467/</url>
@@ -4339,6 +4830,7 @@
   <movie>
     <date>2018-06-30</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>David Fincher</director>
     <title>Se7en</title>
     <url>https://www.imdb.com/title/tt0114369/</url>
@@ -4349,6 +4841,7 @@
   <movie>
     <date>2018-06-26</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Alfred Hitchcock</director>
     <title>Vertigo</title>
     <url>https://www.imdb.com/title/tt0052357/</url>
@@ -4359,6 +4852,7 @@
   <movie>
     <date>2018-05-04</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Michel Gondry</director>
     <title>Eternal Sunshine of the Spotless Mind</title>
     <url>https://www.imdb.com/title/tt0338013/</url>
@@ -4369,6 +4863,7 @@
   <movie>
     <date>2018-04-29</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Jonathan Demme</director>
     <title>The Silence of the Lambs</title>
     <url>https://www.imdb.com/title/tt0102926/</url>
@@ -4379,6 +4874,7 @@
   <movie>
     <date>2018-04-21</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Wes Anderson</director>
     <title>Isle of Dogs</title>
     <url>https://www.imdb.com/title/tt5104604/</url>
@@ -4389,6 +4885,7 @@
   <movie>
     <date>2018-04-20</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Darren Aronofsky</director>
     <title>Requiem for a Dream</title>
     <url>https://www.imdb.com/title/tt0180093/</url>
@@ -4399,6 +4896,7 @@
   <movie>
     <date>2018-04-07</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Isao Takahata</director>
     <title>Only Yesterday</title>
     <title language="ja">Omohide poro poro</title>
@@ -4410,6 +4908,7 @@
   <movie>
     <date>2018-03-30</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Greta Gerwig</director>
     <title>Lady Bird</title>
     <url>https://www.imdb.com/title/tt4925292/</url>
@@ -4420,6 +4919,7 @@
   <movie>
     <date>2018-03-23</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Lee Unkrich</director>
     <title>Toy Story 3</title>
     <url>https://www.imdb.com/title/tt0435761/</url>
@@ -4430,6 +4930,7 @@
   <movie>
     <date>2018-03-18</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Luca Guadagnino</director>
     <title>Call Me by Your Name</title>
     <url>https://www.imdb.com/title/tt5726616/</url>
@@ -4440,6 +4941,7 @@
   <movie>
     <date>2018-03-18</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Pablo Martín Torrado</director>
     <title>El amor ciego</title>
     <url>https://www.imdb.com/title/tt7525998/</url>
@@ -4450,6 +4952,7 @@
   <movie>
     <date>2018-03-17</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Yoshifumi Kondô</director>
     <title>Whisper of the Heart</title>
     <title language="ja">Mimi wo sumaseba</title>
@@ -4462,6 +4965,7 @@
   <movie>
     <date>2018-03-03</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Isao Takahata</director>
     <title>The Tale of the Princess Kaguya</title>
     <title language="ja">Kaguyahime no monogatari</title>
@@ -4473,6 +4977,7 @@
   <movie>
     <date>2018-03-02</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Charles Chaplin</director>
     <title>Modern Times</title>
     <url>https://www.imdb.com/title/tt0027977/</url>
@@ -4483,6 +4988,7 @@
   <movie>
     <date>2018-02-26</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Charles Chaplin</director>
     <title>City Lights</title>
     <url>https://www.imdb.com/title/tt0021749/</url>
@@ -4493,6 +4999,7 @@
   <movie>
     <date>2018-02-25</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>John Lasseter, Ash Brannon &amp; Lee Unkrich</director>
     <title>Toy Story 2</title>
     <url>https://www.imdb.com/title/tt0120363/</url>
@@ -4503,6 +5010,7 @@
   <movie>
     <date>2018-02-25</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Martin McDonagh</director>
     <title>Three Billboards Outside Ebbing, Missouri</title>
     <url>https://www.imdb.com/title/tt5027774/</url>
@@ -4513,6 +5021,7 @@
   <movie>
     <date>2018-02-24</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>John Lasseter</director>
     <title>Toy Story</title>
     <url>https://www.imdb.com/title/tt0114709/</url>
@@ -4523,6 +5032,7 @@
   <movie>
     <date>2018-02-20</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Wim Wenders</director>
     <title>Paris, Texas</title>
     <url>https://www.imdb.com/title/tt0087884/</url>
@@ -4533,6 +5043,7 @@
   <movie>
     <date>2018-02-11</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Makoto Shinkai</director>
     <title>Your Name</title>
     <title language="ja">Kimi no na wa</title>
@@ -4544,6 +5055,7 @@
   <movie>
     <date>2018-02-10</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Richard Linklater</director>
     <title>Before Sunrise</title>
     <url>https://www.imdb.com/title/tt0112471/</url>
@@ -4554,6 +5066,7 @@
   <movie>
     <date>2018-01-20</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Roger Allers &amp; Rob Minkoff</director>
     <title>The Lion King</title>
     <url>https://www.imdb.com/title/tt0110357/</url>
@@ -4564,6 +5077,7 @@
   <movie>
     <date>2018-01-19</date>
     <theater home="true"/>
+    <with>alone</with>
     <director>Francis Ford Coppola</director>
     <title>Apocalypse Now</title>
     <url>https://www.imdb.com/title/tt0078788/</url>
@@ -4574,6 +5088,7 @@
   <movie>
     <date>2018-01-13</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Adam Elliot</director>
     <title>Mary and Max</title>
     <url>https://www.imdb.com/title/tt0978762/</url>
