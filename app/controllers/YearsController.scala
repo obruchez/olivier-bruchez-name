@@ -100,6 +100,9 @@ class YearsController @Inject() (implicit
       } yield {
         def voteCount(year: Int): Int = votes.dayCountsByYear.getOrElse(year, 0)
 
+        // "?with=1" adds who the movies were seen with: in the data, but not said by default
+        val withCompany = request.getQueryString("with").isDefined
+
         val blogRow =
           row(
             Sitemap.blog,
@@ -123,7 +126,7 @@ class YearsController @Inject() (implicit
                 row(
                   page,
                   s"${page.url}#$year",
-                  YearlyReview.figure(items.getOrElse(page, Seq()), year)
+                  YearlyReview.figure(items.getOrElse(page, Seq()), year, withCompany)
                 )
               }
               // The blog and the votes are not lists: they close the last group
@@ -139,7 +142,8 @@ class YearsController @Inject() (implicit
             YearlyReview.years,
             groups,
             OtherFigures(numbers.numbers, year),
-            post(posts.listItems, year)
+            post(posts.listItems, year),
+            query = if (withCompany) "?with=1" else ""
           )
         )
       }

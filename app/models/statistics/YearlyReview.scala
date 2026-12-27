@@ -53,8 +53,10 @@ object YearlyReview {
 
   /** @param items
     *   all the entries of a list, most recent first, with their addresses
+    * @param withCompany
+    *   also says who the movies were seen with
     */
-  def figure(items: Seq[ListItem], year: Int): YearFigure = {
+  def figure(items: Seq[ListItem], year: Int, withCompany: Boolean = false): YearFigure = {
     // Oldest first: the order in which the year went
     val ofYear = itemsOfYear(items, year).reverse
     YearFigure(
@@ -64,7 +66,7 @@ object YearlyReview {
         itemsOfYear(items, _).size,
         firstYear = items.filterNot(_.next).flatMap(_.date.year).minOption
       ),
-      notes = notes(ofYear),
+      notes = notes(ofYear, withCompany),
       bests = bests(ofYear)
     )
   }
@@ -143,7 +145,7 @@ object YearlyReview {
       case _            => org.jsoup.Jsoup.parse(item.shortRepresentation.htmlString).text()
     }
 
-  private def notes(ofYear: Seq[ListItem]): Seq[String] = {
+  private def notes(ofYear: Seq[ListItem], withCompany: Boolean): Seq[String] = {
     val movies = ofYear.collect { case movie: Movie => movie }
     val concerts = ofYear.collect { case concert: Concert => concert }
     val plays = ofYear.collect { case play: Play => play }
@@ -152,6 +154,7 @@ object YearlyReview {
     Seq(
       Option(movies).filter(_.nonEmpty).flatMap(moviePlaces),
       Option(movies).filter(_.nonEmpty).flatMap(movieDirectors),
+      Option(movies).filter(_ => withCompany).flatMap(movieCompany),
       Option(concerts).filter(_.nonEmpty).map(concertPlaces),
       Option(plays).filter(_.nonEmpty).flatMap(musicals),
       Option(trips)
@@ -188,6 +191,23 @@ object YearlyReview {
       }
 
     Option(mostSeen.mkString(", ")).filter(_.nonEmpty)
+  }
+
+  // "39 alone, 14 with wife and son, 7 with wife": said only on request, and for a year with tags
+  private def movieCompany(movies: Seq[Movie]): Option[String] = {
+    val companies = byCount(movies.filter(_.company.nonEmpty).map { movie =>
+      movie.company match {
+        case Seq("alone") => "alone"
+        case Seq(one)     => s"with $one"
+        case init :+ last => s"with ${init.mkString(", ")} and $last"
+      }
+    }).map { case (company, count) => s"$count $company" }
+    val unknown = movies.count(_.company.isEmpty)
+
+    Option(
+      (companies ++ Option(unknown).filter(_ > 0).map(count => s"$count not known")).mkString(", ")
+    )
+      .filter(_ => companies.nonEmpty)
   }
 
   // "Cully Jazz Festival (4), Geneva (3)": the festival when there is one, the city otherwise

@@ -24,6 +24,8 @@ case class Movie(
     rating: Option[Double],
     comments: Option[HtmlContent],
     url: Option[URL],
+    // Who the movie was seen with ("wife", "son"), or "alone": in the data, not shown in the list
+    company: Seq[String] = Seq(),
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
@@ -64,7 +66,8 @@ object Movie {
         Option((rootNode \\ "version").text.trim).filter(_.nonEmpty).map(Locale.forLanguageTag(_)),
       rating = Parsing.ratingFromString((rootNode \\ "rating").text),
       comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption),
-      url = Option((rootNode \\ "url").text.trim).filter(_.nonEmpty).map(Url.parse)
+      url = Option((rootNode \\ "url").text.trim).filter(_.nonEmpty).map(Url.parse),
+      company = (rootNode \ "with").map(_.text.trim).filter(_.nonEmpty)
     )
   }
 }
