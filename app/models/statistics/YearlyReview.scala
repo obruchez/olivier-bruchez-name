@@ -41,6 +41,11 @@ object YearlyReview {
   private val MinimumBestRating = 5.0 - 1
   private val MaximumBestCount = 3
   private val MinimumMoviesByDirector = 3
+  private val MaximumGenreCount = 3
+  // Always counted, even when it is not one of the most seen genres
+  private val AnimationGenre = "Animation"
+  // A length, not a genre
+  private val IgnoredGenres = Set("Short")
 
   def currentYear: Int = (new LocalDate).getYear
 
@@ -154,6 +159,7 @@ object YearlyReview {
     Seq(
       Option(movies).filter(_.nonEmpty).flatMap(moviePlaces),
       Option(movies).filter(_.nonEmpty).flatMap(movieDirectors),
+      Option(movies).filter(_.nonEmpty).flatMap(movieGenres),
       Option(movies).filter(_ => withCompany).flatMap(movieCompany),
       Option(concerts).filter(_.nonEmpty).map(concertPlaces),
       Option(plays).filter(_.nonEmpty).flatMap(musicals),
@@ -191,6 +197,17 @@ object YearlyReview {
       }
 
     Option(mostSeen.mkString(", ")).filter(_.nonEmpty)
+  }
+
+  // "Drama (36), Comedy (29), Adventure (13), Animation (9)": the most seen genres, then animation.
+  // A movie has up to three genres, so the counts add up to more than the movies of the year.
+  private def movieGenres(movies: Seq[Movie]): Option[String] = {
+    val genres = byCount(movies.flatMap(_.genres).filterNot(IgnoredGenres.contains))
+    val mostSeen = genres.take(MaximumGenreCount)
+    val animation = genres.filter(_._1 == AnimationGenre).filterNot(mostSeen.contains)
+
+    Option((mostSeen ++ animation).map { case (genre, count) => s"$genre ($count)" }.mkString(", "))
+      .filter(_.nonEmpty)
   }
 
   // "39 alone, 14 with wife and son, 7 with wife": said only on request, and for a year with tags

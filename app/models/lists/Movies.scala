@@ -26,6 +26,8 @@ case class Movie(
     url: Option[URL],
     // Who the movie was seen with ("wife", "son"), or "alone": in the data, not shown in the list
     company: Seq[String] = Seq(),
+    // The genres of IMDb ("Animation", "Sci-Fi"): in the data, not shown in the list
+    genres: Seq[String] = Seq(),
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
@@ -67,7 +69,8 @@ object Movie {
       rating = Parsing.ratingFromString((rootNode \\ "rating").text),
       comments = Parsing.commentsFromNodeChildren((rootNode \\ "comments").headOption),
       url = Option((rootNode \\ "url").text.trim).filter(_.nonEmpty).map(Url.parse),
-      company = (rootNode \ "with").map(_.text.trim).filter(_.nonEmpty)
+      company = (rootNode \ "with").map(_.text.trim).filter(_.nonEmpty),
+      genres = (rootNode \ "genre").map(_.text.trim).filter(_.nonEmpty)
     )
   }
 }
