@@ -14,6 +14,13 @@ case object Home extends SpecialLocation("Home")
 
 case class Title(title: String, locale: Locale)
 
+/** The rank a movie had in the IMDb top 250 when it was seen.
+  *
+  * @param url
+  *   the capture of the list at the Wayback Machine that the rank was read from
+  */
+case class Top250(rank: Int, url: Option[String])
+
 case class Movie(
     override val date: Partial,
     theater: Either[String, SpecialLocation],
@@ -28,8 +35,7 @@ case class Movie(
     company: Seq[String] = Seq(),
     // The genres of IMDb ("Animation", "Sci-Fi"): in the data, not shown in the list
     genres: Seq[String] = Seq(),
-    // The rank in the IMDb top 250 when the movie was seen: in the data, not shown in the list
-    top250: Option[Int] = None,
+    top250: Option[Top250] = None,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
@@ -73,7 +79,9 @@ object Movie {
       url = Option((rootNode \\ "url").text.trim).filter(_.nonEmpty).map(Url.parse),
       company = (rootNode \ "with").map(_.text.trim).filter(_.nonEmpty),
       genres = (rootNode \ "genre").map(_.text.trim).filter(_.nonEmpty),
-      top250 = (rootNode \ "top250").headOption.flatMap(_.text.trim.toIntOption)
+      top250 = (rootNode \ "top250").headOption.flatMap { node =>
+        node.text.trim.toIntOption.map(Top250(_, Option((node \@ "url").trim).filter(_.nonEmpty)))
+      }
     )
   }
 }

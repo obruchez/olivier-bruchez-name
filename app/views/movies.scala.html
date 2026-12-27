@@ -13,8 +13,20 @@
   parts.headOption.map(_.capitalize).toSeq ++ parts.drop(1)
 }
 
+@* The rank in the IMDb top 250 when I saw the movie, with a link to the list as it was then *@
+@top250(movie: Movie) = {
+  @movie.top250.map { top250 =>
+    @defining(s"No. ${top250.rank} in the IMDb top 250 when I saw it") { hint =>
+      @top250.url match {
+        case Some(url) => { <a class="rating-note" href="@url" title="@hint">IMDb top 250 · #@top250.rank</a> }
+        case None => { <span class="rating-note" title="@hint">IMDb top 250 · #@top250.rank</span> }
+      }
+    }
+  }
+}
+
 @item(movie: Movie) = {
-  @entry(movie, movie.rating, movie.comments) {
+  @entry(movie, movie.rating, movie.comments, ratingNote = top250(movie)) {
     @movie.url match {
       case Some(url) => { <a href="@url.toString">@movie.title</a> }
       case None => { @movie.title }

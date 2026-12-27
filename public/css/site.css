@@ -956,6 +956,24 @@ blockquote {
   color: var(--muted);
 }
 
+/* Under my rating: how others rank the item ("IMDb top 250 · #12") */
+.rating-note {
+  display: block;
+  /* The line of the stars is as tall as a line of text: the note comes closer to them */
+  margin-top: -0.2rem;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  line-height: 1.2;
+  color: var(--muted);
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+a.rating-note:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
 /* ---------- Dated lists (home feed, blog) ---------- */
 
 .dated-list {
