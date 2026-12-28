@@ -13,4 +13,4 @@ Sometimes, I am still afraid of being seen as a "killjoy", as a person who spend
 
 In the end, I like to think that I practice a kind of "peaceful activism". Admittedly, I still have a lot of progress to make, in particular when I debate orally about questions that are sensitive or that are close to my heart (politics, religion, morality, etc.), but I firmly intend to improve. And to change the world, in my own way, as each of us has the power to do: with a little more reason.
 
-**Update (October 3, 2012).** Good news: ["Diffamation des religions : échec de l’Egypte à l’ONU"](http://www.rue89.com/2012/10/01/diffamation-des-religions-comment-le-forcing-egyptien-echoue-devant-lonu-235771). The subject may nevertheless reappear in 2013.
+**Update (October 3, 2012).** Good news: ["Diffamation des religions : échec de l'Egypte à l'ONU"](http://www.rue89.com/2012/10/01/diffamation-des-religions-comment-le-forcing-egyptien-echoue-devant-lonu-235771). The subject may nevertheless reappear in 2013.

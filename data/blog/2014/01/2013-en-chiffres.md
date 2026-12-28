@@ -18,7 +18,7 @@ En 2013, donc, j'ai :
 - eu 5 rhumes (+1)
 - découvert et regardé régulièrement 1 série télévisée (-1)
 - publié 1128 [tweets](https://twitter.com/obruchez) (+297)
-- fait 5 [voyages](http://olivier.bruchez.name/trips) à l’étranger (+2)
+- fait 5 [voyages](http://olivier.bruchez.name/trips) à l'étranger (+2)
 
 Un point sur mes résolutions pour 2013 :
 

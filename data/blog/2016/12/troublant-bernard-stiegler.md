@@ -4,15 +4,15 @@ Je me retrouve un peu "frustré" au terme de cette lecture. Stiegler a un langua
 
 Sur le fond, donc, son discours rejoint a priori le mien.
 
-Je cite : "L’emploi a donc progressivement fait disparaître le travail, depuis un siècle et demi, avec les différentes étapes de la prolétarisation des travailleurs, puis des consommateurs, et maintenant, cet emploi est lui-même en train de disparaître, suite à la généralisation de l’automatisation dans tous les secteurs de l’économie…"
+Je cite : "L'emploi a donc progressivement fait disparaître le travail, depuis un siècle et demi, avec les différentes étapes de la prolétarisation des travailleurs, puis des consommateurs, et maintenant, cet emploi est lui-même en train de disparaître, suite à la généralisation de l'automatisation dans tous les secteurs de l'économie..."
 
-Plus loin : "La robotisation ne peut que nuire à l’emploi, et il n’est pas vrai que les emplois créés par la production des robots compenseront ceux détruits par ces mêmes robots."
+Plus loin : "La robotisation ne peut que nuire à l'emploi, et il n'est pas vrai que les emplois créés par la production des robots compenseront ceux détruits par ces mêmes robots."
 
 A priori toujours, j'adhère donc à son discours, qui, on pourrait le penser naïvement, rejoint [celui de Ray Kurzweil](/blog/2006/09/la-singularit-est-proche-et-alors), par exemple.
 
-Mais Stiegler semble rejeter les conclusions ultimes de Kurzweil, qui évoquent des scénarios de science-fiction : "[...] je crois qu’à l’époque des études digitales, des spéculations « post-humanistes » et du storytelling transhumaniste (libertarien de droite et extrêmement dangereux), il faut en repenser de part en part les conditions de possibilité [...]".
+Mais Stiegler semble rejeter les conclusions ultimes de Kurzweil, qui évoquent des scénarios de science-fiction : "[...] je crois qu'à l'époque des études digitales, des spéculations « post-humanistes » et du storytelling transhumaniste (libertarien de droite et extrêmement dangereux), il faut en repenser de part en part les conditions de possibilité [...]".
 
-Au-delà de la forme, le discours de Stiegler est aussi affaibli par le fait que, lorsque Kurzweil passe des centaines de pages à justifier le fait que les machines vont nous remplacer, Stiegler n'explique à nulle part dans son livre comment il arrive à la conclusion que nous allons devoir faire face à une "automatisation dans tous les secteurs de l’économie". Il ne parle à aucun moment de l'histoire de l'informatique, de l'intelligence artificielle, du *deep learning*, des succès récents dans ce domaine, etc.
+Au-delà de la forme, le discours de Stiegler est aussi affaibli par le fait que, lorsque Kurzweil passe des centaines de pages à justifier le fait que les machines vont nous remplacer, Stiegler n'explique à nulle part dans son livre comment il arrive à la conclusion que nous allons devoir faire face à une "automatisation dans tous les secteurs de l'économie". Il ne parle à aucun moment de l'histoire de l'informatique, de l'intelligence artificielle, du *deep learning*, des succès récents dans ce domaine, etc.
 
 On dirait que sa conclusion est plus le résultat d'une observation de la société, une sorte d'extrapolation "évidente", implicite, alors que celle de Kurzweil est issue d'une analyse plus rigoureuse, celle d'un ingénieur, qui ne peut s'empêcher d'enchaîner les graphes.
 

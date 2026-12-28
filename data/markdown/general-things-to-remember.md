@@ -37,11 +37,11 @@
 * Palestine : région géographique (bien définie) ou région politique (controversée)
 * [Autorité palestinienne](https://fr.wikipedia.org/wiki/Autorit%C3%A9_palestinienne) : entité gouvernementale représentant les habitants arabes de [Cisjordanie](https://fr.wikipedia.org/wiki/Cisjordanie) et de la [bande de Gaza](https://fr.wikipedia.org/wiki/Bande_de_Gaza)
 * conflit ayant une dimension nationaliste (Israël/Palestine) et religieuse (juifs/musulmans)
-* activiste principal/connu côté Palestine : [Yasser Arafat](https://fr.wikipedia.org/wiki/Yasser_Arafat) (1929-2004), à la tête de l’OLP ([Organisation de libération de la Palestine](https://fr.wikipedia.org/wiki/Organisation_de_lib%C3%A9ration_de_la_Palestine)) de 1969 à 2004, [Président de l'Autorité palestinienne](https://fr.wikipedia.org/wiki/Pr%C3%A9sident_de_l%27%C3%89tat_de_Palestine) de 1996 à 2004
+* activiste principal/connu côté Palestine : [Yasser Arafat](https://fr.wikipedia.org/wiki/Yasser_Arafat) (1929-2004), à la tête de l'OLP ([Organisation de libération de la Palestine](https://fr.wikipedia.org/wiki/Organisation_de_lib%C3%A9ration_de_la_Palestine)) de 1969 à 2004, [Président de l'Autorité palestinienne](https://fr.wikipedia.org/wiki/Pr%C3%A9sident_de_l%27%C3%89tat_de_Palestine) de 1996 à 2004
 * OLP composé de : [Fatah](https://fr.wikipedia.org/wiki/Fatah), FPLP ([Front populaire de libération de la Palestine](https://fr.wikipedia.org/wiki/Front_populaire_de_lib%C3%A9ration_de_la_Palestine)), FDLP ([Front démocratique pour la libération de la Palestine](https://fr.wikipedia.org/wiki/Front_d%C3%A9mocratique_pour_la_lib%C3%A9ration_de_la_Palestine)), etc.
-* [accords d’Oslo](https://fr.wikipedia.org/wiki/Accords_d%27Oslo) (1993) : tentative de processus de paix ; acteurs : Yitzhak Rabin (premier ministre israélien), Bill Clinton et Yasser Arafat
+* [accords d'Oslo](https://fr.wikipedia.org/wiki/Accords_d%27Oslo) (1993) : tentative de processus de paix ; acteurs : Yitzhak Rabin (premier ministre israélien), Bill Clinton et Yasser Arafat
 * organisations politiques palestiniennes opposées : [Hamas](https://fr.wikipedia.org/wiki/Hamas) et [Fatah](https://fr.wikipedia.org/wiki/Fatah) ([accord en 2014](https://fr.wikipedia.org/wiki/Gouvernement_palestinien_d%27union_nationale_de_2014))
-* [Jérusalem](https://fr.wikipedia.org/wiki/J%C3%A9rusalem) : partagée entre Jérusalem-Ouest (Israël) et [Jérusalem-Est](https://fr.wikipedia.org/wiki/J%C3%A9rusalem-Est) (annexé par la Jordanie entre 1949 et 1967, occupé par Israël, revendiqué par la Palestine comme capitale) ; statut de capitale d’Israël [presque pas reconnu par la communauté internationale](https://fr.wikipedia.org/wiki/Isra%C3%ABl#Position_des_institutions_internationales) (diplomatie installée à Tel-Aviv), à part par les Etats-Unis
+* [Jérusalem](https://fr.wikipedia.org/wiki/J%C3%A9rusalem) : partagée entre Jérusalem-Ouest (Israël) et [Jérusalem-Est](https://fr.wikipedia.org/wiki/J%C3%A9rusalem-Est) (annexé par la Jordanie entre 1949 et 1967, occupé par Israël, revendiqué par la Palestine comme capitale) ; statut de capitale d'Israël [presque pas reconnu par la communauté internationale](https://fr.wikipedia.org/wiki/Isra%C3%ABl#Position_des_institutions_internationales) (diplomatie installée à Tel-Aviv), à part par les Etats-Unis
 * voir aussi [Wikipedia](https://fr.wikipedia.org/wiki/Conflit_isra%C3%A9lo-palestinien)
 
 ## Earplugs
@@ -102,7 +102,7 @@ Selon Grevisse, par ordre décroissant de politesse : "plaît-il, pardon, commen
 
 ## Paul Graham (essais)
 
-* Organic Startup Ideas : bonnes idées de startup = solutions à des problèmes qu’ont les fondateurs ; pas besoin de développer l’idée jusqu’au bout ; développer le strict minimum pour répondre au besoin.
+* Organic Startup Ideas : bonnes idées de startup = solutions à des problèmes qu'ont les fondateurs ; pas besoin de développer l'idée jusqu'au bout ; développer le strict minimum pour répondre au besoin.
 
 ## Rasoir d'Occam
 
@@ -132,13 +132,13 @@ Selon Grevisse, par ordre décroissant de politesse : "plaît-il, pardon, commen
   * Things must be the way I want them to be, otherwise life will be intolerable.
   * My unhappiness is caused by things which are outside my control, so there is little I can do to feel any better.
   * I must worry about things that could be dangerous, unpleasant or frightening, otherwise they might happen.
-  * I can be happier by avoiding life’s difficulties, unpleasantness and responsibilities.
+  * I can be happier by avoiding life's difficulties, unpleasantness and responsibilities.
   * Everyone needs to depend on someone stronger than themselves.
   * Events in my past are the cause of my problems, and they continue to influence my feelings and behaviours now.
-  * I should become upset when other people have problems and feel unhappy when they’re sad.
-  * I shouldn’t have to feel discomfort and pain. I can’t stand them and must avoid them at all costs.
-  * Every problem should have an ideal solution, and it is intolerable when one can’t be found.
+  * I should become upset when other people have problems and feel unhappy when they're sad.
+  * I shouldn't have to feel discomfort and pain. I can't stand them and must avoid them at all costs.
+  * Every problem should have an ideal solution, and it is intolerable when one can't be found.
 
 ## Vichy (Régime de)
 
-Les Allemands, qui occupent d'abord le Nord et l'Ouest, et à partir du 11 novembre 1942, la métropole toute entière, laissent l'administration française sous l'autorité d'un gouvernement français installé à Vichy et dirigé par le maréchal **Pétain**, nommé président du Conseil par le président Albert Lebrun. Dès juin 1940, Pétain, met en œuvre une politique de **collaboration avec les Nazis**, se substitue au président de la République, qui, bien que n'ayant pas démissionné de son mandat, se retire de la fonction, puis s’autoproclame "chef de l’État français".
+Les Allemands, qui occupent d'abord le Nord et l'Ouest, et à partir du 11 novembre 1942, la métropole toute entière, laissent l'administration française sous l'autorité d'un gouvernement français installé à Vichy et dirigé par le maréchal **Pétain**, nommé président du Conseil par le président Albert Lebrun. Dès juin 1940, Pétain, met en œuvre une politique de **collaboration avec les Nazis**, se substitue au président de la République, qui, bien que n'ayant pas démissionné de son mandat, se retire de la fonction, puis s'autoproclame "chef de l'État français".

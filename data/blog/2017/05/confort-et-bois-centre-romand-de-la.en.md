@@ -67,7 +67,7 @@ Here is a detailed history of our misadventure:
 
 ## Information about the companies
 
-The store we dealt with in March 2014 was called Déco Maison. This store, located at rue de l’Industrie 12 in Etoy, closed its doors on November 22, 2014. Here is the state of the store's website when we ordered our sofa: [deco-maison.ch](https://web.archive.org/web/20140222211037/www.deco-maison.ch) (via archive.org).
+The store we dealt with in March 2014 was called Déco Maison. This store, located at rue de l'Industrie 12 in Etoy, closed its doors on November 22, 2014. Here is the state of the store's website when we ordered our sofa: [deco-maison.ch](https://web.archive.org/web/20140222211037/www.deco-maison.ch) (via archive.org).
 
 The Déco Maison store belonged to [the company C.B. Confort et Bois Sàrl, which has been registered in the commercial register of Valais](http://search.powernet.ch/webservices/net/HRG/HRG.asmx/getHRGHTML?chnr=CH-626.4.005.114-6&amt=626&toBeModified=0&validOnly=0&lang=2&sort=) since 2000.
 

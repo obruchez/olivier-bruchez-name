@@ -105,7 +105,7 @@ Voir aussi [1000 places to see before you die](http://1000places.com/).
 * [Morat](https://en.wikipedia.org/wiki/Murten)
 * [Oberhofen Castle](https://en.wikipedia.org/wiki/Oberhofen_Castle) (near Thun)
 * [Ticino](https://en.wikipedia.org/wiki/Ticino)
-* [Valais](https://en.wikipedia.org/wiki/Valais) (lots of places I've still not visited - example: ["Valais : Les p’tits coins de paradis"](http://www.hebdo.ch/valais___les_coins_de_paradis_112509_.html))
+* [Valais](https://en.wikipedia.org/wiki/Valais) (lots of places I've still not visited - example: ["Valais : Les p'tits coins de paradis"](http://www.hebdo.ch/valais___les_coins_de_paradis_112509_.html))
 * [Zermatt](https://en.wikipedia.org/wiki/Zermatt) / [Matterhorn](https://en.wikipedia.org/wiki/Matterhorn) (already visited, to visit again in the winter?)
 
 ## Themes

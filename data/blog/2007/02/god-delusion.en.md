@@ -27,7 +27,7 @@ The fifth chapter (*The roots of religion*) also particularly caught my attentio
 - Scott Atran, *In Gods We Trust* (2004)
 - Justin Barrett, *Why Would Anyone Believe in God?* (2004)
 - Sam Harris, *The End of Faith* (2005)
-- Paul Bloom, *Descartes’ Baby* (2005)
+- Paul Bloom, *Descartes' Baby* (2005)
 - Daniel Dennett, *Breaking the Spell* (2007)
 
 The sixth chapter (*The roots of morality: why are we good?*) shows that morality does not necessarily have its roots in religion. And that, as a result, atheists are not less "good" than believers, which a few studies easily show. The matter is more complex and, as for religion, one can explain the existence of almost universal moral "rules" from an evolutionary point of view. Here we see, once again, the reach of Darwin's theory. The seventh chapter, more anecdotal, drives the point home by showing that the Bible, to mention only that one, contains fine examples of immoral behavior. Including the New Testament, to a lesser extent. A quick search on the Web will make this clear quite fast. A few books mentioned in the sixth chapter:

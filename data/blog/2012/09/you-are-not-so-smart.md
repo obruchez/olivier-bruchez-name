@@ -24,7 +24,7 @@ THE TRUTH: Your opinions are the result of years of paying attention to informat
 
 THE MISCONCEPTION: After you learn something new, you remember how you were once ignorant or wrong.
 
-THE TRUTH: You often look back on the things you’ve just learned and assume you knew them or believed them all along.
+THE TRUTH: You often look back on the things you've just learned and assume you knew them or believed them all along.
 
 5\. [The Texas Sharpshooter Fallacy](http://en.wikipedia.org/wiki/Texas_sharpshooter_fallacy) ([youarenotsosmart.com](http://youarenotsosmart.com/2010/09/11/the-texas-sharpshooter-fallacy/))
 
@@ -34,7 +34,7 @@ THE TRUTH: You tend to ignore random chance when the results seem meaningful or 
 
 6\. [Procrastination](http://en.wikipedia.org/wiki/Procrastination) ([youarenotsosmart.com](http://youarenotsosmart.com/2010/10/27/procrastination/))
 
-THE MISCONCEPTION: You procrastinate because you are lazy and can’t manage your time well.
+THE MISCONCEPTION: You procrastinate because you are lazy and can't manage your time well.
 
 THE TRUTH: Procrastination is fueled by weakness in the face of impulse and a failure to think about thinking.
 
@@ -54,7 +54,7 @@ THE TRUTH: The origin of certain emotional states is unavailable to you, and whe
 
 THE MISCONCEPTION: With the advent of mass media, you understand how the world works based on statistics and facts culled from many examples.
 
-THE TRUTH: You are far more likely to believe something is commonplace if you can find just one example of it, and you are far less likely to believe in something you’ve never seen or heard of before.
+THE TRUTH: You are far more likely to believe something is commonplace if you can find just one example of it, and you are far less likely to believe in something you've never seen or heard of before.
 
 10\. [The Bystander Effect](http://en.wikipedia.org/wiki/Bystander_effect)
 
@@ -76,7 +76,7 @@ THE TRUTH: Coincidences are a routine part of life, even the seemingly miraculou
 
 13\. [Brand Loyalty](http://en.wikipedia.org/wiki/Brand_loyalty) ([youarenotsosmart.com](http://youarenotsosmart.com/2010/05/19/fanboyism-and-brand-loyalty/))
 
-THE MISCONCEPTION: You prefer the things you own over the things you don’t because you made rational choices when you bought them.
+THE MISCONCEPTION: You prefer the things you own over the things you don't because you made rational choices when you bought them.
 
 THE TRUTH: You prefer the things you own because you rationalize your past choices to protect your sense of self.
 
@@ -84,11 +84,11 @@ THE TRUTH: You prefer the things you own because you rationalize your past choic
 
 THE MISCONCEPTION: You are more concerned with the validity of information than the person delivering it.
 
-THE TRUTH: The status and credentials of an individual greatly influence your perception of that individual’s message.
+THE TRUTH: The status and credentials of an individual greatly influence your perception of that individual's message.
 
 15\. [The Argument from Ignorance](http://en.wikipedia.org/wiki/Argument_from_ignorance)
 
-THE MISCONCEPTION: When you can’t explain something, you focus on what you can prove.
+THE MISCONCEPTION: When you can't explain something, you focus on what you can prove.
 
 THE TRUTH: When you are unsure of something, you are more likely to accept strange explanations.
 
@@ -96,11 +96,11 @@ THE TRUTH: When you are unsure of something, you are more likely to accept stran
 
 THE MISCONCEPTION: When you argue, you try to stick to the facts.
 
-THE TRUTH: In any argument, anger will tempt you to reframe your opponent’s position.
+THE TRUTH: In any argument, anger will tempt you to reframe your opponent's position.
 
 17\. [The Ad Hominem Fallacy](http://en.wikipedia.org/wiki/Ad_hominem)
 
-THE MISCONCEPTION: If you can’t trust someone, you should ignore that person’s claims.
+THE MISCONCEPTION: If you can't trust someone, you should ignore that person's claims.
 
 THE TRUTH: What someone says and why they say it should be judged separately.
 
@@ -114,7 +114,7 @@ THE TRUTH: The beneficiaries of good fortune often do nothing to earn it, and ba
 
 THE MISCONCEPTION: We could create a system with no regulations where everyone would contribute to the good of society, everyone would benefit, and everyone would be happy.
 
-THE TRUTH: Without some form of regulation, slackers and cheaters will crash economic systems because people don’t want to feel like suckers.
+THE TRUTH: Without some form of regulation, slackers and cheaters will crash economic systems because people don't want to feel like suckers.
 
 20\. [The Ultimatum Game](http://en.wikipedia.org/wiki/Ultimatum_game)
 
@@ -152,9 +152,9 @@ THE MISCONCEPTION: You calculate what is risky or rewarding and always choose to
 
 THE TRUTH: You depend on emotions to tell you if something is good or bad, greatly overestimate rewards, and tend to stick to your first impressions.
 
-26\. [Dunbar’s Number](http://en.wikipedia.org/wiki/Dunbar%27s_number)
+26\. [Dunbar's Number](http://en.wikipedia.org/wiki/Dunbar%27s_number)
 
-THE MISCONCEPTION: There is a Rolodex in your mind with the names and faces of everyone you’ve ever known.
+THE MISCONCEPTION: There is a Rolodex in your mind with the names and faces of everyone you've ever known.
 
 THE TRUTH: You can maintain relationships and keep up with only around 150 people at once.
 
@@ -178,7 +178,7 @@ THE TRUTH: People devote little attention to you unless prompted to.
 
 30\. [The Third Person Effect](http://en.wikipedia.org/wiki/Third-person_effect)
 
-THE MISCONCEPTION: You believe your opinions and decisions are based on experience and facts, while those who disagree with you are falling for the lies and propaganda of sources you don’t trust.
+THE MISCONCEPTION: You believe your opinions and decisions are based on experience and facts, while those who disagree with you are falling for the lies and propaganda of sources you don't trust.
 
 THE TRUTH: Everyone believes the people they disagree with are gullible, and everyone thinks they are far less susceptible to persuasion than they truly are.
 
@@ -196,7 +196,7 @@ THE TRUTH: Memories are constructed anew each time from whatever information is 
 
 33\. [Conformity](http://en.wikipedia.org/wiki/Conformity)
 
-THE MISCONCEPTION: You are a strong individual who doesn’t conform unless forced to.
+THE MISCONCEPTION: You are a strong individual who doesn't conform unless forced to.
 
 THE TRUTH: It takes little more than an authority figure or social pressure to get you to obey, because conformity is a survival instinct.
 
@@ -210,7 +210,7 @@ THE TRUTH: Any time you quit something cold turkey, your brain will make a last-
 
 THE MISCONCEPTION: When you are joined by others in a task, you work harder and become more accomplished.
 
-THE TRUTH: Once part of a group, you tend to put in less effort because you know your work will be pooled together with others’.
+THE TRUTH: Once part of a group, you tend to put in less effort because you know your work will be pooled together with others'.
 
 36\. [The Illusion of Transparency](http://en.wikipedia.org/wiki/Illusion_of_transparency) ([youarenotsosmart.com](http://youarenotsosmart.com/2010/07/14/the-illusion-of-transparency/))
 
@@ -222,7 +222,7 @@ THE TRUTH: Your subjective experience is not observable, and you overestimate ho
 
 THE MISCONCEPTION: If you are in a bad situation, you will do whatever you can do to escape it.
 
-THE TRUTH: If you feel like you aren’t in control of your destiny, you will give up and accept whatever situation you are in.
+THE TRUTH: If you feel like you aren't in control of your destiny, you will give up and accept whatever situation you are in.
 
 38\. [Embodied Cognition](http://en.wikipedia.org/wiki/Embodied_cognition)
 
@@ -268,7 +268,7 @@ THE TRUTH: Unless you consciously keep tabs on your progress, you assume the way
 
 45\. [The Representativeness Heuristic](http://en.wikipedia.org/wiki/Representativeness_heuristic)
 
-THE MISCONCEPTION: Knowing a person’s history makes it easier to determine what sort of person they are.
+THE MISCONCEPTION: Knowing a person's history makes it easier to determine what sort of person they are.
 
 THE TRUTH: You jump to conclusions based on how representative a person seems to be of a preconceived character type. Your
 
@@ -286,6 +286,6 @@ THE TRUTH: You often believe you have control over outcomes that are either rand
 
 48\. [The Fundamental Attribution Error](http://en.wikipedia.org/wiki/Fundamental_attribution_error)
 
-THE MISCONCEPTION: Other people’s behavior is the reflection of their personality.
+THE MISCONCEPTION: Other people's behavior is the reflection of their personality.
 
-THE TRUTH: Other people’s behavior is more the result of the situation than their disposition.
+THE TRUTH: Other people's behavior is more the result of the situation than their disposition.

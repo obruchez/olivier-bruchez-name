@@ -1,7 +1,7 @@
 The following are my notes for the ["Learning How to Learn" Coursera course](https://www.coursera.org/learn/learning-how-to-learn):
 
 - pomodoro: to counter procrastination, do something, at least for some time, discomfort will then disappear ; then reward yourself
-- if you’re stuck: take a break, take a walk, daydream (i.e. alternate between focused and diffuse mode)
+- if you're stuck: take a break, take a walk, daydream (i.e. alternate between focused and diffuse mode)
 - spaced repetitions (i.e. avoid cramming)
 
 ![](/blog/images/2020/02/learning-how-to-learn-my-notes-1.png){width=480}
@@ -12,7 +12,7 @@ The following are my notes for the ["Learning How to Learn" Coursera course](htt
 - link between anxiety/depression and procrastination, perfectionism, fear of failure, habit, pain avoidance, etc.
 - creativity/problems: it helps to zoom in and zoom out to have different perspectives (i.e. look at details but also wonder “Why am I doing this?”, etc.) ; zooming out = consciously do what sleeping/walking/daydreaming does unconsciously
 - writing tips
-  - do not edit (i.e. re-read) while writing ⇒ hide what’s before what you’re writing
+  - do not edit (i.e. re-read) while writing ⇒ hide what's before what you're writing
   - do not outline (really ?)
   - try to be in diffuse mode (rather than focused mode) while writing the core of the text, then re-read (i.e. edit) yourself
 - practice + repetition ⇒ chunks of knowledge (me: “Chunks are little networks of information that gradually become units of knowledge through practice and repetition”)
@@ -45,7 +45,7 @@ The following are my notes for the ["Learning How to Learn" Coursera course](htt
   - the **belief** (we need to change our underlying beliefs to develop habits)
     - gain trust in your new system
 - tackling procrastination: process bit by bit, day after day
-- tip: focus on **process**, not **product** (e.g. aim for spending 20 minutes working, instead of finishing something) ⇒ it’s important to “just start” something (hence the effectiveness of pomodoro)
+- tip: focus on **process**, not **product** (e.g. aim for spending 20 minutes working, instead of finishing something) ⇒ it's important to “just start” something (hence the effectiveness of pomodoro)
 - tip: quiet space (or noise-cancelling headphones)
 - willpower: only needed to change your **reaction** to the **cue**
 - weekly/daily to-do lists
@@ -53,11 +53,11 @@ The following are my notes for the ["Learning How to Learn" Coursera course](htt
   - mix tasks with walks or chores ⇒ gives the brain the space it needs (diffuse mode)
   - important to have break times
   - having a quitting time (e.g. 5 PM) is good
-  - don’t be too unsettled by unexpected events, meetings, obligations, etc. (they’re part of life)
+  - don't be too unsettled by unexpected events, meetings, obligations, etc. (they're part of life)
   - starting by what you least want to do (at least for a while) might be a good idea
 - tip to learn: visualize things, use sounds as well (i.e. say things out loud)
 - tip to learn: use flash cards ⇒ interleave + spaced repetition (e.g. repeat something just going to bed)
-- learning “hacks” such as **visualizing** list items in a familiar place actually help “real learning” (i.e. it’s not only a quick hack to memorize lists)
+- learning “hacks” such as **visualizing** list items in a familiar place actually help “real learning” (i.e. it's not only a quick hack to memorize lists)
 - tip: **funny** visualizations are more efficient
 - memory = long term memory + working memory
 - use **groups/associations** (between numbers and familiar dates, for example)

@@ -26,7 +26,7 @@ En 2017, j'ai **lu 105 [articles](http://olivier.bruchez.name/articles#2017)**
 
 En 2017, j'ai **atteint 16 des 21 buts annuels que je m'étais fixés**
 
-> *Il s'agit principalement des buts que je reprends d'année en année, autour des thèmes suivants : culture, lecture, écriture, archivage personnel, programmation, méditation, sport, dons/ventes d’objets, etc. Sur les 5 buts que je n'ai pas atteints, je considère que 2 d'entre eux sont "presque atteints".*
+> *Il s'agit principalement des buts que je reprends d'année en année, autour des thèmes suivants : culture, lecture, écriture, archivage personnel, programmation, méditation, sport, dons/ventes d'objets, etc. Sur les 5 buts que je n'ai pas atteints, je considère que 2 d'entre eux sont "presque atteints".*
 
 > *J'avais essayé d'être un peu plus ambitieux avec [mes projets personnels de programmation / développement logiciel](https://github.com/obruchez), mais, comme cela est le cas depuis que j'ai commencé à exercer ma profession d'ingénieur logiciel, je trouve parfois difficile de me motiver à faire de la programmation pour le plaisir, alors que c'est une activité que je fais déjà professionnellement. Ce ne sont pas les idées de projets motivants qui manquent, pourtant. Il y a juste un équilibre subtil entre les projets professionnels et personnels, qui est difficile à atteindre.*
 

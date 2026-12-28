@@ -92,7 +92,7 @@ En 2012, cela a fait 10 ans que j'ai acheté ma voiture
 
 > *Une [Volkswagen Golf Mk4](http://en.wikipedia.org/wiki/Volkswagen_Golf_Mk4), qui s'approche bientôt des 220'000 km. Cela n'étonnera pas les gens qui me connaissent : je n'aime pas les voitures, l'entretien et les coûts qu'elles impliquent et j'attends impatiemment l'arrivée des [voitures complètement automatiques (i.e. sans conducteur)](/blog/2012/03/driverless-cars-and-speech-recognition).*
 
-En 2012, j'ai fait 3 [voyages](http://olivier.bruchez.name/trips) à l’étranger
+En 2012, j'ai fait 3 [voyages](http://olivier.bruchez.name/trips) à l'étranger
 
 > *Dont un voyage "pré-nuptial" en [Polynésie Française](http://www.flickr.com/photos/bruchez/collections/72157630131743770/). Contre 6 voyages en 2011 et 5 voyages en 2010. En 2013, nous allons retourner en Californie (famille) et aller pour la première fois à Fuerteventura (détente). Nous aimerions bien retourner à Berlin, une ville que nous affectionnons tout particulièrement. Pour la troisième ou quatrième année consécutive, notre excuse pour voyager sera à nouveau qu'il faut en profiter avant d'avoir des enfants. :)*
 

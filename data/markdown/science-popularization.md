@@ -29,7 +29,7 @@
 
 ## Neural networks (ANN)
 
-* [Tinker With a Neural Network Right Here in Your Browser. Don’t Worry, You Can’t Break It. We Promise.](http://playground.tensorflow.org/) (complete networks, really good!)
+* [Tinker With a Neural Network Right Here in Your Browser. Don't Worry, You Can't Break It. We Promise.](http://playground.tensorflow.org/) (complete networks, really good!)
 * [What Does a Neural Network Actually Do?](http://moalquraishi.wordpress.com/2014/05/25/what-does-a-neural-network-actually-do/)
 
 ## Pythagorean theorem
@@ -38,7 +38,7 @@
 
 ## Radio waves
 
-* [How Radio Waves Are Produced](https://www.youtube.com/watch?v=aAcDM2ypBfE) (video, with diagrams and texts, could be better but it’s a start)
+* [How Radio Waves Are Produced](https://www.youtube.com/watch?v=aAcDM2ypBfE) (video, with diagrams and texts, could be better but it's a start)
 * [How Radio works](https://www.youtube.com/watch?v=kifC0HsYRy4) (video, old TV show, explaining how an actual radio receiver works)
 
 ## General

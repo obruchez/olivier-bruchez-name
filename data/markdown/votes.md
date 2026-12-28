@@ -4,19 +4,19 @@ En Suisse, on ne plaisante pas avec la démocratie directe. :) J'essaie ici de d
 
 ## [Votation fédérale du 29 novembre 2026](https://www.admin.ch/fr/votation-populaire-du-29-novembre-2026)
 
-### Acceptez-vous l’arrêté fédéral du 19 juin 2026 sur le financement additionnel de l’AVS par le biais d’un relèvement de la TVA ?
+### Acceptez-vous l'arrêté fédéral du 19 juin 2026 sur le financement additionnel de l'AVS par le biais d'un relèvement de la TVA ?
 
 Oui. Résultat : non (55.20%).
 
 - Il manquera encore du financement, mais c'est un pas dans la bonne direction, qui ne prétérite pas les faibles revenus.
 
-### Acceptez-vous l’initiative populaire « Pour une limitation des feux d’artifice » ?
+### Acceptez-vous l'initiative populaire « Pour une limitation des feux d'artifice » ?
 
 Oui. Résultat : oui (59.76%).
 
 - Clairement une tradition dépassée, avec son lot de pollution environnementale (déchets, particules fines) et sonore.
 
-### Acceptez-vous l’initiative populaire « Oui à des impôts fédéraux équitables pour les couples mariés – Pour enfin en finir avec la discrimination du mariage ! » ?
+### Acceptez-vous l'initiative populaire « Oui à des impôts fédéraux équitables pour les couples mariés – Pour enfin en finir avec la discrimination du mariage ! » ?
 
 Non. Résultat : non (58.88%).
 
@@ -28,23 +28,23 @@ Non. Résultat : oui (54.30%).
 
 ## [Votation fédérale du 27 septembre 2026](https://www.admin.ch/fr/votation-populaire-du-27-septembre-2026)
 
-### Acceptez-vous l’initiative populaire « Sauvegarder la neutralité suisse (initiative sur la neutralité) » ?
+### Acceptez-vous l'initiative populaire « Sauvegarder la neutralité suisse (initiative sur la neutralité) » ?
 
 Non. Résultat : non (70.16%).
 
-### Acceptez-vous l’initiative populaire « Pour une alimentation sûre – grâce au renforcement de la production indigène durable, à davantage de denrées alimentaires végétales et à une eau potable propre (initiative sur l’alimentation) » ?
+### Acceptez-vous l'initiative populaire « Pour une alimentation sûre – grâce au renforcement de la production indigène durable, à davantage de denrées alimentaires végétales et à une eau potable propre (initiative sur l'alimentation) » ?
 
 Oui. Résultat : non (72.53%).
 
 ## [Votation cantonale (Vaud) du 27 septembre 2026](https://www.vd.ch/actualites/actualite/news/26643-resultats-finaux-de-la-votation-cantonale-du-27-septembre)
 
-### Acceptez-vous l’initiative populaire « Baisse d’impôts pour tous – Redonner du pouvoir d’achat à la classe moyenne » ?
+### Acceptez-vous l'initiative populaire « Baisse d'impôts pour tous – Redonner du pouvoir d'achat à la classe moyenne » ?
 
 Non. Résultat : oui (53.14%).
 
 ## [Votation fédérale du 14 juin 2026](https://www.admin.ch/fr/votation-populaire-du-14-juin-2026)
 
-### Acceptez-vous l’initiative populaire « Pas de Suisse à 10 millions ! (initiative pour la durabilité) » ?
+### Acceptez-vous l'initiative populaire « Pas de Suisse à 10 millions ! (initiative pour la durabilité) » ?
 
 Non. Résultat : non (54.79%).
 
@@ -54,31 +54,31 @@ Non. Résultat : oui (52.46%).
 
 ## [Votation fédérale du 8 mars 2026](https://www.admin.ch/fr/votation-populaire-du-8-mars-2026)
 
-### Acceptez-vous l’initiative populaire « Oui à une monnaie suisse libre et indépendante sous forme de pièces ou de billets  (l’argent liquide, c’est la liberté) » ?
+### Acceptez-vous l'initiative populaire « Oui à une monnaie suisse libre et indépendante sous forme de pièces ou de billets  (l'argent liquide, c'est la liberté) » ?
 
 Non. Résultat : non (54.39%).
 
-### Acceptez-vous l’initiative populaire « 200 francs, ça suffit ! (initiative SSR) » ?
+### Acceptez-vous l'initiative populaire « 200 francs, ça suffit ! (initiative SSR) » ?
 
 Non. Résultat : non (61.95%).
 
-### Acceptez-vous l’initiative populaire « Pour une politique énergétique et climatique équitable : investir pour la prospérité, le travail et l’environnement (initiative pour un fonds climat) » ?
+### Acceptez-vous l'initiative populaire « Pour une politique énergétique et climatique équitable : investir pour la prospérité, le travail et l'environnement (initiative pour un fonds climat) » ?
 
 Oui. Résultat : non (70.71%).
 
-### Acceptez-vous la loi fédérale du 20 juin 2025 sur l’imposition individuelle ?
+### Acceptez-vous la loi fédérale du 20 juin 2025 sur l'imposition individuelle ?
 
 Oui. Résultat : oui (54.26%).
 
 ## [Votation fédérale du 30 novembre 2025](https://www.bk.admin.ch/ch/f/pore/va/20251130/index.html)
 
-### Initiative populaire « Pour une suisse qui s’engage (initiative service citoyen) »
+### Initiative populaire « Pour une suisse qui s'engage (initiative service citoyen) »
 
 Oui. Résultat : non (84.15%).
 
 - Un très petit oui pour cette mauvaise initiative qui n'a aucune chance de passer. Je supporte l'idée derrière le projet.
 
-### Initiative populaire « Pour une politique climatique sociale financée de manière juste fiscalement (initiative pour l’avenir) »
+### Initiative populaire « Pour une politique climatique sociale financée de manière juste fiscalement (initiative pour l'avenir) »
 
 Oui. Résultat : non (78.28%).
 
@@ -104,7 +104,7 @@ Oui. Résultat : non (69.8%).
 
 ## [Votation fédérale du 24 novembre 2024](https://www.bk.admin.ch/ch/f/pore/va/20241124/index.html)
 
-### Acceptez-vous l’arrêté fédéral du 29 septembre 2023 sur l’étape d’aménagement 2023 des routes nationales ?
+### Acceptez-vous l'arrêté fédéral du 29 septembre 2023 sur l'étape d'aménagement 2023 des routes nationales ?
 
 Non. Résultat : non (52.7%).
 
@@ -116,13 +116,13 @@ Non. Résultat : non (51.6%).
 
 Non. Résultat : non (53.8%).
 
-### Acceptez-vous la modification du 22 décembre 2023 de la loi fédérale sur l’assurance-maladie (LAMal) (financement uniforme des prestations) ?
+### Acceptez-vous la modification du 22 décembre 2023 de la loi fédérale sur l'assurance-maladie (LAMal) (financement uniforme des prestations) ?
 
 Non. Résultat : oui (53.3%).
 
 ## [Votation fédérale du 22 septembre 2024](https://www.bk.admin.ch/ch/f/pore/va/20240922/index.html)
 
-### Initiative populaire «Pour l’avenir de notre nature et de notre paysage (Initiative biodiversité)»
+### Initiative populaire «Pour l'avenir de notre nature et de notre paysage (Initiative biodiversité)»
 
 Oui. Résultat : non (63.03%).
 
@@ -132,7 +132,7 @@ Non. Résultat : non (67.12%).
 
 ## [Votation fédérale du 9 juin 2024](https://www.bk.admin.ch/ch/f/pore/va/20240609/index.html)
 
-### Initiative populaire « Maximum 10% du revenu pour les primes d’assurance-maladie (initiative d’allègement des primes) »
+### Initiative populaire « Maximum 10% du revenu pour les primes d'assurance-maladie (initiative d'allègement des primes) »
 
 Oui. Résultat : non (55.47%).
 
@@ -140,59 +140,59 @@ Oui. Résultat : non (55.47%).
 
 Non. Résultat : non (62.77%).
 
-### Initiative populaire «Pour la liberté et l’intégrité physique»
+### Initiative populaire «Pour la liberté et l'intégrité physique»
 
 Non. Résultat : non (73.73%).
 
-### Loi fédérale relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables (modification de la loi sur l’énergie et de la loi sur l’approvisionnement en électricité)
+### Loi fédérale relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables (modification de la loi sur l'énergie et de la loi sur l'approvisionnement en électricité)
 
 Oui. Résultat : oui (68.72%).
 
 ## [Votation fédérale du 3 mars 2024](https://www.bk.admin.ch/ch/f/pore/va/20240303/index.html)
 
-### Acceptez-vous l’initiative populaire « Mieux vivre à la retraite (initiative pour une 13e rente AVS) » ?
+### Acceptez-vous l'initiative populaire « Mieux vivre à la retraite (initiative pour une 13e rente AVS) » ?
 
 Oui. Résultat : oui (58.24%).
 
-### Acceptez-vous l’initiative populaire « Pour une prévoyance vieillesse sûre et pérenne (initiative sur les rentes) » ?
+### Acceptez-vous l'initiative populaire « Pour une prévoyance vieillesse sûre et pérenne (initiative sur les rentes) » ?
 
 Non. Résultat : non (74.72%).
 
 ## [Votation fédérale du 18 juin 2023](https://www.admin.ch/fr/votation-populaire-du-18-juin-2023)
 
-### Acceptez-vous l’arrêté fédéral du 16 décembre 2022 sur une imposition particulière des grands groupes d’entreprises (mise en oeuvre du projet conjoint de l’OCDE et du G20 sur l’imposition des grands groupes d’entreprises) ?
+### Acceptez-vous l'arrêté fédéral du 16 décembre 2022 sur une imposition particulière des grands groupes d'entreprises (mise en oeuvre du projet conjoint de l'OCDE et du G20 sur l'imposition des grands groupes d'entreprises) ?
 
 Oui. Résultat : oui (78.5%)
 
-### Acceptez-vous la loi fédérale du 30 septembre 2022 sur les objectifs en matière de protection du climat, sur l’innovation et sur le renforcement de la sécurité énergétique (LCl) ? 
+### Acceptez-vous la loi fédérale du 30 septembre 2022 sur les objectifs en matière de protection du climat, sur l'innovation et sur le renforcement de la sécurité énergétique (LCl) ? 
 
 Oui. Résultat : oui (59.1%)
 
-### Acceptez-vous la modification du 16 décembre 2022 de la loi fédérale sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l’épidémie de COVID-19 (loi COVID-19) ?
+### Acceptez-vous la modification du 16 décembre 2022 de la loi fédérale sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (loi COVID-19) ?
 
 Oui. Résultat : oui (61.9%)
 
 ## [Votation fédérale du 25 septembre 2022](https://www.admin.ch/fr/votation-populaire-du-25-septembre-2022)
 
-### Acceptez-vous l’initiative populaire « Non à l’élevage intensif en Suisse (initiative sur l’élevage intensif) » ?
+### Acceptez-vous l'initiative populaire « Non à l'élevage intensif en Suisse (initiative sur l'élevage intensif) » ?
 
 Oui. Résultat : non (62.9%)
 
 - L'argument selon lequel la Suisse en fait déjà beaucoup est mauvais. Cela est peut-être vrai en comparaison internationale, mais la situation à l'étranger est mauvaise, de manière générale. La Suisse peut beaucoup mieux faire.
 
-### Acceptez-vous l’arrêté fédéral du 17 décembre 2021 sur le financement additionnel de l’AVS par le biais d’un relèvement de la TVA ?
+### Acceptez-vous l'arrêté fédéral du 17 décembre 2021 sur le financement additionnel de l'AVS par le biais d'un relèvement de la TVA ?
 
 Non. Résultat : oui (55.1%)
 
 - L'argument de l'inflation, touchant particulièrement les personnes à bas revenus, me semble particulièrement pertinent. Ce n'est pas le moment d'augmenter la TVA. D'autres sources de financements (visant surtout les personnes riches) sont possibles.
 
-### Acceptez-vous la modification du 17 décembre 2021 de la loi fédérale sur l’assurance-vieillesse et survivants (LAVS) (AVS 21) ?
+### Acceptez-vous la modification du 17 décembre 2021 de la loi fédérale sur l'assurance-vieillesse et survivants (LAVS) (AVS 21) ?
 
 Non. Résultat : oui (50.5%)
 
 - L'argument de l'inégalité salariale homme/femme me semble également pertinent. Une retraite au même âge paraît à première vue juste, mais, au vu de cette inégalité salariale, elle devient parfaitement injuste.
 
-### Acceptez-vous la modification du 17 décembre 2021 de la loi fédérale sur l’impôt anticipé (LIA) (Renforcement du marché des capitaux de tiers) ?
+### Acceptez-vous la modification du 17 décembre 2021 de la loi fédérale sur l'impôt anticipé (LIA) (Renforcement du marché des capitaux de tiers) ?
 
 Non. Résultat : non (52.0%)
 
@@ -204,14 +204,14 @@ Oui. Résultat : oui (58.4%)
 
 - La loi me semble raisonnable. Il est important d'encourager, même un tout petit peu, la culture suisse et européenne.
 
-### Acceptez-vous la modification du 1er octobre 2021 de la loi fédérale sur la transplantation d’organes, de tissus et de cellules (loi sur la transplantation) ?
+### Acceptez-vous la modification du 1er octobre 2021 de la loi fédérale sur la transplantation d'organes, de tissus et de cellules (loi sur la transplantation) ?
 
 Oui. Résultat : oui (60.2%)
 
 - L'argument principal du comité référendaire (celui de l'ignorance) me paraît particulièrement faible.
 - D'un point de vue éthique (i.e. si l'on cherche à diminuer la quantité globale de souffrance), le consentement présumé est clairement la meilleure solution.
 
-### Acceptez-vous l’arrêté fédéral du 1er octobre 2021 portant approbation et mise en oeuvre de l’échange de notes entre la Suisse et l’Union européenne concernant la reprise du règlement (UE) 2019/1896 relatif au corps européen de garde-frontières et de garde-côtes et abrogeant les règlements (UE) no 1052/2013 et (UE) 2016/1624 (développement de l’acquis de Schengen) ?
+### Acceptez-vous l'arrêté fédéral du 1er octobre 2021 portant approbation et mise en oeuvre de l'échange de notes entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2019/1896 relatif au corps européen de garde-frontières et de garde-côtes et abrogeant les règlements (UE) no 1052/2013 et (UE) 2016/1624 (développement de l'acquis de Schengen) ?
 
 Oui. Résultat : oui (71.5%)
 
@@ -221,11 +221,11 @@ Oui. Résultat : oui (71.5%)
 
 ## [Votation fédérale du 13 février 2022](https://www.admin.ch/fr/votation-populaire-du-13-fevrier-2022)
 
-### Acceptez-vous l’initiative « Oui à l’interdiction de l’expérimentation animale et humaine – Oui aux approches de recherche qui favorisent la sécurité et le progrès » ? 
+### Acceptez-vous l'initiative « Oui à l'interdiction de l'expérimentation animale et humaine – Oui aux approches de recherche qui favorisent la sécurité et le progrès » ? 
 
 Non. Résultat : non (79.1%)
 
-### Acceptez-vous l’initiative populaire « Oui à la protection des enfants et des jeunes contre la publicité pour le tabac (enfants et jeunes sans publicité pour le tabac) » ?
+### Acceptez-vous l'initiative populaire « Oui à la protection des enfants et des jeunes contre la publicité pour le tabac (enfants et jeunes sans publicité pour le tabac) » ?
 
 Oui. Résultat : oui (56.7%)
 
@@ -239,24 +239,24 @@ Oui. Résultat : non (54.6%)
 
 ## [Votation fédérale du 28 novembre 2021](https://www.admin.ch/fr/votation-populaire-du-28-novembre-2021)
 
-### Acceptez-vous l’initiative populaire « Pour des soins infirmiers forts (initiative sur les soins infirmiers) » ?
+### Acceptez-vous l'initiative populaire « Pour des soins infirmiers forts (initiative sur les soins infirmiers) » ?
 
 Oui. Résultat : oui (60.98%)
 
-### Acceptez-vous l’initiative populaire « Désignation des juges fédéraux par tirage au sort (initiative sur la justice) » ?
+### Acceptez-vous l'initiative populaire « Désignation des juges fédéraux par tirage au sort (initiative sur la justice) » ?
 
 Oui. Résultat : non (68.07%)
 
 - Un tirage au sort bien organisé (mathématiquement parlant) permettrait de conserver les avantages d'une élection, tout en séparant mieux les pouvoirs.
 - La contribution des juges fédéraux aux partis est un principe qui paraît vraiment désuet, voire choquant.
 
-### Acceptez-vous la modification du 19 mars 2021 de la loi fédérale sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l’épidémie de COVID-19 (loi COVID-19) (cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations) ?
+### Acceptez-vous la modification du 19 mars 2021 de la loi fédérale sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (loi COVID-19) (cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations) ?
 
 Oui. Résultat : oui (62.01%)
 
 ## [Votation fédérale du 26 septembre 2021](https://www.admin.ch/fr/votation-populaire-du-26-septembre-2021)
 
-### Acceptez-vous l’initiative populaire « Alléger les impôts sur les salaires, imposer équitablement le capital » ?
+### Acceptez-vous l'initiative populaire « Alléger les impôts sur les salaires, imposer équitablement le capital » ?
 
 Oui. Résultat : non (64.9%)
 
@@ -266,7 +266,7 @@ Oui. Résultat : oui (64.1%)
 
 ## [Votation fédérale du 13 juin 2021](https://www.admin.ch/fr/votation-populaire-du-13-juin-2021)
 
-### Acceptez-vous l’initiative populaire « Pour une eau potable propre et une alimentation saine – Pas de subventions pour l’utilisation de pesticides et l’utilisation d’antibiotiques à titre prophylactique » ?
+### Acceptez-vous l'initiative populaire « Pour une eau potable propre et une alimentation saine – Pas de subventions pour l'utilisation de pesticides et l'utilisation d'antibiotiques à titre prophylactique » ?
 
 Oui. Résultat : non (60.7%)
 
@@ -274,14 +274,14 @@ Oui. Résultat : non (60.7%)
 - Comme souvent, je pense toutefois que la Suisse, un des pays les plus riches au monde, a les moyens de jouer le rôle d'exemple.
 - Par exemple, la production de foie gras est interdite en Suisse (pour des raisons éthiques qui me semblent évidentes), mais son importation est autorisée. Faut-il permettre la production de foie gras en Suisse ? Non. Il faudrait plutôt interdire son importation. La comparaison a évidemment ses limites, puisque le foie gras n'est pas un produit important/nécessaire.
 
-### Acceptez-vous l’initiative populaire « Pour une Suisse libre de pesticides de synthèse » ?
+### Acceptez-vous l'initiative populaire « Pour une Suisse libre de pesticides de synthèse » ?
 
 Oui. Résultat : non (60.6%)
 
 - La période de transition de 10 ans me paraît raisonnable.
 - A nouveau, la Suisse pourrait ici montrer l'exemple à l'échelle internationale.
 
-### Acceptez-vous la loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l’épidémie de COVID-19 (loi COVID-19) ?
+### Acceptez-vous la loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (loi COVID-19) ?
 
 Oui. Résultat : oui (60.2%)
 
@@ -300,7 +300,7 @@ Non. Résultat : oui (56.6%)
 
 ## [Votation fédérale du 7 mars 2021](https://www.admin.ch/fr/votation-populaire-du-7-mars-2021)
 
-### Acceptez-vous l’initiative populaire « Oui à l’interdiction de se dissimuler le visage » ?
+### Acceptez-vous l'initiative populaire « Oui à l'interdiction de se dissimuler le visage » ?
 
 Non. Résultat : oui (51.2%)
 
@@ -308,7 +308,7 @@ Non. Résultat : oui (51.2%)
 - Une interdiction ne fera rien pour faire avancer le droits des femmes.
 - Le contre-projet, quoique un peu "mou", me semble un peu plus constructif que l'initiative.
 
-### Acceptez-vous la loi fédérale du 27 septembre 2019 sur les services d’identification électronique (LSIE) ? 
+### Acceptez-vous la loi fédérale du 27 septembre 2019 sur les services d'identification électronique (LSIE) ? 
 
 Oui. Résultat : non (64.4%)
 
@@ -316,7 +316,7 @@ Oui. Résultat : non (64.4%)
 - Le fait que des entreprises privées se chargent de l'implémentation d'une partie du système me semble plutôt sain.
 - Les risques en termes de sécurité informatique me semblent raisonnables.
 
-### Acceptez-vous l’arrêté fédéral du 20 décembre 2019 portant approbation de l’Accord de partenariat économique de large portée entre les États de l’AELE et l’Indonésie ?
+### Acceptez-vous l'arrêté fédéral du 20 décembre 2019 portant approbation de l'Accord de partenariat économique de large portée entre les États de l'AELE et l'Indonésie ?
 
 Non. Résultat : oui (51.6%)
 
@@ -324,17 +324,17 @@ Non. Résultat : oui (51.6%)
 
 ## [Votation fédérale du 29 novembre 2020](https://www.admin.ch/fr/votation-populaire-du-29-novembre-2020)
 
-### Acceptez-vous l’initiative populaire « Entreprises responsables – pour protéger l’être humain et l’environnement » ?
+### Acceptez-vous l'initiative populaire « Entreprises responsables – pour protéger l'être humain et l'environnement » ?
 
 Oui. Résultat : oui (50.7%)
 
-### Acceptez-vous l’initiative populaire « Pour une interdiction du financement des producteurs de matériel de guerre » ?
+### Acceptez-vous l'initiative populaire « Pour une interdiction du financement des producteurs de matériel de guerre » ?
 
 Oui. Résultat : non (57.4%)
 
 ## [Votation fédérale du 27 septembre 2020](https://www.admin.ch/fr/votation-populaire-du-27-septembre-2020)
 
-### Acceptez-vous l’initiative populaire « Pour une immigration modérée (initiative de limitation) » ?
+### Acceptez-vous l'initiative populaire « Pour une immigration modérée (initiative de limitation) » ?
 
 Non. Résultat : non (61.7%)
 
@@ -342,7 +342,7 @@ Non. Résultat : non (61.7%)
 
 Non. Résultat : non (51.9%)
 
-### Acceptez-vous la modification du 27 septembre 2019 de la loi fédérale sur l’impôt fédéral direct (LIFD) (déduction fiscale des frais de garde des enfants par des tiers) ?
+### Acceptez-vous la modification du 27 septembre 2019 de la loi fédérale sur l'impôt fédéral direct (LIFD) (déduction fiscale des frais de garde des enfants par des tiers) ?
 
 Non. Résultat : non (63.2%)
 
@@ -350,7 +350,7 @@ Non. Résultat : non (63.2%)
 
 Oui. Résultat : oui (60.3%)
 
-### Acceptez-vous l’arrêté fédéral du 20 décembre 2019 relatif à l’acquisition de nouveaux avions de combat ?
+### Acceptez-vous l'arrêté fédéral du 20 décembre 2019 relatif à l'acquisition de nouveaux avions de combat ?
 
 Non. Résultat : oui (50.1%)
 
@@ -366,25 +366,25 @@ Oui. Résultat : oui (63.1%)
 
 ## [Votation fédérale du 19 mai 2019](https://www.admin.ch/fr/votation-populaire-du-19-mai-2019)
 
-### Acceptez-vous la loi fédérale du 28 septembre 2018 relative à la réforme fiscale et au financement de l’AVS (RFFA) ? 
+### Acceptez-vous la loi fédérale du 28 septembre 2018 relative à la réforme fiscale et au financement de l'AVS (RFFA) ? 
 
 Non. Résultat : oui (66.4%)
 
 - Je suis ici l'opinion de Sergio Rossi (entre autres).
 
-### Acceptez-vous l’arrêté fédéral du 28 septembre 2018 portant approbation et mise en oeuvre de l’échange de notes entre la Suisse et l’UE concernant la reprise de la directive (UE) 2017/853 modifiant la directive de l’UE sur les armes (Développement de l’acquis de Schengen) ?
+### Acceptez-vous l'arrêté fédéral du 28 septembre 2018 portant approbation et mise en oeuvre de l'échange de notes entre la Suisse et l'UE concernant la reprise de la directive (UE) 2017/853 modifiant la directive de l'UE sur les armes (Développement de l'acquis de Schengen) ?
 
 Oui. Résultat : oui (63.7%).
 
 ## [Votation fédérale du 10 février 2019](https://www.admin.ch/fr/initiative-contre-mitage)
 
-### Acceptez-vous l’initiative populaire « Stopper le mitage – pour un développement durable du milieu bâti (initiative contre le mitage) » ?
+### Acceptez-vous l'initiative populaire « Stopper le mitage – pour un développement durable du milieu bâti (initiative contre le mitage) » ?
 
 Non. Résultat : non (63.7%).
 
 ## [Votation fédérale du 25 novembre 2018](https://www.admin.ch/fr/votation-populaire-du-25-novembre-2018)
 
-### Acceptez-vous l’initiative populaire « Pour la dignité des animaux de rente agricoles (Initiative pour les vaches à cornes) » ?
+### Acceptez-vous l'initiative populaire « Pour la dignité des animaux de rente agricoles (Initiative pour les vaches à cornes) » ?
 
 Non. Résultat : non (54.7%).
 
@@ -393,7 +393,7 @@ Non. Résultat : non (54.7%).
 - Dans l'idéal, il faudrait purement et simplement arrêter d'exploiter les animaux, mais on en est encore très loin.
 - En attendant, je pars du principe que cette initiative est contre-productive, sans grande conviction.
 
-### Acceptez-vous l’initiative populaire « Le droit suisse au lieu de juges étrangers (initiative pour l’autodétermination) » ? 
+### Acceptez-vous l'initiative populaire « Le droit suisse au lieu de juges étrangers (initiative pour l'autodétermination) » ? 
 
 Non. Résultat : non (66.2%).
 
@@ -409,13 +409,13 @@ Oui. Résultat : oui (64.7%).
 
 ## [Votation fédérale du 23 septembre 2018](https://www.admin.ch/fr/votation-populaire-du-23-septembre-2018)
 
-### Acceptez-vous l’arrêté fédéral du 13 mars 2018 concernant les voies cyclables et les chemins et sentiers pédestres ?
+### Acceptez-vous l'arrêté fédéral du 13 mars 2018 concernant les voies cyclables et les chemins et sentiers pédestres ?
 
 Oui. Résultat : oui (73.6%).
 
 - Je ne vois aucune raison de voter contre ce contre-projet un peu "mou". Il s'agit d'un minimum.
 
-### Acceptez-vous l’initiative populaire «Pour des denrées alimentaires saines et produites dans des conditions équitables et écologiques (initiative pour des aliments équitables)» ?
+### Acceptez-vous l'initiative populaire «Pour des denrées alimentaires saines et produites dans des conditions équitables et écologiques (initiative pour des aliments équitables)» ?
 
 Oui. Résultat : non (61.3%).
 
@@ -423,7 +423,7 @@ Oui. Résultat : non (61.3%).
 - Mettre l'accent sur l'éthique est indispensable.
 - Le conseil fédéral répond qu'il serait difficile de vérifer la qualité des denrées alimentaires en provenance de l'étranger. Le coût serait impacté. A mon avis, ça ne serait pas un mal. L'alternative, ce sont des produits bon marché en provenance de l'étranger, qui ont une incidence négative sur l'environnement, les travailleurs, les animaux, etc.
 
-### Acceptez-vous l’initiative populaire «Pour la souveraineté alimentaire. L’agriculture nous concerne toutes et tous» ?
+### Acceptez-vous l'initiative populaire «Pour la souveraineté alimentaire. L'agriculture nous concerne toutes et tous» ?
 
 Non. Résultat : non (68.4%).
 
@@ -432,21 +432,21 @@ Non. Résultat : non (68.4%).
 
 ## [Votation fédérale du 10 juin 2018](https://www.admin.ch/fr/votation-populaire-du-10-juin-2018)
 
-### Acceptez-vous l’initiative populaire « Pour une monnaie à l’abri des crises : émission monétaire uniquement par la Banque nationale ! (Initiative Monnaie pleine) » ? 
+### Acceptez-vous l'initiative populaire « Pour une monnaie à l'abri des crises : émission monétaire uniquement par la Banque nationale ! (Initiative Monnaie pleine) » ? 
 
 Oui. Résultat : non (75.7%).
 
-### Acceptez-vous la loi fédérale du 29 septembre 2017 sur les jeux d’argent (LJAr) ?
+### Acceptez-vous la loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr) ?
 
 Non. Résultat : oui (72.9%).
 
 ## [Votation fédérale du 4 mars 2018](https://www.admin.ch/fr/votation-populaire-du-4-mars-2018)
 
-### Acceptez-vous l’arrêté fédéral du 16 juin 2017 concernant le nouveau régime financier 2021 ?
+### Acceptez-vous l'arrêté fédéral du 16 juin 2017 concernant le nouveau régime financier 2021 ?
 
 Oui. Résultat : oui (84.1%).
 
-### Acceptez-vous l’initiative populaire « Oui à la suppression des redevances radio et télévision (suppression des redevances Billag) » ?
+### Acceptez-vous l'initiative populaire « Oui à la suppression des redevances radio et télévision (suppression des redevances Billag) » ?
 
 Non. Résultat : non (71.6%).
 
@@ -458,7 +458,7 @@ Non. Résultat : non (71.6%).
 
 ## [Votation fédérale du 24 septembre 2017](https://www.admin.ch/fr/votation-populaire-du-24-septembre-2017)
 
-### Acceptez-vous l’arrêté fédéral du 14 mars 2017 sur la sécurité alimentaire ?
+### Acceptez-vous l'arrêté fédéral du 14 mars 2017 sur la sécurité alimentaire ?
 
 Oui. Résultat : oui (78.7%).
 
@@ -466,7 +466,7 @@ Oui. Résultat : oui (78.7%).
 - Il ne considère pas la Suisse comme un îlot isolé et n'insiste pas trop sur le côté "indigène" mis en avant par l'initiative retirée.
 - Je ne suis pas sûr que cela change grand-chose, mais je ne vois aucune raison de voter contre cet objet.
 
-### Acceptez-vous l’arrêté fédéral du 17 mars 2017 sur le financement additionnel de l’AVS par le biais d’un relèvement de la taxe sur la valeur ajoutée ?
+### Acceptez-vous l'arrêté fédéral du 17 mars 2017 sur le financement additionnel de l'AVS par le biais d'un relèvement de la taxe sur la valeur ajoutée ?
 
 Oui. Résultat : non (50.0%).
 
@@ -482,14 +482,14 @@ Oui. Résultat : non (52.7%).
 - La mesure concernant les chômeurs âgés me semble judicieuse, puisque c'est un cas de figure qui va être de plus en plus fréquent.
 - Le fait de prendre en compte les personnes travaillant à temps partiel (il y en a de plus en plus) est une bonne chose.
 - Le concept de départ à la retraite flexible me paraît aussi, en théorie tout du moins, une bonne idée.
-- Côté comité référendaire, l'éternel argument de la pente glissante ("Parce qu’elle préparerait l’étape suivante : les 67 ans pour toutes et tous.") est à nouveau utilisé.
+- Côté comité référendaire, l'éternel argument de la pente glissante ("Parce qu'elle préparerait l'étape suivante : les 67 ans pour toutes et tous.") est à nouveau utilisé.
 - Côté Ensemble à Gauche, c'est l'élévation de l'âge de la retraite des femmes à 65 ans qui pose problème. Et le fait qu'on ferait mieux de s'attaquer à la problématique de l'égalité salariale homme-femme. Je suis d'accord que c'est un problème, mais quel rapport ?
 - Pour moi, cette réforme est un premier pas. Elle n'est pas suffisante. Il s'agira de trouver des solutions plus ambitieuses, plus durables ces prochaines années. Mais il s'agit aussi de parer au plus pressé.
 - C'est donc un petit oui de ma part.
 
 ## [Votation fédérale du 21 mai 2017](https://www.admin.ch/fr/loi-sur-l-energie)
 
-### Acceptez-vous la loi du 30 septembre 2016 sur l’énergie (LEne) ?
+### Acceptez-vous la loi du 30 septembre 2016 sur l'énergie (LEne) ?
 
 Oui. Résultat : oui (58.2%).
 
@@ -502,7 +502,7 @@ Oui. Résultat : oui (58.2%).
 
 ## [Votation fédérale du 12 février 2017](https://www.admin.ch/fr/votation-populaire-du-12-fevrier-2017)
 
-### Acceptez-vous l’arrêté fédéral du 30 septembre 2016 concernant la naturalisation facilitée des étrangers de la troisième génération ?
+### Acceptez-vous l'arrêté fédéral du 30 septembre 2016 concernant la naturalisation facilitée des étrangers de la troisième génération ?
 
 Oui. Résultat : oui (60.4%).
 
@@ -510,7 +510,7 @@ Oui. Résultat : oui (60.4%).
 - Je n'ai entendu aucun argument convaincant contre cet arrêté fédéral.
 - Comme d'habitude, l'UDC radote et devient de plus en plus une caricature d'elle-même...
 
-### Acceptez-vous l’arrêté fédéral du 30 septembre 2016 sur la création d’un fonds pour les routes nationales et pour le trafic d’agglomération ?
+### Acceptez-vous l'arrêté fédéral du 30 septembre 2016 sur la création d'un fonds pour les routes nationales et pour le trafic d'agglomération ?
 
 Oui. Résultat : oui (61.9%).
 
@@ -518,7 +518,7 @@ Oui. Résultat : oui (61.9%).
 - Je ne crois pas en un futur où seuls les trains ou les trams seraient utilisés par les gens pour se déplacer. Cela n'est pas réaliste. J'entrevois sérieusement un futur avec des véhicules électriques complètement autonomes (d'ici 15-20 ans, disons). Se déplaçant sur des routes, pas des rails. Un tel système pourrait permettre une utilisation moins importante des routes (partage des véhicules se déplaçant selon la demande, moins de propriétaires de véhicules, etc.), mais cela reste à prouver. D'ici là, il faudra bien trouver des solutions pour les problèmes actuels (goulets d'étranglement, sécurité, bruit routier, etc.).
 - Les projets liés aux transports publics ou "doux" (bus, tram, vélo, piétons) seront également soutenus, ce qui me semble raisonnable.
 
-### Acceptez-vous la loi fédérale du 17 juin 2016 sur l’amélioration des conditions fiscales en vue de renforcer la compétitivité du site entrepreneurial suisse (Loi sur la réforme de l’imposition des entreprises III) ?
+### Acceptez-vous la loi fédérale du 17 juin 2016 sur l'amélioration des conditions fiscales en vue de renforcer la compétitivité du site entrepreneurial suisse (Loi sur la réforme de l'imposition des entreprises III) ?
 
 Non. Résultat : non (59.1%).
 
@@ -545,7 +545,7 @@ Non. Résultat : non (59.1%).
 
 ## [Votation fédérale du 27 novembre 2016](https://www.admin.ch/fr/sortir-du-nucleaire)
 
-### Acceptez-vous l’initiative populaire "Pour la sortie programmée de l’énergie nucléaire (Initiative "Sortir du nucléaire")" ?
+### Acceptez-vous l'initiative populaire "Pour la sortie programmée de l'énergie nucléaire (Initiative "Sortir du nucléaire")" ?
 
 Oui. Résultat : non (54.2%).
 
@@ -555,7 +555,7 @@ Oui. Résultat : non (54.2%).
 
 ## [Votation fédérale du 25 septembre 2016](https://www.admin.ch/fr/votation-populaire-du-25-septembre-2016)
 
-### Acceptez-vous l’initiative populaire "Pour une économie durable et fondée sur une gestion efficiente des ressources (économie verte)" ?
+### Acceptez-vous l'initiative populaire "Pour une économie durable et fondée sur une gestion efficiente des ressources (économie verte)" ?
 
 Oui. Résultat : non (63.6%).
 
@@ -569,7 +569,7 @@ Oui. Résultat : non (63.6%).
 - On parle aussi d'initiative "extrême". C'est un adjectif qui [démontre surtout un manque d'imagination](https://bruchez.blogspot.ch/2012/02/le-juste-milieu.html), à mon avis.
 - Enfin, on parle de la Suisse qui "ferait cavalier seul". Ca n'est pas forcément mauvais. La Suisse est un pays riche. Elle peut se permettre de jouer un rôle d'exemple.
 
-### Acceptez-vous l’initiative populaire "AVSplus: pour une AVS forte" ?
+### Acceptez-vous l'initiative populaire "AVSplus: pour une AVS forte" ?
 
 Non. Résultat : non (59.4%).
 
@@ -590,14 +590,14 @@ Oui. Résultat : oui (65.5%).
 
 ## [Votation fédérale du 5 juin 2016](https://www.admin.ch/fr/votation-populaire-du-5-juin-2016)
 
-### Acceptez-vous l’initiative populaire "En faveur du service public" ?
+### Acceptez-vous l'initiative populaire "En faveur du service public" ?
 
 Non. Résultat : non (67.6%).
 
 - Je suis d'accord avec le constat que Swisscom, la Poste et les CFF pourraient proposer de biens meilleurs services et/ou des prix plus bas.
 - Je n'arrive pas à me convaincre que l'initiative propose quoi que ce soit pour vraiment aller dans ce sens.
 
-### Acceptez-vous l’initiative populaire "Pour un revenu de base inconditionnel" ?
+### Acceptez-vous l'initiative populaire "Pour un revenu de base inconditionnel" ?
 
 Oui. Résultat : non (76.9%).
 
@@ -605,7 +605,7 @@ Oui. Résultat : non (76.9%).
 - L'initiative propose de voter sur un principe : elle ne fixe ni le financement ni le montant du revenu de base.
 - Il est peut-être trop tôt, en 2016, pour introduire un revenu de base inconditionnel en Suisse, mais il me semble utopique de penser qu'en cas d'acceptation, le Parlement proposera quoi que ce soit de concret avant de longues années.
 
-### Acceptez-vous l’initiative populaire "Pour un financement équitable des transports" ?
+### Acceptez-vous l'initiative populaire "Pour un financement équitable des transports" ?
 
 Non. Résultat : non (70.8%).
 
@@ -621,7 +621,7 @@ Oui. Résultat : oui (62.4%).
 - Le comité référendaire semble refuser de voir les conséquences positives de la loi...
 - ...et se contente de brandir le spectre de l'eugénisme en l'absence d'arguments solides. C'est particulièrement mesquin.
 
-### Acceptez-vous la modification du 25 septembre 2015 de la loi sur l’asile (LAsi) ?
+### Acceptez-vous la modification du 25 septembre 2015 de la loi sur l'asile (LAsi) ?
 
 Oui. Résultat : oui (66.8%).
 
@@ -630,7 +630,7 @@ Oui. Résultat : oui (66.8%).
 
 ## [Votation fédérale du 28 février 2016](https://www.admin.ch/ch/f/pore/va/20160228/index.html)
 
-### Acceptez-vous l’initiative populaire "Pour le couple et la famille – Non à la pénalisation du mariage" ?
+### Acceptez-vous l'initiative populaire "Pour le couple et la famille – Non à la pénalisation du mariage" ?
 
 Non. Résultat : non (50.8%).
 
@@ -638,7 +638,7 @@ Non. Résultat : non (50.8%).
 - Je suis néanmoins contre l'inscription d'une définition désuette du mariage dans la Constitution ("union durable et réglementée par la loi d'un homme et d'une femme").
 - Cet article résume bien ma position : ["Apprendre à lancer une initiative"](http://soliloques.blog.tdg.ch/archive/2015/12/07/apprendre-a-lancer-une-initiative.html).
 
-### Acceptez-vous l’initiative populaire "Pour le renvoi effectif des étrangers criminels (initiative de mise en oeuvre)" ?
+### Acceptez-vous l'initiative populaire "Pour le renvoi effectif des étrangers criminels (initiative de mise en oeuvre)" ?
 
 Non. Résultat : non (58.9%).
 
@@ -646,7 +646,7 @@ Non. Résultat : non (58.9%).
 - L'argument du Conseil fédéral selon lequel l'initiative va à l'encontre des principes d'un État de droit respectueux des "droits de l'homme garantis par le droit international" me convainc.
 - La justice est dépassée, les tribunaux sont surchargés - j'en sais quelque chose ! -, mais je ne pense pas que cette initiative améliorerait significativement la situation. D'autres voies, plus constructives, pourraient le faire (actions collectives, etc.).
 
-### Acceptez-vous l’initiative populaire "Pas de spéculation sur les denrées alimentaires" ?
+### Acceptez-vous l'initiative populaire "Pas de spéculation sur les denrées alimentaires" ?
 
 Oui. Résultat : non (59.9%).
 
@@ -667,14 +667,14 @@ Non. Résultat : oui (57%).
 
 ## [Votation fédérale du 14 juin 2015](https://www.admin.ch/fr/votation-populaire-du-14-juin-2015)
 
-### Acceptez-vous l’arrêté fédéral du 12 décembre 2014 concernant la modification de l’article constitutionnel relatif à la procréation médicalement assistée et au génie génétique dans le domaine humain ?
+### Acceptez-vous l'arrêté fédéral du 12 décembre 2014 concernant la modification de l'article constitutionnel relatif à la procréation médicalement assistée et au génie génétique dans le domaine humain ?
 
 Oui. Résultat : oui (61.9%).
 
 - D'un point de vue éthique, je ne vois aucune raison de ne pas accepter cet arrêté, qui a pour effet de diminuer dans certains cas bien précis les risques autant pour les enfants que pour les parents.
 - J'imagine aisément qu'on peut lui opposer des arguments de type "pente glissante", mais ces arguments sont rarement pertinents (craintes irrationnelles). En l'occurrence, des garde-fous suffisants sont proposés.
 
-### Acceptez-vous l’initiative populaire "Initiative sur les bourses d’études" ?
+### Acceptez-vous l'initiative populaire "Initiative sur les bourses d'études" ?
 
 Oui. Résultat : non (72.5%).
 
@@ -689,7 +689,7 @@ Oui. Résultat : non (72.5%).
 - J'ai toutefois tendance à me méfier des solutions qui donnent une trop grande responsabilité aux cantons (résumé de ma position : la Suisse est un petit pays, avec trop de petits cantons ; la division des responsabilités par canton me semble bien souvent venir d'une époque révolue...).
 - Je penche donc pour le "oui", sans grande conviction.
 
-### Acceptez-vous l’initiative populaire "Imposer les successions de plusieurs millions pour financer notre AVS (Réforme de la fiscalité successorale)" ?
+### Acceptez-vous l'initiative populaire "Imposer les successions de plusieurs millions pour financer notre AVS (Réforme de la fiscalité successorale)" ?
 
 Oui. Résultat : non (71.0%).
 
@@ -711,11 +711,11 @@ Oui. Résultat : oui (50.1%).
 
 ## [Votation fédérale du 8 mars 2015](https://www.bk.admin.ch/ch/f/pore/va/20150308/index.html)
 
-### Acceptez-vous l’initiative populaire "Aider les familles ! Pour des allocations pour enfant et des allocations de formation professionnelle exonérées de l’impôt" ?
+### Acceptez-vous l'initiative populaire "Aider les familles ! Pour des allocations pour enfant et des allocations de formation professionnelle exonérées de l'impôt" ?
 
 Non. Résultat : non (75.4%).
 
-### Acceptez-vous l’initiative populaire "Remplacer la taxe sur la valeur ajoutée par une taxe sur l’énergie" ?
+### Acceptez-vous l'initiative populaire "Remplacer la taxe sur la valeur ajoutée par une taxe sur l'énergie" ?
 
 Non. Résultat : non (92%).
 
@@ -729,7 +729,7 @@ Oui. Résultat : non (59.2%).
 - Les forfaits fiscaux sont déjà abolis dans certains cantons.
 - La compétition engendrée entre cantons/communes est au final contre-productive ([jeu à somme nulle](https://fr.wikipedia.org/wiki/Jeu_%C3%A0_somme_nulle)).
 - Il existe des outils pour compenser les déséquilibres financiers entre cantons/communes ([péréquation financière](https://fr.wikipedia.org/wiki/P%C3%A9r%C3%A9quation_financi%C3%A8re_en_Suisse), etc.), qui pourraient être adaptés si nécessaire.
-- Un des arguments des opposants est que [la Suisse n'est pas le seul pays à pratiquer des forfaits fiscaux](http://www.swissrespect.ch/v2/assets/files/Fiscalite/LeTemps.ch%20%20A%20chaque%20pays%20sa%20formule%20pour%20attirer%20les%20riches.pdf) (Portugal, Grande-Bretagne, Irlande, Malte, etc.). Cela ne se passe apparemment pas sans problèmes ("Au Portugal cependant, le système est au cœur d’un
+- Un des arguments des opposants est que [la Suisse n'est pas le seul pays à pratiquer des forfaits fiscaux](http://www.swissrespect.ch/v2/assets/files/Fiscalite/LeTemps.ch%20%20A%20chaque%20pays%20sa%20formule%20pour%20attirer%20les%20riches.pdf) (Portugal, Grande-Bretagne, Irlande, Malte, etc.). Cela ne se passe apparemment pas sans problèmes ("Au Portugal cependant, le système est au cœur d'un
 scandale (...)") et, à nouveau, c'est un jeu à somme nulle entre les pays.
 - En abolissant ces forfaits, la Suisse se rend peut-être moins attractive par rapport à des pays étrangers (à vérifier...), mais elle peut se le permettre. Elle a d'autres atouts, moins artificiels et arbitraires.
 - Selon le comité d'initiative, la question du contrôle est problématique (domiciliation effective, interdiction d'exercer une activité lucrative, etc.). J'ai de la peine à voir comment un contrôle efficace pourrait être mis en place de manière réaliste, surtout avec la possibilité de travailler à distance (internet).
@@ -794,7 +794,7 @@ Non. Résultat : oui (63.5%).
 
 - Il s'agit d'un sujet sensible et la plupart des gens auront tendance à voter sans trop analyser les détails de l'inititative.
 - Le contre-projet indirect, déjà voté, va dans le sens de l'initiative et la rend largement inutile.
-- Le comité d'initiative prétend ne pas pénaliser les "amours d'adolescents", mais Carlo Sommaruga, dans [l'article du Temps du 5 mai 2014](http://www.letemps.ch/Page/Uuid/7dc76eba-d3bf-11e3-9e49-58295b2edc48/Deux_conceptions_de_lEtat_de_droit), met en évidence certains cas limites, comme celui d'"un garçon de 16 ans et une fille de 12 ans" : "on ne peut pas lui reprocher un comportement pédophile, c’est autre chose. Or, le texte soumis aux Suisses le 18 mai exigera qu’en pareil cas, le garçon se voie interdire à vie l’exercice d’une activité le mettant en contact avec des enfants, aussi de même sexe." Il semblerait donc que l'initiative aille tout de même trop loin, dans quelques cas, aussi rares soient-ils.
+- Le comité d'initiative prétend ne pas pénaliser les "amours d'adolescents", mais Carlo Sommaruga, dans [l'article du Temps du 5 mai 2014](http://www.letemps.ch/Page/Uuid/7dc76eba-d3bf-11e3-9e49-58295b2edc48/Deux_conceptions_de_lEtat_de_droit), met en évidence certains cas limites, comme celui d'"un garçon de 16 ans et une fille de 12 ans" : "on ne peut pas lui reprocher un comportement pédophile, c'est autre chose. Or, le texte soumis aux Suisses le 18 mai exigera qu'en pareil cas, le garçon se voie interdire à vie l'exercice d'une activité le mettant en contact avec des enfants, aussi de même sexe." Il semblerait donc que l'initiative aille tout de même trop loin, dans quelques cas, aussi rares soient-ils.
 
 ### Acceptez-vous l'initiative populaire "Pour la protection de salaires équitables (Initiative sur les salaires minimums)" ?
 
@@ -815,7 +815,7 @@ Oui. Résultat : non (76.3%).
 Non. Résultat : non (53.4%).
 
 - Je ne suis pas fondalement antimilitariste, mais j'ai toujours été contre l'armée suisse telle qu'elle a existé de mon vivant. Son utilité me semble très limitée, voire inexistante, et son fonctionnement est basé sur la réalité d'un monde qui n'existe plus depuis plusieurs dizaines d'années.
-- Si je mets de côté ces considérations "anti-armée-suisse", qu'en est-il de la nécessité objective d'acheter des Gripen ? Dans [l'article du Temps du 02 mai 2014](http://www.letemps.ch/Page/Uuid/eb499ee2-d147-11e3-9e49-58295b2edc48/Le_Gripen_est-il_si_indispensable_pour_la_s%C3%A9curit%C3%A9_du_pays), Barbara Haering, loin d'être antimilitariste ("La surveillance aérienne est d’une importance primordiale. Ce n’est pas seulement une nécessité constitutionnelle, c’est aussi une volonté politique très largement partagée – même au sein du Parti socialiste.") juge que le processus d'achat n'aurait pas eu besoin d'être lancé avant 5-7 ans et ajoute : "Aujourd’hui, c’est un luxe redondant".
+- Si je mets de côté ces considérations "anti-armée-suisse", qu'en est-il de la nécessité objective d'acheter des Gripen ? Dans [l'article du Temps du 02 mai 2014](http://www.letemps.ch/Page/Uuid/eb499ee2-d147-11e3-9e49-58295b2edc48/Le_Gripen_est-il_si_indispensable_pour_la_s%C3%A9curit%C3%A9_du_pays), Barbara Haering, loin d'être antimilitariste ("La surveillance aérienne est d'une importance primordiale. Ce n'est pas seulement une nécessité constitutionnelle, c'est aussi une volonté politique très largement partagée – même au sein du Parti socialiste.") juge que le processus d'achat n'aurait pas eu besoin d'être lancé avant 5-7 ans et ajoute : "Aujourd'hui, c'est un luxe redondant".
 - [Si l'on rapporte le nombre d'avions de combat au nombre d'habitants ou à la superficie](http://www.hebdo.ch/les-blogs/grandjean-martin-data-soci%C3%A9t%C3%A9/gripen-forces-a%C3%A9riennes-et-manipulations-statistiques), la Suisse a déjà largement assez d'avions à l'heure actuelle.
 - Il est étonnant qu'un petit pays comme la Suisse, en plein milieu de l'Europe, ne collabore pas beaucoup plus avec les pays voisins pour son aviation militaire, au lieu d'acheter lui-même des avions. Cela paraît totalement sous-optimal.
 - Quelques mois après s'être tiré une balle dans le pied (votations du 9 février 2014), il est complètement absurde pour la Suisse de consacrer plus de trois milliards de francs à des avions de combat, alors que la recherche et l'éducation pourraient en bénéficier.
@@ -836,7 +836,7 @@ Non. Résultat : oui (50.3%).
 
 ## [Votation fédérale du 24 novembre 2013](https://www.bk.admin.ch/ch/f/pore/va/20131124/index.html)
 
-### Acceptez-vous l’initiative populaire "1:12 – Pour des salaires équitables" ?
+### Acceptez-vous l'initiative populaire "1:12 – Pour des salaires équitables" ?
 
 Oui. Résultat : non (65.3%).
 
@@ -867,9 +867,9 @@ Notes prises en regardant le [débat Infrarouge du 30 octobre 2013](http://www.i
 - Étude de l'université de St-Gall très orientée. Même la droite hésite à la citer.
 - Salaires historiquement tabous en Suisse. La question devient de plus en plus publique, grâce à ce genre d'initiatives.
 
-Réponses à des arguments contre l'inititative : [Spécial indécis – réponses à quelques mauvais arguments contre l’initiative 1:12](http://www.benoitgaillard.ch/?p=291).
+Réponses à des arguments contre l'inititative : [Spécial indécis – réponses à quelques mauvais arguments contre l'initiative 1:12](http://www.benoitgaillard.ch/?p=291).
 
-### Acceptez-vous l’initiative populaire "Initiative pour les familles: déductions fiscales aussi pour les parents qui gardent eux-mêmes leurs enfants" ?
+### Acceptez-vous l'initiative populaire "Initiative pour les familles: déductions fiscales aussi pour les parents qui gardent eux-mêmes leurs enfants" ?
 
 Non. Résultat : non (58.5%).
 
@@ -877,7 +877,7 @@ Non. Résultat : non (58.5%).
 - C'est un argument faible, mais il s'agit d'une initiative de l'UDC, parti très conservateur, historiquement très peu constructif dans ses propositions. Plus pratiquement, cette initiative semble encourager un modèle de famille "traditionnelle", ce qui est à la fois en décalage avec la réalité d'aujourd'hui et semble favoriser une inégalité homme-femme.
 - Cette initiative serait surtout [bénéfique pour les familles plus aisées](http://www.hebdo.ch/les-blogs/dessemontet-pierre-la-suisse-%C3%A0-10-millions-dhabitants/initiative-pour-les-familles-mais), ce qui semble, à nouveau, injuste.
 
-### Acceptez-vous la modification du 22 mars 2013 de la loi fédérale concernant la redevance pour l’utilisation des routes nationales (Loi sur la vignette autoroutière, LVA) ?
+### Acceptez-vous la modification du 22 mars 2013 de la loi fédérale concernant la redevance pour l'utilisation des routes nationales (Loi sur la vignette autoroutière, LVA) ?
 
 Oui. Résultat : non (60.5%).
 
@@ -887,15 +887,15 @@ Oui. Résultat : non (60.5%).
 
 ## [Votation fédérale du 22 septembre 2013](https://www.bk.admin.ch/ch/f/pore/va/20130922/index.html)
 
-### Acceptez-vous l'initiative populaire "Oui a l‘abrogation du service militaire obligatoire"? 
+### Acceptez-vous l'initiative populaire "Oui a l'abrogation du service militaire obligatoire"? 
 
 Oui. Résultat : non (73.2%).
 
-### Acceptez-vous la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l‘homme (Loi sur les épidémies, LEp) ?
+### Acceptez-vous la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l'homme (Loi sur les épidémies, LEp) ?
 
 Oui. Résultat : oui (60.0%).
 
-### Acceptez-vous la modification du 14 décembre 2012 de la loi fédérale sur le travail dans l‘industrie, l‘artisanat et le commerce (Loi sur le travail, LTr) ?
+### Acceptez-vous la modification du 14 décembre 2012 de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce (Loi sur le travail, LTr) ?
 
 Oui. Résultat : oui (55.8%).
 

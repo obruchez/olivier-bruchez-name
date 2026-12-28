@@ -4,7 +4,7 @@ Cela explique probablement pourquoi je n'ai lu aucun livre de Milan Kundera entr
 
 Malheureusement, Kundera [refuse que ses livres soient publiés en version électronique](https://n3k6.wordpress.com/2012/07/20/le-numerique-ne-passera-pas-par-milan-kundera/) :
 
-> *"C’est à cause de cette angoisse que, depuis plusieurs années déjà, j’ajoute à tous mes contrats, partout, une clause stipulant que mes romans ne peuvent être publiés que sous la forme traditionnelle du livre. Pour qu’on les lise uniquement sur papier, non sur un écran."*
+> *"C'est à cause de cette angoisse que, depuis plusieurs années déjà, j'ajoute à tous mes contrats, partout, une clause stipulant que mes romans ne peuvent être publiés que sous la forme traditionnelle du livre. Pour qu'on les lise uniquement sur papier, non sur un écran."*
 
 Je ne sais pas si beaucoup de personnes partagent cette sensibilité. Les réactions que j'ai pu glaner sur le web sont [largement négatives](http://www.florianrochat.com/wp/2012/08/07/milan-kundera-refuse-que-ses-livres-soient-numerises-il-a-tort/). Une chose est certaine : Kundera a déjà perdu ; car, ironiquement, le dernier livre que j'ai lu de lui, en décembre 2015, [*Les Testaments trahis*](http://olivier.bruchez.name/books#2015-12-29), je l'ai lu sur mon Kindle.
 
@@ -24,21 +24,21 @@ Oui, Kundera a déjà perdu sa guerre dérisoire contre la dématérialisation n
 
 Je cite Kundera, d'abord sur le style et la syntaxe de Kafka, l'un des thèmes centraux des *Testaments Trahis* :
 
-> *"L’imagination kafkaïenne [...] court comme une rivière, rivière onirique qui ne trouve de répit qu’à la fin d’un chapitre. Ce long souffle de l’imagination se reflète dans le caractère de la syntaxe : dans les romans de Kafka, il y a une quasi-absence de deux-points [...] et une présence exceptionnellement modeste de points-virgules. Si on consulte le manuscrit [...], on constate que même les virgules, apparemment nécessaires du point de vue des règles syntactiques, manquent souvent. Le texte est divisé en très peu de paragraphes. Cette tendance à affaiblir l’articulation [...] est consubstantielle au style de Kafka."*
+> *"L'imagination kafkaïenne [...] court comme une rivière, rivière onirique qui ne trouve de répit qu'à la fin d'un chapitre. Ce long souffle de l'imagination se reflète dans le caractère de la syntaxe : dans les romans de Kafka, il y a une quasi-absence de deux-points [...] et une présence exceptionnellement modeste de points-virgules. Si on consulte le manuscrit [...], on constate que même les virgules, apparemment nécessaires du point de vue des règles syntactiques, manquent souvent. Le texte est divisé en très peu de paragraphes. Cette tendance à affaiblir l'articulation [...] est consubstantielle au style de Kafka."*
 
 Plus loin, il explique :
 
-> *"Le vol, long et enivrant, de la prose de Kafka, vous le voyez dans l’image typographique du texte qui, souvent, pendant des pages, n’est qu’un seul paragraphe « infini » où même les longs passages de dialogue sont enfermés."*
+> *"Le vol, long et enivrant, de la prose de Kafka, vous le voyez dans l'image typographique du texte qui, souvent, pendant des pages, n'est qu'un seul paragraphe « infini » où même les longs passages de dialogue sont enfermés."*
 
 Un peu plus loin encore, Kundera explique enfin la logique de l'importance de la typographie :
 
-> *"Kafka insistait pour que ses livres soient imprimés en très grands caractères. [...] [Le] souhait de Kafka était justifié, logique, sérieux, lié à son esthétique, ou, plus concrètement, à sa façon d’articuler la prose.*
+> *"Kafka insistait pour que ses livres soient imprimés en très grands caractères. [...] [Le] souhait de Kafka était justifié, logique, sérieux, lié à son esthétique, ou, plus concrètement, à sa façon d'articuler la prose.*
 
-> *L’auteur qui divise son texte en de nombreux petits paragraphes n’insistera pas tellement sur les grands caractères : une page richement articulée peut se lire assez facilement.*
+> *L'auteur qui divise son texte en de nombreux petits paragraphes n'insistera pas tellement sur les grands caractères : une page richement articulée peut se lire assez facilement.*
 
-> *Par contre, le texte qui s’écoule en un paragraphe infini est très peu lisible. L’œil ne trouve pas d’endroits où s’arrêter, où se reposer, les lignes « se perdent » facilement. Un tel texte, pour être lu avec plaisir (c’est-à-dire sans fatigue oculaire), exige des lettres relativement grandes qui rendent la lecture aisée et permettent de s’arrêter à n’importe quel moment pour savourer la beauté des phrases.*
+> *Par contre, le texte qui s'écoule en un paragraphe infini est très peu lisible. L'œil ne trouve pas d'endroits où s'arrêter, où se reposer, les lignes « se perdent » facilement. Un tel texte, pour être lu avec plaisir (c'est-à-dire sans fatigue oculaire), exige des lettres relativement grandes qui rendent la lecture aisée et permettent de s'arrêter à n'importe quel moment pour savourer la beauté des phrases.*
 
-> *Je regarde Le Château dans l’édition de poche allemande : trente-neuf lignes lamentablement serrées sur une petite page d’un « paragraphe infini » : c’est illisible."*
+> *Je regarde Le Château dans l'édition de poche allemande : trente-neuf lignes lamentablement serrées sur une petite page d'un « paragraphe infini » : c'est illisible."*
 
 Le raisonnement est limpide : le style de Kafka exige une typographie particulière ; il faut respecter cette exigence. Je comprends parfaitement que Kundera ne veuille pas que son oeuvre soit malmenée comme celle de Kafka l'a été.
 

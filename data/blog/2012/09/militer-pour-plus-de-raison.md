@@ -12,4 +12,4 @@ Parfois, je crains tout de même de passer pour un "rabat-joie", pour une person
 
 Au final, j'aime penser que je pratique une sorte de "militantisme pacifique". Certes, j'ai encore bien des progrès à réaliser, en particulier lorsque je débats oralement de questions sensibles ou qui me tiennent à coeur (politique, religion, morale, etc.), mais j'ai la ferme intention de m'améliorer. Et de changer le monde, à ma manière, comme chacun de nous a le pouvoir de le faire : avec un peu plus de raison.
 
-**Mise à jour (3 octobre 2012).** Une bonne nouvelle : ["Diffamation des religions : échec de l’Egypte à l’ONU"](http://www.rue89.com/2012/10/01/diffamation-des-religions-comment-le-forcing-egyptien-echoue-devant-lonu-235771). Le sujet risque néanmoins de refaire son apparition en 2013.
+**Mise à jour (3 octobre 2012).** Une bonne nouvelle : ["Diffamation des religions : échec de l'Egypte à l'ONU"](http://www.rue89.com/2012/10/01/diffamation-des-religions-comment-le-forcing-egyptien-echoue-devant-lonu-235771). Le sujet risque néanmoins de refaire son apparition en 2013.

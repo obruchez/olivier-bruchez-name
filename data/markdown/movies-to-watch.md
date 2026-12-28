@@ -131,7 +131,7 @@ Pretty much everything from [IMDb's Top 250](http://www.imdb.com/chart/top), [Le
 * Patrick Savey, [Marcus](http://www.imdb.com/title/tt4400358) (available on iTunes)
 * Jacqueline Veuve, [La petite dame du Capitole](https://web.archive.org/web/20111121023647/http://www.jacquelineveuve.ch:80/dsp_1f.php?lg=fr&fid=61) (already seen at the cinema, bought on DVD)
 
-## Selections from [25 Spectacular Movies You (Probably) Haven’t Seen](http://www.highexistence.com/25-spectacular-movies-you-probably-havent-seen/)
+## Selections from [25 Spectacular Movies You (Probably) Haven't Seen](http://www.highexistence.com/25-spectacular-movies-you-probably-havent-seen/)
 
 * Richard Schenkman, [The Man from Earth](http://www.imdb.com/title/tt0756683) (8.0)
 * John Carney, [Once](http://www.imdb.com/title/tt0907657) (7.9)
@@ -142,7 +142,7 @@ Pretty much everything from [IMDb's Top 250](http://www.imdb.com/chart/top), [Le
 * Sean Ellis, [Cashback](http://www.imdb.com/title/tt0460740) (7.3)
 * Gaspar Noé, [Enter the Void](http://www.imdb.com/title/tt1191111) (7.3)
 
-## Selections from [25 Spectacular Movies You (Probably) Haven’t Seen Pt. 2](http://www.highexistence.com/25-spectacular-movies-you-probably-havent-seen-part-2/)
+## Selections from [25 Spectacular Movies You (Probably) Haven't Seen Pt. 2](http://www.highexistence.com/25-spectacular-movies-you-probably-havent-seen-part-2/)
 
 * Vincent Paronnaud & Marjane Satrapi, [Persepolis](http://www.imdb.com/title/tt0808417) (8.0)
 * Tarsem Singh , [The Fall](http://www.imdb.com/title/tt0460791) (7.9)
@@ -155,7 +155,7 @@ Pretty much everything from [IMDb's Top 250](http://www.imdb.com/chart/top), [Le
 * Steven Spielberg, [The Terminal](http://www.imdb.com/title/tt0362227) (7.3) (seen in 2004)
 * David Slade, [Hard Candy](http://www.imdb.com/title/tt0424136) (7.2)
 
-## Selections from [25 Spectacular Movies You (Probably) Haven’t Seen Pt. 3](http://www.highexistence.com/25-spectacular-movies-probably-havent-seen-pt-3/)
+## Selections from [25 Spectacular Movies You (Probably) Haven't Seen Pt. 3](http://www.highexistence.com/25-spectacular-movies-probably-havent-seen-pt-3/)
 
 * Joshua Oppenheimer, [The Act of Killing](http://www.imdb.com/title/tt2375605) (8.2)
 * Ki-duk Kim, [Spring, Summer, Fall, Winter... and Spring ](http://www.imdb.com/title/tt0374546) (8.1) (seen in 2004)

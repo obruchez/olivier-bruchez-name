@@ -95,7 +95,7 @@
 * [Club Dorothée](http://fr.wikipedia.org/wiki/Club_doroth%C3%A9e) (TF1, 1987-97)
 * [Giga](https://fr.wikipedia.org/wiki/Giga_(%C3%A9mission_de_t%C3%A9l%C3%A9vision)) (Antenne 2, 1990-95)
 * [Le Chevalier du Labyrinthe](http://fr.wikipedia.org/wiki/Le_Chevalier_du_Labyrinthe) (Antenne 2, 1990-91)
-* Petit Poisson (TSR, années ‘80) (caméra cachée)
+* Petit Poisson (TSR, années '80) (caméra cachée)
 * [Temps X](http://fr.wikipedia.org/wiki/Igor_et_Grichka_Bogdanoff%23Temps_X) (TF1, 1979-89) (avec Igor et Grichka Bogdanoff ; probablement vu dans cette émission : personnage miniaturisé glissant sur un toboggan, effet spécial très visible, mal fait - sorte de halo autour du personnage - mais pas sûr, terminé en 1982 !)
 
 ## Divers

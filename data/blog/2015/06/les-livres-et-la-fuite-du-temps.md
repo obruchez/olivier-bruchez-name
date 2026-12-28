@@ -1,6 +1,6 @@
-J’aime lire, mais je ne lis pas assez. C’est quelque chose que je sais depuis longtemps et cela fait en tout cas plus de cinq ans que je fais un effort conscient pour y remédier. Malgré cela, je réalise régulièrement que je peux faire mieux.
+J'aime lire, mais je ne lis pas assez. C'est quelque chose que je sais depuis longtemps et cela fait en tout cas plus de cinq ans que je fais un effort conscient pour y remédier. Malgré cela, je réalise régulièrement que je peux faire mieux.
 
-Par exemple, récemment, je suis tombé sur cet article : ["Three thousand reasons to choose your reading carefully"](http://www.theguardian.com/books/booksblog/2015/jan/19/three-thousand-books-choose-reading-carefully), de Beulah Maud Devaney. L’auteure commence en écrivant :
+Par exemple, récemment, je suis tombé sur cet article : ["Three thousand reasons to choose your reading carefully"](http://www.theguardian.com/books/booksblog/2015/jan/19/three-thousand-books-choose-reading-carefully), de Beulah Maud Devaney. L'auteure commence en écrivant :
 
 > *"According to the book review website Goodreads I recently finished reading my 1,000th book."*
 

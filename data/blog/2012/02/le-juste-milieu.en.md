@@ -21,6 +21,6 @@ In the end, there are only positions that are more or less defensible intellectu
 
 **Update (April 17, 2012).** And one more argument against this illusion of the "middle ground", given, this time, by Bill Maher: ["Bill Maher on The Rally to Restore Sanity and/or Fear"](http://www.youtube.com/watch?v=kfHD36sWQBo). (By the way, I can also recommend his documentary [*Religulous*](https://www.youtube.com/watch?v=E2zhlDbMfDg).)
 
-**Update (August 23, 2012).** One more example that shows that the concept of extreme (and, therefore, of middle ground) is wrong and easily leads to a form of intellectual dishonesty: ["We’re Not on Opposite Sides of the Spectrum"](http://www.patheos.com/blogs/friendlyatheist/2012/08/22/were-not-on-opposite-sides-of-the-spectrum/).
+**Update (August 23, 2012).** One more example that shows that the concept of extreme (and, therefore, of middle ground) is wrong and easily leads to a form of intellectual dishonesty: ["We're Not on Opposite Sides of the Spectrum"](http://www.patheos.com/blogs/friendlyatheist/2012/08/22/were-not-on-opposite-sides-of-the-spectrum/).
 
 **Update (August 16, 2018).** Today I am happy to discover the comic ["Je suis une vegan modérée."](http://www.insolente-veggie.com/je-suis-une-vegan-moderee/) by Insolente Veggie, which expresses much better than I do (a drawing always helps!) the idea that it is not the middle that we should aim for, but what is right. There is always something more extreme than the position we dislike and the "middle ground" is therefore rarely where we imagine it to be.

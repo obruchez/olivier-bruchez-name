@@ -1,6 +1,6 @@
 It all started with a [tweet I sent on February 9, 2012](https://twitter.com/#!/obruchez/status/167626751722266624) about an article featured on Wired, ["Let the Robot Drive: The Autonomous Car of the Future Is Here"](https://web.archive.org/web/20120125003821/http://www.wired.com:80/magazine/2012/01/ff_autonomouscars/all/1):
 
-> *"If you're still not convinced that driver-less cars are almost there: [http://ping.fm/PAnrz](https://web.archive.org/web/20120125003821/http://www.wired.com:80/magazine/2012/01/ff_autonomouscars/all/1) ("The fact that you’re still driving is a bug")"*
+> *"If you're still not convinced that driver-less cars are almost there: [http://ping.fm/PAnrz](https://web.archive.org/web/20120125003821/http://www.wired.com:80/magazine/2012/01/ff_autonomouscars/all/1) ("The fact that you're still driving is a bug")"*
 
 To which @avernet [replied](https://twitter.com/#!/avernet/status/167731141586063361) (noting that "almost" is ambiguous):
 

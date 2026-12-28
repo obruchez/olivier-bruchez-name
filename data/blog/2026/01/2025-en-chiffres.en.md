@@ -59,7 +59,7 @@ In 2025, I took [12,278 photos](https://www.flickr.com/photos/bruchez/) (+152)
 
 In 2025, I saw [7 plays](https://olivier.bruchez.name/plays#2025) (-4) and 3 musicals (+1)
 
-> *Including 3 plays seen with my son. We also saw the 3 musicals with him, at the [Théâtre Barnabé](https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_Barnab%C3%A9). Overall, we saw excellent plays in 2025: ["Emma, c’est moi !"](https://www.pulloff.ch/emma-cest-moi/) by Michel Voïta, ["La réunification des deux Corées"](https://fr.wikipedia.org/wiki/La_R%C3%A9unification_des_deux_Cor%C3%A9es) by Joël Pommerat, ["La Distance"](https://www.vidy.ch/fr/evenement/tiago-rodrigues-la-distance/) by Tiago Rodrigues and ["Presque Hamlet"](https://www.tkm.ch/representation/presque-hamlet/) by Dan Jemmett, a very funny one-man show with Gilles Privat, whom I did not know. In 2026, I would like to go back to the theater a little more.*
+> *Including 3 plays seen with my son. We also saw the 3 musicals with him, at the [Théâtre Barnabé](https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_Barnab%C3%A9). Overall, we saw excellent plays in 2025: ["Emma, c'est moi !"](https://www.pulloff.ch/emma-cest-moi/) by Michel Voïta, ["La réunification des deux Corées"](https://fr.wikipedia.org/wiki/La_R%C3%A9unification_des_deux_Cor%C3%A9es) by Joël Pommerat, ["La Distance"](https://www.vidy.ch/fr/evenement/tiago-rodrigues-la-distance/) by Tiago Rodrigues and ["Presque Hamlet"](https://www.tkm.ch/representation/presque-hamlet/) by Dan Jemmett, a very funny one-man show with Gilles Privat, whom I did not know. In 2026, I would like to go back to the theater a little more.*
 
 In 2025, I listened to [62 podcasts](https://olivier.bruchez.name/podcasts#2025) (+1)
 

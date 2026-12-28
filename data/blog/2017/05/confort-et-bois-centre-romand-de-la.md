@@ -58,7 +58,7 @@ Voici un historique détaillé de notre mésaventure :
 - 29 mars 2017 : **la société de transport vient nous livrer une nouvelle (?) assise ; le rembourrage est toujours beaucoup trop épais** ; le livreur lui-même trouve la situation complètement ridicule et téléphone directement au vendeur, lui demande de commander des assises complètement neuves, prend des photos et les envoie au vendeur.
 - Nous n'avons plus de nouvelles depuis, malgré quatre relances en mars, avril et mai.
 - 17 mai 2017 : je publie le présent article sur mon blog ; à 22h13, j'en informe le vendeur de Déco Maison / Centre Romand de la Literie par SMS ; littéralement deux minutes plus tard (un record absolu, bien entendu), à 22h15, celui-ci m'informe que "tous les coussins d'assises [sic]" sont "maintenant [...] en commande" ; je ne comprends pas à partir de cette réponse si les coussins d'assise ont été commandés fin mars, en avril, le 17 mai ou le lendemain, le 18 mai.
-- 29 septembre 2017 : comme il fallait y attendre, **je n'ai plus jamais eu de nouvelles** du vendeur de Déco Maison / Centre Romand de la Literie. Celui-ci ne répond pas à mes messages. Entre-temps, selon leur site web, "le centre Romand de la Literie a déménagé à Lausanne, sous l’enseigne **Idealit Sàrl**". Cette société est décidément difficile à suivre...
+- 29 septembre 2017 : comme il fallait y attendre, **je n'ai plus jamais eu de nouvelles** du vendeur de Déco Maison / Centre Romand de la Literie. Celui-ci ne répond pas à mes messages. Entre-temps, selon leur site web, "le centre Romand de la Literie a déménagé à Lausanne, sous l'enseigne **Idealit Sàrl**". Cette société est décidément difficile à suivre...
 - 18 décembre 2017 : une **nouvelle commande** est effectuée par notre contact.
 - 26 juin 2018 : tout le rembourrage de l'assise de notre canapé est remplacé ; **le problème initial est toujours présent** ; lors du changement du rembourrage, **une partie du tissu du canapé a été endommagé**.
 - 22 septembre 2018 : je relance notre contact, qui ne me répond pas, comme à son habitude. Trois ans et demi plus tard, la situation est encore pire qu'au début.
@@ -66,7 +66,7 @@ Voici un historique détaillé de notre mésaventure :
 
 ## Informations sur les sociétés
 
-Le magasin auquel nous avons eu affaire en mars 2014 s'appelait Déco Maison. Ce magasin, situé à la rue de l’Industrie 12 à Etoy, a fermé ses portes le 22 novembre 2014. Voici l'état du site web du magasin lorsque nous avons commandé notre canapé : [deco-maison.ch](https://web.archive.org/web/20140222211037/www.deco-maison.ch) (via archive.org).
+Le magasin auquel nous avons eu affaire en mars 2014 s'appelait Déco Maison. Ce magasin, situé à la rue de l'Industrie 12 à Etoy, a fermé ses portes le 22 novembre 2014. Voici l'état du site web du magasin lorsque nous avons commandé notre canapé : [deco-maison.ch](https://web.archive.org/web/20140222211037/www.deco-maison.ch) (via archive.org).
 
 Le magasin Déco Maison appartenait à [la société C.B. Confort et Bois Sàrl, qui est inscrite au registre du commerce du Valais](http://search.powernet.ch/webservices/net/HRG/HRG.asmx/getHRGHTML?chnr=CH-626.4.005.114-6&amt=626&toBeModified=0&validOnly=0&lang=2&sort=) depuis 2000.
 

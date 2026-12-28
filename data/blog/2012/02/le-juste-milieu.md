@@ -20,6 +20,6 @@ En fin de compte, il n'y a que des positions plus ou moins défendables intellec
 
 **Mise à jour (17 avril 2012).** Et encore un argument contre cette illusion du "juste milieu", donné, cette fois-ci, par Bill Maher : ["Bill Maher on The Rally to Restore Sanity and/or Fear"](http://www.youtube.com/watch?v=kfHD36sWQBo). (En passant, je peux aussi recommander son documentaire [*Religulous*](https://www.youtube.com/watch?v=E2zhlDbMfDg).)
 
-**Mise à jour (23 août 2012).** Encore un exemple qui montre que le concept d'extrême (et, donc, de juste milieu) est erroné et mène facilement à une forme de malhonnêteté intellectuelle : ["We’re Not on Opposite Sides of the Spectrum"](http://www.patheos.com/blogs/friendlyatheist/2012/08/22/were-not-on-opposite-sides-of-the-spectrum/).
+**Mise à jour (23 août 2012).** Encore un exemple qui montre que le concept d'extrême (et, donc, de juste milieu) est erroné et mène facilement à une forme de malhonnêteté intellectuelle : ["We're Not on Opposite Sides of the Spectrum"](http://www.patheos.com/blogs/friendlyatheist/2012/08/22/were-not-on-opposite-sides-of-the-spectrum/).
 
 **Mise à jour (16 août 2018).** Je découvre avec plaisir aujourd'hui la BD ["Je suis une vegan modérée."](http://www.insolente-veggie.com/je-suis-une-vegan-moderee/) d'Insolente Veggie, qui exprime bien mieux que moi (un dessin, ça aide toujours !) l'idée que ça n'est pas le milieu qu'il faut viser, mais le juste. Il y a toujours plus extrême que la position qui nous déplaît et le "juste milieu" est donc rarement là on s'imagine qu'il se trouve.

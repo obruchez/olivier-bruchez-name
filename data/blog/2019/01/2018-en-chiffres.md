@@ -14,7 +14,7 @@ En 2018, j'ai :
 - fait 1 [don du sang](https://www.blutspende.ch/fr) (-1)
 - pris 238 petites douches froides d'une durée totale de 140 minutes
 - reçu (resp. envoyé) 14 387 (resp. 3 551) emails (-3 335 / +302)
-- vu 40 [films](http://olivier.bruchez.name/movies#2018) (+5), dont seulement 5 "récents" (tous vus au cinéma) et 29 du top 250 d’IMDb
+- vu 40 [films](http://olivier.bruchez.name/movies#2018) (+5), dont seulement 5 "récents" (tous vus au cinéma) et 29 du top 250 d'IMDb
 - pratiqué 15 fois un jeûne intermittent (+0)
 - lu 18 [livres](http://olivier.bruchez.name/books#2018) (+4), 59 [articles](http://olivier.bruchez.name/articles#2018) (-46) et 13 [bandes dessinées](http://olivier.bruchez.name/comics#2018) (-17)
 - médité 140 fois (29 heures au total) (-40 / -16)

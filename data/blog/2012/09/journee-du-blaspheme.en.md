@@ -9,4 +9,4 @@ Curiously anachronistic. I would be very interested to know whether this part of
 
 And as I am not really in the mood to blaspheme today, I will simply conclude with a link to the song ["Always Look On The Bright Side Of Life"](http://www.youtube.com/watch?v=SJUhlRoBL8M) (from the movie [*Monty Python's Life of Brian*](http://en.wikipedia.org/wiki/Life_of_brian)).
 
-**Update (October 3, 2012).** Some good news: ["Diffamation des religions : échec de l’Egypte à l’ONU"](http://www.rue89.com/2012/10/01/diffamation-des-religions-comment-le-forcing-egyptien-echoue-devant-lonu-235771). The topic may nevertheless come back in 2013.
+**Update (October 3, 2012).** Some good news: ["Diffamation des religions : échec de l'Egypte à l'ONU"](http://www.rue89.com/2012/10/01/diffamation-des-religions-comment-le-forcing-egyptien-echoue-devant-lonu-235771). The topic may nevertheless come back in 2013.

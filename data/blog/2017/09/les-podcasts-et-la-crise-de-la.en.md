@@ -1,5 +1,5 @@
 <!-- translation="auto" of="d24eae8661ff" -->
-A few days ago, I found myself facing a **feeling of tiredness**, almost of boredom. So far, nothing surprising: it happens to everyone, from time to time. But this time, it happened at a very precise moment. I was listening to a new podcast, which I had already heard about and which a colleague had just recommended to me: [The Skeptics’ Guide to the Universe](https://web.archive.org/web/20170129081111/http://www.theskepticsguide.org/podcast/sgu).
+A few days ago, I found myself facing a **feeling of tiredness**, almost of boredom. So far, nothing surprising: it happens to everyone, from time to time. But this time, it happened at a very precise moment. I was listening to a new podcast, which I had already heard about and which a colleague had just recommended to me: [The Skeptics' Guide to the Universe](https://web.archive.org/web/20170129081111/http://www.theskepticsguide.org/podcast/sgu).
 
 As I write these lines, there are 635 episodes available. By default, I started listening to [the latest episode](http://www.theskepticsguide.org/podcast/sgu/634), which talks about Voyager, scientific research and censorship, etc. Very interesting topics. So I really want to follow this podcast.
 

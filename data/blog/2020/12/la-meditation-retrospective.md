@@ -8,7 +8,7 @@ Quand on parle de méditation, on pense souvent au moment présent, à la qualit
 
 S'il y a dans le stoïcisme un regard naturel tourné vers le passé (apprendre de ses erreurs) ou vers des futurs potentiels (visualisation négative, etc.), cette attitude n'est pas aussi explicite dans la méditation. Je rejoins toutefois Daniel Miessler sur l'idée qu'il est possible de porter son attention sur le passé même dans un contexte méditatif :
 
-> *"I wonder if we can replay our past as memories, and attempt to be mindful of both the stimuli and the sensations they caused. As observers. Not judges. Not victims. Not victors. Not someone enjoying fond or bitter memories. But as someone being present for the moment this time—as we weren’t the first time."*
+> *"I wonder if we can replay our past as memories, and attempt to be mindful of both the stimuli and the sensations they caused. As observers. Not judges. Not victims. Not victors. Not someone enjoying fond or bitter memories. But as someone being present for the moment this time—as we weren't the first time."*
 
 Et je réalise du coup que c'est un peu ce que je faisais ces deux dernières années, sans vraiment le réaliser, en relisant mon journal : contempler ce que j'ai déjà vécu, avec de la distance, mais aussi avec curiosité, une curiosité que je n'avais peut-être pas eue à l'époque. Dans un contexte psychothérapeutique, on parlerait peut-être d'une phase d'intégration des expériences (voire des traumas, dans certains cas).
 

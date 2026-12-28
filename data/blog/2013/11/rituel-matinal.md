@@ -8,8 +8,8 @@ Jusqu'à présent, la seule activité à laquelle je m'adonne régulièrement en
 2. déjeuner rapide (10 min)
 3. douche / préparation (25 min)
 4. méditation (25 min)
-5. déplacement jusqu’au travail (marche) (15 min)
-6. déplacement jusqu’au travail (transports publics) / lecture (10 min)
+5. déplacement jusqu'au travail (marche) (15 min)
+6. déplacement jusqu'au travail (transports publics) / lecture (10 min)
 
 Je compte m'imposer ce rythme les jours de semaine uniquement et me réserve le droit de faire des exceptions en cas de contraintes personnelles ou professionnelles. Si je dois faire le choix entre le cross-trainer et la méditation, je pense plutôt privilégier la méditation.
 

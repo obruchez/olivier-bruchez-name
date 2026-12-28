@@ -5,7 +5,7 @@ I find myself a bit "frustrated" at the end of this reading. Stiegler has a lang
 
 On the substance, then, what he says is in principle close to what I say.
 
-I quote: "Employment has thus gradually made work disappear, over a century and a half, with the different stages of the proletarianization of workers, then of consumers, and now this employment is itself disappearing, following the generalization of automation in all sectors of the economy…"<translated/>
+I quote: "Employment has thus gradually made work disappear, over a century and a half, with the different stages of the proletarianization of workers, then of consumers, and now this employment is itself disappearing, following the generalization of automation in all sectors of the economy..."<translated/>
 
 Further on: "Robotization can only harm employment, and it is not true that the jobs created by the production of robots will make up for those destroyed by these same robots."<translated/>
 

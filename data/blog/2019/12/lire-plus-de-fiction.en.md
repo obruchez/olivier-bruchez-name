@@ -23,7 +23,7 @@ Quickly, I find several of them:
 - [Les cent livres du siècle](https://fr.wikipedia.org/wiki/Les_cent_livres_du_si%C3%A8cle) (according to a vote organized by Fnac and Le Monde)
 - [Top 50 des meilleurs classiques de la littérature française](https://www.senscritique.com/top/resultats/Les_classiques_de_la_litterature_francaise/354108) (SensCritique)
 - [Les 20 livres à lire dans sa vie](https://www.fnac.com/Les-20-livres-a-lire-dans-sa-vie/cp29529/w-4) (Fnac)
-- [Les 50 meilleurs livres de langue française de 1900 à aujourd’hui](https://www.letemps.ch/culture/50-meilleurs-livres-langue-francaise-1900-aujourdhui) (Le Temps)
+- [Les 50 meilleurs livres de langue française de 1900 à aujourd'hui](https://www.letemps.ch/culture/50-meilleurs-livres-langue-francaise-1900-aujourdhui) (Le Temps)
 
 French literature, French point of view, twentieth century: these lists are somewhat biased. If you go and look [at Goodreads](https://www.goodreads.com/list/show/1.Best_Books_Ever), it is the English-speaking bias that stands out, this time. It is a phenomenon that you find much less when you look at similar lists for movies.
 

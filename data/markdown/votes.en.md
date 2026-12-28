@@ -107,7 +107,7 @@ Yes. Result: yes (50.39%).
 <!-- translation="auto" of="cb8a0abae11d" -->
 ## [Federal vote of February 9, 2025](https://www.admin.ch/en/environmental-responsibility)
 
-### Federal popular initiative of 21.02.2023 "For a responsible economy within our planet’s limits (Environmental Responsibility Initiative)"
+### Federal popular initiative of 21.02.2023 "For a responsible economy within our planet's limits (Environmental Responsibility Initiative)"
 
 Yes. Result: no (69.8%).
 
@@ -137,7 +137,7 @@ No. Result: yes (53.3%).
 
 Yes. Result: no (63.03%).
 
-### Amendment to the federal law on retirement, survivors’ and disability pension plans (BVG/LPP)
+### Amendment to the federal law on retirement, survivors' and disability pension plans (BVG/LPP)
 
 No. Result: no (67.12%).
 
@@ -911,7 +911,7 @@ Notes taken while watching the [Infrarouge debate of October 30, 2013](http://ww
 - Study by the University of St. Gallen very biased. Even the right hesitates to cite it.
 - Salaries historically taboo in Switzerland. The question is becoming more and more public, thanks to this kind of initiative.
 
-Answers to arguments against the initiative: [Spécial indécis – réponses à quelques mauvais arguments contre l’initiative 1:12](http://www.benoitgaillard.ch/?p=291).
+Answers to arguments against the initiative: [Spécial indécis – réponses à quelques mauvais arguments contre l'initiative 1:12](http://www.benoitgaillard.ch/?p=291).
 
 ### Do you accept the popular initiative "Initiative for families: tax deductions also for parents who look after their children themselves"?
 

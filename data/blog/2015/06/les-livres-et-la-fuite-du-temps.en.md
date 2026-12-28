@@ -1,5 +1,5 @@
 <!-- translation="auto" of="50079c333f24" -->
-I like reading, but I don’t read enough. It’s something I have known for a long time, and for more than five years at least I have been making a conscious effort to fix it. Despite that, I regularly realize that I can do better.
+I like reading, but I don't read enough. It's something I have known for a long time, and for more than five years at least I have been making a conscious effort to fix it. Despite that, I regularly realize that I can do better.
 
 For example, I recently came across this article: ["Three thousand reasons to choose your reading carefully"](http://www.theguardian.com/books/booksblog/2015/jan/19/three-thousand-books-choose-reading-carefully), by Beulah Maud Devaney. The author starts by writing:
 

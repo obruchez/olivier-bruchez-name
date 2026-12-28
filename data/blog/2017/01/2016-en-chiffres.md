@@ -18,7 +18,7 @@ En 2016, j'ai **écrit 22 articles sur mon [blog](/blog#2016) (+10)**
 
 En 2016, j'ai **atteint 22 des 22 buts annuels que je m'étais fixés**
 
-> *Comme l'année passée, il s'agissait de buts assez peu ambitieux, liés à la culture, la lecture, l'écriture, l'archivage, la programmation, la méditation, le sport, les dons/ventes d’objets, etc. C'est une manière de me forcer à faire certaines choses sur la durée, plutôt que selon des impulsions ou des envies de début d'année, qui ne durent jamais longtemps (on sait ce qui arrive aux fameuses [bonnes résolutions](https://fr.wikipedia.org/wiki/Bonnes_r%C3%A9solutions)...).*
+> *Comme l'année passée, il s'agissait de buts assez peu ambitieux, liés à la culture, la lecture, l'écriture, l'archivage, la programmation, la méditation, le sport, les dons/ventes d'objets, etc. C'est une manière de me forcer à faire certaines choses sur la durée, plutôt que selon des impulsions ou des envies de début d'année, qui ne durent jamais longtemps (on sait ce qui arrive aux fameuses [bonnes résolutions](https://fr.wikipedia.org/wiki/Bonnes_r%C3%A9solutions)...).*
 
 En 2016, j'ai **vu 19 [concerts](http://olivier.bruchez.name/concerts#2016) (+6)**
 

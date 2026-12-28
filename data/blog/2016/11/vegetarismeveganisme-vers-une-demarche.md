@@ -14,8 +14,8 @@ En voici néanmoins quelques extraits :
 - *"Though speculative at this point, this interpretation raises the intriguing possibility that under conditions of threat, do-gooder derogation has the ironic effect of making the message of do-gooders more palatable. Having shot the messenger, participants may have felt less urge to also burn the message."*
 - *"Anticipated moral reproach is aversive and participants reacted to it by putting down the presumed source."*
 - *"To be sure, do-gooder derogation is better described as a puzzling ambivalence toward principled others than as outright negativity."*
-- *"[A]lthough vegetarians do look down on meat eaters’ morality somewhat, they are less selfrighteous than they are perceived to be."*
-- *"The opportunity to derogate do-gooders may have the ironic aftereffect of making majority members less resistant to minority values in the face of threat. This finding brings to mind Moscovici’s analysis of minority influence (1985) as sometimes leading to private conversion, even in the face of public rejection."*
+- *"[A]lthough vegetarians do look down on meat eaters' morality somewhat, they are less selfrighteous than they are perceived to be."*
+- *"The opportunity to derogate do-gooders may have the ironic aftereffect of making majority members less resistant to minority values in the face of threat. This finding brings to mind Moscovici's analysis of minority influence (1985) as sometimes leading to private conversion, even in the face of public rejection."*
 
 En résumé et si je simplifie à l'extrême, les végétariens sont mal perçus par les non-végétariens, car ils sont considérés comme moralisateurs (dans le sens péjoratif du terme), même s'ils ne le sont pas vraiment. Il suffit pour un non-végétarien de penser au "jugement potentiel" qu'un végétarien pourrait porter sur lui pour que le non-végétarien développe automatiquement un préjugé négatif par rapport au végétarien. Si je résume encore plus : on n'aime pas être critiqué et encore moins lorsqu'il s'agit, explicitement ou non, de ses valeurs morales.
 
