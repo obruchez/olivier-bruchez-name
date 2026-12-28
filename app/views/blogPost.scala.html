@@ -28,6 +28,8 @@
     </div>
   </article>
 
+  @subscribe("subscribe-email")
+
   @* Comments are loaded from Disqus only when asked for. A post that came from Blogger is known to
      Disqus by the address it had there. *@
   @util.Configuration.disqusShortname.map { shortname =>

@@ -1,4 +1,4 @@
-import actors.{Cache, Master}
+import actors.{Announcer, Cache, Master}
 import com.google.inject.AbstractModule
 import controllers.Sitemap
 import models.Fetchable
@@ -29,6 +29,7 @@ class Startup @Inject() (
   models.Ui.messagesApi = messagesApi
 
   Master.start()
+  Announcer.start()
 
   lifecycle.addStopHook(() => Master.stop())
 

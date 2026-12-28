@@ -1,0 +1,15 @@
+@* The blog by e-mail: an address, a button. Shown only where the sending of e-mails is configured. *@
+@(id: String)(implicit language: Language)
+
+@if(models.subscriptions.Subscriptions.enabled) {
+  <form class="subscribe" method="post" action="@language.url(routes.SubscriptionsController.subscribe)">
+    <label class="subscribe-title" for="@id">@Ui("subscribe.title")</label>
+    <div class="subscribe-row">
+      <input type="email" id="@id" name="email" class="subscribe-email" placeholder="@Ui("subscribe.label")" autocomplete="email" required>
+      @* Not for people: a robot that fills it in gives itself away *@
+      <input type="text" name="@SubscriptionsController.Trap" class="subscribe-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" class="subscribe-button">@Ui("subscribe.button")</button>
+    </div>
+    <p class="subscribe-note">@Ui("subscribe.note")</p>
+  </form>
+}

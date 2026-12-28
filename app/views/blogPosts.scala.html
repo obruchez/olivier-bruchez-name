@@ -11,6 +11,8 @@
         <p class="list-total"><span data-total>@posts.size</span> @Ui.count("blog.posts", posts.size)@byYear.flatMap(_._1).lastOption.map { firstYear => @Ui("list.since") <span data-since>@firstYear</span>}.</p>
       </div>
 
+      @subscribe("subscribe-email")
+
       <div class="list-tools">
         <label class="visually-hidden" for="list-filter">@Ui("blog.filter")</label>
         <input type="search" id="list-filter" class="list-filter" placeholder="@Ui("blog.filter")" data-clear-label="@Ui("list.clear")" autocomplete="off">

@@ -375,3 +375,26 @@ genre.Sport = Sport
 genre.Thriller = Thriller
 genre.War = Guerre
 genre.Western = Western
+
+# Blog by e-mail: the form, the pages and the messages
+page.subscription = Blog par e-mail
+subscribe.title = Recevoir les nouveaux billets par e-mail
+subscribe.label = Votre adresse e-mail
+subscribe.button = S''abonner
+subscribe.note = Un e-mail par nouveau billet, rien d''autre. Désabonnement en un clic.
+subscription.sent = Merci. Si cette adresse n''est pas encore abonnée, un message vient de lui être envoyé. Cliquez sur le lien qu''il contient pour confirmer.
+subscription.sent.spam = Rien reçu après quelques minutes ? Regardez dans vos courriers indésirables.
+subscription.invalid = Cela ne ressemble pas à une adresse e-mail. Revenez en arrière et réessayez.
+subscription.confirmed = Votre abonnement est confirmé. Vous recevrez un e-mail à chaque nouveau billet.
+subscription.unknown = Ce lien n''est plus valable. Vous pouvez vous réabonner depuis le blog.
+subscription.unsubscribe.question = Ne plus envoyer les nouveaux billets à {0} ?
+subscription.unsubscribe.button = Se désabonner
+subscription.unsubscribed = C''est fait. Vous ne recevrez plus d''e-mail.
+subscription.back = Retour au blog
+mail.confirm.subject = Confirmez votre abonnement au blog d''Olivier Bruchez
+mail.confirm.text = Quelqu''un, sans doute vous, a demandé à recevoir à cette adresse les nouveaux billets du blog d''Olivier Bruchez.
+mail.confirm.action = Confirmer l''abonnement
+mail.confirm.ignore = Si ce n''est pas vous, ignorez ce message : vous ne recevrez rien d''autre.
+mail.post.more = Lire le billet
+mail.post.footer = Vous recevez ce message parce que vous êtes abonné au blog d''Olivier Bruchez.
+mail.post.unsubscribe = Se désabonner

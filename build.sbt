@@ -15,6 +15,7 @@ libraryDependencies ++= Seq(
   "org.commonmark" % "commonmark" % "0.32.0",
   "org.commonmark" % "commonmark-ext-gfm-tables" % "0.32.0",
   "org.commonmark" % "commonmark-ext-image-attributes" % "0.32.0",
+  "org.eclipse.angus" % "angus-mail" % "2.0.5",
   "org.jsoup" % "jsoup" % "1.24.1",
   "org.scala-lang.modules" %% "scala-xml" % "2.5.0",
   "org.scalatestplus.play" %% "scalatestplus-play" % "7.0.2" % Test
@@ -35,9 +36,13 @@ dockerExposedPorts := Seq(9000)
 dockerExposedVolumes := Seq(
   "/opt/docker/prod-conf",
   "/var/log/olivier-bruchez-name",
-  "/var/cache/olivier-bruchez-name"
+  "/var/cache/olivier-bruchez-name",
+  "/var/lib/olivier-bruchez-name"
 )
-dockerEnvVars := Map("THUMBNAILS_DIRECTORY" -> "/var/cache/olivier-bruchez-name/thumbnails")
+dockerEnvVars := Map(
+  "THUMBNAILS_DIRECTORY" -> "/var/cache/olivier-bruchez-name/thumbnails",
+  "SUBSCRIPTIONS_DIRECTORY" -> "/var/lib/olivier-bruchez-name/subscriptions"
+)
 dockerBaseImage := "eclipse-temurin:21-jre-jammy"
 dockerBuildOptions ++= Seq("--platform", "linux/amd64")
 //dockerBuildOptions ++= Seq("--platform", "linux/arm64")

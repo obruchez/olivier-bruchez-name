@@ -347,3 +347,26 @@ review.minutes.one = {0} minute
 review.minutes.other = {0} minutes
 review.hours.one = {1} hour
 review.hours.other = {1} hours
+
+# Blog by e-mail: the form, the pages and the messages
+page.subscription = Blog by e-mail
+subscribe.title = Get new posts by e-mail
+subscribe.label = Your e-mail address
+subscribe.button = Subscribe
+subscribe.note = One e-mail for each new post, nothing else. You can unsubscribe with one click.
+subscription.sent = Thank you. If this address is not subscribed yet, a message has just been sent to it. Click the link in that message to confirm.
+subscription.sent.spam = No message after a few minutes? Look in your spam folder.
+subscription.invalid = This does not look like an e-mail address. Go back and try again.
+subscription.confirmed = Your subscription is confirmed. You will get an e-mail for each new post.
+subscription.unknown = This link is no longer valid. You can subscribe again from the blog.
+subscription.unsubscribe.question = Stop sending the new posts to {0}?
+subscription.unsubscribe.button = Unsubscribe
+subscription.unsubscribed = Done. You will not get any more e-mails.
+subscription.back = Back to the blog
+mail.confirm.subject = Confirm your subscription to Olivier Bruchez''s blog
+mail.confirm.text = Someone, probably you, asked to get the new posts of Olivier Bruchez''s blog at this address.
+mail.confirm.action = Confirm the subscription
+mail.confirm.ignore = If it was not you, ignore this message: you will not get anything else.
+mail.post.more = Read the post
+mail.post.footer = You get this message because you subscribed to Olivier Bruchez''s blog.
+mail.post.unsubscribe = Unsubscribe

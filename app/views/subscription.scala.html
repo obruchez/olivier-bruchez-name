@@ -1,0 +1,9 @@
+@* A page of the blog by e-mail that only says something: "look at your mail", "confirmed"... *@
+@(page: Page, keys: Seq[String])(implicit language: Language)
+
+@main(page, scripts = Html("""<meta name="robots" content="noindex">""")) {
+  <div class="prose">
+    @keys.map { key => <p>@Ui(key)</p> }
+    <p><a href="@Sitemap.blog.url">@Ui("subscription.back")</a></p>
+  </div>
+}

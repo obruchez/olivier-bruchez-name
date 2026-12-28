@@ -1777,6 +1777,89 @@ a.rating-note:hover {
   color: var(--accent);
 }
 
+/* ---------- Blog by e-mail ---------- */
+
+.subscribe {
+  max-width: 44rem;
+  margin: 1.75rem 0;
+  padding: 1.1rem 1.25rem 1rem;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  background: var(--surface);
+  font-family: var(--sans);
+}
+
+.post + .subscribe {
+  margin-top: 3rem;
+}
+
+.subscribe-title {
+  display: block;
+  margin-bottom: 0.7rem;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  color: var(--ink);
+}
+
+.subscribe-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.subscribe-email {
+  flex: 1 1 14rem;
+  min-width: 0;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+.subscribe-email::placeholder {
+  color: var(--muted);
+}
+
+.subscribe-email:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+
+/* Not for people (see the form) */
+.subscribe-trap {
+  position: absolute;
+  left: -100vw;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.subscribe-button {
+  padding: 0.5rem 1.2rem;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent);
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--paper);
+  cursor: pointer;
+}
+
+.subscribe-button:hover {
+  filter: brightness(1.1);
+}
+
+.subscribe-note {
+  margin: 0.7rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 .post-nav {
   display: grid;
   grid-template-columns: 1fr 1fr;

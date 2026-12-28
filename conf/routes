@@ -55,6 +55,15 @@ GET        /cv/word                          controllers.Application.wordCv
 GET        /blog                             controllers.Application.blogPosts
 GET        /blog/feed.xml                    controllers.BlogPostsController.feed
 GET        /blog/images/*path                controllers.CoversController.blogImage(path: String)
+# The blog by e-mail. These forms act only on what they are given (an address, the token of a
+# message): there is no session to protect
++ nocsrf
+POST       /blog/subscribe                   controllers.SubscriptionsController.subscribe
+GET        /blog/subscribe                   controllers.SubscriptionsController.requested
+GET        /blog/subscribe/confirm           controllers.SubscriptionsController.confirm(token: String)
+GET        /blog/unsubscribe                 controllers.SubscriptionsController.unsubscribeForm(token: String)
++ nocsrf
+POST       /blog/unsubscribe                 controllers.SubscriptionsController.unsubscribe
 GET        /blog/*path                       controllers.BlogPostsController.blogPost(path)
 
 GET        /contacts                         controllers.Application.contacts

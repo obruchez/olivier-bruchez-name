@@ -1,0 +1,10 @@
+@* Asked before ending a subscription: the link of a message leads here *@
+@(page: Page, email: String, token: String)(implicit language: Language)
+
+@main(page, scripts = Html("""<meta name="robots" content="noindex">""")) {
+  <form class="prose" method="post" action="@language.url(routes.SubscriptionsController.unsubscribe)">
+    <p>@Ui("subscription.unsubscribe.question", email)</p>
+    <input type="hidden" name="token" value="@token">
+    <p><button type="submit" class="subscribe-button">@Ui("subscription.unsubscribe.button")</button></p>
+  </form>
+}
