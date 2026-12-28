@@ -281,7 +281,7 @@ xblast.game = The game
 xblast.game.text = Up to six players drop bombs in a maze, and the last one alive wins the level. All the 1188 levels of the original are there, with their extras, their illnesses and the bots of the original. The rules are the same as in the original, frame by frame: its C code was the reference.
 xblast.server.text = You can play alone against the bots, or with others: open a room and give its link to your friends. With an account, your matches count for a ranking. Each match is kept as a replay that you can watch again or share, and a level editor is in the page.
 xblast.history = History
-xblast.history.text = Oliver Vogel started XBlast in 1993, for the X Window System on Unix. At EPFL, the players had their own version, with new levels and a ranking, and Yves Bresson ran the XBlast Center, the site of the community. The last version of the original, XBlast TNT 2.10.4, is from 2006. This version is from 2026: the game written again, with a server, a lobby, accounts and replays.
+xblast.history.text = Oliver Vogel started XBlast in 1993, for the X Window System on Unix. At EPFL, the players had their own version, with new levels and a ranking, and the XBlast Center was the site of the community. The last version of the original, XBlast TNT 2.10.4, is from 2006. This version is from 2026: the game written again, with a server, a lobby, accounts and replays.
 xblast.credits = XBlast © 1993-2006 Oliver Vogel and others (GPL). The source code of this version is
 xblast.credits.link = on GitHub
 
