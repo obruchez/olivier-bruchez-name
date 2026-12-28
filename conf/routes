@@ -35,6 +35,7 @@ GET        /votes                            controllers.Application.votes
 
 GET        /projects                         controllers.Application.projects
 GET        /projects/entombed                controllers.Application.entombed
+GET        /projects/xblast                  controllers.Application.xblast
 
 GET        /bookstoread                      controllers.Application.booksToRead
 GET        /moviestowatch                    controllers.Application.moviesToWatch

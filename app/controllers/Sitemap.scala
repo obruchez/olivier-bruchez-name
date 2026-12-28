@@ -69,11 +69,12 @@ object Sitemap {
   )
 
   val entombed = Page("page.entombed", routes.Application.entombed)
+  val xblast = Page("page.xblast", routes.Application.xblast)
 
   val projects = Page(
     "page.projects",
     routes.Application.projects,
-    groupChildren = singlePageGroup(entombed)
+    groupChildren = singlePageGroup(entombed, xblast)
   )
 
   val votes = Page("page.votes", Votes, routes.Application.votes)
@@ -88,7 +89,8 @@ object Sitemap {
   )
 
   // Shown under the title of pages that have no introduction of their own
-  val pageNotes: Map[Page, String] = Map(entombed -> "note.entombed", years -> "note.years")
+  val pageNotes: Map[Page, String] =
+    Map(entombed -> "note.entombed", xblast -> "note.xblast", years -> "note.years")
 
   val blog = Page("page.blog", routes.Application.blogPosts)
 

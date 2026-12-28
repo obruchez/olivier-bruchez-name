@@ -60,9 +60,11 @@ page.pdfcv = PDF
 page.wordcv = Word
 page.projects = Projects
 page.entombed = Entombed
+page.xblast = XBlast
 page.contacts = Contacts
 page.notfound = Page not found
 note.entombed = A platform game written for the Atari ST in 1991, ported to Scala. Play it in your browser.
+note.xblast = The multi-player bomb game of the 1990s, written again in Scala. Play it in your browser, alone or with others.
 note.years = Each year since 2007 in numbers, drawn from the lists.
 
 # Home page
@@ -271,6 +273,17 @@ entombed.history.1996 = An attempt at a PC port through a 68000-to-C translator,
 entombed.history.2026 = This port, which can also run the original 68000 code through an interpreter: the button above switches between the two.
 entombed.credits = Entombed © 1991 Nick Concannon (freeware). The source code of the port is
 entombed.credits.link = on GitHub
+
+xblast.intro = XBlast is a multi-player bomb game written for Unix by Oliver Vogel in 1993. This is a new version in Scala 3, for the browser, with a server that is always on. Nothing to install: you need a keyboard.
+xblast.picture = A match of XBlast: players, bombs and explosions in a maze
+xblast.play = Play XBlast
+xblast.game = The game
+xblast.game.text = Up to six players drop bombs in a maze, and the last one alive wins the level. All the 1188 levels of the original are there, with their extras, their illnesses and the bots of the original. The rules are the same as in the original, frame by frame: its C code was the reference.
+xblast.server.text = You can play alone against the bots, or with others: open a room and give its link to your friends. With an account, your matches count for a ranking. Each match is kept as a replay that you can watch again or share, and a level editor is in the page.
+xblast.history = History
+xblast.history.text = Oliver Vogel started XBlast in 1993, for the X Window System on Unix. At EPFL, the players had their own version, with new levels and a ranking, and Yves Bresson ran the XBlast Center, the site of the community. The last version of the original, XBlast TNT 2.10.4, is from 2006. This version is from 2026: the game written again, with a server, a lobby, accounts and replays.
+xblast.credits = XBlast © 1993-2006 Oliver Vogel and others (GPL). The source code of this version is
+xblast.credits.link = on GitHub
 
 # Yearly reviews: the index and the page of a year
 page.year = {0} in review

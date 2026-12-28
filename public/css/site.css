@@ -2301,6 +2301,34 @@ ul.prose,
   color: var(--muted);
 }
 
+/* ---------- XBlast: a picture of the game, and a link to its own site ---------- */
+
+.game-picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.game-play {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin: 0 0 1.2rem;
+}
+
+.game-address {
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+a.subscribe-button {
+  display: inline-block;
+  text-decoration: none;
+}
+
 /* ---------- Pictogram of a list, before its name ---------- */
 
 .list-icon {

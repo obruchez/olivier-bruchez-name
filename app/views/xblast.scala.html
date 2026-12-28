@@ -1,0 +1,33 @@
+@()(implicit language: Language)
+
+@* The texts of the page are in conf/messages. The game is not in this page: it has a server of its
+   own, with a lobby, and this page sends the visitor there. *@
+@main(Sitemap.xblast, image = Some(routes.Assets.at("img/xblast.png").url)) {
+  <div class="lead-in">
+    <p>@Ui("xblast.intro")</p>
+    @autoNote(Sitemap.xblast, Ui.automatic("xblast"))
+  </div>
+
+  <div class="game">
+    <p class="game-play"><a class="subscribe-button" href="https://xblast.bruchez.org/">@Ui("xblast.play")</a> <span class="game-address">xblast.bruchez.org</span></p>
+    <a class="game-picture" href="https://xblast.bruchez.org/">
+      <img src="@routes.Assets.at("img/xblast.png")" width="960" height="688" alt="@Ui("xblast.picture")">
+    </a>
+  </div>
+
+  <section class="home-section">
+    <h2>@Ui("xblast.game")</h2>
+    <div class="prose">
+      <p>@Ui("xblast.game.text")</p>
+      <p>@Ui("xblast.server.text")</p>
+    </div>
+  </section>
+
+  <section class="home-section">
+    <h2>@Ui("xblast.history")</h2>
+    <div class="prose">
+      <p>@Ui("xblast.history.text")</p>
+    </div>
+    <p class="more">@Ui("xblast.credits") <a href="https://github.com/obruchez/xblast">@Ui("xblast.credits.link")</a>.</p>
+  </section>
+}

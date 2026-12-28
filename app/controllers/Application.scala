@@ -326,6 +326,10 @@ class Application @Inject() (implicit
     Ok(views.html.entombed()(using Language.of(request)))
   }
 
+  def xblast = Action { (request: Request[AnyContent]) =>
+    Ok(views.html.xblast()(using Language.of(request)))
+  }
+
   def cv = Action.async { implicit request =>
     for {
       pdfCv <- Cache.get(PdfCv)
