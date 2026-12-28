@@ -1374,6 +1374,17 @@ a.rating-note:hover {
   text-decoration: underline;
 }
 
+/* Each number leads to the entries of that year in the list */
+.review-table td a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.review-table td a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
 .review-table th:first-child {
   padding-left: 0;
   text-align: left;

@@ -18,7 +18,7 @@
           <tr>
             <th scope="row"><a href="@language.url(routes.YearsController.year(year))">@year</a></th>
             @* A list that has nothing for a year, often because it started later: left empty *@
-            @values.map { value => <td>@if(value > 0) {@value}</td> }
+            @values.zip(columns).map { case (value, column) => <td>@if(value > 0) {<a href="@column.url#@year">@value</a>}</td> }
           </tr>
         }
       </tbody>
