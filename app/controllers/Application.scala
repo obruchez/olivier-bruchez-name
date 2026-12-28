@@ -102,12 +102,11 @@ class Application @Inject() (implicit
           items.map { case (page, item) =>
             val url = absoluteUrl(request, item.itemUrl.getOrElse(page.path))
             val kind = Sitemap.itemName(page)
+            // As on the home page: what the entry is, then what places it
+            val title = ItemTitles.title(item)
+            val detail = title.detail.fold("")(" \u00b7 " + _)
             <entry>
-              <title>{
-              HtmlContent.typographic(
-                s"$kind: ${org.jsoup.Jsoup.parse(item.shortRepresentation.htmlString).text()}"
-              )
-            }</title>
+              <title>{HtmlContent.typographic(s"$kind: ${title.main}$detail")}</title>
               <id>{url}</id>
               <link href={url}/>
               <updated>{atomDate(item)}</updated>
