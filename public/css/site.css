@@ -2217,7 +2217,7 @@ ul.prose,
 
 /* ---------- Languages ---------- */
 
-/* Foot of the sidebar: the other language, then the theme */
+/* Foot of the sidebar: the languages, then the theme, aligned with the menu */
 .sidebar-foot {
   margin: -2rem -1.75rem 0;
   border-top: 1px solid var(--rule);
@@ -2226,21 +2226,35 @@ ul.prose,
 }
 
 .sidebar-foot .theme-switch {
+  justify-content: flex-start;
   margin: 0;
+  padding-left: 2.2rem;
   border-top: 0;
   font-size: inherit;
 }
 
 .language-switch {
-  display: block;
-  padding: 0.8rem 1.75rem 0;
-  text-align: center;
+  display: flex;
+  gap: 0.15rem;
+  padding: 0.8rem 1.75rem 0 2.2rem;
+}
+
+.language-switch a,
+.language-switch span {
+  padding: 0 0.55rem;
+  border-radius: 999px;
   color: var(--muted);
   text-decoration: none;
 }
 
-.language-switch:hover {
+.language-switch a:hover {
   color: var(--accent);
+}
+
+.language-switch [aria-current] {
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 600;
 }
 
 /* Blog: a post written in the other language */

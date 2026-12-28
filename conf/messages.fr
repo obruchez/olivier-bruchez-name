@@ -4,6 +4,7 @@
 # Site
 site.description = Le site personnel d''Olivier Bruchez : qui je suis, ce que je pense, et les listes de tout ce que je lis, regarde, écoute et visite.
 language.name = Français
+language.label = Langue
 main.skip = Aller au contenu
 main.menu = Menu
 main.navigation = Navigation du site

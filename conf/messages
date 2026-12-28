@@ -4,6 +4,7 @@
 # Site
 site.description = Olivier Bruchez''s personal website: who I am, what I think, and the lists of everything I read, watch, listen to and visit.
 language.name = English
+language.label = Language
 main.skip = Skip to content
 main.menu = Menu
 main.navigation = Site navigation

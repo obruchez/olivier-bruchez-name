@@ -481,7 +481,7 @@
 
   // The link to the other language leads to the same place in the page (#2026, ?label=music)
   function setUpLanguageSwitch() {
-    var link = document.querySelector(".language-switch");
+    var link = document.querySelector(".language-switch a");
     if (!link) return;
     link.addEventListener("click", function () {
       link.href = link.pathname + location.search + location.hash;

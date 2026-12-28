@@ -68,10 +68,16 @@
         </div>
         @navigation(page)
         <div class="sidebar-foot">
-          @* The same page in the other language, named in that language *@
-          @defining(language.other) { other =>
-            <a class="language-switch" href="@other.url(page.path)" lang="@other.code" hreflang="@other.code">@Ui("language.name")(using other)</a>
-          }
+          @* The languages, each named in itself: the one of the page is marked, the other leads to the same page *@
+          <div class="language-switch" role="group" aria-label="@Ui("language.label")">
+            @Language.values.map { choice =>
+              @if(choice == language) {
+                <span aria-current="true" lang="@choice.code">@Ui("language.name")(using choice)</span>
+              } else {
+                <a href="@choice.url(page.path)" lang="@choice.code" hreflang="@choice.code">@Ui("language.name")(using choice)</a>
+              }
+            }
+          </div>
           <div class="theme-switch" role="group" aria-label="@Ui("theme.label")" hidden>
             <button type="button" data-theme-choice="auto">@Ui("theme.auto")</button>
             <button type="button" data-theme-choice="light">@Ui("theme.light")</button>
