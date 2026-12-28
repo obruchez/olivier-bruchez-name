@@ -367,9 +367,11 @@ object Subscriptions extends Logging {
       routes.SubscriptionsController.unsubscribeForm(subscriber.token).url
     )
     val date = post.date.shortString(withYear = true)
-    // As on the site: the curly apostrophe, the ellipsis
-    val title = HtmlContent.typographic(post.title)
-    val text = HtmlContent.typographic(excerpt)
+    // As on the site: the curly apostrophe, the ellipsis, the quotation marks of the language of
+    // the post (the title and the excerpt are given as they were written)
+    val written = post.writtenIn.getOrElse(language)
+    val title = HtmlContent.typographic(post.title)(using written)
+    val text = HtmlContent.typographic(excerpt)(using written)
 
     Mail(
       to = subscriber.email,

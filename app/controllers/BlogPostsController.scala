@@ -76,14 +76,17 @@ class BlogPostsController @Inject() (implicit
           {
           latest.zip(contents).map { case (post, html) =>
             <entry>
-              <title>{HtmlContent.typographic(post.title)}</title>
+              <title>{HtmlContent.typographic(post.title)(using written(post))}</title>
               <id>{post.feedId.getOrElse(absolute(post.url))}</id>
               <link href={absolute(post.url)}/>
               <updated>{atomDate(post)}</updated>
               {
               html.toSeq.map(html =>
                 <content type="html">{
-                  absoluteLinks(HtmlContent.withTypography(html.html).body, absolute)
+                  absoluteLinks(
+                    HtmlContent.withTypography(html.html)(using written(post)).body,
+                    absolute
+                  )
                 }</content>
               )
             }
@@ -144,6 +147,9 @@ class BlogPostsController @Inject() (implicit
 
 object BlogPostsController {
   private val FeedSize = 10
+
+  // The feed gives each post as it was written: its typography is the one of its language
+  private def written(post: Post): Language = post.writtenIn.getOrElse(Language.Default)
 
   // Feed readers show the posts away from the site: links and images within the site need its address
   private def absoluteLinks(html: String, absolute: String => String): String =

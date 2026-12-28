@@ -141,12 +141,14 @@
   }
 
   // Lower case, without accents, single spaces: "Béjart  Ballet" matches "bejart ballet".
-  // The page shows curly apostrophes and ellipses, a keyboard types straight ones: the same here.
+  // The page shows curly apostrophes, ellipses and the quotation marks of each language, a keyboard
+  // types straight ones: the same here.
   function normalize(text) {
     return text
       .toLowerCase()
       .replace(/[\u2018\u2019]/g, "'")
       .replace(/\u2026/g, "...")
+      .replace(/\u00ab\s*|\s*\u00bb|[\u201c\u201d]/g, '"')
       .normalize("NFD")
       .replace(/[̀-ͯ]/g, "")
       .replace(/\s+/g, " ")
