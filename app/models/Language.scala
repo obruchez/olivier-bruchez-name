@@ -29,6 +29,66 @@ object Language {
   def fromCode(code: String): Option[Language] =
     Language.values.find(_.code == code.trim.toLowerCase)
 
+  /** The language a long text is written in, for the texts of the data that do not state theirs
+    * (the notes of a book): the one whose most common words it holds the most. None when the text
+    * is too short to tell.
+    */
+  def guess(text: String): Option[Language] = {
+    val words = WordPattern.findAllIn(text.toLowerCase).toSeq
+    val french = words.count(FrenchWords)
+    val english = words.count(EnglishWords)
+
+    if (french + english < 10) None else Some(if (french > english) French else English)
+  }
+
+  private val WordPattern = """\p{L}+""".r
+  private val FrenchWords =
+    Set(
+      "le",
+      "la",
+      "les",
+      "des",
+      "est",
+      "une",
+      "dans",
+      "qui",
+      "que",
+      "pour",
+      "pas",
+      "sur",
+      "avec",
+      "nous",
+      "sont",
+      "et",
+      "du",
+      "au",
+      "ce",
+      "il"
+    )
+  private val EnglishWords =
+    Set(
+      "the",
+      "and",
+      "of",
+      "is",
+      "to",
+      "that",
+      "in",
+      "it",
+      "with",
+      "for",
+      "are",
+      "was",
+      "this",
+      "be",
+      "as",
+      "not",
+      "we",
+      "you",
+      "by",
+      "or"
+    )
+
   /** Set by the request handler when the address starts with the prefix of a language. */
   val Attribute: TypedKey[Language] = TypedKey("language")
 

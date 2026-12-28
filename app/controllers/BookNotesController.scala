@@ -34,7 +34,10 @@ class BookNotesController @Inject() (implicit
           case markdownContent: MarkdownContent =>
             markdownContent.withoutHeadingTitle.toHtmlContent match {
               case Success(htmlContent) =>
-                Ok(views.html.markdown(page, introduction = None, htmlContent))
+                // The notes are in the language of the book, whatever the one of the page
+                val foreign = Language.guess(htmlContent.htmlString).filter(_ != language)
+
+                Ok(views.html.markdown(page, introduction = None, htmlContent, foreign = foreign))
               case Failure(throwable) =>
                 // The details go to the log, not to the visitor
                 logger.error(s"Could not render the notes of ${page.path}", throwable)
