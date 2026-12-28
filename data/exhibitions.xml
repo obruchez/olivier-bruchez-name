@@ -2,12 +2,14 @@
 <!-- TODO: add pictures -->
 <exhibitions created="2011-05-17">
     <introduction lang="en">A list of exhibitions I've visited.</introduction>
+    <introduction lang="fr" translation="auto" of="4405da641a11">La liste des expositions que j'ai visitées.</introduction>
     <exhibition>
         <date>2026-11-24</date>
         <name>Charles Blanc-Gatti. Les couleurs du son</name>
         <museum>Musée cantonal des Beaux-Arts, MCBA, Lausanne, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="fr">Un artiste lausannois dont j'ignorais complètement l'existence. Il était apparemment doué de synesthésie, mais a également expérimenté avec la mescaline (peyotl).</comments>
+        <comments lang="en" translation="auto" of="1849ef6825ab">An artist from Lausanne whose existence I was completely unaware of. He apparently had synesthesia, but he also experimented with mescaline (peyote).</comments>
         <image>Charles Blanc-Gatti. Les couleurs du son.jpg</image>
         <!-- <pictures url=""/> -->
     </exhibition>
@@ -17,6 +19,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">Sculpture is definitely less my thing than painting.</comments>
+        <comments lang="fr" translation="auto" of="6f584309a7d9">La sculpture, c'est décidément moins mon truc que la peinture.</comments>
         <image>Rodin selon Rilke.jpg</image>
         <!-- <pictures url=""/> -->
     </exhibition>
@@ -26,6 +29,7 @@
         <museum>Museum of Contemporary Design and Applied Arts (MUDAC), Lausanne, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">We picked up the Isao Takahata exhibition where we'd left off in May. Once again, a very nice and very dense exhibition. The glass animals exhibition was a pleasant surprise. Some really beautiful pieces, with a very playful presentation.</comments>
+        <comments lang="fr" translation="auto" of="80d7dae00f7d">Nous avons repris l'exposition Isao Takahata là où nous l'avions laissée en mai. Encore une fois, une très belle exposition, très dense. L'exposition sur les animaux en verre a été une bonne surprise. Quelques pièces vraiment magnifiques, avec une présentation très ludique.</comments>
         <image>Et nous alors.jpg</image>
         <!-- <pictures url=""/> -->
     </exhibition>
@@ -35,6 +39,7 @@
         <museum>Musée d'Art Moderne de Paris (MAM), Paris, France</museum>
         <rating>4.5</rating>
         <comments lang="en">Not quite my usual taste, but I didn't know Lee Miller, and it was nice discovering her work.</comments>
+        <comments lang="fr" translation="auto" of="decc692cdada">Pas tout à fait mon genre habituel, mais je ne connaissais pas Lee Miller, et c'était agréable de découvrir son travail.</comments>
         <image>Lee Miller.jpg</image>
         <!-- <pictures url=""/> -->
     </exhibition>
@@ -44,6 +49,7 @@
         <museum>Museum of Contemporary Design and Applied Arts (MUDAC), Lausanne, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">I wasn't expecting such an impressive exhibition, with so many original documents and drawings. I'm not very familiar with Takahata's work, apart from <i>Grave of the Fireflies</i>, but it makes me want to discover more.</comments>
+        <comments lang="fr" translation="auto" of="2987d0fb5d88">Je ne m'attendais pas à une exposition aussi impressionnante, avec autant de documents et de dessins originaux. Je ne connais pas très bien l'œuvre de Takahata, à part <i>Grave of the Fireflies</i>, mais ça me donne envie d'en découvrir plus.</comments>
         <image>Isao Takahata.jpg</image>
     </exhibition>
     <exhibition>
@@ -52,6 +58,7 @@
         <museum>Fondation Beyeler, Riehen, Switzerland</museum>
         <rating>5.25</rating>
         <comments lang="en">A landmark exhibition dedicated to Yayoi Kusama. We had already visited the Beyeler Foundation last year for the Matisse exhibition. This year, there were just as many visitors, if not more. We all enjoyed it very much!</comments>
+        <comments lang="fr" translation="auto" of="54f9f39ddd50">Une exposition marquante consacrée à Yayoi Kusama. Nous avions déjà visité la Fondation Beyeler l'année dernière pour l'exposition Matisse. Cette année, il y avait tout autant de visiteurs, si ce n'est plus. Nous avons tous beaucoup aimé !</comments>
         <image>Yayoi Kusama.jpg</image>
          <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720331916069"/>
     </exhibition>
@@ -61,6 +68,7 @@
         <museum>Spielzeug Welten Museum, Basel, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">See my comments from 2020. I particularly like the third floor.</comments>
+        <comments lang="fr" translation="auto" of="56a9edbd65f5">Voir mes commentaires de 2020. J'aime particulièrement le troisième étage.</comments>
         <image>Spielzeug Welten Museum.jpg</image>
          <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720331916069"/>
     </exhibition>
@@ -70,6 +78,7 @@
         <museum>Museum of Contemporary Design and Applied Arts (MUDAC), Lausanne, Switzerland</museum>
         <rating>4.75</rating>
         <comments lang="en">I wasn't familiar with Swiss designer Kévin Germanier. His flamboyant style is very playful. An exhibition that my 7-and-a-half-year-old son particularly enjoyed.</comments>
+        <comments lang="fr" translation="auto" of="c45814e9da92">Je ne connaissais pas le designer suisse Kévin Germanier. Son style flamboyant est très ludique. Une exposition que mon fils de 7 ans et demi a particulièrement appréciée.</comments>
         <image>Les Monstrueuses.jpg</image>
          <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720331908288"/>
     </exhibition>
@@ -79,6 +88,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>4.25</rating>
         <comments lang="en">The exhibition itself is well done, but ultimately I'm probably less receptive to prints (lithographs, etchings, etc.) than to painting in general. That said, there were a few works I really liked, especially among the darker subjects toward the end of the exhibition.</comments>
+        <comments lang="fr" translation="auto" of="5eafb6a20f15">L'exposition en elle-même est bien faite, mais au final je suis probablement moins réceptif aux estampes (lithographies, eaux-fortes, etc.) qu'à la peinture en général. Cela dit, il y avait quelques œuvres que j'ai beaucoup aimées, surtout parmi les sujets plus sombres vers la fin de l'exposition.</comments>
         <image>De Manet à Kelly.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720331239895/"/>
     </exhibition>
@@ -88,6 +98,7 @@
         <museum>Lichthalle MAAG, Zürich, Switzerland</museum>
         <rating>4.0</rating>
         <comments lang="en">The movie part of the exhibition was average. The VR room was fun.</comments>
+        <comments lang="fr" translation="auto" of="8508fc8c6df7">La partie film de l'exposition était moyenne. La salle VR était amusante.</comments>
         <image>The legend of the Titanic.jpg</image>
          <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720330927760/"/>
     </exhibition>
@@ -97,6 +108,7 @@
         <museum>Fondation de l’Hermitage, Lausanne, Switzerland</museum>
         <rating>4.75</rating>
         <comments lang="en">"The Fondation de l'Hermitage is highlighting the remarkably vibrant art of Poland in the period 1850–1914. [...] This exhibition featuring 100 iconic works is exploring the main movements reflected in the work of Polish artists: Romanticism, Realism, Impressionism, Symbolism and Modernism." I didn't know any of the painters, I think, but it was still a nice exhibition, as usual.</comments>
+        <comments lang="fr" translation="auto" of="71ec907e8496">"The Fondation de l'Hermitage is highlighting the remarkably vibrant art of Poland in the period 1850–1914. [...] This exhibition featuring 100 iconic works is exploring the main movements reflected in the work of Polish artists: Romanticism, Realism, Impressionism, Symbolism and Modernism." Je ne connaissais aucun des peintres, je crois, mais c'était quand même une belle exposition, comme d'habitude.</comments>
         <image>La Pologne rêvée.jpg</image>
          <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720330935352/"/>
     </exhibition>
@@ -106,6 +118,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">Highlights included works by Van Gogh, Sisley, and Renoir.</comments>
+        <comments lang="fr" translation="auto" of="027658c68dff">Parmi les points forts, des œuvres de Van Gogh, Sisley et Renoir.</comments>
         <image>De Rembrandt à Van Gogh.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720329488053/"/>
     </exhibition>
@@ -115,6 +128,7 @@
         <museum>Fondation de l’Hermitage, Lausanne, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">There were some Manet and Renoir paintings, but also paintings by Gustave Caillebotte, which had an exhibition dedicated to him in 2021 at Fondation Pierre Gianadda. A large section was dedicated to Théophile-Alexandre Steinlen, with his impressive <i>Apothéose des chats</i>.</comments>
+        <comments lang="fr" translation="auto" of="0c2f82a8ed79">Il y avait quelques tableaux de Manet et de Renoir, mais aussi des tableaux de Gustave Caillebotte, auquel une exposition avait été consacrée en 2021 à la Fondation Pierre Gianadda. Une grande section était consacrée à Théophile-Alexandre Steinlen, avec son impressionnante <i>Apothéose des chats</i>.</comments>
         <image>Trésors du Petit Palais de Genève.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720326988958/"/>
     </exhibition>
@@ -124,6 +138,7 @@
         <museum>Fondation Beyeler, Riehen, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">It was the last day of the exhibition. I think I had never seen so many people in a museum before. As a result, the visit wasn't pleasant. The selected works were rare, apparently. For my part, I realized I wasn't particularly moved by Matisse's work.</comments>
+        <comments lang="fr" translation="auto" of="5319cc0ca6c2">C'était le dernier jour de l'exposition. Je crois que je n'avais jamais vu autant de monde dans un musée. Du coup, la visite n'a pas été agréable. Les œuvres choisies étaient rares, apparemment. Pour ma part, j'ai réalisé que je n'étais pas particulièrement touché par l'œuvre de Matisse.</comments>
         <image>Matisse – Invitation to the Voyage.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720323545207/"/>
     </exhibition>
@@ -133,6 +148,7 @@
         <museum>Naturhistorisches Museum, Basel, Switzerland</museum>
         <rating>4.25</rating>
         <comments lang="en">Another museum we visited especially for our son. I really liked the old buildings in which this museum is located.</comments>
+        <comments lang="fr" translation="auto" of="328197444434">Encore un musée que nous avons visité spécialement pour notre fils. J'ai beaucoup aimé les vieux bâtiments dans lesquels se trouve ce musée.</comments>
         <image>Naturhistorisches Museum Basel.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720323545207/"/>
     </exhibition>
@@ -142,6 +158,7 @@
         <museum>Museum Tinguely, Basel, Switzerland</museum>
         <rating>4.75</rating>
         <comments lang="en">Our first visit in 12 years, this time with our 6-year-old son. It's a place that's well-suited for both children, given the playful aspect of the machines, and parents, who can reflect on the nature of art, for example.</comments>
+        <comments lang="fr" translation="auto" of="2818226acfd4">Notre première visite en 12 ans, cette fois avec notre fils de 6 ans. C'est un lieu qui convient bien à la fois aux enfants, vu le côté ludique des machines, et aux parents, qui peuvent réfléchir à la nature de l'art, par exemple.</comments>
         <image>Museum Tinguely.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720323545207/"/>
     </exhibition>
@@ -151,6 +168,7 @@
         <museum>Musée cantonal des Beaux-Arts, MCBA, Lausanne, Switzerland</museum>
         <rating>4.25</rating>
         <comments lang="fr">Le récif corallien au crochet était particulièrement impressionnant.</comments>
+        <comments lang="en" translation="auto" of="3e5105071044">The crocheted coral reef was particularly impressive.</comments>
         <image>Thalassa! Thalassa! L’imaginaire de la mer.jpg</image>
          <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720322946117/"/>
     </exhibition>
@@ -160,6 +178,7 @@
         <museum>Kunsthaus, Zürich, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">I didn't know anything about Wong. His life is tragic. Like Van Gogh's. The parallel between their lives is striking.</comments>
+        <comments lang="fr" translation="auto" of="11062ad48f6d">Je ne savais rien de Wong. Sa vie est tragique. Comme celle de Van Gogh. Le parallèle entre leurs vies est frappant.</comments>
         <image>Matthew Wong - Vincent Van Gogh.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720322440871/"/>
     </exhibition>
@@ -169,6 +188,7 @@
         <museum>Fondation de l’Hermitage, Lausanne, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">An impressive collection. Other works by Cézanne and Renoir were also presented at Fondation Pierre Gianadda, so I was in familiar territory.</comments>
+        <comments lang="fr" translation="auto" of="f331db60ecdb">Une collection impressionnante. D'autres œuvres de Cézanne et de Renoir étaient aussi présentées à la Fondation Pierre Gianadda, j'étais donc en terrain connu.</comments>
         <image>Chefs-d’œuvre du musée Langmatt.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720322440801/"/>
     </exhibition>
@@ -178,6 +198,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>4.75</rating>
         <comments lang="en">I was more touched by Renoir's paintings. I really like his more ethereal approach and choice of background, dream-like colors.</comments>
+        <comments lang="fr" translation="auto" of="a4e8dd9cf9f3">J'ai été plus touché par les tableaux de Renoir. J'aime beaucoup son approche plus éthérée et son choix de couleurs de fond, comme dans un rêve.</comments>
         <image>Cézanne - Renoir - Regards croisés.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720321753167"/>
     </exhibition>
@@ -187,6 +208,7 @@
         <museum>Jüdisches Museum, Berlin, Germany</museum>
         <rating>5.0</rating>
         <comments lang="en">My 3<sup>rd</sup> time there (probably). I really like the different spaces/rooms before climbing the stairs.</comments>
+        <comments lang="fr" translation="auto" of="d347418b3233">Ma 3<sup>e</sup> fois là-bas (probablement). J'aime beaucoup les différents espaces/salles avant de monter les escaliers.</comments>
         <image>Jüdisches Museum.jpg</image>
     </exhibition>
     <exhibition>
@@ -195,6 +217,7 @@
         <museum>Museum für Kommunikation, Berlin, Germany</museum>
         <rating>5.0</rating>
         <comments lang="en">An impressive building. Very nice museum, suitable for children as well as adults.</comments>
+        <comments lang="fr" translation="auto" of="0186a8ef5ed3">Un bâtiment impressionnant. Très beau musée, adapté aux enfants comme aux adultes.</comments>
         <image>Museum für Kommunikation.jpg</image>
     </exhibition>
     <exhibition>
@@ -203,6 +226,7 @@
         <museum>Schloss Charlottenburg, Berlin, Germany</museum>
         <rating>5.0</rating>
         <comments lang="en">My 2<sup>nd</sup> time there (probably). I've probably visited the gardens a 3<sup>rd</sup> time as well. The rooms inside the Palace are impressive, especially in the New Wing.</comments>
+        <comments lang="fr" translation="auto" of="9053141a13a8">Ma 2<sup>e</sup> fois là-bas (probablement). J'ai probablement aussi visité les jardins une 3<sup>e</sup> fois. Les salles à l'intérieur du château sont impressionnantes, surtout dans la Nouvelle Aile.</comments>
         <image>Schloss Charlottenburg.jpg</image>
     </exhibition>
     <exhibition>
@@ -211,6 +235,7 @@
         <museum>Neues Museum, Berlin, Germany</museum>
         <rating>5.0</rating>
         <comments lang="en">My 3<sup>rd</sup> time there (probably). A lot of things to see. The bust of Nefertiti is of course the most well-known item in that museum.</comments>
+        <comments lang="fr" translation="auto" of="415710bc2018">Ma 3<sup>e</sup> fois là-bas (probablement). Beaucoup de choses à voir. Le buste de Néfertiti est bien sûr l'objet le plus connu de ce musée.</comments>
         <image>Neues Museum.jpg</image>
     </exhibition>
     <exhibition>
@@ -219,6 +244,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>4.75</rating>
         <comments lang="en">The first exhibition at Fondation Pierre Gianadda since Léonard Gianadda died (is it the last one he organized himself?). I had not seen the previous Anker exhibition. I really liked this one.</comments>
+        <comments lang="fr" translation="auto" of="fbcf60ed0f0e">La première exposition à la Fondation Pierre Gianadda depuis la mort de Léonard Gianadda (est-ce la dernière qu'il a organisée lui-même ?). Je n'avais pas vu la précédente exposition Anker. J'ai beaucoup aimé celle-ci.</comments>
         <image>Anker et l'enfance.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720316235295/"/>
     </exhibition>
@@ -228,6 +254,7 @@
         <museum>Fondation de l’Hermitage, Lausanne, Switzerland</museum>
         <rating>4.75</rating>
         <comments lang="en">A good exhibition. I didn't know Nicolas de Staël's work before. I liked some of his landscapes. His <i>Poires</i> and <i>Mouettes</i> as well.</comments>
+        <comments lang="fr" translation="auto" of="d78b4d5875a3">Une bonne exposition. Je ne connaissais pas l'œuvre de Nicolas de Staël avant. J'ai aimé certains de ses paysages. Ses <i>Poires</i> et ses <i>Mouettes</i> aussi.</comments>
         <image>Nicolas de Staël.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720316241181/"/>
     </exhibition>
@@ -237,6 +264,7 @@
         <museum>Musée cantonal des Beaux-Arts, MCBA, Lausanne, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">A very successful exhibition which drew a lot of people. We had to wait in line for two hours to get in. Overall, it was a very fun exhibition, including for children.</comments>
+        <comments lang="fr" translation="auto" of="4f59f9732fe1">Une exposition très réussie qui a attiré beaucoup de monde. Nous avons dû faire la queue pendant deux heures pour entrer. Dans l'ensemble, c'était une exposition très amusante, y compris pour les enfants.</comments>
         <image>Immersion. The Origins- 1949-1969.jpg</image>
         <!-- <pictures url=""/> -->
     </exhibition>
@@ -246,6 +274,7 @@
         <museum>Espace des inventions, Lausanne, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">My first time at the Espace des inventions, with our 5-year-old son, along with some friends of ours and their children. A really nice place for children. And for adults as well! We had the opportunity to see a small demo of a Boston Dynamics dog. Quite impressive.</comments>
+        <comments lang="fr" translation="auto" of="61414f268e06">Ma première fois à l'Espace des inventions, avec notre fils de 5 ans, ainsi que des amis à nous et leurs enfants. Un endroit vraiment sympa pour les enfants. Et pour les adultes aussi ! Nous avons eu l'occasion de voir une petite démo d'un chien de Boston Dynamics. Assez impressionnant.</comments>
         <image>Robot.png</image>
     </exhibition>
     <exhibition>
@@ -254,6 +283,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>4.25</rating>
         <comments lang="en">Same comment as for the last exhibition we saw at Fondation Pierre Gianadda.</comments>
+        <comments lang="fr" translation="auto" of="1e251f22e3e5">Même commentaire que pour la dernière exposition que nous avons vue à la Fondation Pierre Gianadda.</comments>
         <image>Les Années Fauves.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720313844784"/>
     </exhibition>
@@ -263,6 +293,7 @@
         <museum>Museum of Contemporary Design and Applied Arts (MUDAC), Lausanne, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">I really like this museum and its exhibitions. It certainly won't be the last time we go there. It's like a trip (to a parallel world).</comments>
+        <comments lang="fr" translation="auto" of="1f5135b49173">J'aime beaucoup ce musée et ses expositions. Ce ne sera certainement pas la dernière fois que nous y allons. C'est comme un voyage (dans un monde parallèle).</comments>
         <image>Dialogue entre une pieuvre et un presse-agrumes.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720313081948/"/>
     </exhibition>
@@ -272,6 +303,7 @@
         <museum>Chemins de fer du Kaeserberg, Granges-Paccot, Switzerland</museum>
         <rating>4.75</rating>
         <comments lang="en">One man's dream. It took him 17 years to realize this railway model. Really impressive.</comments>
+        <comments lang="fr" translation="auto" of="8664ebd7d028">Le rêve d'un homme. Il lui a fallu 17 ans pour réaliser cette maquette ferroviaire. Vraiment impressionnant.</comments>
         <image>Chemins de fer du Kaeserberg.jpg</image>
     </exhibition>
     <exhibition>
@@ -280,6 +312,7 @@
         <museum>Fondation de l’Hermitage, Lausanne, Switzerland</museum>
         <rating>4.25</rating>
         <comments lang="en">A well-done exhibition, as always, but Vuillard's paintings failed to move me much.</comments>
+        <comments lang="fr" translation="auto" of="71490b405e86">Une exposition bien faite, comme toujours, mais les tableaux de Vuillard ne m'ont pas beaucoup touché.</comments>
         <image>Vuillard et l’art du Japon.jpg</image>
     </exhibition>
     <exhibition>
@@ -288,6 +321,7 @@
         <museum>Musée de Bagnes, Le Châble, Switzerland</museum>
         <rating>3.0</rating>
         <comments lang="en">Exhibition located in Fionnay, around the Bassin de Compensation. Very repetitive.</comments>
+        <comments lang="fr" translation="auto" of="c90b1700c9b7">Exposition située à Fionnay, autour du Bassin de Compensation. Très répétitive.</comments>
         <image>Dove Allouche - Tableau Périodique.jpg</image>
     </exhibition>
     <exhibition>
@@ -296,6 +330,7 @@
         <museum>National Gallery, London, UK</museum>
         <rating>5.5</rating>
         <comments lang="en">Now that's my kind of museum! Beautiful rooms. Fantastic paintings. As often, I was particularly impressed by the rooms dedicated to impressionism.</comments>
+        <comments lang="fr" translation="auto" of="097d77649f45">Voilà mon genre de musée ! De belles salles. Des tableaux fantastiques. Comme souvent, j'ai été particulièrement impressionné par les salles consacrées à l'impressionnisme.</comments>
         <image>National Gallery.jpg</image>
     </exhibition>
     <exhibition>
@@ -304,6 +339,7 @@
         <museum>British Museum, London, UK</museum>
         <rating>4.5</rating>
         <comments lang="en">This was an overwhelming experience. There were too many visitors, so that was not pleasant at all. The number of items on display is completely incredible. You don't really know where to focus your attention. This was a visit that really made me realize that I prefer art museums and paintings in particular.</comments>
+        <comments lang="fr" translation="auto" of="4fb43a3486fa">C'était une expérience écrasante. Il y avait trop de visiteurs, donc ce n'était pas agréable du tout. Le nombre d'objets exposés est complètement incroyable. On ne sait pas vraiment où porter son attention. C'est une visite qui m'a vraiment fait réaliser que je préfère les musées d'art et les peintures en particulier.</comments>
         <image>British Museum.jpg</image>
     </exhibition>
     <exhibition>
@@ -312,6 +348,7 @@
         <museum>Tate Modern, London, UK</museum>
         <rating>4.5</rating>
         <comments lang="en">I don't understand modern art, but I like the experience of walking in a huge, impressive building and regularly getting in a state of incomprehension, surprise, or amusement.</comments>
+        <comments lang="fr" translation="auto" of="a9865cd8d0c3">Je ne comprends pas l'art moderne, mais j'aime l'expérience de marcher dans un bâtiment immense et impressionnant et de me retrouver régulièrement dans un état d'incompréhension, de surprise ou d'amusement.</comments>
         <image>Tate Modern.jpg</image>
     </exhibition>
     <exhibition>
@@ -320,6 +357,7 @@
         <museum>Museum of Contemporary Design and Applied Arts (MUDAC), Lausanne, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">I didn't expect this exhibition to be that impressive. It's just... chairs. A lot of them. But with lights and shadows. And sounds. And music. Very playful. And the museum itself is beautiful.</comments>
+        <comments lang="fr" translation="auto" of="e572c57c04dc">Je ne m'attendais pas à ce que cette exposition soit aussi impressionnante. Ce sont juste... des chaises. Beaucoup de chaises. Mais avec des lumières et des ombres. Et des sons. Et de la musique. Très ludique. Et le musée lui-même est magnifique.</comments>
         <image>A Chair and You.png</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720306471077"/>
     </exhibition>
@@ -329,6 +367,7 @@
         <museum>Fondation de l’Hermitage, Lausanne, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">Same comment as for Achille Laugé exhibition. I especially liked Spilliaert's sea landscapes. Beautiful colors.</comments>
+        <comments lang="fr" translation="auto" of="39f71e155269">Même commentaire que pour l'exposition Achille Laugé. J'ai surtout aimé les paysages marins de Spilliaert. Belles couleurs.</comments>
         <image>Léon Spilliaert - Avec la mer du Nord.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72177720306464941"/>
     </exhibition>
@@ -338,6 +377,7 @@
         <museum>Fondation de l’Hermitage, Lausanne, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">Yet another painter I had never heard of. Some beautiful paintings.</comments>
+        <comments lang="fr" translation="auto" of="297a19c4cb79">Encore un peintre dont je n'avais jamais entendu parler. Quelques beaux tableaux.</comments>
         <image>Achille Laugé.png</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720303377302"/>
     </exhibition>
@@ -347,6 +387,7 @@
         <museum>Musée de Bagnes, Le Châble, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">Exhibition located in Fionnay, around the Bassin de Compensation. An intriguing set of photos taken between Chile and Mars, among others.</comments>
+        <comments lang="fr" translation="auto" of="5fb30f23618b">Exposition située à Fionnay, autour du Bassin de Compensation. Un ensemble intrigant de photos prises entre le Chili et Mars, entre autres.</comments>
         <image>Pauline Julier - Meadow.jpg</image>
     </exhibition>
     <exhibition>
@@ -355,6 +396,7 @@
         <museum>Basel Paper Mill, Basel, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">A relatively small museum, ideal for children and adults alike. It's informative and entertaining at the same time, with quite a lot of items on display.</comments>
+        <comments lang="fr" translation="auto" of="116787113c13">Un musée relativement petit, idéal pour les enfants comme pour les adultes. Il est à la fois instructif et divertissant, avec pas mal d'objets exposés.</comments>
         <image>Basel Paper Mill.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720302562278"/>
     </exhibition>
@@ -364,6 +406,7 @@
         <museum>L'Envol des Pionniers, Toulouse, France</museum>
         <rating>5.0</rating>
         <comments lang="en">It's important to understand and remember that sending a letter accross the world, less than a century ago, was something completely crazy and difficult. At least sometimes. Courageous people risked their lives. Now, of course, you just send an email or a WhatsApp message, but there's less adventure in the process.</comments>
+        <comments lang="fr" translation="auto" of="47a9cc1b4f61">Il est important de comprendre et de se rappeler qu'envoyer une lettre à l'autre bout du monde, il y a moins d'un siècle, était quelque chose de complètement fou et difficile. Du moins parfois. Des gens courageux ont risqué leur vie. Maintenant, bien sûr, on envoie simplement un e-mail ou un message WhatsApp, mais il y a moins d'aventure là-dedans.</comments>
         <image>Antoine de Saint Exupéry, Un Petit Prince parmi les Hommes.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720302889492"/>
     </exhibition>
@@ -373,6 +416,7 @@
         <museum>Cité de l'Espace, Toulouse, France</museum>
         <rating>5.25</rating>
         <comments lang="en">We've only seen a small part of the Cité de l'Espace, as it's quite big. The presentation of the Mars rovers was particularly well done. Also the part about the new Moon missions, explaining how human beings will be able to live on the Moon, etc., was interesting for adults, as well as for our 4-year-old son. We live exciting times and the exhibit managed to convey that.</comments>
+        <comments lang="fr" translation="auto" of="590c026a26a9">Nous n'avons vu qu'une petite partie de la Cité de l'Espace, car elle est assez grande. La présentation des rovers martiens était particulièrement bien faite. La partie sur les nouvelles missions lunaires, expliquant comment les êtres humains pourront vivre sur la Lune, etc., était aussi intéressante pour les adultes, ainsi que pour notre fils de 4 ans. Nous vivons une époque passionnante et l'exposition a réussi à le transmettre.</comments>
         <image>Cité de l'Espace.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720302889492"/>
     </exhibition>
@@ -382,6 +426,7 @@
         <museum>Halle de la Machine, Toulouse, France</museum>
         <rating>5.5</rating>
         <comments lang="en">We already visited Les Machines de l'Île and the Grand Éléphant in Nantes in 2020. That was already a fantastic experience. The Minotaur is breathtaking as well and we had the opportunity to see the Dragon Horse before it's going back to China. That was an incredible experience.</comments>
+        <comments lang="fr" translation="auto" of="5c472cc70746">Nous avions déjà visité Les Machines de l'Île et le Grand Éléphant à Nantes en 2020. C'était déjà une expérience fantastique. Le Minotaure est lui aussi à couper le souffle et nous avons eu l'occasion de voir le Cheval-Dragon avant qu'il ne reparte en Chine. C'était une expérience incroyable.</comments>
         <image>Halle de la Machine.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720302889492"/>
     </exhibition>
@@ -391,6 +436,7 @@
         <museum>Kunstmuseum, Basel, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">We only had the time to visit the permanent exhibition, including a section dedicated to Böcklin, which I really liked. The last time we visited the museum, in 2010, the Neubau building didn't exist (it was inaugurated in 2016). I also really liked the "20<sup>th</sup> century / classic modernism" part of the Hauptbau.</comments>
+        <comments lang="fr" translation="auto" of="42a058ba980a">Nous avons seulement eu le temps de visiter l'exposition permanente, y compris une section consacrée à Böcklin, que j'ai beaucoup aimée. La dernière fois que nous avons visité le musée, en 2010, le bâtiment Neubau n'existait pas (il a été inauguré en 2016). J'ai aussi beaucoup aimé la partie "20<sup>e</sup> siècle / modernisme classique" du Hauptbau.</comments>
         <image>Kunstmuseum Basel.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720299701101"/>
     </exhibition>
@@ -400,6 +446,7 @@
         <museum>Vitra Campus, Weil am Rhein, Germany</museum>
         <rating>4.75</rating>
         <comments lang="en">An impressive campus/site. The temporary exhibition was well done, starting with factual information, then more depressing facts (pollution, microplastics, etc.), and then positive themes (algae-based plastic, ocean/river cleaning, etc.).</comments>
+        <comments lang="fr" translation="auto" of="3779e1283f81">Un campus/site impressionnant. L'exposition temporaire était bien faite : d'abord des informations factuelles, puis des faits plus déprimants (pollution, microplastiques, etc.), et enfin des thèmes positifs (plastique à base d'algues, nettoyage des océans et des rivières, etc.).</comments>
         <image>Plastic - Remaking Our World.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720299701101"/>
     </exhibition>
@@ -409,6 +456,7 @@
         <museum>Fondation Beyeler, Riehen, Switzerland</museum>
         <rating>4.25</rating>
         <comments lang="en">I really like some of the artists presented (Braque, Cézanne, Ernst, Giacometti, van Gogh, Miró, etc.), but too many of the paintings fell into the "single-color-or-single-line" category for my taste. We'll probably come back to the Fondation Beyeler, but we'll choose the exhibition a bit more carefully.</comments>
+        <comments lang="fr" translation="auto" of="0d5299fbeb75">J'aime beaucoup certains des artistes présentés (Braque, Cézanne, Ernst, Giacometti, van Gogh, Miró, etc.), mais trop de tableaux tombaient dans la catégorie "une seule couleur ou une seule ligne" à mon goût. Nous reviendrons probablement à la Fondation Beyeler, mais nous choisirons l'exposition un peu plus soigneusement.</comments>
         <image>Passages – Landscape, Figure and Abstraction.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720299701101"/>
     </exhibition>
@@ -418,6 +466,7 @@
         <museum>Humboldt Forum, Berlin, Germany</museum>
         <rating>4.25</rating>
         <comments lang="en">We probably didn't have enough time to fully experience the exhibition, so we were a bit underwhelmed.</comments>
+        <comments lang="fr" translation="auto" of="2e4cc614e30c">Nous n'avons probablement pas eu assez de temps pour profiter pleinement de l'exposition, donc nous sommes restés un peu sur notre faim.</comments>
         <image>After Nature.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720298640125"/>
     </exhibition>
@@ -427,6 +476,7 @@
         <museum>Humboldt Forum, Berlin, Germany</museum>
         <rating>5.0</rating>
         <comments lang="en">An experimental/interactive exhibition. Many things to see/read. Quite thought-provoking as well.</comments>
+        <comments lang="fr" translation="auto" of="bdcc893ef567">Une exposition expérimentale/interactive. Beaucoup de choses à voir/lire. Fait aussi pas mal réfléchir.</comments>
         <image>Berlin Global.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720298640125"/>
     </exhibition>
@@ -436,6 +486,7 @@
         <museum>Alte Nationalgalerie, Berlin, Germany</museum>
         <rating>5.0</rating>
         <comments lang="en">A museum like I like them. Three floors. Huge rooms. Many paintings. I especially liked the room dedicated to Caspar David Friedrich. I first visited it in 2009. The Paul Gauguin exhibition was thought-provoking.</comments>
+        <comments lang="fr" translation="auto" of="e8186f28bf1f">Un musée comme je les aime. Trois étages. Des salles immenses. Beaucoup de tableaux. J'ai particulièrement aimé la salle consacrée à Caspar David Friedrich. Je l'ai visité pour la première fois en 2009. L'exposition Paul Gauguin donnait à réfléchir.</comments>
         <image>Paul Gauguin - Why Are You Angry.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720298640125"/>
     </exhibition>
@@ -445,6 +496,7 @@
         <museum>Asisi Panorama, Berlin, Germany</museum>
         <rating>4.75</rating>
         <comments lang="en">In theory, it was just a huge picture in a room, so I was ready to be underwhelmed, but it was actually a captivating experience.</comments>
+        <comments lang="fr" translation="auto" of="21c3065934f9">En théorie, ce n'était qu'une immense image dans une salle, donc je m'attendais à être déçu, mais c'était en fait une expérience captivante.</comments>
         <image>Asisi Panorama Berlin.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720298640125"/>
     </exhibition>
@@ -454,6 +506,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>4.25</rating>
         <comments lang="en">The exhibition itself was pretty good, I guess, but I was not particularly touched/moved by the paintings.</comments>
+        <comments lang="fr" translation="auto" of="4a7b70da55d4">L'exposition en elle-même était plutôt bonne, je suppose, mais je n'ai pas été particulièrement touché/ému par les tableaux.</comments>
         <image>Jean Dubuffet.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72177720297809444"/>
     </exhibition>
@@ -463,6 +516,7 @@
         <museum>Le Manoir de la Ville de Martigny, Martigny, Switzerland</museum>
         <rating>4.0</rating>
         <comments lang="en">We watched a good part of <a href="https://fr.wikipedia.org/wiki/Maso_et_Miso_vont_en_bateau"><i>Maso et Miso vont en bateau</i></a>. The original TV show, <a href="https://www.youtube.com/watch?v=LHxBmO8A6YY"><i>Encore un jour et l'année de la femme, ouf ! C'est fini</i></a>, would probably be unthinkable nowadays and this is a good thing. We also spent 10-15 minutes listening to an interview with an anonymous woman. This is the kind of exhibitions that ask quite a lot of effort from the visitor.</comments>
+        <comments lang="fr" translation="auto" of="d920b30a4419">Nous avons regardé une bonne partie de <a href="https://fr.wikipedia.org/wiki/Maso_et_Miso_vont_en_bateau"><i>Maso et Miso vont en bateau</i></a>. L'émission de télévision d'origine, <a href="https://www.youtube.com/watch?v=LHxBmO8A6YY"><i>Encore un jour et l'année de la femme, ouf ! C'est fini</i></a>, serait probablement impensable aujourd'hui et c'est une bonne chose. Nous avons aussi passé 10 à 15 minutes à écouter une interview d'une femme anonyme. C'est le genre d'expositions qui demandent pas mal d'efforts au visiteur.</comments>
         <image>Womanhouse 2021.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720296415433"/>
     </exhibition>
@@ -472,6 +526,7 @@
         <museum>Beaulieu, Lausanne, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">This might seem like a cliché, but I love Van Gogh. I've seen his paintings in Amsterdam and in various museums around the world. Seing them in a "multimedia experience" (whatever that means in 2021) is not the same as seing paintings on the walls of a museum, but it's nevertheless a good way to discover them. Everything was not perfect (the sound, in particular, could have been better), but this form of experimental museology is probably the way to go. In my opinion, art is best experienced in a dedicated physical space, but there are various ways to do it. Technology can help and I hope to see other similar experiences in the future.</comments>
+        <comments lang="fr" translation="auto" of="ff3968fea27e">Ça peut sembler cliché, mais j'adore Van Gogh. J'ai vu ses tableaux à Amsterdam et dans divers musées à travers le monde. Les voir dans une "expérience multimédia" (quoi que ça veuille dire en 2021), ce n'est pas la même chose que de voir des tableaux sur les murs d'un musée, mais c'est quand même une bonne façon de les découvrir. Tout n'était pas parfait (le son, en particulier, aurait pu être meilleur), mais cette forme de muséologie expérimentale est probablement la voie à suivre. À mon avis, c'est dans un espace physique dédié que l'art se vit le mieux, mais il y a différentes façons de le faire. La technologie peut aider et j'espère voir d'autres expériences similaires à l'avenir.</comments>
         <image>Van Gogh Alive.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720295816472"/>
     </exhibition>
@@ -481,6 +536,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>4.75</rating>
         <comments lang="en">A painter I didn't know. We spent more time on his most well-known paintings, among which <a href="https://en.wikipedia.org/wiki/Le_Pont_de_l%27Europe"><i>Le Pont de l'Europe</i></a> and <a href="https://en.wikipedia.org/wiki/Les_raboteurs_de_parquet"><i>Les raboteurs de parquet</i></a>, but I liked his landscape paintings as well, such as <i>Avenue de la Villa des Fleurs à Trouville</i>, maybe because I saw the Hans Emmenegger exhibition a couple of weeks before.</comments>
+        <comments lang="fr" translation="auto" of="c9b3e477a68f">Un peintre que je ne connaissais pas. Nous avons passé plus de temps sur ses tableaux les plus connus, dont <a href="https://en.wikipedia.org/wiki/Le_Pont_de_l%27Europe"><i>Le Pont de l'Europe</i></a> et <a href="https://en.wikipedia.org/wiki/Les_raboteurs_de_parquet"><i>Les raboteurs de parquet</i></a>, mais j'ai aussi aimé ses paysages, comme <i>Avenue de la Villa des Fleurs à Trouville</i>, peut-être parce que j'avais vu l'exposition Hans Emmenegger deux ou trois semaines avant.</comments>
         <image>Caillebotte - Impressionniste et moderne.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157720216982822"/>
     </exhibition>
@@ -490,6 +546,7 @@
         <museum>Fondation de l’Hermitage, Lausanne, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">I wasn't familiar with Hans Emmenegger at all. I really liked his paintings of forest interiors. And it can seem weird, but his paintings of snow melting were also intriguing. I guess when you're a good painter, you can paint anything and still trigger strong emotions in the viewer.</comments>
+        <comments lang="fr" translation="auto" of="dd18b573957e">Je ne connaissais pas du tout Hans Emmenegger. J'ai beaucoup aimé ses tableaux d'intérieurs de forêt. Et ça peut sembler bizarre, mais ses tableaux de fonte des neiges étaient aussi intrigants. Je suppose que quand on est un bon peintre, on peut peindre n'importe quoi et quand même provoquer des émotions fortes chez le spectateur.</comments>
         <image>Hans Emmenegger.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157720125623929"/>
     </exhibition>
@@ -499,6 +556,7 @@
         <museum>Musée cantonal des Beaux-Arts, MCBA, Lausanne, Switzerland</museum>
         <rating>4.75</rating>
         <comments lang="en">I was ready to be completely confused, but I enjoyed this exhibition, thanks to our guide. It has a link with meditation (walking meditation, at least). I especially liked <a href="https://francisalys.com/reel-unreel/"><i>Reel-Unreel</i></a>. I think most if not all videos I saw are available online, but it's different to see them in a special context such as a museum. You give them more attention.</comments>
+        <comments lang="fr" translation="auto" of="295fed1f54d3">J'étais prêt à être complètement perdu, mais j'ai apprécié cette exposition, grâce à notre guide. Elle a un lien avec la méditation (la méditation en marchant, du moins). J'ai particulièrement aimé <a href="https://francisalys.com/reel-unreel/"><i>Reel-Unreel</i></a>. Je pense que la plupart des vidéos que j'ai vues, voire toutes, sont disponibles en ligne, mais c'est différent de les voir dans un contexte particulier comme un musée. On leur accorde plus d'attention.</comments>
         <image>Francis Alÿs - As Long as I'm Walking.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157720125618014"/>
     </exhibition>
@@ -508,6 +566,7 @@
         <museum>Abbaye de Saint-Maurice d'Agaune, Saint-Maurice, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">I first visited the abbey in 2002. The archaeological site was "brand new" at the time.</comments>
+        <comments lang="fr" translation="auto" of="ab02ff26b22d">J'ai visité l'abbaye pour la première fois en 2002. Le site archéologique était "tout neuf" à l'époque.</comments>
         <image>Le chanoine Bourban et les premières églises d'Agaune.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157719855655744"/>
     </exhibition>
@@ -517,6 +576,7 @@
         <museum>Abbey of Saint Gall, St. Gallen, Switzerland</museum>
         <rating>4.75</rating>
         <comments lang="en">Including the Abbey Library of Saint Gall (Stiftsbibliothek) and the Cathedral (Stiftskirche St. Gallus und Otmar).</comments>
+        <comments lang="fr" translation="auto" of="6093f5e6ebdc">Y compris la bibliothèque de l'abbaye de Saint-Gall (Stiftsbibliothek) et la cathédrale (Stiftskirche St. Gallus und Otmar).</comments>
         <image>Abbey of Saint Gall.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157719876112824"/>
     </exhibition>
@@ -526,6 +586,7 @@
         <museum>Verkehrshaus, Lucerne, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">A fantastic museum for children. I remember being very excited about it the first time I visited it (in the late 1980s?).</comments>
+        <comments lang="fr" translation="auto" of="494c75fc0fd5">Un musée fantastique pour les enfants. Je me souviens d'avoir été très enthousiaste la première fois que je l'ai visité (à la fin des années 1980 ?).</comments>
         <image>Verkehrshaus.jpeg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157719709409859"/>
     </exhibition>
@@ -535,6 +596,7 @@
         <museum>Zentrum Paul Klee, Bern, Switzerland</museum>
         <rating>4.75</rating>
         <comments lang="en">I was particularly intrigued by the temporary exhibition about Adolf Wölfli. This was a fascinating trip into his obsessed mind.</comments>
+        <comments lang="fr" translation="auto" of="c4ac66c3cf50">J'ai été particulièrement intrigué par l'exposition temporaire sur Adolf Wölfli. C'était un voyage fascinant dans son esprit obsédé.</comments>
         <image>Zentrum Paul Klee.png</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157719709409859"/>
     </exhibition>
@@ -544,6 +606,7 @@
         <museum>Musée cantonal des Beaux-Arts, MCBA, Lausanne, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">No temporary exhibitions that day. We'll have to visit it again someday. The building itself is pretty nice.</comments>
+        <comments lang="fr" translation="auto" of="b2c748cfb7ce">Pas d'expositions temporaires ce jour-là. Il faudra y retourner un jour. Le bâtiment lui-même est plutôt beau.</comments>
         <image>Musée cantonal des Beaux-Arts, MCBA.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157719532596545"/>
     </exhibition>
@@ -553,6 +616,7 @@
         <museum>Barryland - Musée et Chiens du Saint Bernard, Martigny, Switzerland</museum>
         <rating>3.5</rating>
         <comments lang="en">It could be better and they're working on it (24-million project, apparently).</comments>
+        <comments lang="fr" translation="auto" of="b01c80c91397">Ça pourrait être mieux et ils y travaillent (projet à 24 millions, apparemment).</comments>
         <image>Barryland - Musée et Chiens du Saint Bernard.jpg</image>
     </exhibition>
     <exhibition>
@@ -561,6 +625,7 @@
         <museum>Spielzeug Welten Museum, Basel, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">I honestly didn't expect to enjoy this museum as much as I did. We mainly went there because (thanks?) to our 2-year old son. This was a brief magical return to childhood.</comments>
+        <comments lang="fr" translation="auto" of="3ee4bdbf093a">Honnêtement, je ne m'attendais pas à apprécier autant ce musée. Nous y sommes surtout allés à cause de (grâce à ?) notre fils de 2 ans. Ce fut un bref retour magique en enfance.</comments>
         <image>Spielzeug Welten Museum.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157716361426522"/>
     </exhibition>
@@ -570,6 +635,7 @@
         <museum>Port musée, Douarnenez, France</museum>
         <rating>4.5</rating>
         <comments lang="en">Not necessarily my cup of tea, but quite well done. Includes a paintings section.</comments>
+        <comments lang="fr" translation="auto" of="41490d38c940">Pas forcément ma tasse de thé, mais plutôt bien fait. Comprend une section consacrée à la peinture.</comments>
         <image>Port musée.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157715464151228"/>
     </exhibition>
@@ -579,6 +645,7 @@
         <museum>Maison d'Ailleurs, Yverdon-les-Bains, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">Very nice exhibition around Les Cités obscures by François Schuiten and Benoît Peeter. It was the first time I visited the Maison d'Ailleurs, an impressive little museum (the library is gorgeous). Now I really need to (re)read all the Cités obscures series!</comments>
+        <comments lang="fr" translation="auto" of="2c6cdd48c428">Très belle exposition autour de Les Cités obscures de François Schuiten et Benoît Peeter. C'était la première fois que je visitais la Maison d'Ailleurs, un petit musée impressionnant (la bibliothèque est magnifique). Maintenant, il faut vraiment que je (re)lise toute la série des Cités obscures !</comments>
         <image>Mondes (im)parfaits.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157713374723127"/>
     </exhibition>
@@ -588,6 +655,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">"Exposition organisée par le Musée Rodin et la Fondation Giacometti". I really liked this exhibition, as I'm already a "fan" of Giacometti. The parallels/comparisons with Rodin made it clear that no artist exists in a vacuum.</comments>
+        <comments lang="fr" translation="auto" of="83b0f9396b81">"Exposition organisée par le Musée Rodin et la Fondation Giacometti". J'ai beaucoup aimé cette exposition, car je suis déjà "fan" de Giacometti. Les parallèles/comparaisons avec Rodin montraient bien qu'aucun artiste n'existe en vase clos.</comments>
         <image>Rodin – Giacometti.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157712102507236"/>
     </exhibition>
@@ -597,6 +665,7 @@
         <museum>Narvik War Museum, Narvik, Norway</museum>
         <rating>4.75</rating>
         <comments lang="en">I'm not a fan of history museums, but this one is pretty good. Especially the (more artistic/experimental) end of the exhibition.</comments>
+        <comments lang="fr" translation="auto" of="5b07b1225494">Je ne suis pas fan des musées d'histoire, mais celui-ci est plutôt bon. Surtout la fin de l'exposition (plus artistique/expérimentale).</comments>
         <image>Narvik War Museum.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157711717289696"/>
     </exhibition>
@@ -606,6 +675,7 @@
         <museum>World Heritage Rock Art Centre - Alta Museum, Alta, Norway</museum>
         <rating>5.25</rating>
         <comments lang="en">We spent a lot of time outside. The <a href="https://en.wikipedia.org/wiki/Rock_carvings_at_Alta">rock carvings</a> (there are thousands of them) are really impressive. It's crazy to think that some of those carvings are more than 6000 years old.</comments>
+        <comments lang="fr" translation="auto" of="c2c83d3d241d">Nous avons passé beaucoup de temps dehors. Les <a href="https://en.wikipedia.org/wiki/Rock_carvings_at_Alta">gravures rupestres</a> (il y en a des milliers) sont vraiment impressionnantes. C'est fou de penser que certaines de ces gravures ont plus de 6000 ans.</comments>
         <image>Alta Museum.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157711717191926"/>
     </exhibition>
@@ -615,6 +685,7 @@
         <museum>Polarmuseet, Tromsø, Norway</museum>
         <rating>4.25</rating>
         <comments lang="en">Hunting is definitely not my cup of tea, but it's part of Norway's culture/history, so I guess that museum, objectively, is good. I cannot say I was fascinated by what I saw/read, though.</comments>
+        <comments lang="fr" translation="auto" of="ead3a350b0f1">La chasse, ce n'est vraiment pas ma tasse de thé, mais ça fait partie de la culture/l'histoire de la Norvège, donc je suppose que ce musée, objectivement, est bon. Je ne peux pas dire que j'ai été fasciné par ce que j'ai vu/lu, cela dit.</comments>
         <image>Polarmuseet.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157711717629417"/>
     </exhibition>
@@ -624,6 +695,7 @@
         <museum>Frognerparken, Oslo, Norway</museum>
         <rating>5.0</rating>
         <comments lang="en">This is a park including the Vigeland installation, which consists of hundreds (?) of sculptures, in a kind of outdoor museum. The sculptures are sometimes funny, sometimes shocking, and almost always weird. I really liked it.</comments>
+        <comments lang="fr" translation="auto" of="571ee9cdbf4a">C'est un parc qui comprend l'installation Vigeland, composée de centaines (?) de sculptures, dans une sorte de musée en plein air. Les sculptures sont parfois drôles, parfois choquantes, et presque toujours bizarres. J'ai beaucoup aimé.</comments>
         <image>Frognerparken.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157711717152726"/>
     </exhibition>
@@ -633,6 +705,7 @@
         <museum>Frammuseet, Oslo, Norway</museum>
         <rating>5.0</rating>
         <comments lang="en">I think I already visited that museum in 2002, but I'm not sure. Two huge ships and a lot of text/information. A really impressive museum.</comments>
+        <comments lang="fr" translation="auto" of="a3a32961a538">Je crois que j'ai déjà visité ce musée en 2002, mais je n'en suis pas sûr. Deux énormes bateaux et beaucoup de texte/d'informations. Un musée vraiment impressionnant.</comments>
         <image>Frammuseet.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157711718924633"/>
     </exhibition>
@@ -642,6 +715,7 @@
         <museum>Viking Ship Museum, Oslo, Norway</museum>
         <rating>5.0</rating>
         <comments lang="en">Three burial ships (well showcased) and many artefacts.</comments>
+        <comments lang="fr" translation="auto" of="b4aa79404bbc">Trois bateaux funéraires (bien mis en valeur) et de nombreux objets.</comments>
         <image>Viking Ship Museum.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157711717410677"/>
     </exhibition>
@@ -651,6 +725,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="fr">"Degas, Cézanne, Monet, Renoir, Gauguin, Matisse..."</comments>
+        <comments lang="en" translation="auto" of="2d84dbb724d1">"Degas, Cézanne, Monet, Renoir, Gauguin, Matisse..."</comments>
         <image>Trésors impressionnistes - La Collection Ordrupgaard.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157707432943964"/>
     </exhibition>
@@ -660,6 +735,7 @@
         <museum>Musée Alexis Forel, Morges, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">A way better exhibition than the one in Sion. The museum itself is bigger. We're still talking about lithographs, but there were more of them and they were more interesting. One original lithography stone was also exposed and the same video about the Idem presses in Paris was shown.</comments>
+        <comments lang="fr" translation="auto" of="e9fa774eea5f">Une bien meilleure exposition que celle de Sion. Le musée lui-même est plus grand. On parle toujours de lithographies, mais il y en avait plus et elles étaient plus intéressantes. Une pierre lithographique originale était aussi exposée et la même vidéo sur les presses Idem à Paris était montrée.</comments>
         <image>David Lynch - Fire in City - Dreams - A Tribute to Fellini.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157705239811175"/>
     </exhibition>
@@ -669,6 +745,7 @@
         <museum>Maison du Diable, Sion, Switzerland</museum>
         <rating>3.5</rating>
         <comments lang="en">It's hard to rate such a small exhibition. It's basically ten lithographs (edition 12 out of 30), one original lithography stone, a small video by David Lynch about the lithography process in Paris, a couple of pictures of David Lynch working on lithography stones (or metal plates?), and the <i>David Lynch: The Art Life</i> documentary, which I had already seen in 2017. I was probably the only visitor that day.</comments>
+        <comments lang="fr" translation="auto" of="31f7c74bcdc2">Difficile de noter une exposition aussi petite. En gros, il y a dix lithographies (exemplaire 12 sur 30), une pierre lithographique originale, une petite vidéo de David Lynch sur le processus de la lithographie à Paris, quelques photos de David Lynch en train de travailler sur des pierres lithographiques (ou des plaques de métal ?), et le documentaire <i>David Lynch: The Art Life</i>, que j'avais déjà vu en 2017. J'étais probablement le seul visiteur ce jour-là.</comments>
         <image>David Lynch - Fire in City - Dreams - A Tribute to Fellini.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157704153729894"/>
     </exhibition>
@@ -678,6 +755,7 @@
         <museum>Musée de Bagnes, Le Châble, Switzerland</museum>
         <rating>4.0</rating>
         <comments lang="en">Exhibition located a the top of the Mauvoisin Dam. "Charrière's new work traces the historical and geographical path between Mount Tambora in Indonesia, which erupted in 1815, and the Alps. It follows the entangled threads of climate devastation, monocultural farming, and an imaginary in which apocalyptic ecological threats find poetic utterance in the aesthetic of the sublime." Yes: the sublime; Charrière's photos are simply beautiful. There's a link between the <a  href="https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora">1815 eruption of Mount Tambora</a> and the <a href="https://en.wikipedia.org/wiki/Gi%C3%A9tro_Glacier">1818 Giétro Glacier catastrophe</a>, which makes those photos even more poignant.</comments>
+        <comments lang="fr" translation="auto" of="6042cd2dd5f2">Exposition située au sommet du barrage de Mauvoisin. "Charrière's new work traces the historical and geographical path between Mount Tambora in Indonesia, which erupted in 1815, and the Alps. It follows the entangled threads of climate devastation, monocultural farming, and an imaginary in which apocalyptic ecological threats find poetic utterance in the aesthetic of the sublime." Oui : le sublime ; les photos de Charrière sont tout simplement belles. Il y a un lien entre l'<a  href="https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora">éruption du Tambora en 1815</a> et la <a href="https://en.wikipedia.org/wiki/Gi%C3%A9tro_Glacier">catastrophe du glacier du Giétro en 1818</a>, ce qui rend ces photos encore plus poignantes.</comments>
         <image>Julian Charrière - An Invitation to Disappear.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157696866800932"/>
     </exhibition>
@@ -687,6 +765,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>4.0</rating>
         <comments lang="en">Mainly black paintings. I understand the concept and why it's an interesting one, but it fails to trigger any discernible emotion in me, one way or the other.</comments>
+        <comments lang="fr" translation="auto" of="c91013aff37e">Surtout des tableaux noirs. Je comprends le concept et pourquoi il est intéressant, mais ça ne provoque aucune émotion perceptible chez moi, ni dans un sens ni dans l'autre.</comments>
         <image>Soulages.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157696468961462"/>
     </exhibition>
@@ -696,6 +775,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">Posters and prints are not particularly my cup of tea, but it was a nice exhibition nevertheless. There was also a section with drawings/prints by Pablo Picasso, which I liked.</comments>
+        <comments lang="fr" translation="auto" of="2e49f7a9f2ca">Les affiches et les estampes ne sont pas particulièrement ma tasse de thé, mais c'était quand même une belle exposition. Il y avait aussi une section avec des dessins/estampes de Pablo Picasso, que j'ai bien aimée.</comments>
         <image>Toulouse-Lautrec - A la Belle Epoque - French Cancans.png</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157695610115354"/>
     </exhibition>
@@ -705,6 +785,7 @@
         <museum>The Museum of Modern Art, New York, USA</museum>
         <rating>4.75</rating>
         <comments lang="en">I forgot to comment on this museum, so I'm reviewing it six months later. I enjoyed it less than expected. It's definitely not a bad museum, far from it, but after visiting the Metropolitan Museum of Art a few days before, I guess it was a bit of a letdown.</comments>
+        <comments lang="fr" translation="auto" of="b9e63881e042">J'ai oublié de commenter ce musée, donc j'en fais la critique six mois plus tard. Je l'ai moins aimé que prévu. Ce n'est vraiment pas un mauvais musée, loin de là, mais après avoir visité le Metropolitan Museum of Art quelques jours avant, je suppose que c'était un peu une déception.</comments>
         <image>Max Ernst - Beyond Painting.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157667875160388/"/>
     </exhibition>
@@ -714,6 +795,7 @@
         <museum>Frick Collection, New York, USA</museum>
         <rating>4.5</rating>
         <comments lang="en">We spent a bit more than an hour and a half in this museum. It was more impressive than the Richard H. Driehaus Museum in Chicago, but somewhat similar (rich person's house with expensive art, furniture, and decorative objects). The collection itself (paintings) was moderately interesting, but the audio guide was very well done and I enjoyed the visit. Some of the paintings were from famous artists (Degas, Manet, Monet), but most of them were from artists that were unknown to me.</comments>
+        <comments lang="fr" translation="auto" of="ee5959a19f7c">Nous avons passé un peu plus d'une heure et demie dans ce musée. Il était plus impressionnant que le Richard H. Driehaus Museum à Chicago, mais assez similaire (maison d'une personne riche avec des œuvres d'art, des meubles et des objets décoratifs coûteux). La collection elle-même (peintures) était moyennement intéressante, mais l'audioguide était très bien fait et j'ai apprécié la visite. Certains tableaux étaient d'artistes célèbres (Degas, Manet, Monet), mais la plupart étaient d'artistes que je ne connaissais pas.</comments>
         <image>Frick Collection.jpg</image>
     </exhibition>
     <exhibition>
@@ -722,6 +804,7 @@
         <museum>Metropolitan Museum of Art, New York, USA</museum>
         <rating>5.5</rating>
         <comments lang="en">We started with the highlights tour. The guide was really nice and her explanations were really easy to understand (i.e. not too technical). One hour and seven pieces of art later, we started a proper tour of a rather small subset of the museum. We went to the Roof Garden (<i>The Theater of Disappearance</i> special exhibit), the Greek and Roman Art section (statues, etc.), the Modern and Contemporary Art section, the 19<sup>th</sup>- and Early 20<sup>th</sup>-Century European Paintings and Sculpture section, and, finally, the European Paintings, 1250-1800 section (a lot more quickly, just before the museum closed). More than six hours in this fantastic museum was still not enough to see everything. Definitely one of the best museums I've ever visited.</comments>
+        <comments lang="fr" translation="auto" of="a991d42602c5">Nous avons commencé par la visite guidée des œuvres phares. La guide était vraiment sympa et ses explications étaient vraiment faciles à comprendre (c'est-à-dire pas trop techniques). Une heure et sept œuvres d'art plus tard, nous avons commencé une vraie visite d'une assez petite partie du musée. Nous sommes allés au Roof Garden (exposition temporaire <i>The Theater of Disappearance</i>), dans la section Art grec et romain (statues, etc.), la section Art moderne et contemporain, la section Peintures et sculptures européennes du 19<sup>e</sup> et du début du 20<sup>e</sup> siècle et, enfin, la section Peintures européennes, 1250-1800 (beaucoup plus rapidement, juste avant la fermeture du musée). Plus de six heures dans ce musée fantastique, ce n'était toujours pas assez pour tout voir. Vraiment un des meilleurs musées que j'aie jamais visités.</comments>
         <image>Rodin at The Met.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157664617197957/"/>
     </exhibition>
@@ -731,6 +814,7 @@
         <museum>National WWII Museum, New Orleans, USA</museum>
         <rating>5.0</rating>
         <comments lang="en">I really liked this museum, even though, as I already wrote for the Yūshūkan War Memorial Museum entry, I'm not a fan of history. It contains a good mix of texts, documents, and videos. It presents an American point of view, of course, but it's probably way less controversial than the Yūshūkan War Memorial Museum. Some of the topics were more sensitive (racism, treatment of the minority groups, and, in particular, of the Japanese Americans, etc.), but presented in a transparent way. The atomic bombings of Hiroshima and Nagasaki were, I think, presented in a sufficiently detailed way (it's difficult to say what a "neutral" point of view would look like...). I realized I really don't know much about the <a href="https://en.wikipedia.org/wiki/Pacific_War">Pacific War</a> (I didn't even know <a href="https://en.wikipedia.org/wiki/Bombing_of_Darwin">Australia was bombed during the war</a>...). We spent three hours in the museum, but it was not enough. Unfortunately, we had to go a bit faster through the "Road to Tokyo" and "Road to Berlin" exhibits.</comments>
+        <comments lang="fr" translation="auto" of="48b69d6643f3">J'ai beaucoup aimé ce musée, même si, comme je l'ai déjà écrit dans l'entrée sur le Yūshūkan War Memorial Museum, je ne suis pas fan d'histoire. Il contient un bon mélange de textes, de documents et de vidéos. Il présente un point de vue américain, bien sûr, mais il est probablement bien moins controversé que le Yūshūkan War Memorial Museum. Certains sujets étaient plus sensibles (racisme, traitement des minorités et, en particulier, des Américains d'origine japonaise, etc.), mais présentés de manière transparente. Les bombardements atomiques d'Hiroshima et de Nagasaki étaient, je pense, présentés de manière suffisamment détaillée (il est difficile de dire à quoi ressemblerait un point de vue "neutre"...). J'ai réalisé que je ne sais vraiment pas grand-chose sur la <a href="https://en.wikipedia.org/wiki/Pacific_War">guerre du Pacifique</a> (je ne savais même pas que <a href="https://en.wikipedia.org/wiki/Bombing_of_Darwin">l'Australie avait été bombardée pendant la guerre</a>...). Nous avons passé trois heures dans le musée, mais ce n'était pas assez. Malheureusement, nous avons dû passer un peu plus vite dans les expositions "Road to Tokyo" et "Road to Berlin".</comments>
         <image>National WWII Museum.jpg</image>
     </exhibition>
     <exhibition>
@@ -739,6 +823,7 @@
         <museum>Richard H. Driehaus Museum, Chicago, USA</museum>
         <rating>4.0</rating>
         <comments lang="en">My rating is a bit harsh, but I was expecting more. This is basically a house that belonged to a rich banker, acquired by Driehaus, that now hosts the <a href="https://en.wikipedia.org/wiki/Driehaus_Museum#Collection">Driehaus Collection</a>. A lot of furniture and posters. The first floor was the most impressive. It's expensive for what it is.</comments>
+        <comments lang="fr" translation="auto" of="85f431916966">Ma note est un peu sévère, mais je m'attendais à plus. C'est en gros une maison qui appartenait à un riche banquier, acquise par Driehaus, et qui abrite maintenant la <a href="https://en.wikipedia.org/wiki/Driehaus_Museum#Collection">Driehaus Collection</a>. Beaucoup de meubles et d'affiches. Le rez-de-chaussée était le plus impressionnant. C'est cher pour ce que c'est.</comments>
         <image>Richard H. Driehaus Museum.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157692528410295/"/>
     </exhibition>
@@ -748,6 +833,7 @@
         <museum>Art Institute of Chicago, Chicago, USA</museum>
         <rating>5.5</rating>
         <comments lang="en">One of the highlights of our trip to Chicago. This is my type of museum. Huge. Beautiful paintings everywhere. I especially liked the 19<sup>th</sup>- and 20<sup>th</sup>-century sections. Of course, we haven't had the time to visit the whole museum. The restaurant (Terzo Piano) was also excellent and a welcome pause during our 6-hour visit.</comments>
+        <comments lang="fr" translation="auto" of="8b17ea99e8c0">L'un des temps forts de notre voyage à Chicago. C'est mon genre de musée. Immense. De belles peintures partout. J'ai particulièrement aimé les sections consacrées aux 19<sup>e</sup> et 20<sup>e</sup> siècles. Bien sûr, nous n'avons pas eu le temps de visiter tout le musée. Le restaurant (Terzo Piano) était aussi excellent et a été une pause bienvenue pendant notre visite de 6 heures.</comments>
         <image>Tarsila do Amaral - Inventing Modern Art in Brazil.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157664950970718/"/>
     </exhibition>
@@ -757,6 +843,7 @@
         <museum>Fondation de l’Hermitage, Lausanne, Switzerland</museum>
         <rating>4.5</rating>
         <comments lang="en">A lot of well-known painters. A lot of good paintings. A couple of excellent ones (Van Gogh's "Semeur, soleil couchant", among others).</comments>
+        <comments lang="fr" translation="auto" of="40f5a2657cc8">Beaucoup de peintres connus. Beaucoup de bons tableaux. Quelques excellents (le "Semeur, soleil couchant" de Van Gogh, entre autres).</comments>
         <image>Chefs-d'oeuvre de la collection Bührle - Manet, Cézanne, Monet, Van Gogh.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157687752634781"/>
     </exhibition>
@@ -766,6 +853,7 @@
         <museum>Musée de Bagnes, Le Châble, Switzerland</museum>
         <rating>3.0</rating>
         <comments lang="en">Exhibition located a the top of the Mauvoisin Dam. Let's just say that I'm not a fan and that I regularly said to myself: "Hey, I could have taken that photograph." It's not bad, though.</comments>
+        <comments lang="fr" translation="auto" of="d6f6bbc54a77">Exposition située au sommet du barrage de Mauvoisin. Disons simplement que je ne suis pas fan et que je me suis régulièrement dit : "Tiens, j'aurais pu prendre cette photo." Ce n'est pas mauvais, cela dit.</comments>
         <image>Claudio Moser - I come from the other side.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157689999838786"/>
     </exhibition>
@@ -775,6 +863,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>4.75</rating>
         <comments lang="en">I was not impressed by the still life section, but some of the landscapes were gorgeous. The baigneuses/baigneurs section (covering about 30 years) was nice. I liked the portraits, too.</comments>
+        <comments lang="fr" translation="auto" of="889555823824">La section des natures mortes ne m'a pas impressionné, mais certains paysages étaient magnifiques. La section des baigneuses/baigneurs (qui couvre environ 30 ans) était sympa. J'ai bien aimé les portraits aussi.</comments>
         <image>Cézanne - Le chant de la terre.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157689998519266"/>
     </exhibition>
@@ -784,6 +873,7 @@
         <museum>Chaplin's World, Vevey, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">A very nice museum, for children and adults. The omnipresence of wax figures gives the place a special touch. They're sometimes almost disturbing, especially when you don't realize right away that they're not visitors. There is a nice balance between the texts to read, the movies to watch, and the movie sets to visit. The Champ de Ban Estate Manor is also interesting. The bathroom with Einstein in front of the mirror is a funny experience. It's a symbol of the whole museum/manor, in a way.</comments>
+        <comments lang="fr" translation="auto" of="7ebe3d2abe60">Un très beau musée, pour les enfants et les adultes. L'omniprésence des statues de cire donne au lieu une touche particulière. Elles sont parfois presque dérangeantes, surtout quand on ne se rend pas compte tout de suite que ce ne sont pas des visiteurs. Il y a un bon équilibre entre les textes à lire, les films à regarder et les décors de films à visiter. Le Manoir de Ban est aussi intéressant. La salle de bain avec Einstein devant le miroir est une expérience amusante. C'est un symbole de tout le musée/manoir, en quelque sorte.</comments>
         <image>Chaplin's World.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157685129030654"/>
     </exhibition>
@@ -793,6 +883,7 @@
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <rating>4.75</rating>
         <comments lang="en">A lot of landscapes, particularly mountains by Hodler. Maybe a bit too much for my taste, even though some of them are excellent. Some familiar views around Lake Geneva. A couple of fantastic paintings by Monet and Munch.</comments>
+        <comments lang="fr" translation="auto" of="5ff6a5eea6d7">Beaucoup de paysages, en particulier des montagnes de Hodler. Peut-être un peu trop à mon goût, même si certains sont excellents. Quelques vues familières autour du Léman. Quelques tableaux fantastiques de Monet et Munch.</comments>
         <image>Hodler Monet Munch - Peindre l'impossible.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157685125783794"/>
     </exhibition>
@@ -802,6 +893,7 @@
         <museum>Kyoto International Manga Museum, Kyoto, Japan</museum>
         <rating>4.75</rating>
         <comments lang="en">It looks like a huge library with about 300'000 manga books, magazines, and other items. As a complete neophyte when it comes to mangas, I found it a little disconcerting (this time in a bad way). The central room had a lot of explanations that were interesting and fun to read, though.</comments>
+        <comments lang="fr" translation="auto" of="090b4e517639">Ça ressemble à une immense bibliothèque avec environ 300'000 mangas, magazines et autres objets. En tant que néophyte complet en matière de mangas, j'ai trouvé ça un peu déconcertant (cette fois dans le mauvais sens). La salle centrale avait cependant beaucoup d'explications intéressantes et amusantes à lire.</comments>
         <image>Kyoto International Manga Museum.jpg</image>
     </exhibition>
     <exhibition>
@@ -810,6 +902,7 @@
         <museum>National Museum of Modern Art, Kyoto, Japan</museum>
         <rating>4.5</rating>
         <comments lang="en">The permanent exhibition was a bit disappointing (too small), but the <i>Postwar German Posters for Films</i> exhibition was interesting (although it could have been better structured).</comments>
+        <comments lang="fr" translation="auto" of="8c05d97753c1">L'exposition permanente était un peu décevante (trop petite), mais l'exposition <i>Postwar German Posters for Films</i> était intéressante (même si elle aurait pu être mieux structurée).</comments>
         <image>Postwar German Posters for Films.jpg</image>
     </exhibition>
     <exhibition>
@@ -818,6 +911,7 @@
         <museum>Design Festa Gallery, Tokyo, Japan</museum>
         <rating>4.5</rating>
         <comments lang="en">Not really a museum, but a gallery, with 15-20 small rooms / temporary exhibitions, most of them by students or artists trying to get known. I was not particularly impressed by the paintings, drawings, etc. in themselves, but going into a small room, where the artist is present, looking at her/his art in front of her/him, and repeating the experience many times is a disconcerting experience (in a good way, if that makes sense).</comments>
+        <comments lang="fr" translation="auto" of="4e7908d82d0e">Pas vraiment un musée, mais une galerie, avec 15-20 petites salles / expositions temporaires, la plupart par des étudiants ou des artistes qui essaient de se faire connaître. Je n'ai pas été particulièrement impressionné par les peintures, dessins, etc. en eux-mêmes, mais entrer dans une petite salle, où l'artiste est présent(e), regarder son art devant elle/lui, et répéter l'expérience de nombreuses fois est une expérience déconcertante (dans le bon sens, si ça veut dire quelque chose).</comments>
         <image>Design Festa Gallery.jpg</image>
     </exhibition>
     <exhibition>
@@ -826,6 +920,7 @@
         <museum>Nezu Museum, Tokyo, Japan</museum>
         <rating>4.5</rating>
         <comments lang="en">Not a bad museum, but definitely not my cup of tea (a heterogeneous collection of paintings, ceramics, textiles, etc.). The garden is absolutely beautiful, though.</comments>
+        <comments lang="fr" translation="auto" of="f6e66dd3709f">Pas un mauvais musée, mais vraiment pas ma tasse de thé (une collection hétérogène de peintures, céramiques, textiles, etc.). Le jardin est par contre absolument magnifique.</comments>
         <image>Nezu Museum.jpg</image>
     </exhibition>
     <exhibition>
@@ -834,6 +929,7 @@
         <museum>Ghibli Museum, Tokyo, Japan</museum>
         <rating>5.0</rating>
         <comments lang="en">This is a museum for children and adults. Many, many small things to see (drawings, in particular, books, photos, etc.). Isao Takahata's personal photos from his trip to Switzerland in the 70s were quite funny. The museum is not too big and probably always almost full, so some rooms were very crowded and definitely less pleasant to visit. I was a bit disappointed to learn that not all of Miyazaki's short movies are shown at the same time (only one is shown at a given period and they're rotated regularly). I guess I'll have to settle for the bad-quality bootlegs that you can find online...</comments>
+        <comments lang="fr" translation="auto" of="111c77ee0668">C'est un musée pour les enfants et les adultes. Beaucoup, beaucoup de petites choses à voir (des dessins, en particulier, des livres, des photos, etc.). Les photos personnelles d'Isao Takahata prises lors de son voyage en Suisse dans les années 70 étaient assez drôles. Le musée n'est pas très grand et probablement toujours presque plein, donc certaines salles étaient bondées et nettement moins agréables à visiter. J'ai été un peu déçu d'apprendre que les courts-métrages de Miyazaki ne sont pas tous projetés en même temps (un seul est projeté à une période donnée et ils changent régulièrement). J'imagine que je devrai me contenter des copies pirates de mauvaise qualité qu'on trouve en ligne...</comments>
         <image>All Aboard! The Cat Bus to the Ghibli Forest.jpg</image>
     </exhibition>
     <exhibition>
@@ -842,6 +938,7 @@
         <museum>Ukiyo-e Ōta Memorial Museum of Art, Tokyo, Japan</museum>
         <rating>5.0</rating>
         <comments lang="en">A rather small museum with a selection of ukiyo-e prints/paintings from a 12'000-piece collection. Some of them are serious. Some of them are funny. The styles, subjects, etc. are quite different. So a nice and quick visit.</comments>
+        <comments lang="fr" translation="auto" of="9e9bfe29f80c">Un musée plutôt petit avec une sélection d'estampes/peintures ukiyo-e tirées d'une collection de 12'000 pièces. Certaines sont sérieuses. Certaines sont drôles. Les styles, les sujets, etc. sont assez différents. Donc une visite sympa et rapide.</comments>
         <image>Ukiyo-e Ōta Memorial Museum of Art.jpg</image>
     </exhibition>
     <exhibition>
@@ -850,6 +947,7 @@
         <museum>National Museum of Modern Art, Tokyo, Japan</museum>
         <rating>5.0</rating>
         <comments lang="en">Smaller than expected, but, overall, I really liked this museum. Lots of paintings, sculptures, video installations, etc. We had fun watching <i>Hideo, It’s Me, Mama</i> by Mako Idemitsu, but didn't have enough time to watch it until the end, unfortunately.</comments>
+        <comments lang="fr" translation="auto" of="744f98cc04a9">Plus petit que prévu, mais, dans l'ensemble, j'ai beaucoup aimé ce musée. Beaucoup de peintures, de sculptures, d'installations vidéo, etc. On s'est bien amusés en regardant <i>Hideo, It’s Me, Mama</i> de Mako Idemitsu, mais on n'a malheureusement pas eu assez de temps pour le regarder jusqu'à la fin.</comments>
         <image>Marcel Breuer's Furniture - Improvement for good.jpg</image>
     </exhibition>
     <exhibition>
@@ -858,6 +956,7 @@
         <museum>Yūshūkan War Memorial Museum, Tokyo, Japan</museum>
         <rating>4.5</rating>
         <comments lang="en">I'm not a fan of history (and ashamed of admitting it) and even less interested in military/war museums. Objectively, it looks like an interesting museum, with <em>a lot</em> of texts to read - some of them quite controversial (i.e. revisionist), apparently - and some impressive military artefacts (planes, etc.).</comments>
+        <comments lang="fr" translation="auto" of="f95cc2179cd9">Je ne suis pas fan d'histoire (et j'ai honte de l'avouer) et je m'intéresse encore moins aux musées militaires/de guerre. Objectivement, ça a l'air d'être un musée intéressant, avec <em>beaucoup</em> de textes à lire (dont certains assez controversés, c'est-à-dire révisionnistes, apparemment) et quelques objets militaires impressionnants (avions, etc.).</comments>
         <image>Yūshūkan War Memorial Museum.jpg</image>
     </exhibition>
     <exhibition>
@@ -866,6 +965,7 @@
         <museum>National Museum of Emerging Science and Innovation (Miraikan), Tokyo, Japan</museum>
         <rating>5.0</rating>
         <comments lang="en">The permanent exhibition is well done, but probably more interesting for children. The special exhibition (<i>The Art of Disney - The Magic of Animation</i>) was particularly well done - although not very "Japanese".</comments>
+        <comments lang="fr" translation="auto" of="ced92ce73ecd">L'exposition permanente est bien faite, mais probablement plus intéressante pour les enfants. L'exposition temporaire (<i>The Art of Disney - The Magic of Animation</i>) était particulièrement bien faite, même si elle n'était pas très "japonaise".</comments>
         <image>The Art of Disney - The Magic of Animation.jpg</image>
     </exhibition>
     <exhibition>
@@ -874,6 +974,7 @@
         <museum>Nest, Vevey, Switzerland</museum>
         <rating>3.5</rating>
         <comments lang="en">We visited this museum to see if it would be suitable for a school trip. It's very well done, but, at the end of the day, it's a museum dedicated to one of the largest food companies in the world.</comments>
+        <comments lang="fr" translation="auto" of="1e1fcccd68e8">Nous avons visité ce musée pour voir s'il conviendrait pour une sortie scolaire. C'est très bien fait, mais, au bout du compte, c'est un musée consacré à l'une des plus grandes entreprises alimentaires du monde.</comments>
         <image>Nest.jpg</image>
     </exhibition>
     <exhibition>
@@ -882,6 +983,7 @@
         <museum>Gemäldegalerie, Berlin, Germany</museum>
         <rating>5.25</rating>
         <comments lang="en">I absolutely love this kind of museums: lots of rooms, lots of paintings. I could stay entire days there. Hieronymus Bosch is one of my favorite painters. His style is so unique. Not many original paintings of his, but several copies. I unfortunately missed the exhibition at the Het Noordbrabants Museum in 2016, which would have been a lot better, obviously.</comments>
+        <comments lang="fr" translation="auto" of="8e1582d0e203">J'adore ce genre de musées : beaucoup de salles, beaucoup de tableaux. Je pourrais y rester des journées entières. Hieronymus Bosch est un de mes peintres préférés. Son style est tellement unique. Peu de tableaux originaux de lui, mais plusieurs copies. J'ai malheureusement manqué l'exposition au Het Noordbrabants Museum en 2016, qui aurait été bien meilleure, évidemment.</comments>
         <image>Hieronymus Bosch and His Pictorial World in the 16th and 17th century.png</image>
     </exhibition>
     <exhibition>
@@ -890,6 +992,7 @@
         <museum>Pergamonmuseum, Berlin, Germany</museum>
         <rating>5.0</rating>
         <comments lang="en">I don't know why, but I didn't appreciate this museum as much as I should have. I already visited it in 2009. The architectural reconstructions are impressive, but I was less impressed by the rest of the museum (and the temporary exhibition in particular - lots of texts to read, I was probably too tired...).</comments>
+        <comments lang="fr" translation="auto" of="0dfb897c8b5d">Je ne sais pas pourquoi, mais je n'ai pas apprécié ce musée autant que j'aurais dû. Je l'avais déjà visité en 2009. Les reconstitutions architecturales sont impressionnantes, mais j'ai été moins impressionné par le reste du musée (et l'exposition temporaire en particulier : beaucoup de textes à lire, j'étais probablement trop fatigué...).</comments>
         <image>The Heritage of the Old Kings.jpg</image>
     </exhibition>
     <exhibition>
@@ -898,6 +1001,7 @@
         <museum>Jüdisches Museum, Berlin, Germany</museum>
         <rating>5.0</rating>
         <comments lang="en">I didn't know anything about the golem concept, so that temporary exhibition was instructive. The <i>A Muslim, a Christian and a Jew</i> exhibition was fun and easy to appreciate. We didn't spend a lot of time in the permanent exhibition part, as we already visited that museum in 2009. An important museum. Architecturally unique.</comments>
+        <comments lang="fr" translation="auto" of="c7a8e2c4850a">Je ne connaissais rien au concept du golem, donc cette exposition temporaire était instructive. L'exposition <i>A Muslim, a Christian and a Jew</i> était amusante et facile à apprécier. Nous n'avons pas passé beaucoup de temps dans la partie exposition permanente, car nous avions déjà visité ce musée en 2009. Un musée important. Unique sur le plan architectural.</comments>
         <image>All about GOLEM!.jpg</image>
         <image>Eran Shakine. A Muslim, a Christian and a Jew.jpg</image>
     </exhibition>
@@ -907,6 +1011,7 @@
         <museum>Museum für Film und Fernsehen, Berlin, Germany</museum>
         <rating>5.0</rating>
         <comments lang="en">The temporary exhibition about science-fiction movies was really well done. The rest of the museum is also really worth a visit. The starting room, with the mirrors, is a lot of fun.</comments>
+        <comments lang="fr" translation="auto" of="0de5fc11e5e6">L'exposition temporaire sur les films de science-fiction était vraiment bien faite. Le reste du musée vaut aussi vraiment la visite. La première salle, avec les miroirs, est très amusante.</comments>
         <image>Things to Come.png</image>
     </exhibition>
     <exhibition>
@@ -915,6 +1020,7 @@
         <museum>Hamburger Bahnhof, Berlin, Germany</museum>
         <rating>4.75</rating>
         <comments lang="en">Contemporary art is sometimes baffling. A good thing I liked to be baffled. I was not always impressed by the temporary exhibitions, but they were not bad either. I like the main hall of the museum. It's huge. And almost empty.</comments>
+        <comments lang="fr" translation="auto" of="9558d578812f">L'art contemporain est parfois déroutant. Une bonne chose que j'aimais être dérouté. Je n'ai pas toujours été impressionné par les expositions temporaires, mais elles n'étaient pas mauvaises non plus. J'aime le hall principal du musée. Il est immense. Et presque vide.</comments>
         <image>Gülsün Karamustafa. Chronographia.jpg</image>
         <image>Ernst Ludwig Kirchner - Hieroglyphics.jpg</image>
         <image>Hamburger Bahnhof - The Collections.jpg</image>
@@ -932,6 +1038,7 @@
         <museum>Musée de Bagnes, Le Châble, Switzerland</museum>
         <rating>4.25</rating>
         <comments lang="en">Exhibition located a the top of the Mauvoisin Dam.</comments>
+        <comments lang="fr" translation="auto" of="b59445f2d3d0">Exposition située au sommet du barrage de Mauvoisin.</comments>
         <!-- <pictures url=""/> -->
     </exhibition>
     <exhibition>
@@ -1068,6 +1175,7 @@
         <museum>Musée de Bagnes, Le Châble, Switzerland</museum>
         <rating>4.0</rating>
         <comments lang="en">Exhibition located a the top of the Mauvoisin Dam.</comments>
+        <comments lang="fr" translation="auto" of="b59445f2d3d0">Exposition située au sommet du barrage de Mauvoisin.</comments>
     </exhibition>
     <exhibition>
         <date>2012-09-02</date>
@@ -1075,6 +1183,7 @@
         <museum>Musée de Bagnes, Le Châble, Switzerland</museum>
         <rating>5.0</rating>
         <comments lang="en">Exhibition located in Mauvoisin.</comments>
+        <comments lang="fr" translation="auto" of="66e88aac19cc">Exposition située à Mauvoisin.</comments>
     </exhibition>
     <exhibition>
         <date>2012-04-25</date>
@@ -1132,6 +1241,7 @@
         <name>Miles Davis</name>
         <museum>Café de la Grenette, Sion, Switzerland</museum>
         <comments lang="en">3 original paintings and 8 lithographs.</comments>
+        <comments lang="fr" translation="auto" of="d921d371a7eb">3 peintures originales et 8 lithographies.</comments>
     </exhibition>
     <!--
     <exhibition>

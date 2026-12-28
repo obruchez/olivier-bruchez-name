@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <courses created="2015-04-04">
     <introduction lang="en">A list of MOOCs I've taken.</introduction>
+    <introduction lang="fr" translation="auto" of="204d7bcdf98f">La liste des MOOC que j'ai suivis.</introduction>
     <course>
         <date>2020-07-03</date>
         <provider>Dessindigo</provider>

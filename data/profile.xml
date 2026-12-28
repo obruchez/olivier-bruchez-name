@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <profile created="2013-11-15">
     <introduction lang="en">I'm a geek. I like lists. So this is me. In lists.</introduction>
+    <introduction lang="fr" translation="auto" of="c83ceea17d8a">Je suis un geek. J'aime les listes. Me voici donc. En listes.</introduction>
     <list title="Activities">
         <item url="https://en.wikipedia.org/wiki/Blogging">Blogging</item>
         <item url="https://en.wikipedia.org/wiki/Concert">Going to concerts</item>

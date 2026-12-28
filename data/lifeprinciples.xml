@@ -1,20 +1,95 @@
 <?xml version="1.0" encoding="utf-8"?>
 <lifeprinciples created="2011-06-17">
-    <introduction lang="en">My life principles (in French).</introduction>
     <introduction lang="fr">Le premier jet de cette liste date de 2011. J'essaie de faire en sorte qu'elle corresponde en permanence à mes principes de vie actuels.</introduction>
-    <lifeprinciple summary="Agir" slug="agir">Être plus dynamique, moins passif. Moins hésiter, prendre des décisions rationnelles mais rapides. Eviter le perfectionnisme (favoriser le "good enough"). Savoir saisir les opportunités (pour ne pas regretter plus tard de ne pas avoir fait quelque chose).</lifeprinciple>
-    <lifeprinciple summary="Apprendre" slug="apprendre">Être curieux. Comprendre le monde qui m’entoure. Savoir ce que je crois et pourquoi je le crois. Savoir me remettre en question. Apprendre de mes erreurs. Apprendre de nouvelles choses régulièrement, si possible tous les jours. Acquérir des connaissances de base dans le plus de domaines possibles. Acquérir des connaissances beaucoup plus approfondies dans quelques domaines spécifiques qui me tiennent à coeur. Développer ma culture (art, cinéma, littérature, musique, etc.).</lifeprinciple>
-    <lifeprinciple summary="Communiquer" slug="communiquer">Communiquer mes idées le plus clairement et honnêtement possible. Apprendre à mieux écrire. Ecrire sur ce qui me tient à coeur. Apprendre à mieux parler. Dire ce que je veux aux gens. Me plaindre le moins possible.</lifeprinciple>
-    <lifeprinciple summary="Confiance en soi" slug="confiance-en-soi">Savoir ce que je veux. Être conscient de ma valeur, avec humilité. Être à l'aise avec les autres. Faire face à mes peurs/phobies en les affrontant directement plutôt qu'en les évitant.</lifeprinciple>
-    <lifeprinciple summary="Contact social" slug="contact-social">Chercher le contact avec les autres. Eviter de me reposer sur d’autres personnes pour entamer ou entretenir une discussion. Développer ma capacité à discuter en toutes circonstances, y compris avec des personnes que je ne connais pas ou connais peu.</lifeprinciple>
-    <lifeprinciple summary="Contribuer" slug="contribuer">Aider les autres. Me rendre utile à mes proches, ainsi qu'à la société en général, via mon activité professionnelle et des dons à des associations (altruisme effectif), mais également par des initiatives plus personnelles.</lifeprinciple>
-    <lifeprinciple summary="Détente" slug="detente">Loisirs, relaxation, méditation, etc. Savoir être moins sérieux, régulièrement.</lifeprinciple>
-    <lifeprinciple summary="Équilibre" slug="equilibre">Entre la famille, les amis, le travail, les loisirs, etc. Eviter les dépendances.</lifeprinciple>
-    <lifeprinciple summary="Explorer" slug="explorer">Savoir sortir de ma zone de confort, prendre parfois plus de risques. Essayer de nouvelles activités, de nouvelles idées. Visiter des endroits que je ne connais pas.</lifeprinciple>
-    <lifeprinciple summary="Laisser tomber" slug="laisser-tomber">Accepter de ne pas avoir le contrôle sur tout (stoïcisme). Ne pas me laisser aller à la colère. Savoir pardonner. Accepter les erreurs (les miennes et celles des autres). Avoir de la compassion (mais pas trop d'empathie, c'est différent), y compris avec moi-même. Choisir mes batailles.</lifeprinciple>
-    <lifeprinciple summary="Présent" slug="present">Vivre le moment présent. Apprécier les choses telles qu'elles sont (plutôt qu'imaginer systématiquement ce qu'elles pourraient être). Savoir écouter. Cesser de me faire du souci concernant le futur. Ne pas regretter le passé. Prendre conscience du fait que mon temps est limité (i.e. la vie a une durée limitée).</lifeprinciple>
-    <lifeprinciple summary="Raison" slug="raison">Scepticisme, raison, science, philosophie et curiosité.</lifeprinciple>
-    <lifeprinciple summary="Reconnaissance" slug="reconnaissance">Etre content de ce que j'ai. Savoir remercier les gens.</lifeprinciple>
-    <lifeprinciple summary="Santé" slug="sante">Sport, sommeil, nutrition et gestion du stress. Me faire moins de souci. Être régulièrement en contact avec la nature.</lifeprinciple>
-    <lifeprinciple summary="Simplifier" slug="simplifier">Avoir moins de possessions, moins d'activités superflues, moins d'informations superflues ("information" overload). Aller à l’essentiel. Privilégier la qualité (le temps étant précieux). Devenir moins dépendant de l'argent. Passer moins de temps sur les réseaux sociaux.</lifeprinciple>
+    <introduction lang="en" translation="auto" of="3643fc9e2490">The first draft of this list dates from 2011. I try to make sure it always matches my current life principles.</introduction>
+    <lifeprinciple slug="agir">
+        <summary lang="fr">Agir</summary>
+        <summary lang="en" translation="auto" of="2d8dd3394fb4">Act</summary>
+        <details lang="fr">Être plus dynamique, moins passif. Moins hésiter, prendre des décisions rationnelles mais rapides. Eviter le perfectionnisme (favoriser le "good enough"). Savoir saisir les opportunités (pour ne pas regretter plus tard de ne pas avoir fait quelque chose).</details>
+        <details lang="en" translation="auto" of="d7a0e2308829">Be more dynamic, less passive. Hesitate less, make rational but quick decisions. Avoid perfectionism (favor "good enough"). Know how to seize opportunities (so as not to regret later that I did not do something).</details>
+    </lifeprinciple>
+    <lifeprinciple slug="apprendre">
+        <summary lang="fr">Apprendre</summary>
+        <summary lang="en" translation="auto" of="28abc275074d">Learn</summary>
+        <details lang="fr">Être curieux. Comprendre le monde qui m’entoure. Savoir ce que je crois et pourquoi je le crois. Savoir me remettre en question. Apprendre de mes erreurs. Apprendre de nouvelles choses régulièrement, si possible tous les jours. Acquérir des connaissances de base dans le plus de domaines possibles. Acquérir des connaissances beaucoup plus approfondies dans quelques domaines spécifiques qui me tiennent à coeur. Développer ma culture (art, cinéma, littérature, musique, etc.).</details>
+        <details lang="en" translation="auto" of="ea83c08ade8e">Be curious. Understand the world around me. Know what I believe and why I believe it. Be able to question myself. Learn from my mistakes. Learn new things regularly, every day if possible. Acquire basic knowledge in as many fields as possible. Acquire much deeper knowledge in a few specific fields that matter to me. Develop my culture (art, cinema, literature, music, etc.).</details>
+    </lifeprinciple>
+    <lifeprinciple slug="communiquer">
+        <summary lang="fr">Communiquer</summary>
+        <summary lang="en" translation="auto" of="f5d73d6cda5e">Communicate</summary>
+        <details lang="fr">Communiquer mes idées le plus clairement et honnêtement possible. Apprendre à mieux écrire. Ecrire sur ce qui me tient à coeur. Apprendre à mieux parler. Dire ce que je veux aux gens. Me plaindre le moins possible.</details>
+        <details lang="en" translation="auto" of="9e3f1e4762e4">Communicate my ideas as clearly and honestly as possible. Learn to write better. Write about what matters to me. Learn to speak better. Tell people what I want. Complain as little as possible.</details>
+    </lifeprinciple>
+    <lifeprinciple slug="confiance-en-soi">
+        <summary lang="fr">Confiance en soi</summary>
+        <summary lang="en" translation="auto" of="71fdbf20649b">Self-confidence</summary>
+        <details lang="fr">Savoir ce que je veux. Être conscient de ma valeur, avec humilité. Être à l'aise avec les autres. Faire face à mes peurs/phobies en les affrontant directement plutôt qu'en les évitant.</details>
+        <details lang="en" translation="auto" of="0a28968cefb7">Know what I want. Be aware of my worth, with humility. Be at ease with others. Face my fears/phobias by confronting them directly rather than avoiding them.</details>
+    </lifeprinciple>
+    <lifeprinciple slug="contact-social">
+        <summary lang="fr">Contact social</summary>
+        <summary lang="en" translation="auto" of="e26d3f54d2e0">Social contact</summary>
+        <details lang="fr">Chercher le contact avec les autres. Eviter de me reposer sur d’autres personnes pour entamer ou entretenir une discussion. Développer ma capacité à discuter en toutes circonstances, y compris avec des personnes que je ne connais pas ou connais peu.</details>
+        <details lang="en" translation="auto" of="136cc5acf5e3">Seek contact with others. Avoid relying on other people to start or keep up a conversation. Develop my ability to talk in all circumstances, including with people I do not know or hardly know.</details>
+    </lifeprinciple>
+    <lifeprinciple slug="contribuer">
+        <summary lang="fr">Contribuer</summary>
+        <summary lang="en" translation="auto" of="fb75a9bd8227">Contribute</summary>
+        <details lang="fr">Aider les autres. Me rendre utile à mes proches, ainsi qu'à la société en général, via mon activité professionnelle et des dons à des associations (altruisme effectif), mais également par des initiatives plus personnelles.</details>
+        <details lang="en" translation="auto" of="953ca9d9e2a0">Help others. Be useful to the people close to me, and to society in general, through my work and donations to charities (effective altruism), but also through more personal initiatives.</details>
+    </lifeprinciple>
+    <lifeprinciple slug="detente">
+        <summary lang="fr">Détente</summary>
+        <summary lang="en" translation="auto" of="496c0f89671c">Relaxation</summary>
+        <details lang="fr">Loisirs, relaxation, méditation, etc. Savoir être moins sérieux, régulièrement.</details>
+        <details lang="en" translation="auto" of="3c4e1a0edbf9">Leisure, relaxation, meditation, etc. Know how to be less serious, regularly.</details>
+    </lifeprinciple>
+    <lifeprinciple slug="equilibre">
+        <summary lang="fr">Équilibre</summary>
+        <summary lang="en" translation="auto" of="58a2beb9c66c">Balance</summary>
+        <details lang="fr">Entre la famille, les amis, le travail, les loisirs, etc. Eviter les dépendances.</details>
+        <details lang="en" translation="auto" of="359aec53e360">Between family, friends, work, leisure, etc. Avoid addictions.</details>
+    </lifeprinciple>
+    <lifeprinciple slug="explorer">
+        <summary lang="fr">Explorer</summary>
+        <summary lang="en" translation="auto" of="c39d646f1076">Explore</summary>
+        <details lang="fr">Savoir sortir de ma zone de confort, prendre parfois plus de risques. Essayer de nouvelles activités, de nouvelles idées. Visiter des endroits que je ne connais pas.</details>
+        <details lang="en" translation="auto" of="57384f3d331d">Know how to leave my comfort zone, sometimes take more risks. Try new activities, new ideas. Visit places I do not know.</details>
+    </lifeprinciple>
+    <lifeprinciple slug="laisser-tomber">
+        <summary lang="fr">Laisser tomber</summary>
+        <summary lang="en" translation="auto" of="ceb4248d56e9">Let go</summary>
+        <details lang="fr">Accepter de ne pas avoir le contrôle sur tout (stoïcisme). Ne pas me laisser aller à la colère. Savoir pardonner. Accepter les erreurs (les miennes et celles des autres). Avoir de la compassion (mais pas trop d'empathie, c'est différent), y compris avec moi-même. Choisir mes batailles.</details>
+        <details lang="en" translation="auto" of="fd0435d82676">Accept that I do not control everything (stoicism). Do not give in to anger. Know how to forgive. Accept mistakes (mine and those of others). Have compassion (but not too much empathy, which is different), including for myself. Choose my battles.</details>
+    </lifeprinciple>
+    <lifeprinciple slug="present">
+        <summary lang="fr">Présent</summary>
+        <summary lang="en" translation="auto" of="027bcf715fc2">Present</summary>
+        <details lang="fr">Vivre le moment présent. Apprécier les choses telles qu'elles sont (plutôt qu'imaginer systématiquement ce qu'elles pourraient être). Savoir écouter. Cesser de me faire du souci concernant le futur. Ne pas regretter le passé. Prendre conscience du fait que mon temps est limité (i.e. la vie a une durée limitée).</details>
+        <details lang="en" translation="auto" of="94261ba031e8">Live in the present moment. Appreciate things as they are (rather than always imagining what they could be). Know how to listen. Stop worrying about the future. Do not regret the past. Be aware that my time is limited (i.e. life has a limited duration).</details>
+    </lifeprinciple>
+    <lifeprinciple slug="raison">
+        <summary lang="fr">Raison</summary>
+        <summary lang="en" translation="auto" of="3e3a3c6d2b4e">Reason</summary>
+        <details lang="fr">Scepticisme, raison, science, philosophie et curiosité.</details>
+        <details lang="en" translation="auto" of="5809950a6be1">Skepticism, reason, science, philosophy and curiosity.</details>
+    </lifeprinciple>
+    <lifeprinciple slug="reconnaissance">
+        <summary lang="fr">Reconnaissance</summary>
+        <summary lang="en" translation="auto" of="ba7fab765c72">Gratitude</summary>
+        <details lang="fr">Etre content de ce que j'ai. Savoir remercier les gens.</details>
+        <details lang="en" translation="auto" of="a92cb16b62fc">Be happy with what I have. Know how to thank people.</details>
+    </lifeprinciple>
+    <lifeprinciple slug="sante">
+        <summary lang="fr">Santé</summary>
+        <summary lang="en" translation="auto" of="7d1c8d71e0b5">Health</summary>
+        <details lang="fr">Sport, sommeil, nutrition et gestion du stress. Me faire moins de souci. Être régulièrement en contact avec la nature.</details>
+        <details lang="en" translation="auto" of="6355d359ce8a">Sport, sleep, nutrition and stress management. Worry less. Be in contact with nature regularly.</details>
+    </lifeprinciple>
+    <lifeprinciple slug="simplifier">
+        <summary lang="fr">Simplifier</summary>
+        <summary lang="en" translation="auto" of="3548b167a4f7">Simplify</summary>
+        <details lang="fr">Avoir moins de possessions, moins d'activités superflues, moins d'informations superflues ("information" overload). Aller à l’essentiel. Privilégier la qualité (le temps étant précieux). Devenir moins dépendant de l'argent. Passer moins de temps sur les réseaux sociaux.</details>
+        <details lang="en" translation="auto" of="55520f1971e4">Have fewer possessions, fewer unnecessary activities, less unnecessary information ("information" overload). Go for what is essential. Favor quality (time being precious). Become less dependent on money. Spend less time on social networks.</details>
+    </lifeprinciple>
 </lifeprinciples>

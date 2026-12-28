@@ -1,65 +1,77 @@
 <?xml version="1.0" encoding="utf-8"?>
 <crashes created="2006-05-10">
 	<introduction lang="en">A list of hard drive crashes I've had.</introduction>
+	<introduction lang="fr" translation="auto" of="dd85ddc9bd7f">La liste des pannes de disque dur que j'ai subies.</introduction>
 	<introduction lang="en">Did I mention I'm a geek?</introduction>
+	<introduction lang="fr" translation="auto" of="1cd28db0d517">Ai-je précisé que je suis un geek ?</introduction>
 	<crash>
 		<date>2024-02-17</date>
 		<manufacturer>Samsung</manufacturer>
 		<model>SSD 850 EVO 2.5" SATA III 1TB</model>
 		<comments lang="en">Failed in my Ubuntu server. Array rebuilt without any data loss.</comments>
+		<comments lang="fr" translation="auto" of="ed985582942d">Tombé en panne dans mon serveur Ubuntu. Grappe reconstruite sans aucune perte de données.</comments>
 	</crash>
 	<crash>
 		<date>2014-03-09</date>
 		<manufacturer>Toshiba</manufacturer>
 		<model>MK5065GSXF 500GB 2.5" SATA 2.6/ATA-8</model>
 		<comments lang="en">Failed in my late-2011 MacBook Pro. Replaced the drive before it actually crashed, after getting S.M.A.R.T. errors from SMARTReporter. No data loss.</comments>
+		<comments lang="fr" translation="auto" of="91a2ca5ec063">Tombé en panne dans mon MacBook Pro fin 2011. J'ai remplacé le disque avant qu'il ne lâche vraiment, après avoir reçu des erreurs S.M.A.R.T. de SMARTReporter. Aucune perte de données.</comments>
 	</crash>
     <crash>
 		<date>2011-01-23</date>
 		<manufacturer>Western Digital</manufacturer>
 		<model>Caviar Green WD20EADS 2TB SATA</model>
 		<comments lang="en">Failed in a Drobo array. Array rebuilt without any data loss (diff with backup okay).</comments>
+		<comments lang="fr" translation="auto" of="9bdab427470a">Tombé en panne dans une grappe Drobo. Grappe reconstruite sans aucune perte de données (diff avec la sauvegarde OK).</comments>
 	</crash>
     <crash>
 		<date>2009-09-19</date>
 		<manufacturer>Samsung</manufacturer>
 		<model>MCBQE32GBMPP 32GB Flash 2.5" SATA SSD</model>
 		<comments lang="en">Caused by excessive heat. I don't know whether it was the motherboard or the hard drive that crashed/failed.</comments>
+		<comments lang="fr" translation="auto" of="44570c76b6ed">Causé par une chaleur excessive. Je ne sais pas si c'est la carte mère ou le disque dur qui a planté/lâché.</comments>
 	</crash>
 	<crash>
 		<date>2008-12-17</date>
 		<manufacturer>Hitachi</manufacturer>
 		<model>Deskstar 7K500 500GB SATA II</model>
 		<comments lang="en">Failed in a 4-drive RAID 5 array. Had a replacement ready. Array restored without any problem. No data was lost. Apparently, the hard drive didn't really crash, but the RAID controller was on a "dying" motherboard.</comments>
+		<comments lang="fr" translation="auto" of="d86731c484ce">Tombé en panne dans une grappe RAID 5 de 4 disques. J'avais un disque de remplacement prêt. Grappe restaurée sans aucun problème. Aucune donnée perdue. Apparemment, le disque dur n'a pas vraiment crashé, mais le contrôleur RAID se trouvait sur une carte mère "mourante".</comments>
 	</crash>
 	<crash>
 		<date>2006-10-04</date>
 		<manufacturer>Hitachi</manufacturer>
 		<model>Deskstar 7K500 500GB SATA II</model>
 		<comments lang="en">Failed in a 4-drive RAID 5 array. Had a replacement ready. Array restored without any problem. No data was lost.</comments>
+		<comments lang="fr" translation="auto" of="7dad68e1354f">Tombé en panne dans une grappe RAID 5 de 4 disques. J'avais un disque de remplacement prêt. Grappe restaurée sans aucun problème. Aucune donnée perdue.</comments>
 	</crash>
 	<crash>
 		<date>2006-09-22</date>
 		<manufacturer>Maxtor</manufacturer>
 		<model>OneTouch 300 GB USB/Firewire</model>
 		<comments lang="en">Backed up on a Maxtor OneTouch II 300 GB. Replaced by a Maxtor OneTouch III 300 GB. No data was lost.</comments>
+		<comments lang="fr" translation="auto" of="18f74a75ecb8">Sauvegardé sur un Maxtor OneTouch II 300 GB. Remplacé par un Maxtor OneTouch III 300 GB. Aucune donnée perdue.</comments>
 	</crash>
 	<crash>
 		<date>2005-10-12</date>
 		<manufacturer>Hitachi</manufacturer>
 		<model>Deskstar 7K500 500GB SATA II</model>
 		<comments lang="en">Failed in a 4-drive RAID 5 array. Still covered under warranty. Bought a new drive anyway. No data was lost.</comments>
+		<comments lang="fr" translation="auto" of="480292b25861">En panne dans une grappe RAID 5 de 4 disques. Encore sous garantie. J'ai quand même acheté un nouveau disque. Aucune donnée perdue.</comments>
 	</crash>
 	<crash>
 		<date>2005-09-26</date>
 		<manufacturer>Maxtor</manufacturer>
 		<model>OneTouch II 300GB USB/Firewire</model>
 		<comments lang="en">Was used as a mirror. Still covered under warranty. No data was lost.</comments>
+		<comments lang="fr" translation="auto" of="7dd26f652e56">Servait de miroir. Encore sous garantie. Aucune donnée perdue.</comments>
 	</crash>
 	<crash>
 		<date>2005-02-11</date>
 		<manufacturer>Seagate</manufacturer>
 		<model>ST3200 200GB SATA</model>
 		<comments lang="en">Failed in a 3-drive RAID 5 array. Still covered under warranty. Bought a new drive anyway. No data was lost.</comments>
+		<comments lang="fr" translation="auto" of="eec516b0a1af">Tombé en panne dans une grappe RAID 5 de 3 disques. Encore sous garantie. J'ai quand même acheté un nouveau disque. Aucune donnée perdue.</comments>
 	</crash>
 </crashes>

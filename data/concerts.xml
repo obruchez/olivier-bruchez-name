@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <concerts created="2000-04-01">
   <introduction lang="en">A list of concerts I've been to.</introduction>
+  <introduction lang="fr" translation="auto" of="44291676b205">La liste des concerts auxquels j'ai assisté.</introduction>
   <concert>
     <date>2027-07-29</date>
     <location>Église de Verbier, Verbier, Switzerland</location>
@@ -52,6 +53,7 @@
     <musician inst="drums">Louis Cato</musician>
     <rating>4.5</rating>
     <comments lang="fr">Un concert très plaisant, malheureusement trop fort. C'était ma première fois aux Docks. J'étais au premier rang contre la barrière. Je ne connaissais pas les deux autres guitaristes et le bassiste. J'avais déjà vu Kevin Gastonguay avec Cory en 2023 à Montreux. Quant à Louis Cato, je le connaissais surtout comme musicien du <i>Late Show with Stephen Colbert</i>, mais je vois que je l'ai aussi vu avec Marcus Miller (2012, 2013) et John Scofield (2013).</comments>
+    <comments lang="en" translation="auto" of="0d0357805d25">A very enjoyable concert, unfortunately too loud. It was my first time at Les Docks. I was in the front row against the barrier. I didn't know the two other guitarists and the bassist. I had already seen Kevin Gastonguay with Cory in 2023 in Montreux. As for Louis Cato, I knew him mostly as a musician from the <i>Late Show with Stephen Colbert</i>, but I see that I also saw him with Marcus Miller (2012, 2013) and John Scofield (2013).</comments>
   </concert>
   <concert>
     <date>2026-11-04</date>
@@ -64,6 +66,7 @@
     <musician inst="narrator">Paul Berrocal</musician>
     <rating>4.5</rating>
     <comments lang="fr">Une découverte d'oeuvres de Mozart (extraits de K. 525, K. 201, K. 492, K. 550, K. 50 et K. 551), présentées par deux comédiens. Vu avec mon fils de 8 ans.</comments>
+    <comments lang="en" translation="auto" of="50f715abe086">An introduction to works by Mozart (excerpts from K. 525, K. 201, K. 492, K. 550, K. 50 and K. 551), presented by two actors. Seen with my 8-year-old son.</comments>
   </concert>
   <concert>
     <date>2026-10-31</date>
@@ -75,6 +78,7 @@
     <musician inst="drums">Simon Phillips</musician>
     <rating>5.0</rating>
     <comments lang="en">I didn't know Hiromi. At all. I'd never heard or seen anything by her. It was my father who suggested going to see her. I didn't regret it. It blew me away.</comments>
+    <comments lang="fr" translation="auto" of="b16e31761473">Je ne connaissais pas Hiromi. Pas du tout. Je n'avais jamais rien entendu ni vu d'elle. C'est mon père qui a proposé d'aller la voir. Je ne l'ai pas regretté. J'ai été bluffé.</comments>
   </concert>
   <concert>
     <date>2026-10-31</date>
@@ -86,6 +90,7 @@
     <musician inst="drums">Jonas Ruther</musician>
     <rating>4.0</rating>
     <comments lang="en">It started off very mild and, fortunately, built up a bit over time.</comments>
+    <comments lang="fr" translation="auto" of="1bd03bb54f31">Ça a commencé très doucement et, heureusement, c'est un peu monté en puissance au fil du concert.</comments>
   </concert>
   <concert>
     <date>2026-10-30</date>
@@ -99,6 +104,7 @@
     <musician inst="drums">Kendrick Scott</musician>
     <rating>5.0</rating>
     <comments lang="en">I'd already seen Kurt Rosenwinkel in 2017, but I didn't like it. This time, the magic really happened. All the musicians were very good, but I especially enjoyed the saxophone player (Seamus Blake).</comments>
+    <comments lang="fr" translation="auto" of="d81111ee1b0b">J'avais déjà vu Kurt Rosenwinkel en 2017, mais je n'avais pas aimé. Cette fois, la magie a vraiment opéré. Tous les musiciens étaient très bons, mais j'ai surtout apprécié le saxophoniste (Seamus Blake).</comments>
   </concert>
   <concert>
     <date>2026-10-30</date>
@@ -113,6 +119,7 @@
     <musician inst="bass">Heiri Känzig</musician>
     <rating>4.5</rating>
     <comments lang="en">I'd briefly seen François Lindemann at the Funky Claude evening in 2013. This was my first real concert with him. I'd already seen Greg Osby in 2017 (with Dave Liebman, Joe Lovano, etc.), Robin Eubanks in 2004 (with Dave Holland), Heiri Känzig in 2000 (with Thierry Lang), and Alvin Queen in 2005 (with Oscar Peterson). Gary Bartz and Eddie Henderson were originally supposed to be there, but unfortunately they couldn't make it.</comments>
+    <comments lang="fr" translation="auto" of="bfde541ba594">J'avais brièvement vu François Lindemann à la soirée Funky Claude en 2013. C'était mon premier vrai concert avec lui. J'avais déjà vu Greg Osby en 2017 (avec Dave Liebman, Joe Lovano, etc.), Robin Eubanks en 2004 (avec Dave Holland), Heiri Känzig en 2000 (avec Thierry Lang) et Alvin Queen en 2005 (avec Oscar Peterson). Gary Bartz et Eddie Henderson devaient être là à l'origine, mais ils n'ont malheureusement pas pu venir.</comments>
   </concert>
   <concert>
     <date>2026-10-18</date>
@@ -124,6 +131,7 @@
     <musician inst="percussions, vocals">Rudy Bird</musician>
     <rating>5.25</rating>
     <comments lang="en">I can't believe I hadn't seen Kenny Garrett live since 2019! I had a ticket for a concert in Geneva in 2024, but it was cancelled without explanation. So this was the 10<sup>th</sup> time I saw Kenny live, the 8<sup>th</sup> time under his own name (I'd also seen him with Marcus Miller and with Roy Haynes), and the 2<sup>nd</sup> time in Lausanne. I was in the front row, right in the middle, less than two meters from Kenny, who, as usual, got the audience involved (singing, dancing, etc.). I had no choice but to join in!</comments>
+    <comments lang="fr" translation="auto" of="62afd4c603b2">Je n'arrive pas à croire que je n'avais pas vu Kenny Garrett en concert depuis 2019 ! J'avais un billet pour un concert à Genève en 2024, mais il a été annulé sans explication. C'était donc la 10<sup>e</sup> fois que je voyais Kenny en concert, la 8<sup>e</sup> fois sous son propre nom (je l'avais aussi vu avec Marcus Miller et avec Roy Haynes), et la 2<sup>e</sup> fois à Lausanne. J'étais au premier rang, en plein milieu, à moins de deux mètres de Kenny, qui, comme d'habitude, a fait participer le public (chant, danse, etc.). Je n'ai pas eu d'autre choix que de participer !</comments>
   </concert>
   <concert>
     <date>2026-09-11</date>
@@ -134,6 +142,7 @@
     <musician inst="piano" main="true">Brad Mehldau</musician>
     <rating>5.0</rating>
     <comments lang="en">My 15<sup>th</sup> Brad Mehldau concert, this time in a more classical setting. They played Brad's own compositions, but also compositions by Fauré and Brahms. The idea (a dialogue between two pianists) was fun.</comments>
+    <comments lang="fr" translation="auto" of="674c373047dc">Mon 15<sup>e</sup> concert de Brad Mehldau, cette fois dans un cadre plus classique. Ils ont joué des compositions de Brad, mais aussi des compositions de Fauré et de Brahms. L'idée (un dialogue entre deux pianistes) était amusante.</comments>
   </concert>
   <concert>
     <date>2026-07-26</date>
@@ -146,6 +155,7 @@
     <musician inst="guitar, bass, cavaquinho">?</musician>
     <rating>3.5</rating>
     <comments lang="en">Accompanying my wife and son to Paléo (concert 2 out of 2).</comments>
+    <comments lang="fr" translation="auto" of="86f4c66b20ed">J'accompagne ma femme et mon fils à Paléo (concert 2 sur 2).</comments>
   </concert>
   <concert>
     <date>2026-07-26</date>
@@ -162,6 +172,7 @@
     <musician inst="conductor">Gonzague Monney</musician>
     <rating>3.25</rating>
     <comments lang="en"><i>Carmina Burana</i> (Carl Orff), performed by UtopieXXL, a 150-singer choir built around the Ensemble Vocal Utopie, in the version for two pianos and percussion. Accompanying my wife and son to Paléo (concert 1 out of 2).</comments>
+    <comments lang="fr" translation="auto" of="8b44fc97e0ed"><i>Carmina Burana</i> (Carl Orff), interprété par UtopieXXL, un chœur de 150 chanteurs construit autour de l'Ensemble Vocal Utopie, dans la version pour deux pianos et percussions. J'accompagnais ma femme et mon fils à Paléo (concert 1 sur 2).</comments>
   </concert>
   <concert>
     <date>2026-07-24</date>
@@ -175,6 +186,7 @@
     <musician inst="drums">Marton Kiss</musician>
     <rating>4.5</rating>
     <comments lang="en">Ciné-concert (UNLTD series, Miles Davis 100): the quintet improvised new music live over <a href="https://olivier.bruchez.name/movies#2026-07-24">Louis Malle's film <i>Ascenseur pour l'échafaud</i> (1958)</a>, echoing the original soundtrack improvised by Miles Davis in 1957. Not bad.</comments>
+    <comments lang="fr" translation="auto" of="515bee73199c">Ciné-concert (série UNLTD, Miles Davis 100) : le quintet a improvisé en direct une nouvelle musique sur <a href="https://olivier.bruchez.name/movies#2026-07-24">le film de Louis Malle <i>Ascenseur pour l'échafaud</i> (1958)</a>, en écho à la bande originale improvisée par Miles Davis en 1957. Pas mal.</comments>
   </concert>
   <concert>
     <date>2026-07-17</date>
@@ -188,6 +200,7 @@
     <musician inst="drums">Emanuel Harrold</musician>
     <rating>3.0</rating>
     <comments lang="en">We stayed after the Charles Lloyd concert, without knowing who Gregory Porter is. After seeing so many great musicians (Charles Lloyd, Marcus Miller, Mike Stern, Bill Evans, Mino Cinelu, Billy Cobham, etc.), let's just say it was a let-down.</comments>
+    <comments lang="fr" translation="auto" of="fbbbe35e02a0">Nous sommes restés après le concert de Charles Lloyd, sans savoir qui est Gregory Porter. Après avoir vu tant de grands musiciens (Charles Lloyd, Marcus Miller, Mike Stern, Bill Evans, Mino Cinelu, Billy Cobham, etc.), disons simplement que c'était une déception.</comments>
   </concert>
   <concert>
     <date>2026-07-17</date>
@@ -199,6 +212,7 @@
     <musician inst="drums">Kweku Sumbry</musician>
     <rating>5.0</rating>
     <comments lang="en">That was really nice seeing Charles Lloyd again, for the 7<sup>th</sup> time and the first time in 7 years. I saw his workshop/interview two days before in Montreux as well.</comments>
+    <comments lang="fr" translation="auto" of="016850077a89">C'était vraiment sympa de revoir Charles Lloyd, pour la 7<sup>e</sup> fois et la première fois en 7 ans. J'ai aussi vu son workshop/interview deux jours avant à Montreux.</comments>
   </concert>
   <concert>
     <date>2026-07-16</date>
@@ -214,6 +228,7 @@
     <musician inst="drums">Anwar Marshall</musician>
     <rating>5.5</rating>
     <comments lang="en">This was just great. This was the second time I was seeing Mike Stern and Bill Evans together, but of course the first time I was seeing them with Marcus Miller. They should release a live album of this tour.</comments>
+    <comments lang="fr" translation="auto" of="0682513c25be">C'était vraiment génial. C'était la deuxième fois que je voyais Mike Stern et Bill Evans ensemble, mais bien sûr la première fois que je les voyais avec Marcus Miller. Ils devraient sortir un album live de cette tournée.</comments>
   </concert>
   <concert>
     <date>2026-07-16</date>
@@ -229,6 +244,7 @@
     <musician inst="trombone">Andrea Andreoli</musician>
     <rating>4.5</rating>
     <comments lang="en">I realized I was not familiar with Billy Cobham at all. I knew he covered <i>Sign O' The Times</i> at some point. I since learned <i>Stratus</i>, which Prince played between 2006 and 2015 (notably in 2009 in Montreux), is a Cobham track. And also <i>Red Baron</i>, which Marcus Miller covered as well.</comments>
+    <comments lang="fr" translation="auto" of="9315a01464d6">Je me suis rendu compte que je ne connaissais pas du tout Billy Cobham. Je savais qu'il avait repris <i>Sign O' The Times</i> à un moment donné. J'ai appris depuis que <i>Stratus</i>, que Prince a joué entre 2006 et 2015 (notamment en 2009 à Montreux), est un morceau de Cobham. Et aussi <i>Red Baron</i>, que Marcus Miller a également repris.</comments>
   </concert>
   <concert>
     <date>2026-07-11</date>
@@ -236,6 +252,7 @@
     <musician inst="piano">Grigory Sokolov</musician>
     <rating>4.5</rating>
     <comments lang="en">My first Sokolov concert. Programme: Sonata n. 4 op. 7 (Ludwig van Beethoven); Sei Bagatelle op. 126 (Ludwig van Beethoven); Sonata in B flat major D960 (Franz Schubert).</comments>
+    <comments lang="fr" translation="auto" of="d53747727db7">Mon premier concert de Sokolov. Programme : Sonata n. 4 op. 7 (Ludwig van Beethoven) ; Sei Bagatelle op. 126 (Ludwig van Beethoven) ; Sonata in B flat major D960 (Franz Schubert).</comments>
   </concert>
   <concert>
     <date>2026-04-11</date>
@@ -248,6 +265,7 @@
     <musician inst="drums">Dave King</musician>
     <rating>5.0</rating>
     <comments lang="en">I agree with Reid Anderson that Keith Jarrett's American Quartet was a great band. That was a fun concert, a bit too short.</comments>
+    <comments lang="fr" translation="auto" of="ff5bea32ef96">Je suis d'accord avec Reid Anderson : l'American Quartet de Keith Jarrett était un super groupe. C'était un concert sympa, un peu trop court.</comments>
   </concert>
   <concert>
     <date>2026-04-11</date>
@@ -267,6 +285,7 @@
     <musician inst="double bass">Emilio Giovanoli</musician>
     <rating>4.0</rating>
     <comments lang="en">It was a quality concert, but a little clinical, shall we say.</comments>
+    <comments lang="fr" translation="auto" of="4601835b221a">C'était un concert de qualité, mais un peu clinique, disons.</comments>
   </concert>
   <concert>
     <date>2025-12-02</date>
@@ -283,6 +302,7 @@
     <musician inst="keyboards">Corentin Pujol</musician>
     <rating>4.75</rating>
     <comments lang="en">Our 7-year-old son's first "real" concert. And my first Matthieu Chedid concert in 10 years. It was really fun.</comments>
+    <comments lang="fr" translation="auto" of="f8e7860915fc">Le premier "vrai" concert de notre fils de 7 ans. Et mon premier concert de Matthieu Chedid depuis 10 ans. C'était vraiment sympa.</comments>
   </concert>
   <concert>
     <date>2025-12-02</date>
@@ -290,6 +310,7 @@
     <musician inst="vocals, guirar">Alex Montembault</musician>
     <rating>3.5</rating>
     <comments lang="en">Opening for Matthieu Chedid. Nice voice.</comments>
+    <comments lang="fr" translation="auto" of="86e040387597">En première partie de Matthieu Chedid. Belle voix.</comments>
   </concert>
   <concert>
     <date>2025-11-02</date>
@@ -302,6 +323,7 @@
     <musician inst="bass">Hubert Harel </musician>
     <rating>4.5</rating>
     <comments lang="en">My son's first Aldebert concert. A nice show for kids, but also for parents.</comments>
+    <comments lang="fr" translation="auto" of="8295e4e1f19b">Le premier concert d'Aldebert de mon fils. Un chouette spectacle pour les enfants, mais aussi pour les parents.</comments>
   </concert>
   <concert>
     <date>2025-10-15</date>
@@ -315,6 +337,7 @@
     <musician inst="keyboards">Israel Strom</musician>
     <rating>5.0</rating>
     <comments lang="en">My first KNOWER / Louis Cole concert and, I hope, not the last one. The mix was quite bad, at least from the front row, where I was, but the concert was fun. Genevieve came to high-five us at the end of the show. That was nice of her.</comments>
+    <comments lang="fr" translation="auto" of="97dafac4a2a2">Mon premier concert de KNOWER / Louis Cole et, j'espère, pas le dernier. Le mixage était assez mauvais, du moins depuis le premier rang, où j'étais, mais le concert était fun. Genevieve est venue nous taper dans la main à la fin du concert. C'était sympa de sa part.</comments>
   </concert>
   <concert>
     <date>2025-08-01</date>
@@ -325,6 +348,7 @@
     <musician inst="drums">Jorge Rossy</musician>
     <rating>4.75</rating>
     <comments lang="en">Brad's 3<sup>rd</sup> concert in Verbier, this time with a trio and at a larger venue. I liked how Brad and Jorge gave Felix Moseholm a lot of space to play. He's certainly very talented.</comments>
+    <comments lang="fr" translation="auto" of="0d319f8f1ffc">3<sup>e</sup> concert de Brad à Verbier, cette fois en trio et dans une salle plus grande. J'ai aimé la façon dont Brad et Jorge ont laissé beaucoup d'espace à Felix Moseholm pour jouer. Il a assurément beaucoup de talent.</comments>
   </concert>
   <concert>
     <date>2025-07-24</date>
@@ -338,6 +362,7 @@
     <musician inst="drums">?</musician>
     <rating>3.5</rating>
     <comments lang="en">Unknown musicians. Not my cup of tea, but my 7-year-old son likes him.</comments>
+    <comments lang="fr" translation="auto" of="8f358c619eb4">Musiciens inconnus. Pas ma tasse de thé, mais mon fils de 7 ans l'aime bien.</comments>
   </concert>
   <concert>
     <date>2025-07-24</date>
@@ -349,6 +374,7 @@
     <musician inst="drums">?</musician>
     <rating>3.5</rating>
     <comments lang="en">Unknown musicians. Simple French pop. Not bad.</comments>
+    <comments lang="fr" translation="auto" of="f1256d40dd91">Musiciens inconnus. Pop française simple. Pas mal.</comments>
   </concert>
   <concert>
     <date>2025-06-29</date>
@@ -361,6 +387,7 @@
     <musician inst="drums">Dennis Chambers</musician>
     <rating>5.25</rating>
     <comments lang="en">My 3<sup>rd</sup> Mike Stern concert and also the 3<sup>rd</sup> time I saw Dennis Chambers. It was the first time I saw the three other musicians in the band, who were also excellent. All in all a great concert, that I would have appreciated more with less jetlag.</comments>
+    <comments lang="fr" translation="auto" of="e5c7a965ddd0">Mon 3<sup>e</sup> concert de Mike Stern et aussi la 3<sup>e</sup> fois que je voyais Dennis Chambers. C'était la première fois que je voyais les trois autres musiciens du groupe, qui étaient eux aussi excellents. Dans l'ensemble un super concert, que j'aurais plus apprécié avec moins de décalage horaire.</comments>
   </concert>
   <concert>
     <date>2025-06-29</date>
@@ -373,6 +400,7 @@
     <musician inst="keyboards">Cédric de Saint-Rome</musician>
     <rating>4.0</rating>
     <comments lang="en">They were opening for Mike Stern. I'm not 100% sure about the names of the musicians. I was jetlagged and obviously there for Mike Stern. A few of the songs were pretty cool.</comments>
+    <comments lang="fr" translation="auto" of="dcf11307c6fa">Ils jouaient en première partie de Mike Stern. Je ne suis pas sûr à 100 % des noms des musiciens. Je souffrais du décalage horaire et j'étais évidemment là pour Mike Stern. Quelques morceaux étaient plutôt cool.</comments>
   </concert>
   <concert>
     <date>2025-04-08</date>
@@ -383,6 +411,7 @@
     <musician inst="piano">Craig Taborn</musician>
     <rating>4.5</rating>
     <comments lang="en">I love Chris Potter, but they played some very cerebral music and I was very tired. The encore was a bit easier to follow.</comments>
+    <comments lang="fr" translation="auto" of="e0609a5cf9af">J'adore Chris Potter, mais ils ont joué une musique très cérébrale et j'étais très fatigué. Le rappel était un peu plus facile à suivre.</comments>
   </concert>
   <concert>
     <date>2025-04-05</date>
@@ -395,6 +424,7 @@
     <musician inst="piano">Pierre de Bethmann</musician>
     <rating>4.25</rating>
     <comments lang="en">The audience loved them as well. They mainly played covers. Some excellent tunes, such as <i>The Windup</i>. I was a bit underwhelmed. The musicians were excellent, but the sound of four pianos and/or Fender Rhondes playing at the same time was a bit... awkward?</comments>
+    <comments lang="fr" translation="auto" of="d017d9b395a5">Le public les a adorés aussi. Ils ont surtout joué des reprises. Quelques excellents morceaux, comme <i>The Windup</i>. J'ai été un peu déçu. Les musiciens étaient excellents, mais le son de quatre pianos et/ou Fender Rhondes jouant en même temps était un peu... bizarre ?</comments>
   </concert>
   <concert>
     <date>2025-04-05</date>
@@ -405,6 +435,7 @@
     <musician inst="drums">Bill Stewart</musician>
     <rating>4.5</rating>
     <comments lang="en">I love John Scofield. That was straight jazz. A bit too straight for me.</comments>
+    <comments lang="fr" translation="auto" of="6c8dbe222922">J'adore John Scofield. C'était du jazz pur et dur. Un peu trop pour moi.</comments>
   </concert>
   <concert>
     <date>2025-04-05</date>
@@ -415,6 +446,7 @@
     <musician inst="piano, vocals">Natan Niddam</musician>
     <rating>4.5</rating>
     <comments lang="en">The audience loved them. They were having fun and that was obvious to everybody. They played some very melodic tunes.</comments>
+    <comments lang="fr" translation="auto" of="d5c15f550ee8">Le public les a adorés. Ils s'amusaient et ça se voyait. Ils ont joué des morceaux très mélodiques.</comments>
   </concert>
   <concert>
     <date>2024-12-08</date>
@@ -425,6 +457,7 @@
     <musician inst="violin">Iván Orlín</musician>
     <rating>4.75</rating>
     <comments lang="en">We could only stay for the first part (Tchaïkovski, Concerto pour violon en ré majeur op. 35), unfortunately, as our son was sick. The soloist was impressive.</comments>
+    <comments lang="fr" translation="auto" of="c716a73ed1eb">Nous n'avons malheureusement pu rester que pour la première partie (Tchaïkovski, Concerto pour violon en ré majeur op. 35), car notre fils était malade. Le soliste était impressionnant.</comments>
   </concert>
   <concert>
     <date>2024-10-30</date>
@@ -436,6 +469,7 @@
     <musician inst="drums">Justin Faulkner</musician>
     <rating>4.75</rating>
     <comments lang="en">I didn't really know what to expect, as I was not familiar with Marsalis' work outside of what he did with Miles Davis and Sting, and I only knew Joey Calderazzo from his work with Michael Brecker. The musicianship was great and the musicians seemed happy to play (laughing and exchanging jokes). My only reservation was that Justin Faulkner, the drummer, can be very, very loud and took a bit too much space to my liking. At the same time, he was quite impressive.</comments>
+    <comments lang="fr" translation="auto" of="58d0aa005086">Je ne savais pas vraiment à quoi m'attendre, car je ne connaissais pas bien le travail de Marsalis en dehors de ce qu'il a fait avec Miles Davis et Sting, et je ne connaissais Joey Calderazzo que par son travail avec Michael Brecker. Le niveau musical était excellent et les musiciens avaient l'air heureux de jouer (ils riaient et échangeaient des blagues). Ma seule réserve : Justin Faulkner, le batteur, peut être très, très fort et prenait un peu trop de place à mon goût. En même temps, il était assez impressionnant.</comments>
   </concert>
   <concert>
     <date>2024-10-29</date>
@@ -446,6 +480,7 @@
     <musician inst="drums">Roni Kaspi</musician>
     <rating>5.0</rating>
     <comments lang="en">A tight and generous performance. Roni Kaspi was quite impressive, in particular.</comments>
+    <comments lang="fr" translation="auto" of="59d3109e3272">Une prestation précise et généreuse. Roni Kaspi était assez impressionnante, en particulier.</comments>
   </concert>
   <concert>
     <date>2024-07-26</date>
@@ -459,6 +494,7 @@
     <musician inst="?">?</musician>
     <rating>3.5</rating>
     <comments lang="en">Unknown musicians. The older songs were pretty good. I'm not familiar with her new album. We saw a bit of Véronique Sanson after that (not my cup of tea). My son's first Paléo Festival.</comments>
+    <comments lang="fr" translation="auto" of="72f08533ed7d">Musiciens inconnus. Les anciennes chansons étaient plutôt bonnes. Je ne connais pas bien son nouvel album. Nous avons vu un bout de Véronique Sanson après ça (pas ma tasse de thé). Premier Paléo Festival de mon fils.</comments>
   </concert>
   <concert>
     <date>2024-07-26</date>
@@ -469,6 +505,7 @@
     <musician inst="dance">Laura Boudou</musician>
     <rating>3.5</rating>
     <comments lang="en"><i>Tracas#1</i> show by the Compagnie La Radicale. Not really a concert per se. More of an artistic performance with music? We saw a bit of L'Armée du Chahut before that (acapella band, with seven singers).</comments>
+    <comments lang="fr" translation="auto" of="134e8dd55553">Spectacle <i>Tracas#1</i> de la Compagnie La Radicale. Pas vraiment un concert à proprement parler. Plutôt une performance artistique avec de la musique ? On a vu un peu de L'Armée du Chahut avant ça (groupe a cappella, avec sept chanteurs).</comments>
   </concert>
   <concert>
     <date>2024-07-18</date>
@@ -482,6 +519,7 @@
     <musician inst="bass">Kyla Wright</musician>
     <rating>4.5</rating>
     <comments lang="en">I last saw Janelle live in 2012, in Montreux. I really like her 2007-2010 output. I love her duet with Prince (2013). I kind of lost interest after that. Her show was impressive visually, but not that much musically. Her cover of "Let's Go Crazy" was very average.</comments>
+    <comments lang="fr" translation="auto" of="5c91194f753b">J'ai vu Janelle en concert pour la dernière fois en 2012, à Montreux. J'aime beaucoup ce qu'elle a fait entre 2007 et 2010. J'adore son duo avec Prince (2013). Après ça, j'ai un peu décroché. Son spectacle était impressionnant visuellement, mais pas tellement musicalement. Sa reprise de "Let's Go Crazy" était très moyenne.</comments>
   </concert>
   <concert>
     <date>2024-07-18</date>
@@ -499,6 +537,7 @@
     <musician inst="saxophone">Thomas Richards</musician>
     <rating>4.75</rating>
     <comments lang="en">I didn't know Raye at all. I was pleasantly surprised. She was clearly happy to be there. Part of her Swiss family was in the audience. She exuded a lot of positive energy.</comments>
+    <comments lang="fr" translation="auto" of="6e0967dca92e">Je ne connaissais pas du tout Raye. J'ai été agréablement surpris. Elle était clairement heureuse d'être là. Une partie de sa famille suisse était dans le public. Elle dégageait beaucoup d'énergie positive.</comments>
   </concert>
   <concert>
     <date>2024-07-13</date>
@@ -508,6 +547,7 @@
     <musician inst="orchestra">Orchestre Appassionato</musician>
     <rating>4.5</rating>
     <comments lang="fr">"Concert Famille: L'univers de Disney par l'Orcherstre Synphonique Appassionato Venez rêver au rythme des mélodies entêtantes des plus beaux films Disney." Another concert with our son. That was fun. The conductor had a great sense of humor.</comments>
+    <comments lang="en" translation="auto" of="f6e152e97bca">"Concert Famille: L'univers de Disney par l'Orcherstre Synphonique Appassionato Venez rêver au rythme des mélodies entêtantes des plus beaux films Disney." Another concert with our son. That was fun. The conductor had a great sense of humor.</comments>
   </concert>
   <concert>
     <date>2024-06-22</date>
@@ -519,6 +559,7 @@
     <musician inst="orchestra">Orchestre de Chambre de Genève</musician>
     <rating>4.25</rating>
     <comments lang="en"><i>Pierre et le loup</i> and original songs. My son's second Gaëtan concert.</comments>
+    <comments lang="fr" translation="auto" of="587b04aa8bcf"><i>Pierre et le loup</i> et des chansons originales. Le deuxième concert de Gaëtan de mon fils.</comments>
   </concert>
   <concert>
     <date>2024-04-09</date>
@@ -527,6 +568,7 @@
     <musician inst="piano" main="true">Yaron Herman</musician>
     <rating>5.0</rating>
     <comments lang="en">My 12<sup>th</sup> Yaron Herman concert and the 3<sup>rd</sup> one at the Temple in Cully. Fantastic concert. We were right behind Yaron (2 meters away?), so were able to see his hands "fly" on the keyboard. Impressive.</comments>
+    <comments lang="fr" translation="auto" of="ae9e9d77af1d">Mon 12<sup>e</sup> concert de Yaron Herman et le 3<sup>e</sup> au Temple de Cully. Concert fantastique. On était juste derrière Yaron (à 2 mètres ?), donc on a pu voir ses mains "voler" sur le clavier. Impressionnant.</comments>
   </concert>
   <concert>
     <date>2024-04-06</date>
@@ -539,6 +581,7 @@
     <musician inst="keyboards">Taz Modi</musician>
     <rating>3.75</rating>
     <comments lang="en">The drummer was pretty good. The other musicians left me cold and the music was quite repetitive.</comments>
+    <comments lang="fr" translation="auto" of="afb58eb487f3">Le batteur était plutôt bon. Les autres musiciens m'ont laissé froid et la musique était assez répétitive.</comments>
   </concert>
   <concert>
     <date>2024-04-06</date>
@@ -551,6 +594,7 @@
     <musician inst="drums">Ziv Ravitz</musician>
     <rating>4.75</rating>
     <comments lang="en">My first Avishai Cohen (trumpet) concert. I had already seen Ziv Ravitz three times with Yaron Herman. Their interpretation of Maurice Ravel's Concerto For Piano And Orchestra In G (2nd Movement) was beautiful.</comments>
+    <comments lang="fr" translation="auto" of="b8524417a4c7">Mon premier concert d'Avishai Cohen (trompette). J'avais déjà vu Ziv Ravitz trois fois avec Yaron Herman. Leur interprétation du Concerto For Piano And Orchestra In G (2nd Movement) de Maurice Ravel était magnifique.</comments>
   </concert>
   <concert>
     <date>2023-07-25</date>
@@ -559,6 +603,7 @@
     <musician inst="piano">Brad Mehldau</musician>
     <rating>5.0</rating>
     <comments lang="en">I saw Brad almost one year before exactly at the same venue. The format was more or less the same, with maybe more original compositions than pop/rock songs this time. A very "generous" concert, like the previous one, with four encores.</comments>
+    <comments lang="fr" translation="auto" of="3617e48fb899">J'ai vu Brad il y a presque un an exactement au même endroit. Le format était plus ou moins le même, avec peut-être plus de compositions originales que de chansons pop/rock cette fois. Un concert très "généreux", comme le précédent, avec quatre rappels.</comments>
   </concert>
   <concert>
     <date>2023-07-15</date>
@@ -575,6 +620,7 @@
     <musician inst="saxophone">Alex Bone</musician>
     <rating>4.75</rating>
     <comments lang="en">I've heard Cory Wong a lot on his YouTube channel. I discovered him in 2022, realizing that he was playing with two former Prince musicians (Sonny Thompson and Michael B. Nelson). I was a bit disappointed to see that Sonny was not part of the tour, but happy to finally see/hear Michael B. Nelson (he's kind of a legend to me, having heard him and/or his work so many times in Prince's music). I'm still not totally convinced by Cory's music, which is a bit too much pop/light to my ears, but there's definitely a lot of talent in the band.</comments>
+    <comments lang="fr" translation="auto" of="0768f56dba91">J'ai beaucoup écouté Cory Wong sur sa chaîne YouTube. Je l'ai découvert en 2022, en réalisant qu'il jouait avec deux anciens musiciens de Prince (Sonny Thompson et Michael B. Nelson). J'ai été un peu déçu de voir que Sonny ne faisait pas partie de la tournée, mais content de voir/entendre enfin Michael B. Nelson (c'est une sorte de légende pour moi, tellement je l'ai entendu, lui et/ou son travail, dans la musique de Prince). Je ne suis toujours pas totalement convaincu par la musique de Cory, qui est un peu trop pop/légère à mes oreilles, mais il y a clairement beaucoup de talent dans le groupe.</comments>
   </concert>
   <concert>
     <date>2023-07-13</date>
@@ -588,6 +634,7 @@
     <musician inst="guitar">Tom Ibarra</musician>
     <rating>5.0</rating>
     <comments lang="en">My 17<sup>th</sup> (!) Marcus Miller concert. This is the musician I've seen the most live. I hadn't seen him in 7 years. Nothing revolutionary, but the music is top-notch, as always. I didn't know any of the musicians playing with him. Tom Ibarra, in particular, is apparently not touring with Marcus. He's a 23-year-old guitar player who already played with Marcus in 2016.</comments>
+    <comments lang="fr" translation="auto" of="1e7b35658c76">Mon 17<sup>e</sup> (!) concert de Marcus Miller. C'est le musicien que j'ai vu le plus souvent en concert. Je ne l'avais pas vu depuis 7 ans. Rien de révolutionnaire, mais la musique est excellente, comme toujours. Je ne connaissais aucun des musiciens qui jouaient avec lui. Tom Ibarra, en particulier, n'est apparemment pas en tournée avec Marcus. C'est un guitariste de 23 ans qui a déjà joué avec Marcus en 2016.</comments>
   </concert>
   <concert>
     <date>2023-07-13</date>
@@ -598,6 +645,7 @@
     <musician inst="drums">Joe Dyson</musician>
     <rating>5.0</rating>
     <comments lang="en">I hadn't seen Pat in 13 years. That was in Montreux as well. At that time, he was still refusing to be recorded. I'm not very familiar with his music, but this was an excellent concert.</comments>
+    <comments lang="fr" translation="auto" of="d3f3bb94e565">Je n'avais pas vu Pat depuis 13 ans. C'était aussi à Montreux. À l'époque, il refusait encore d'être enregistré. Je ne connais pas très bien sa musique, mais c'était un excellent concert.</comments>
   </concert>
   <concert>
     <date>2022-11-20</date>
@@ -609,6 +657,7 @@
     <musician inst="drums">Eric Harland</musician>
     <rating>5.25</rating>
     <comments lang="en">I saw this exact same band 6 years ago. There's not much to say: those musicians are all excellent. I was not a fan of Lionel Loueke before (especially with Herbie Hancock), but that night his sound didn't bother me. I actually liked a lot of what he did.</comments>
+    <comments lang="fr" translation="auto" of="fe8005b14cde">J'ai vu exactement le même groupe il y a 6 ans. Il n'y a pas grand-chose à dire : ces musiciens sont tous excellents. Je n'étais pas fan de Lionel Loueke avant (surtout avec Herbie Hancock), mais ce soir-là, son son ne m'a pas dérangé. En fait, j'ai aimé beaucoup de choses qu'il a faites.</comments>
   </concert>
   <concert>
     <date>2022-11-06</date>
@@ -617,6 +666,7 @@
     <musician inst="piano">Abdullah Ibrahim</musician>
     <rating>5.0</rating>
     <comments lang="en">This was the fourth time I saw Abdullah Ibrahim and the first time in 13 years. This was a beautiful concert, as is his last album. At 88 years old, I don't know if I'll see him live again (you never know). This made this concert even more special.</comments>
+    <comments lang="fr" translation="auto" of="099801c070b0">C'était la quatrième fois que je voyais Abdullah Ibrahim et la première fois en 13 ans. C'était un très beau concert, tout comme son dernier album. À 88 ans, je ne sais pas si je le reverrai sur scène (on ne sait jamais). Ça a rendu ce concert encore plus spécial.</comments>
   </concert>
   <concert>
     <date>2022-07-23</date>
@@ -630,6 +680,7 @@
     <musician inst="piano">Simon Oslender</musician>
     <rating>3.5</rating>
     <comments lang="en">Overall, a very mainstream jazz concert. It sometimes felt like "hotel bar jazz". I was not convinced by Thomas Quasthoff's style/humor, which I found off-putting, like Médéric Collignon's scat singing last year. We attended this concert mainly because Bill Evans was there, but his presence is still somewhat of a mystery to me, as his skills were underused. Dieter Ilg's introduction solo to "Summertime" was really excellent. A nice (but a bit too conventional) version of "Jean-Pierre" was played.</comments>
+    <comments lang="fr" translation="auto" of="7f9ec4fa60f3">Dans l'ensemble, un concert de jazz très grand public. Par moments, on aurait dit du "jazz de bar d'hôtel". Je n'ai pas été convaincu par le style/l'humour de Thomas Quasthoff, que j'ai trouvé rebutant, comme le scat de Médéric Collignon l'année dernière. Nous sommes allés à ce concert surtout parce que Bill Evans était là, mais sa présence reste un peu un mystère pour moi, car ses talents ont été sous-utilisés. Le solo d'introduction de Dieter Ilg sur "Summertime" était vraiment excellent. Une version sympa (mais un peu trop conventionnelle) de "Jean-Pierre" a été jouée.</comments>
   </concert>
   <concert>
     <date>2022-07-20</date>
@@ -638,6 +689,7 @@
     <musician inst="piano">Brad Mehldau</musician>
     <rating>5.0</rating>
     <comments lang="en">A very pleasant 2-hour solo piano concert in a very hot church. Brad played a lot of pop/rock songs (Radiohead, The Beatles, David Bowie, etc.). This was the 11<sup>th</sup> time I saw him in concert.</comments>
+    <comments lang="fr" translation="auto" of="6fadd3a2dc5e">Un concert de piano solo très agréable de 2 heures dans une église très chaude. Brad a joué beaucoup de chansons pop/rock (Radiohead, The Beatles, David Bowie, etc.). C'était la 11<sup>e</sup> fois que je le voyais en concert.</comments>
   </concert>
   <concert>
     <date>2022-07-04</date>
@@ -648,6 +700,7 @@
     <musician inst="orchestra">Sinfonietta de Lausanne</musician>
     <rating>4.5</rating>
     <comments lang="en">Some songs were beautiful. Overall, this concert made a fact obvious to me: Björk songs work because of the electronic and rhythmic elements. Removing them is an interesting, but also frustrating exercise.</comments>
+    <comments lang="fr" translation="auto" of="c80d66e9ed2f">Certaines chansons étaient magnifiques. Dans l'ensemble, ce concert m'a fait comprendre une évidence : les chansons de Björk fonctionnent grâce aux éléments électroniques et rythmiques. Les enlever est un exercice intéressant, mais aussi frustrant.</comments>
   </concert>
   <concert>
     <date>2022-05-22</date>
@@ -656,6 +709,7 @@
     <musician inst="bass">Fabien Iannone</musician>
     <rating>4.5</rating>
     <comments lang="en">Our second Henri Dès concert this year. Our 4-year-old son loved it.</comments>
+    <comments lang="fr" translation="auto" of="a2fbcbeda6e1">Notre deuxième concert d'Henri Dès cette année. Notre fils de 4 ans a adoré.</comments>
   </concert>
   <concert>
     <date>2022-04-06</date>
@@ -664,6 +718,7 @@
     <musician inst="cello, vocals" main="yes">Lana Kostic</musician>
     <rating>4.5</rating>
     <comments lang="en">This was a short (45-minute?) concert for people who donated some money to the festival after it was cancelled in 2020. Not necessarily the kind of music I would listen to, but as a live performance, it was quite fascinating. It was a sonic as well as a visual experience.</comments>
+    <comments lang="fr" translation="auto" of="b44f99546181">C'était un court concert (45 minutes ?) pour les personnes qui avaient donné de l'argent au festival après son annulation en 2020. Pas forcément le genre de musique que j'écouterais, mais en live, c'était assez fascinant. C'était une expérience sonore autant que visuelle.</comments>
   </concert>
   <concert>
     <date>2022-04-03</date>
@@ -673,6 +728,7 @@
     <musician inst="guitar">Fred Leclercq</musician>
     <rating>4.25</rating>
     <comments lang="en">Our son's third concert.</comments>
+    <comments lang="fr" translation="auto" of="46da40eec8f1">Le troisième concert de notre fils.</comments>
   </concert>
   <concert>
     <date>2022-03-13</date>
@@ -687,6 +743,7 @@
     <musician inst="magician">?</musician>
     <rating>4.25</rating>
     <comments lang="en">Another concert/show with our almost-4-year-old son.</comments>
+    <comments lang="fr" translation="auto" of="88d8c186c000">Encore un concert/spectacle avec notre fils de presque 4 ans.</comments>
   </concert>
   <concert>
     <date>2022-01-22</date>
@@ -695,6 +752,7 @@
     <musician inst="bass">Fabien Iannone</musician>
     <rating>4.5</rating>
     <comments lang="en">Our son's first "real" concert. That was fun.</comments>
+    <comments lang="fr" translation="auto" of="22fd984f9bea">Le premier "vrai" concert de notre fils. C'était sympa.</comments>
   </concert>
   <concert>
     <date>2021-10-23</date>
@@ -705,6 +763,7 @@
     <musician inst="drums">Fabrice Moreau</musician>
     <rating>4.25</rating>
     <comments lang="en">The music itself was pretty good (thanks to Miles' compositions, among others), but I'm definitely not a fan of Médéric Collignon's scat singing. His attempts at humor between the tunes were also off-putting.</comments>
+    <comments lang="fr" translation="auto" of="da29cb2504f7">La musique elle-même était plutôt bonne (grâce aux compositions de Miles, entre autres), mais je ne suis vraiment pas fan du scat de Médéric Collignon. Ses tentatives d'humour entre les morceaux étaient aussi rebutantes.</comments>
   </concert>
   <concert>
     <date>2021-09-09</date>
@@ -715,6 +774,7 @@
     <musician inst="soprano saxophone">Emile Parisien</musician>
     <rating>5.0</rating>
     <comments lang="en">Two virtuosos which I already saw together in Cully in 2015 (as part of a quartet). I saw Emile Parisien's own band in Cully in 2019 and I also saw him with Yaron Herman in 2012. The concert was very good. I bought their latest studio album, which is also excellent.</comments>
+    <comments lang="fr" translation="auto" of="c6093baafe7a">Deux virtuoses que j'avais déjà vus ensemble à Cully en 2015 (au sein d'un quartet). J'ai vu le groupe d'Emile Parisien à Cully en 2019 et je l'ai aussi vu avec Yaron Herman en 2012. Le concert était très bon. J'ai acheté leur dernier album studio, qui est lui aussi excellent.</comments>
   </concert>
   <concert>
     <date>2021-09-09</date>
@@ -723,6 +783,7 @@
     <musician inst="vocals, piano, keyboards, guitar, percussion" leader="true">Andrina Bollinger</musician>
     <rating>4.25</rating>
     <comments lang="en">My first "real" concert in almost two years. Not really my cup of tea, but Andrina Bollinger has a lot of positive energy. It was an enjoyable concert. She's apparently a David Lynch fan and watched the whole Twin Peaks series last year (as she explained before a song inspired by Lynch). She gets a bonus point for that. :)</comments>
+    <comments lang="fr" translation="auto" of="0727e19def9f">Mon premier "vrai" concert depuis presque deux ans. Pas vraiment ma tasse de thé, mais Andrina Bollinger a beaucoup d'énergie positive. C'était un concert agréable. Elle est apparemment fan de David Lynch et a regardé toute la série Twin Peaks l'année dernière (comme elle l'a expliqué avant une chanson inspirée par Lynch). Elle gagne un point bonus pour ça. :)</comments>
   </concert>
   <concert>
     <date>2019-11-03</date>
@@ -733,6 +794,7 @@
     <musician inst="tabla">Zakir Hussain</musician>
     <rating>4.75</rating>
     <comments lang="en">I really like Chris Potter and Dave Holland. Zakir Hussain, which I also saw with Charles Lloyd, is a great musician, but I'm less impressed with his style. Overall, the playing was excellent, but I was probably not in the right mood to fully appreciate the music (which, without bass and drums, was a bit more laid-back, less energetic).</comments>
+    <comments lang="fr" translation="auto" of="5760c2d64b16">J'aime beaucoup Chris Potter et Dave Holland. Zakir Hussain, que j'ai aussi vu avec Charles Lloyd, est un grand musicien, mais son style m'impressionne moins. Dans l'ensemble, le jeu était excellent, mais je n'étais probablement pas dans le bon état d'esprit pour apprécier pleinement la musique (qui, sans basse ni batterie, était un peu plus détendue, moins énergique).</comments>
   </concert>
   <concert>
     <date>2019-11-01</date>
@@ -746,6 +808,7 @@
     <musician inst="drums">Eric Harland</musician>
     <rating>5.0</rating>
     <comments lang="en">That was my sixth Charles Lloyd concert. That was also the sixth time I saw Eric Harland, which I previously saw with Charles Lloyd, as well as with Dave Holland. This was the first time I saw the other musicians. I really liked Marvin Sewell (the guitarist). Overall, a great concert.</comments>
+    <comments lang="fr" translation="auto" of="35d5e044571c">C'était mon sixième concert de Charles Lloyd. C'était aussi la sixième fois que je voyais Eric Harland, que j'avais déjà vu avec Charles Lloyd, ainsi qu'avec Dave Holland. C'était la première fois que je voyais les autres musiciens. J'ai beaucoup aimé Marvin Sewell (le guitariste). Dans l'ensemble, un très bon concert.</comments>
   </concert>
   <concert>
     <date>2019-11-01</date>
@@ -758,6 +821,7 @@
     <musician inst="drums">Paul Amereller</musician>
     <rating>3.5</rating>
     <comments lang="en">Nice musicians, but the music was a bit too repetitive/"ambient" for my tastes.</comments>
+    <comments lang="fr" translation="auto" of="4fc91aaa7ab7">Bons musiciens, mais la musique était un peu trop répétitive/"ambient" à mon goût.</comments>
   </concert>
   <concert>
     <date>2019-09-27</date>
@@ -768,6 +832,7 @@
     <musician inst="bass">Christine Chanson</musician>
     <musician inst="drums">Nathalie Winiger</musician>
     <comments lang="en">Sarah is a former colleague of mine. The band has a lot of energy. We had a good time.</comments>
+    <comments lang="fr" translation="auto" of="355a6044cd97">Sarah est une ancienne collègue. Le groupe a beaucoup d'énergie. Nous avons passé un bon moment.</comments>
   </concert>
   <concert>
     <date>2019-07-12</date>
@@ -784,6 +849,7 @@
     <musician inst="flamenco dancer, percussions">Niño de los Reyes</musician>
     <rating>5.25</rating>
     <comments lang="en">Nothing radically new from Chick (e.g. he has been doing the "Concierto de Aranjuez" / "Spain" encore, with the audience singing, for decades now), but the music was excellent and the musicians were obviously having fun. This was a very enjoyable concert.</comments>
+    <comments lang="fr" translation="auto" of="e100d38084fc">Rien de radicalement nouveau de la part de Chick (par exemple, il fait le rappel "Concierto de Aranjuez" / "Spain", avec le public qui chante, depuis des décennies maintenant), mais la musique était excellente et les musiciens s'amusaient visiblement. C'était un concert très agréable.</comments>
   </concert>
   <concert>
     <date>2019-07-12</date>
@@ -795,6 +861,7 @@
     <musician inst="drums">Allen Mednard</musician>
     <rating>4.25</rating>
     <comments lang="en">This concert left me a bit cold. I'm not a fan of Oh's singing.</comments>
+    <comments lang="fr" translation="auto" of="4b1a5e98fe85">Ce concert m'a laissé un peu froid. Je ne suis pas fan du chant d'Oh.</comments>
   </concert>
   <concert>
     <date>2019-06-28</date>
@@ -810,6 +877,7 @@
     <musician inst="keyboards">Kevon Webster</musician>
     <rating>4.0</rating>
     <comments lang="en">I only stayed during the first 20-30 minutes of the concert. I then had to leave, because I didn't feel well, but, to be honest, I was also bored. I like Sting, but how many times do we need to hear the same songs, over and over?</comments>
+    <comments lang="fr" translation="auto" of="42c1d99ecd0d">Je ne suis resté que pendant les 20-30 premières minutes du concert. J'ai ensuite dû partir, parce que je ne me sentais pas bien, mais, pour être honnête, je m'ennuyais aussi. J'aime bien Sting, mais combien de fois faut-il entendre les mêmes chansons, encore et encore ?</comments>
   </concert>
   <concert>
     <date>2019-04-12</date>
@@ -822,6 +890,7 @@
     <musician inst="drums">Julien Loutelier</musician>
     <rating>4.5</rating>
     <comments lang="en">At this point during the night, I was maybe a bit too tired, but it seemed to me that the band was less nuanced than the two previous bands. They had <em>a lot</em> of energy and the audience loved the concert, so maybe I missed something.</comments>
+    <comments lang="fr" translation="auto" of="063a70a6331e">À ce moment de la nuit, j'étais peut-être un peu trop fatigué, mais il m'a semblé que le groupe était moins nuancé que les deux groupes précédents. Ils avaient <em>beaucoup</em> d'énergie et le public a adoré le concert, alors j'ai peut-être raté quelque chose.</comments>
   </concert>
   <concert>
     <date>2019-04-12</date>
@@ -832,6 +901,7 @@
     <musician inst="bass">Sam Minaie</musician>
     <rating>4.75</rating>
     <comments lang="en">My 11<sup>th</sup> Yaron Herman concert. I've now seen him more than Herbie Hancock! They played a long medley/suite of Yaron's recent compositions, without any pause, which I really liked.</comments>
+    <comments lang="fr" translation="auto" of="20d37d4d7dfd">Mon 11<sup>e</sup> concert de Yaron Herman. Je l'ai maintenant vu plus souvent que Herbie Hancock ! Ils ont joué un long medley/suite de compositions récentes de Yaron, sans aucune pause, ce que j'ai vraiment aimé.</comments>
   </concert>
   <concert>
     <date>2019-04-12</date>
@@ -844,6 +914,7 @@
     <musician inst="drums">Lucas Niggli</musician>
     <rating>5.0</rating>
     <comments lang="en">I didn't know who was playing before Yaron Herman and it happened to be Andreas Schaerer, which I has already seen twice in Cully. The band was great! A lot of energy. All the musicians were excellent, but the accordionist and guitarist were particularly good.</comments>
+    <comments lang="fr" translation="auto" of="0d32660d9a7a">Je ne savais pas qui jouait avant Yaron Herman et il se trouve que c'était Andreas Schaerer, que j'avais déjà vu deux fois à Cully. Le groupe était génial ! Beaucoup d'énergie. Tous les musiciens étaient excellents, mais l'accordéoniste et le guitariste étaient particulièrement bons.</comments>
   </concert>
   <concert>
     <date>2019-03-09</date>
@@ -855,6 +926,7 @@
     <musician inst="percussions">Rudy Bird</musician>
     <rating>5.25</rating>
     <comments lang="en">A fantastic concert (and quite long as well - 130 minutes). I think I knew all the tunes. Samuel Laviso played like his life depended on it from start to finish. The encores included "Happy People", as usual, which always works. I heard a few very recognizable quotes ("Summertime", "Frère Jacques" (?), a tune by Coltrane, but also "Wrinkle" and another tune from Kenny's time with Miles).</comments>
+    <comments lang="fr" translation="auto" of="bdb98349a83a">Un concert fantastique (et assez long aussi : 130 minutes). Je crois que je connaissais tous les morceaux. Samuel Laviso a joué comme si sa vie en dépendait du début à la fin. Les rappels comprenaient "Happy People", comme d'habitude, ce qui marche toujours. J'ai entendu quelques citations très reconnaissables ("Summertime", "Frère Jacques" (?), un morceau de Coltrane, mais aussi "Wrinkle" et un autre morceau de l'époque où Kenny jouait avec Miles).</comments>
   </concert>
   <concert>
     <date>2018-11-14</date>
@@ -869,6 +941,7 @@
     <musician inst="bass">?</musician>
     <rating>4.75</rating>
     <comments lang="en">The last time I saw Neneh Cherry was with The Thing in 2012. Having excellent musicians with you is important. Her 2018 band is average-to-good, I would say. It's not really tight. Their sound worked better with the new songs (from <i>Broken Politics</i>, which is very good). As for older songs, "Manchild" and "I've Got You Under My Skin" were pretty good; "7 Seconds" didn't work (without Youssou N'Dour, I guess it can't); "Buffalo Stance" (?) was also average. I still had a good time, though (front row, Neneh often standing at less than one meter from me).</comments>
+    <comments lang="fr" translation="auto" of="9cb5ee4f71f5">La dernière fois que j'ai vu Neneh Cherry, c'était avec The Thing en 2012. Avoir d'excellents musiciens avec soi, c'est important. Son groupe de 2018 est moyen à bon, je dirais. Ce n'est pas vraiment carré. Leur son fonctionnait mieux avec les nouveaux morceaux (de <i>Broken Politics</i>, qui est très bon). Quant aux morceaux plus anciens, "Manchild" et "I've Got You Under My Skin" étaient plutôt bons ; "7 Seconds" n'a pas fonctionné (sans Youssou N'Dour, j'imagine que ça ne peut pas) ; "Buffalo Stance" (?) était aussi moyen. J'ai quand même passé un bon moment (premier rang, Neneh souvent debout à moins d'un mètre de moi).</comments>
   </concert>
   <concert>
     <date>2018-11-14</date>
@@ -880,6 +953,7 @@
     <musician inst="drums">Fabien Vodoz</musician>
     <rating>3.5</rating>
     <comments lang="en">Not bad. It's hard to open for another artist...</comments>
+    <comments lang="fr" translation="auto" of="0f16bd5a5a67">Pas mal. C'est difficile de faire la première partie d'un autre artiste...</comments>
   </concert>
   <concert>
     <date>2018-07-10</date>
@@ -892,6 +966,7 @@
     <musician inst="keyboards">Neal Evans</musician>
     <rating>4.75</rating>
     <comments lang="en">I'm only familiar with a couple of White Stripes albums, which I like very much. The concert was good, but I'm wondering whether Jack White's sound doesn't work best in studio. Obviously, I don't know what I'm talking about and will listen to the rest of his discography soon...</comments>
+    <comments lang="fr" translation="auto" of="3d40edaabf37">Je ne connais que quelques albums des White Stripes, que j'aime beaucoup. Le concert était bon, mais je me demande si le son de Jack White ne fonctionne pas mieux en studio. Évidemment, je ne sais pas de quoi je parle et j'écouterai bientôt le reste de sa discographie...</comments>
   </concert>
    <concert>
     <date>2018-07-10</date>
@@ -907,6 +982,7 @@
     <musician inst="baritone saxophone">Daniel Oestreicher</musician>
     <rating>4.0</rating>
     <comments lang="en">A lot of energy, but a little too much "in your face" for my taste.</comments>
+    <comments lang="fr" translation="auto" of="5988ef3d49dd">Beaucoup d'énergie, mais un peu trop "rentre-dedans" à mon goût.</comments>
   </concert>
   <concert>
     <date>2018-07-06</date>
@@ -915,6 +991,7 @@
     <musician inst="piano" main="true">Jason Moran</musician>
     <rating>4.75</rating>
     <comments lang="en">It's always difficult for me to listen to solo piano and not think about Keith Jarrett. But Jason has a style of his own. I especially liked his more "experimental" songs ("sounds").</comments>
+    <comments lang="fr" translation="auto" of="ba38aacce6f2">J'ai toujours du mal à écouter du piano solo sans penser à Keith Jarrett. Mais Jason a un style bien à lui. J'ai surtout aimé ses morceaux plus "expérimentaux" ("sons").</comments>
   </concert>
   <concert>
     <date>2018-07-02</date>
@@ -925,6 +1002,7 @@
     <musician inst="drums">Jeff Ballard</musician>
     <rating>4.75</rating>
     <comments lang="en">I usually love Brad. I've seen him at least 8-9 times at this point. I don't know if it was him or me, I but I found his playing particularly odd that night. Brad played with a lot of restraint. It was not bad, but surprising.</comments>
+    <comments lang="fr" translation="auto" of="795e3172d7c1">D'habitude, j'adore Brad. Je l'ai vu au moins 8-9 fois à ce stade. Je ne sais pas si c'était lui ou moi, mais j'ai trouvé son jeu particulièrement étrange ce soir-là. Brad a joué avec beaucoup de retenue. Ce n'était pas mauvais, mais surprenant.</comments>
   </concert>
   <concert>
     <date>2018-07-01</date>
@@ -937,6 +1015,7 @@
     <musician inst="tabla">Salar Nader</musician>
     <rating>4.5</rating>
     <comments lang="en">I'm not very familiar with Stanley Clarke. I liked him a lot with Herbie Hancock in 1991 and with S.M.V. in 2008. I also like <i>School Days</i>. I liked most of what I heard during this concert, but I could have done without the keyboards. Awful sounds. (Sorry, Cameron...) The drummer what excellent, however.</comments>
+    <comments lang="fr" translation="auto" of="6957afe2e32d">Je ne connais pas très bien Stanley Clarke. Je l'ai beaucoup aimé avec Herbie Hancock en 1991 et avec S.M.V. en 2008. J'aime aussi <i>School Days</i>. J'ai aimé la plupart de ce que j'ai entendu pendant ce concert, mais j'aurais pu me passer des claviers. Sons horribles. (Désolé, Cameron...) Le batteur était excellent, par contre.</comments>
   </concert>
   <concert>
     <date>2018-07-01</date>
@@ -948,6 +1027,7 @@
     <musician inst="drums">Armando Lopez</musician>
     <rating>4.25</rating>
     <comments lang="en">I liked the overall sound of the band. It worked most of the time. However, I found Collier's way of playing the pedal steel guitar a bit simplistic or lazy, at times.</comments>
+    <comments lang="fr" translation="auto" of="9866d1c865ff">J'ai aimé le son d'ensemble du groupe. Ça fonctionnait la plupart du temps. Par contre, j'ai trouvé la façon dont Collier joue de la pedal steel guitar un peu simpliste ou paresseuse, par moments.</comments>
   </concert>
   <concert>
     <date>2017-10-15</date>
@@ -962,6 +1042,7 @@
     <musician inst="clarinet, saxophone">Louis Ford</musician>
     <rating>4.5</rating>
     <comments lang="en">A 45-minute show. No smartphone. An attentive audience. We were very close to the musicians (next to the trombone player). We had a really good time. I had already been there in 2001.</comments>
+    <comments lang="fr" translation="auto" of="0b2c4e662eda">Un concert de 45 minutes. Pas de smartphone. Un public attentif. Nous étions tout près des musiciens (à côté du tromboniste). Nous avons passé un très bon moment. J'y étais déjà allé en 2001.</comments>
   </concert>
   <concert>
     <date>2017-10-13</date>
@@ -972,6 +1053,7 @@
     <musician inst="harmonica, vocals">?</musician>
     <rating>4.0</rating>
     <comments lang="en">A nice blues trio in a noisy bar. For the price of a cheap drink. Not really my cup of tea, but it was not bad.</comments>
+    <comments lang="fr" translation="auto" of="656d1ea8e991">Un trio de blues sympa dans un bar bruyant. Pour le prix d'une boisson bon marché. Pas vraiment ma tasse de thé, mais ce n'était pas mal.</comments>
   </concert>
   <concert>
     <date>2017-07-10</date>
@@ -984,6 +1066,7 @@
     <musician inst="bass">Teymur Phell</musician>
     <rating>5.0</rating>
     <comments lang="en">Mike Stern and Lenny White are two musicians who, again, played with Miles Davis (Mike Stern in 1981-83 and 1985-86, and Lenny White, on the <i>Bitches Brew</i> album). I had already seen Mike Stern with Bill Evans (another musician who played with Miles) in 2005. A good and fun concert. I don't think I'm a fan of the way Randy Brecker plays the trumpet, but there aren't many trumpet players I enjoy outside of Miles. I should probably give him another chance. All the musicians were good, though, especially Mike Stern, who has a very recognizable style.</comments>
+    <comments lang="fr" translation="auto" of="fcde6e206d67">Mike Stern et Lenny White sont deux musiciens qui, là encore, ont joué avec Miles Davis (Mike Stern en 1981-83 et 1985-86, et Lenny White, sur l'album <i>Bitches Brew</i>). J'avais déjà vu Mike Stern avec Bill Evans (un autre musicien qui a joué avec Miles) en 2005. Un bon concert, et amusant. Je ne pense pas être fan de la façon dont Randy Brecker joue de la trompette, mais il n'y a pas beaucoup de trompettistes que j'apprécie en dehors de Miles. Je devrais probablement lui donner une autre chance. Tous les musiciens étaient bons, cela dit, surtout Mike Stern, qui a un style très reconnaissable.</comments>
   </concert>
   <concert>
     <date>2017-07-10</date>
@@ -998,6 +1081,7 @@
     <musician inst="drums">Billy Hart</musician>
     <rating>4.75</rating>
     <comments lang="en">I had already seen Joe Lovano in Cully in 2009 and Billy Hart with Charles Lloyd in 1999. Dave Liebman played with Miles Davis on the <i>On The Corner</i> album, on tracks such as "Calypso Frelimo" and "He Loved Him Madly", as well as on many concerts in 1973-74. I didn't know Billy Hart played with Miles Davis (on <i>On The Corner</i> and <i>Tutu</i>). This was what I would call "cerebral music" (not many melodies, a lot of dissonance, etc.). Overall, I liked Dave Liebman better than the other two sax players.</comments>
+    <comments lang="fr" translation="auto" of="d890e76dcebf">J'avais déjà vu Joe Lovano à Cully en 2009 et Billy Hart avec Charles Lloyd en 1999. Dave Liebman a joué avec Miles Davis sur l'album <i>On The Corner</i>, sur des morceaux comme "Calypso Frelimo" et "He Loved Him Madly", ainsi que lors de nombreux concerts en 1973-74. Je ne savais pas que Billy Hart avait joué avec Miles Davis (sur <i>On The Corner</i> et <i>Tutu</i>). C'était ce que j'appellerais de la "musique cérébrale" (peu de mélodies, beaucoup de dissonances, etc.). Dans l'ensemble, j'ai préféré Dave Liebman aux deux autres saxophonistes.</comments>
   </concert>
   <concert>
     <date>2017-07-10</date>
@@ -1011,6 +1095,7 @@
     <musician inst="drums">Nathan Ellman-bell</musician>
     <rating>4.5</rating>
     <comments lang="en">A "young" band. I liked it a lot better than Kurt Rosenwinkel a few days earlier. A lot of energy. I liked how Olli Hirvonen played the guitar. Unfortunately, the audience was apparently not convinced (the music was a bit too loud, maybe?) and there wasn't any encore (they played for less than 40 minutes). A shame.</comments>
+    <comments lang="fr" translation="auto" of="e34e85087a7a">Un groupe "jeune". J'ai beaucoup plus aimé que Kurt Rosenwinkel quelques jours plus tôt. Beaucoup d'énergie. J'ai aimé la façon dont Olli Hirvonen jouait de la guitare. Malheureusement, le public n'était apparemment pas convaincu (la musique était un peu trop forte, peut-être ?) et il n'y a pas eu de rappel (ils ont joué moins de 40 minutes). Dommage.</comments>
   </concert>
   <concert>
     <date>2017-07-07</date>
@@ -1023,6 +1108,7 @@
     <musician inst="drums">Dennis Chambers</musician>
     <rating>5.25</rating>
     <comments lang="en">An excellent concert! This was my 8<sup>th</sup> John Scofield concert and my 3<sup>rd</sup> Überjam concert, this time with Dennis Chambers, which I saw last year for the first time with Bill Evans &amp; Co. This was excellent, funky, full of energy from start to finish. I really like the Überjam concept. It works well. Miles would be proud (?).</comments>
+    <comments lang="fr" translation="auto" of="81e4efe54304">Un excellent concert ! C'était mon 8<sup>e</sup> concert de John Scofield et mon 3<sup>e</sup> concert d'Überjam, cette fois avec Dennis Chambers, que j'ai vu l'année dernière pour la première fois avec Bill Evans &amp; Co. C'était excellent, funky, plein d'énergie du début à la fin. J'aime beaucoup le concept d'Überjam. Ça fonctionne bien. Miles serait fier (?).</comments>
   </concert>
   <concert>
     <date>2017-07-07</date>
@@ -1037,6 +1123,7 @@
     <musician inst="piano, vocals">Olivia Trummer</musician>
     <rating>3.5</rating>
     <comments lang="en">They're talented, that's for sure. But I was definitely not impressed by the compositions and the unison-like singing. A couple of guitar solos were pretty good.</comments>
+    <comments lang="fr" translation="auto" of="43d31ff1dbba">Ils ont du talent, c'est sûr. Mais je n'ai vraiment pas été impressionné par les compositions et le chant quasi à l'unisson. Quelques solos de guitare étaient plutôt bons.</comments>
   </concert>
   <concert>
     <date>2017-07-06</date>
@@ -1054,6 +1141,7 @@
     <musician inst="bass">Lloyd Thompson (aka Sonny T.)</musician>
     <rating>4.75</rating>
     <comments lang="en">If it wasn't for the music, my rating would be lower. Let's be honest: I had fun from start to finish, even if they're not the greatest musicians. Two conclusions: Prince's music, in itself, is great, but Prince was of course an important part of the equation. Anyway, I didn't expect much, so I was happy to be there. The New Power Generation was opening for Lauryn Hill, but there were a lot of Prince fans in the audience (hints: t-shirts, tatoos, etc.). The setlist was, I think, pretty much the same as at the other European concerts (7 songs from 1991-92 and 18 songs from 1980-90, if I'm correct). Mainly hits. Nothing from 1993-2016 (a real shame!). "Call the Law" was an excellent surprise (although, Mike Scott on the guitar is definitely not the same as Prince, of course). "Jughead" was fun. There was a moment of silence for John Blackwell just before "Purple Rain".</comments>
+    <comments lang="fr" translation="auto" of="1f7b3a0fa16d">S'il n'y avait pas la musique, ma note serait plus basse. Soyons honnêtes : je me suis amusé du début à la fin, même si ce ne sont pas les plus grands musiciens. Deux conclusions : la musique de Prince, en elle-même, est géniale, mais Prince était bien sûr une partie importante de l'équation. De toute façon, je n'attendais pas grand-chose, donc j'étais content d'être là. The New Power Generation jouait en première partie de Lauryn Hill, mais il y avait beaucoup de fans de Prince dans le public (indices : t-shirts, tatouages, etc.). La setlist était, je crois, à peu près la même qu'aux autres concerts européens (7 morceaux de 1991-92 et 18 morceaux de 1980-90, si je ne me trompe pas). Surtout des tubes. Rien de 1993-2016 (vraiment dommage !). "Call the Law" était une excellente surprise (même si Mike Scott à la guitare, ce n'est clairement pas la même chose que Prince, bien sûr). "Jughead" était amusant. Il y a eu un moment de silence pour John Blackwell juste avant "Purple Rain".</comments>
   </concert>
   <concert>
     <date>2017-04-04</date>
@@ -1066,6 +1154,7 @@
     <musician inst="drums">Francisco Mela</musician>
     <rating>4.5</rating>
     <comments lang="en">McCoy Tyner is a legend, but let's be honest: at 78, he's currently not at his best. He still has some energy left, but his playing is a bit patchy, to say the least. I must say that I was not completely comfortable seeing him like that (i.e. less than healthy, barely able to walk and speak). I was far more impressed by Wayne Shorter's concert last year, for example (he was 82 at the time). Anyway, the concert consisted of three parts, each with a single piano player (Craig Taborn came first, then Geri Allen, and finally McCoy Tyner, who played for about 30 minutes).</comments>
+    <comments lang="fr" translation="auto" of="89edecee7770">McCoy Tyner est une légende, mais soyons honnêtes : à 78 ans, il n'est actuellement pas au mieux de sa forme. Il lui reste encore un peu d'énergie, mais son jeu est un peu inégal, c'est le moins qu'on puisse dire. Je dois dire que je n'étais pas complètement à l'aise de le voir comme ça (c'est-à-dire pas vraiment en bonne santé, à peine capable de marcher et de parler). J'ai été bien plus impressionné par le concert de Wayne Shorter l'année dernière, par exemple (il avait 82 ans à l'époque). Bref, le concert était composé de trois parties, chacune avec un seul pianiste (Craig Taborn d'abord, puis Geri Allen, et enfin McCoy Tyner, qui a joué pendant environ 30 minutes).</comments>
   </concert>
   <concert>
     <date>2017-04-04</date>
@@ -1076,6 +1165,7 @@
     <musician inst="drums">Julian Sartorius</musician>
     <rating>4.5</rating>
     <comments lang="en">This was the third time I saw Colin Vallon, but I can't say I'm really familiar with his music, which is quite melodic, sometimes based on repetitive, almost funky riffs. I had already seen Patrice Moret a lot at Le Bout du Monde, a bar with a small concert room in Vevey, back in 2006. This was the second time I saw him with Colin Vallon. This was also the third time I saw Julian Sartorius and the first two times were solo performances (drums only), which were enjoyable but didn't particularly convince me. I liked him way better in the context of this trio. So, yes, musicians I had already seen quite a few times, but that I don't really know. I think I'm going to buy Colin Vallon's latest album, "Danse". We'll see.</comments>
+    <comments lang="fr" translation="auto" of="ff16f68bf38a">C'était la troisième fois que je voyais Colin Vallon, mais je ne peux pas dire que je connaisse vraiment sa musique, qui est assez mélodique, parfois basée sur des riffs répétitifs, presque funky. J'avais déjà beaucoup vu Patrice Moret au Bout du Monde, un bar avec une petite salle de concert à Vevey, en 2006. C'était la deuxième fois que je le voyais avec Colin Vallon. C'était aussi la troisième fois que je voyais Julian Sartorius et les deux premières fois étaient des performances en solo (batterie uniquement), qui étaient agréables mais ne m'avaient pas particulièrement convaincu. Je l'ai beaucoup plus apprécié dans le contexte de ce trio. Donc, oui, des musiciens que j'avais déjà vus pas mal de fois, mais que je ne connais pas vraiment. Je pense que je vais acheter le dernier album de Colin Vallon, "Danse". On verra.</comments>
   </concert>
   <concert>
     <date>2017-04-02</date>
@@ -1095,6 +1185,7 @@
     <musician inst="trumpet">Stéphane Belmondo</musician>
     <rating>4.5</rating>
     <comments lang="en">I had already seen Erik Truffaz five times, mainly in Cully, incidentally. I had also already seen Bojan Z once, in Cully, in 2004, and Cyril Atef three times, with Mathieu Chedid, the last time in 2010. There were many good moments during the concert, as well as far more average moments. With 11 musicians on stage, never all at the same moment, it was to be expected. "A Taste of Honey", with Piers Faccini on vocals, was one of the highlights, for me.</comments>
+    <comments lang="fr" translation="auto" of="fa09811bdb5b">J'avais déjà vu Erik Truffaz cinq fois, principalement à Cully, d'ailleurs. J'avais aussi déjà vu Bojan Z une fois, à Cully, en 2004, et Cyril Atef trois fois, avec Mathieu Chedid, la dernière fois en 2010. Il y a eu beaucoup de bons moments pendant le concert, ainsi que des moments bien plus moyens. Avec 11 musiciens sur scène, jamais tous en même temps, il fallait s'y attendre. "A Taste of Honey", avec Piers Faccini au chant, a été l'un des moments forts, pour moi.</comments>
   </concert>
   <concert>
     <date>2016-11-04</date>
@@ -1355,6 +1446,7 @@
     <musician inst="drums">Philippe Garcia</musician>
     <rating>4.5</rating>
     <comments lang="en">"Being Human Being". Illustrations by Enki Bilal (not present on stage).</comments>
+    <comments lang="fr" translation="auto" of="4498ca58a8ce">"Being Human Being". Illustrations d'Enki Bilal (pas présent sur scène).</comments>
   </concert>
   <concert>
     <date>2015-04-18</date>
@@ -1427,6 +1519,7 @@
     <musician inst="director">Ludwig Wicki</musician>
     <rating>4.25</rating>
     <comments lang="en">"Concert John Williams".</comments>
+    <comments lang="fr" translation="auto" of="43949601f649">"Concert John Williams".</comments>
   </concert>
   <concert>
     <date>2014-07-19</date>
@@ -1731,6 +1824,7 @@
     <musician inst="drums">?</musician>
     <rating>3.5</rating>
     <comments lang="en">Unknown local band opening for Living Colour</comments>
+    <comments lang="fr" translation="auto" of="893b7b7e8212">Groupe local inconnu en première partie de Living Colour</comments>
   </concert>
   <concert>
     <date>2013-02-08</date>
@@ -1827,6 +1921,7 @@
     <musician inst="drums">Ziv Ravitz</musician>
     <rating>5.25</rating>
     <comments lang="en">9:30 PM concert.</comments>
+    <comments lang="fr" translation="auto" of="0c79e9acf46e">Concert de 21h30.</comments>
   </concert>
   <concert>
     <date>2012-07-14</date>
@@ -1905,6 +2000,7 @@
     <musician inst="piano" main="true">Yaron Herman</musician>
     <rating>5.25</rating>
     <comments lang="en">Carte Blanche around Debussy</comments>
+    <comments lang="fr" translation="auto" of="ae1dbbafdc83">Carte blanche autour de Debussy</comments>
   </concert>
   <concert>
     <date>2012-07-07</date>
@@ -2226,6 +2322,7 @@
     <musician inst="piano" main="true">John Taylor</musician>
     <rating>5.0</rating>
     <comments lang="en">7:30 PM concert.</comments>
+    <comments lang="fr" translation="auto" of="6e035860bae6">Concert de 19h30.</comments>
   </concert>
   <concert>
     <date>2010-04-09</date>
@@ -2454,6 +2551,7 @@
     <musician inst="piano">Brad Mehldau</musician>
     <rating>5.0</rating>
     <comments lang="en">Midnight concert. Official date was March 28.</comments>
+    <comments lang="fr" translation="auto" of="5ce26639c4ef">Concert de minuit. La date officielle était le 28 mars.</comments>
   </concert>
   <concert>
     <date>2009-03-05</date>
@@ -2495,6 +2593,7 @@
     <group>Blue Man Group</group>
     <rating>4.5</rating>
     <comments lang="en">"How To Be A Megastar" show, in French.</comments>
+    <comments lang="fr" translation="auto" of="cfae07889c8d">Spectacle "How To Be A Megastar", en français.</comments>
   </concert>
   <concert>
     <date>2008-05-31</date>
@@ -2593,6 +2692,7 @@
     <musician inst="drums">Tommy Crane</musician>
     <rating>5.25</rating>
     <comments lang="en">Gerald Cleaver was not on drums.</comments>
+    <comments lang="fr" translation="auto" of="03e18dc9a190">Gerald Cleaver n'était pas à la batterie.</comments>
   </concert>
   <concert>
     <date>2007-09-16</date>
@@ -2632,6 +2732,7 @@
     <musician inst="vocals">Maya McClean</musician>
     <rating>5.25</rating>
     <comments lang="en">Aftershow.</comments>
+    <comments lang="fr" translation="auto" of="cafa751c5945">Aftershow.</comments>
   </concert>  
   <concert>
     <date>2007-09-09</date>
@@ -2650,6 +2751,7 @@
     <musician inst="vocals">Maya McClean</musician>
     <rating>5.0</rating>
     <comments lang="en">Main show.</comments>
+    <comments lang="fr" translation="auto" of="f10693a6f214">Concert principal.</comments>
   </concert>
   <concert>
     <date>2007-07-29</date>
@@ -2861,6 +2963,7 @@
     <musician inst="bass">Patrice Moret</musician>
     <musician inst="drums">Pascal ?</musician>
     <comments lang="en">Pascal ? was replacing Marcel Papaux.</comments>
+    <comments lang="fr" translation="auto" of="526d2add0809">Pascal ? remplaçait Marcel Papaux.</comments>
   </concert> 
   <concert>
     <date>2006-05-17</date>
@@ -2870,6 +2973,7 @@
     <musician inst="bass">Patrice Moret</musician>
     <musician inst="drums">Dominic Egli</musician>
     <comments lang="en">Two sets.</comments>
+    <comments lang="fr" translation="auto" of="53ed13a11260">Deux sets.</comments>
   </concert> 
   <concert>
     <date>2006-05-10</date>
@@ -2883,6 +2987,7 @@
     <musician inst="bass">Patrice Moret</musician>
     <musician inst="drums">Dominic Egli</musician>
     <comments lang="en">Two sets. No jam session. Andreas Tschoppi was replacing Bernhard Bamert.</comments>
+    <comments lang="fr" translation="auto" of="1c2b44f5ddb8">Deux sets. Pas de jam session. Andreas Tschoppi remplaçait Bernhard Bamert.</comments>
   </concert> 
   <concert>
     <date>2006-04-26</date>
@@ -2893,6 +2998,7 @@
     <musician inst="drums">? Frey</musician>
     <musician inst="piano">Julien Galant</musician>
     <comments lang="en">Julien Galant only played during the second set.</comments>
+    <comments lang="fr" translation="auto" of="34e5564698d6">Julien Galant n'a joué que pendant le deuxième set.</comments>
   </concert> 
   <concert>
     <date>2006-04-19</date>
@@ -2903,6 +3009,7 @@
     <musician inst="bass">Julien Neuman</musician>
     <musician inst="drums">Gilles Dupuis</musician>
     <comments lang="en">Followed by a jam with two pianists, one drummer/percussionist, and Gabriel Zufferey playing the flugelhorn (?).</comments>
+    <comments lang="fr" translation="auto" of="2f64b445a111">Suivi d'une jam avec deux pianistes, un batteur/percussionniste, et Gabriel Zufferey au bugle (?).</comments>
   </concert> 
   <concert>
     <date>2006-04-12</date>
@@ -2911,6 +3018,7 @@
     <musician inst="piano, vocals" main="true">Julien Galant</musician>
     <musician inst="bass">Julien Neumann</musician>
     <comments lang="en">Followed by a jam with two saxophonists, one guitarist, and one singer.</comments>
+    <comments lang="fr" translation="auto" of="bb9c1ed6e263">Suivi d'une jam avec deux saxophonistes, un guitariste et un chanteur.</comments>
   </concert> 
   <concert>
     <date>2006-04-08</date>
@@ -2976,6 +3084,7 @@
     <musician inst="bass">Patrice Moret</musician>
     <musician inst="drums">Marcel Papaux</musician>
     <comments lang="en">Followed by a jam with two drummers and one bassist.</comments>
+    <comments lang="fr" translation="auto" of="9b4f308591f4">Suivi d'une jam avec deux batteurs et un bassiste.</comments>
   </concert> 
   <concert>
     <date>2006-03-15</date>
@@ -2984,6 +3093,7 @@
     <musician inst="bass">Patrice Moret</musician>
     <musician inst="drums">Dominic Egli</musician>
     <comments lang="en">Followed by a jam with one pianist and one bassist.</comments>
+    <comments lang="fr" translation="auto" of="22aa49928dba">Suivi d'une jam avec un pianiste et un bassiste.</comments>
   </concert> 
   <concert>
     <date>2006-03-08</date>
@@ -2994,6 +3104,7 @@
     <musician inst="bass">Patrice Moret</musician>
     <musician inst="drums">Samuel Rohrer</musician>
     <comments lang="en">Followed by a jam with two pianists (one after the other), one electric guitarist, and one drummer.</comments>
+    <comments lang="fr" translation="auto" of="bc84ae683cb4">Suivi d'une jam avec deux pianistes (l'un après l'autre), un guitariste électrique et un batteur.</comments>
   </concert> 
   <concert>
     <date>2005-07-21</date>
@@ -3004,6 +3115,7 @@
     <musician inst="bass">Adam Clayton</musician>
     <musician inst="drums">Larry Mullen, Jr.</musician>
     <comments lang="en">Opening act?</comments>
+    <comments lang="fr" translation="auto" of="e1fed3cdac13">Première partie ?</comments>
   </concert>
   <concert>
     <date>2005-07-19</date>
@@ -3089,6 +3201,7 @@
     <musician inst="bass">Larry Grenadier</musician>
     <musician inst="drums">Jeff Ballard</musician>
     <comments lang="en">Heard part of the soundcheck (5-10 minutes?).</comments>
+    <comments lang="fr" translation="auto" of="d38d304dc265">Entendu une partie de la balance (5-10 minutes ?).</comments>
   </concert>
   <concert>
     <date>2005-07-04</date>
@@ -3146,6 +3259,7 @@
     <musician inst="drums">Poogie Bell</musician>
     <musician inst="bass">Big Doug Epting</musician>
     <comments lang="en">Not sure about Keith Anderson on saxophone and Big Doug Epting on bass.</comments>
+    <comments lang="fr" translation="auto" of="8ab18c2d7eb2">Pas sûr pour Keith Anderson au saxophone et Big Doug Epting à la basse.</comments>
   </concert>
   <concert>
     <date>2004-11-07</date>
@@ -3167,12 +3281,14 @@
     <location>Arena, Geneva, Switzerland</location>
     <musician inst="vocals" main="true">Florent Pagny</musician>
     <comments lang="en">Musicians unknown.</comments>
+    <comments lang="fr" translation="auto" of="900b508982ee">Musiciens inconnus.</comments>
   </concert>
   <concert>
     <date>2004-06-26</date>
     <location>Arena, Geneva, Switzerland</location>
     <musician inst="vocals" main="true">Natasha St-Pier</musician>
     <comments lang="en">Musicians unknown.</comments>
+    <comments lang="fr" translation="auto" of="900b508982ee">Musiciens inconnus.</comments>
   </concert>
   <concert>
     <date>2004-05-21</date>
@@ -3185,6 +3301,7 @@
     <musician inst="guitar">Sébastien Martel</musician>
     <musician inst="bass, keyboards, DJ">Shalom</musician>
     <comments lang="en">Uncertain musicians.</comments>
+    <comments lang="fr" translation="auto" of="5b7617f57ea4">Musiciens incertains.</comments>
   </concert>
   <concert>
     <date>2004-05-21</date>
@@ -3196,6 +3313,7 @@
     <musician inst="trumpet">?</musician>
     <musician inst="keyboards">?</musician>
     <comments lang="en">Musicians unknown.</comments>
+    <comments lang="fr" translation="auto" of="900b508982ee">Musiciens inconnus.</comments>
   </concert>
   <concert>
     <date>2004-05-21</date>
@@ -3322,6 +3440,7 @@
     <musician inst="drums, effects">Christophe Fellay</musician>
     <musician inst="accordion, bandoneon">Stéphane Chappuis</musician>
     <comments lang="fr">"Christophe Fellay, accompagné par Stéphane Chappuis, accordéon et bandonéon, présente son nouveau spectacle «Yallef» les 23-24-29-30 janvier à 20h30. Le célèbre musicien, «Esprit frappeur», marie les percussions à l'électronique et inocule son génie dans cette nouvelle création. Réservations 027 722 94 22. Egalement aux Caves de Courten le 31 janvier à 20h."</comments>
+    <comments lang="en" translation="auto" of="9f1dd3fa285a">"Christophe Fellay, accompagné par Stéphane Chappuis, accordéon et bandonéon, présente son nouveau spectacle «Yallef» les 23-24-29-30 janvier à 20h30. Le célèbre musicien, «Esprit frappeur», marie les percussions à l'électronique et inocule son génie dans cette nouvelle création. Réservations 027 722 94 22. Egalement aux Caves de Courten le 31 janvier à 20h."</comments>
   </concert>
   <concert>
     <date>2003-11-29</date>
@@ -3367,6 +3486,7 @@
     <musician inst="bass">Gary Peacock</musician>
     <musician inst="drums">Jack DeJohnette</musician>
     <comments lang="en">Soundcheck</comments>
+    <comments lang="fr" translation="auto" of="138614966285">Balance</comments>
   </concert>
   <concert>
     <date>2003-07-16</date>
@@ -3423,6 +3543,7 @@
     <musician inst="trumpet">Michael "Patches" Stewart</musician>
     <musician inst="bass guitar">Big Doug Epting</musician>
     <comments lang="en">Soundcheck</comments>
+    <comments lang="fr" translation="auto" of="138614966285">Balance</comments>
   </concert>
   <concert>
     <date>2003-07-13</date>
@@ -3434,6 +3555,7 @@
     <musician inst="bass">Larry Grenadier</musician>
     <musician inst="drums">Jorge Rossy</musician>
     <comments lang="en">Not sure about Jorge Rossy on drums.</comments>
+    <comments lang="fr" translation="auto" of="52cfd494085c">Pas sûr pour Jorge Rossy à la batterie.</comments>
   </concert>
   <concert>
     <date>2003-07-08</date>
@@ -3463,6 +3585,7 @@
     <musician inst="bass">Larry Grenadier</musician>
     <musician inst="drums">Jorge Rossy</musician>
     <comments lang="en">Solo set, followed by a trio set.</comments>
+    <comments lang="fr" translation="auto" of="72b0d1f4e76d">Set en solo, suivi d'un set en trio.</comments>
   </concert>
   <concert>
     <date>2003-03-24</date>
@@ -3472,6 +3595,7 @@
     <musician inst="bass">Belden Bullock</musician>
     <musician inst="drums">Sipho Kunene</musician>
     <comments lang="en">Uncertain musicians.</comments>
+    <comments lang="fr" translation="auto" of="5b7617f57ea4">Musiciens incertains.</comments>
   </concert>
   <concert>
     <date>2003-03-18</date>
@@ -3512,6 +3636,7 @@
     <musician inst="saxophone">Candy Dulfer</musician>
     <musician inst="turntables">Dudley D. (Dustin Meyer)</musician>
     <comments lang="en">25-minute soundcheck for NPGMC members.</comments>
+    <comments lang="fr" translation="auto" of="0829bd30e5ee">Soundcheck de 25 minutes pour les membres du NPGMC.</comments>
   </concert>
   <concert>
     <date>2002-07-21</date>
@@ -3566,6 +3691,7 @@
     <musician inst="bass">Georges Mraz</musician>
     <musician inst="drums">Willie Jones III</musician>
     <comments lang="en">Directions in Music with Herbie Hancock, Michael Brecker, and Roy Hargrove</comments>
+    <comments lang="fr" translation="auto" of="4b314e5b9cc2">Directions in Music avec Herbie Hancock, Michael Brecker et Roy Hargrove</comments>
   </concert>
   <concert>
     <date>2002-07-15</date>
@@ -3604,6 +3730,7 @@
     <event>Montreux Jazz Festival</event>
     <musician inst="drums" main="true">Al Jarreau</musician>
     <comments lang="en">Musicians unknown.</comments>
+    <comments lang="fr" translation="auto" of="900b508982ee">Musiciens inconnus.</comments>
   </concert>
   <concert>
     <date>2002-07-11</date>
@@ -3665,18 +3792,21 @@
     <location>The Nashville Palace, Nashville, TN, USA</location>
     <group>Unknown band</group>
     <comments lang="en">Musicians unknown.</comments>
+    <comments lang="fr" translation="auto" of="900b508982ee">Musiciens inconnus.</comments>
   </concert>
   <concert>
     <date>2001-08-26</date>
     <location>Rum Boogie Café, Memphis, TN, USA</location>
     <group>Unknown band</group>
     <comments lang="en">Musicians unknown.</comments>
+    <comments lang="fr" translation="auto" of="900b508982ee">Musiciens inconnus.</comments>
   </concert>
   <concert>
     <date>2001-08-24</date>
     <location>Preservation Hall, New Orleans, LA, USA</location>
     <group>The Preservation All-Stars</group>
     <comments lang="en">Musicians unknown.</comments>
+    <comments lang="fr" translation="auto" of="900b508982ee">Musiciens inconnus.</comments>
   </concert>
   <concert>
     <date>2001-07-22</date>
@@ -3718,6 +3848,7 @@
     <musician inst="drums">Gerry Brown</musician>
     <musician inst="keyboards">Leroy "Scooter" Taylor</musician>
     <comments lang="en">Not sure about Roger Byam on saxophone.</comments>
+    <comments lang="fr" translation="auto" of="cbad6620b58c">Pas sûr pour Roger Byam au saxophone.</comments>
   </concert>
   <concert>
     <date>2001-07-15</date>
@@ -3865,6 +3996,7 @@
     <musician inst="piano">Shedrick Mitchell</musician>
     <musician inst="bass">Nat Reeves</musician>
     <comments lang="en">Benjamin Henock replaced Chris Dave, who wasn't there.</comments>
+    <comments lang="fr" translation="auto" of="c320793a679b">Benjamin Henock a remplacé Chris Dave, qui n'était pas là.</comments>
   </concert>
   <concert>
     <date>1999-03-19</date>
@@ -3911,6 +4043,7 @@
     <musician inst="bass, guest">Larry Graham</musician>
     <musician inst="vocals, guest">Prince</musician>
     <comments lang="en">I don't know who were the other musicians in Chaka Khan's band.</comments>
+    <comments lang="fr" translation="auto" of="31d39dc904ab">Je ne sais pas qui étaient les autres musiciens du groupe de Chaka Khan.</comments>
   </concert>
   <concert>
     <date>1998-07-25</date>
@@ -3923,6 +4056,7 @@
     <musician inst="keyboards">Dave Delhomme</musician>
     <musician inst="trumpet">Michael "Patches" Stewart</musician>
     <comments lang="en">Not 100% sure of the musicians.</comments>
+    <comments lang="fr" translation="auto" of="cf49e838d130">Pas sûr à 100 % des musiciens.</comments>
   </concert>
   <concert>
     <date>1998-07-25</date>
@@ -3934,6 +4068,7 @@
     <musician inst="keyboards">Frédéric Gaillardet</musician>
     <musician inst="bass">Nicolas Marsol</musician>
     <comments lang="en">Not 100% sure of the musicians.</comments>
+    <comments lang="fr" translation="auto" of="cf49e838d130">Pas sûr à 100 % des musiciens.</comments>
   </concert>
   <concert>
     <date>1998-07-08</date>
@@ -3982,12 +4117,14 @@
     <musician inst="bass">Nat Reeves</musician>
     <musician inst="drums">Jeff Watts</musician>
     <comments lang="en">Not 100% sure of the musicians.</comments>
+    <comments lang="fr" translation="auto" of="cf49e838d130">Pas sûr à 100 % des musiciens.</comments>
   </concert>
   <concert>
     <date>1996-11-09</date>
     <location>Métropole, Lausanne, Switzerland</location>
     <musician inst="oud" main="true">Rabih Abou-Khalil</musician>
     <comments lang="en">Musicians unknown.</comments>
+    <comments lang="fr" translation="auto" of="900b508982ee">Musiciens inconnus.</comments>
   </concert>
   <concert>
     <date>1994-07-16</date>

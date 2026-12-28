@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <hikes created="2012-12-15">
   <introduction lang="en">A list of hikes I've been on.</introduction>
+  <introduction lang="fr" translation="auto" of="7526e5790be0">La liste des randonnées que j'ai faites.</introduction>
   <hike>
     <date>2026-10-17</date>
     <place>Cabane Brunet / Col de Lâne, Switzerland</place>

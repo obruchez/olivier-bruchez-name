@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <comedyshows created="2026-09-26">
   <introduction lang="en">A list of comedy shows I've seen.</introduction>
+  <introduction lang="fr" translation="auto" of="6562032d440e">La liste des spectacles d'humour que j'ai vus.</introduction>
 <!--
     <group></group>
     <comedian></comedian>
@@ -15,6 +16,7 @@
     <comedian>Nicolas Ribs</comedian>
     <rating>4.25</rating>
     <comments lang="fr">Nous y sommes allés surtout pour notre fils de 8 ans, en ce moment très intéressé par la magie. Nous étions malheureusement au dernier rang. Pas idéal pour certains tours. Je classe ce spectacle de magie dans cette liste, comme il y avait une grande composante humoristique.</comments>
+    <comments lang="en" translation="auto" of="54ce9251d6cb">We went mainly for our 8-year-old son, who is very interested in magic at the moment. Unfortunately, we were in the last row. Not ideal for some tricks. I put this magic show in this list, as there was a big comedy component.</comments>
     <image>Stand Up Magic.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -25,6 +27,7 @@
     <openingact>Paul Walther</openingact>
     <rating>5.0</rating>
     <comments lang="fr">Très sympa. Première partie assez moyenne. Première fois dans la salle où Keith Jarrett a joué en 1973 et 1975.</comments>
+    <comments lang="en" translation="auto" of="b94fa8ebda6c">Very nice. Opening act quite average. First time in the venue where Keith Jarrett played in 1973 and 1975.</comments>
     <image>Société Écrans.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -35,6 +38,7 @@
     <director>Sébastien Corthésy</director>
     <rating>4.0</rating>
     <comments lang="fr">Un bon moment, même si ce n'est pas trop mon type d'humour (très grand public).</comments>
+    <comments lang="en" translation="auto" of="1e03b1c9cbd0">A good time, even if it's not really my type of humor (very mainstream).</comments>
     <image>Les Dicodeurs - Le spectacle des 30 ans.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -44,6 +48,7 @@
     <comedian>Ricky Gervais</comedian>
     <rating>5.0</rating>
     <comments lang="en">I had a good time, probably more than expected.</comments>
+    <comments lang="fr" translation="auto" of="46ffadc7fac1">J'ai passé un bon moment, probablement plus que prévu.</comments>
     <image>Mortality.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -53,6 +58,7 @@
     <comedian>David Castello-Lopes</comedian>
     <rating>5.0</rating>
     <comments lang="fr">Petite salle de 150 places, ambiance très différente de l'Arena. Spectacle réussi, avec pas mal de thèmes personnels (décès de ses parents, dépression, etc.).</comments>
+    <comments lang="en" translation="auto" of="ecda1dd43a1b">Small 150-seat venue, very different atmosphere from the Arena. A successful show, with quite a few personal themes (death of his parents, depression, etc.).</comments>
     <image>Délicieux.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -64,6 +70,7 @@
     <director>Christian Scheidt</director>
     <rating>5.0</rating>
     <comments lang="fr">J'avais quelques craintes (public nettement plus âgé que nous), puis je me suis laissé emporter. Un long monologue sur la famille et les souvenirs, drôle et émouvant.</comments>
+    <comments lang="en" translation="auto" of="2944db23694d">I had a few fears (audience clearly older than us), then I let myself get carried away. A long monologue about family and memories, funny and moving.</comments>
     <image>Merci pour le couteau à poisson, les conversations et les délices au jambon.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -73,6 +80,7 @@
     <comedian>David Castello-Lopes</comedian>
     <rating>5.0</rating>
     <comments lang="fr">Pas de redite des vidéos en ligne. Utilisation astucieuse de la vidéo sur scène, comme support ou comme transition.</comments>
+    <comments lang="en" translation="auto" of="b0100371794c">No rehash of the online videos. Clever use of video on stage, as a support or as a transition.</comments>
     <image>Authentique.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -84,6 +92,7 @@
     <comedian>Thomas Wiesel</comedian>
     <rating>4.5</rating>
     <comments lang="fr">Enregistrement public de l'émission. Le temps a passé vite. La partie avec Thomas Wiesel était la plus drôle. Je me suis parfois senti un peu "hors" du spectacle (son, fatigue).</comments>
+    <comments lang="en" translation="auto" of="bc8876efbb71">Public recording of the show. Time went by fast. The part with Thomas Wiesel was the funniest. I sometimes felt a bit "outside" of the show (sound, tiredness).</comments>
     <image>52 Minutes.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -93,6 +102,7 @@
     <comedian>Florence Foresti</comedian>
     <rating>4.75</rating>
     <comments lang="fr">Plus intelligent (moins "populaire") que ce à quoi je m'attendais. En fait, j'ai l'impression que j'ai la même réaction chaque fois que je la vois, i.e. "j'oublie, puis je redécouvre".</comments>
+    <comments lang="en" translation="auto" of="42b930f8772a">Smarter (less "mainstream") than I expected. In fact, I feel like I have the same reaction every time I see her, i.e. "I forget, then I rediscover".</comments>
     <image>Boys Boys Boys.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -102,6 +112,7 @@
     <comedian>Gad Elmaleh</comedian>
     <rating>3.0</rating>
     <comments lang="fr">Spectacle très grand public auquel j'avais été invité par un membre de l'équipe technique de la tournée. La salle a beaucoup apprécié, mais ça n'est pas mon genre d'humour. Petit jeu de mot de Gad durant son sketch sur son propre enterrement entre "Morrens" et "mourant", l'une des personnes du public ayant déclaré venir de Brétigny-sur-Morrens.</comments>
+    <comments lang="en" translation="auto" of="33f6658d584b">Very mainstream show, to which I had been invited by a member of the tour's technical crew. The audience liked it a lot, but it is not my kind of humor. Small pun by Gad during his sketch about his own funeral, between "Morrens" and "mourant" ("dying" in French), as one of the people in the audience had said they came from Brétigny-sur-Morrens.</comments>
     <image>D'ailleurs.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -114,6 +125,7 @@
     <director>Aslem Smida</director>
     <rating>3.5</rating>
     <comments lang="fr">Spectacle vu avec des amis. Le public a beaucoup ri. Je suis resté en mode "sourire pincé". Je n'ai pas beaucoup apprécié la blague sur les végétariens/végans.</comments>
+    <comments lang="en" translation="auto" of="734f06442606">Saw the show with friends. The audience laughed a lot. I stayed in "tight-lipped smile" mode. I didn't really like the joke about vegetarians/vegans.</comments>
     <image>Origines.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -123,6 +135,7 @@
     <comedian>Florence Foresti</comedian>
     <rating>4.5</rating>
     <comments lang="fr">Une heure et demie non stop, sans pause entre les sketches. Je ne peux pas dire que je suis fan d'elle, mais j'ai été assez impressionné par la performance.</comments>
+    <comments lang="en" translation="auto" of="b633d15017b1">An hour and a half non-stop, with no break between the sketches. I can't say I'm a fan of hers, but I was quite impressed by the performance.</comments>
     <image>Madame Foresti.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -132,6 +145,7 @@
     <comedian>Florence Foresti</comedian>
     <rating>4.5</rating>
     <comments lang="fr">Premier rang, sur le côté de la scène. Je ne m'attendais pas à quelque chose d'exceptionnel, mais c'était mieux que prévu.</comments>
+    <comments lang="en" translation="auto" of="c8d5f8bbc033">Front row, on the side of the stage. I wasn't expecting something exceptional, but it was better than expected.</comments>
     <image>Mother Fucker.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -142,6 +156,7 @@
     <openingact>Jérôme Commandeur</openingact>
     <rating>3.5</rating>
     <comments lang="fr">Pas mal, mais pas génial. Pas très subtil et trop populaire à mon goût. Première partie (Lecommandeur) peu subtile également.</comments>
+    <comments lang="en" translation="auto" of="548e41ab8ff6">Not bad, but not great. Not very subtle and too mainstream for my taste. Opening act (Lecommandeur) not very subtle either.</comments>
     <image>Trop stylé.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -156,6 +171,7 @@
     <person function="illustrations">Karim Sauterel</person> -->
     <rating>5.0</rating>
     <comments lang="fr">Spectacle amusant et décalé.</comments>
+    <comments lang="en" translation="auto" of="2b1d391ae251">Funny and quirky show.</comments>
     <image>Les Ravages De L'Ennui Chez Les Oursins.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -171,6 +187,7 @@
     <director>Pierre Naftule</director>
     <rating>3.75</rating>
     <comments lang="fr">Vu en famille. Objectivement bien fait, mais pas mon truc.</comments>
+    <comments lang="en" translation="auto" of="8457f32642bf">Seen with my family. Objectively well done, but not my thing.</comments>
     <image>Délit de Suisse.jpg</image>
   </comedyshow>
   <comedyshow>
@@ -180,6 +197,7 @@
     <comedian>Yann Lambiel</comedian>
     <rating>4.0</rating>
     <comments lang="fr">Sympathique, essentiellement à propos des conseillers fédéraux. Apparemment très semblable à son spectacle précédent.</comments>
+    <comments lang="en" translation="auto" of="7f90ce30443f">Nice, mostly about the federal councillors. Apparently very similar to his previous show.</comments>
   </comedyshow>
   <comedyshow>
     <date>2002-11-30</date>
@@ -192,6 +210,7 @@
     <comedian>Kaya Güner</comedian>
     <rating>3.5</rating>
     <comments lang="fr">Moyennement aimé.</comments>
+    <comments lang="en" translation="auto" of="986c00f53bf1">Liked it moderately.</comments>
   </comedyshow>
   <comedyshow>
     <date>2001-03-21</date>
@@ -206,5 +225,6 @@
     <director>Martine Jeanneret</director>
     <rating>3.75</rating>
     <comments lang="fr">Il y avait de bonnes choses, mais ça reste un humour gentillet.</comments>
+    <comments lang="en" translation="auto" of="40255ea687be">There were some good things, but the humor is still rather tame.</comments>
   </comedyshow>
 </comedyshows>
