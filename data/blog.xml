@@ -6,7 +6,7 @@
     <path>2026/12/deuil-a-retardement</path>
     <language>fr</language>
     <ail>0</ail>
-    <label></label>
+    <label>mortality</label>
     <image>2026/12/deuil-a-retardement-cover.jpg</image>
   </post>
   <post>
@@ -400,6 +400,7 @@
     <path>2018/04/la-vie-est-trop-courte-mais-de-combien</path>
     <language>fr</language>
     <label>books</label>
+    <label>mortality</label>
     <label>movies</label>
     <label>music</label>
     <original>https://bruchez.blogspot.com/2018/04/la-vie-est-trop-courte-mais-de-combien.html</original>
@@ -481,6 +482,7 @@
     <title>Les podcasts et la crise de la quarantaine</title>
     <path>2017/09/les-podcasts-et-la-crise-de-la</path>
     <language>fr</language>
+    <label>mortality</label>
     <label>podcasts</label>
     <original>https://bruchez.blogspot.com/2017/09/les-podcasts-et-la-crise-de-la.html</original>
     <id>tag:blogger.com,1999:blog-3497105234617179295.post-7041101301475399064</id>
@@ -657,6 +659,7 @@
     <title>Le deuil</title>
     <path>2016/04/le-deuil</path>
     <language>fr</language>
+    <label>mortality</label>
     <label>music</label>
     <label>prince</label>
     <original>https://bruchez.blogspot.com/2016/04/le-deuil.html</original>
@@ -828,6 +831,7 @@
     <path>2015/06/les-livres-et-la-fuite-du-temps</path>
     <language>fr</language>
     <label>books</label>
+    <label>mortality</label>
     <original>https://bruchez.blogspot.com/2015/06/les-livres-et-la-fuite-du-temps.html</original>
     <id>tag:blogger.com,1999:blog-3497105234617179295.post-496752194961374599</id>
     <image>2015/06/les-livres-et-la-fuite-du-temps-1.jpg</image>
