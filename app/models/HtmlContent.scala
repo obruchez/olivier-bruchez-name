@@ -220,10 +220,14 @@ object HtmlContent {
         !spaceBefore(index) && (spaceAfter(index) || !at(index + 1).isLetterOrDigit)
 
       // Something is between single quotes only if a closing one comes later: one that ends a word
+      // (a number can follow it: the one of a footnote)
       def isClosed(from: Int): Boolean =
         (from until text.length).exists { index =>
           text.charAt(index) == '\'' && index > from &&
-          !isSpace(text.charAt(index - 1)) && !at(index + 1).isLetterOrDigit
+          !isSpace(text.charAt(index - 1)) &&
+          (!at(index + 1).isLetterOrDigit || (at(index + 1).isDigit && text
+            .charAt(index - 1)
+            .isLetter))
         }
 
       // 20'000: the apostrophe that separates thousands, followed by exactly three digits
@@ -277,13 +281,18 @@ object HtmlContent {
             else if (quotations.depth > 0) closed(index)
             else opened(index)
 
-          // The marks that were typed as such count too: what is inside them is a second level
+          // The marks that were typed as such count too: what is inside them is a second level.
+          // In a French text, guillemets typed without spaces («Yallef») get theirs.
           case '«' | '“' =>
             quotations.depth += 1
             result.append(character)
+            if (character == '«' && language == Language.French && !spaceAfter(index))
+              result.append(space)
 
           case '»' | '”' =>
             quotations.depth = (quotations.depth - 1).max(0)
+            if (character == '»' && language == Language.French && !spaceBefore(index))
+              result.append(space)
             result.append(character)
 
           case _ =>
