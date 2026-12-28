@@ -4,7 +4,7 @@ Aujourd’hui, j’ai appris le décès d’une ancienne voisine, que nous avion
 
 Il y a deux mois, c’est le décès d’un ancien camarade de classe que j’apprenais et qui a eu lieu il y a plus de six ans. Nous avions obtenu notre maturité fédérale dans la même classe, en 1997, puis notre master à l’EPFL, également dans la même promotion, en 2002. Nous nous étions vus pour la dernière fois en 2007, sauf erreur, puis avions vaguement gardé un certain contact sur les réseaux sociaux, jusqu’en 2016 en tout cas.
 
-C’est un sentiment étrange, donc, parce que dans les deux cas, je pense que j’ai pensé à eux durant la période où ils n’étaient déjà plus là, en me disant que j’aurais peut-être pu les revoir un jour…
+C’est un sentiment étrange, donc, parce que dans les deux cas, je crois me souvenir que j’ai pensé à eux durant la période où ils n’étaient déjà plus là, en me disant que j’aurais peut-être pu les revoir un jour…
 
 Pour les personnes dont on se sent proche, quelque part, l’enseignement est plus simple : on sait que nul n’est immortel, qu’il faut profiter des gens qu’on aime tant qu’ils sont là. Pour les personnes qu’on a perdues de vue, c’est un peu plus compliqué.
 
