@@ -192,7 +192,7 @@ A multi-disc compilation would be an album with several discs and different arti
 
 ## Mount an SSHFS volume with accented characters (OS X)
 
-* use “-omodules=iconv,from_code=UTF-8,to_code=UTF-8-MAC” option
+* use "-omodules=iconv,from_code=UTF-8,to_code=UTF-8-MAC" option
 
 ## Mount a read-only SSHFS volume using MacFUSE/MacFusion
 

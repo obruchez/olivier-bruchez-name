@@ -10,12 +10,12 @@ The following are my notes for the ["Learning How to Learn" Coursera course](htt
 - **physical exercise**: helps the brain (helps new neurons to be used/created)
 - we can hold only 4 pieces of information in our conscious mind at the same time
 - link between anxiety/depression and procrastination, perfectionism, fear of failure, habit, pain avoidance, etc.
-- creativity/problems: it helps to zoom in and zoom out to have different perspectives (i.e. look at details but also wonder “Why am I doing this?”, etc.) ; zooming out = consciously do what sleeping/walking/daydreaming does unconsciously
+- creativity/problems: it helps to zoom in and zoom out to have different perspectives (i.e. look at details but also wonder "Why am I doing this?", etc.) ; zooming out = consciously do what sleeping/walking/daydreaming does unconsciously
 - writing tips
   - do not edit (i.e. re-read) while writing ⇒ hide what's before what you're writing
   - do not outline (really ?)
   - try to be in diffuse mode (rather than focused mode) while writing the core of the text, then re-read (i.e. edit) yourself
-- practice + repetition ⇒ chunks of knowledge (me: “Chunks are little networks of information that gradually become units of knowledge through practice and repetition”)
+- practice + repetition ⇒ chunks of knowledge (me: "Chunks are little networks of information that gradually become units of knowledge through practice and repetition")
 - chunks = easy-to-access items
 - forming chunks: bits by bits, steps by steps, repetition
 
@@ -45,7 +45,7 @@ The following are my notes for the ["Learning How to Learn" Coursera course](htt
   - the **belief** (we need to change our underlying beliefs to develop habits)
     - gain trust in your new system
 - tackling procrastination: process bit by bit, day after day
-- tip: focus on **process**, not **product** (e.g. aim for spending 20 minutes working, instead of finishing something) ⇒ it's important to “just start” something (hence the effectiveness of pomodoro)
+- tip: focus on **process**, not **product** (e.g. aim for spending 20 minutes working, instead of finishing something) ⇒ it's important to "just start" something (hence the effectiveness of pomodoro)
 - tip: quiet space (or noise-cancelling headphones)
 - willpower: only needed to change your **reaction** to the **cue**
 - weekly/daily to-do lists
@@ -57,17 +57,17 @@ The following are my notes for the ["Learning How to Learn" Coursera course](htt
   - starting by what you least want to do (at least for a while) might be a good idea
 - tip to learn: visualize things, use sounds as well (i.e. say things out loud)
 - tip to learn: use flash cards ⇒ interleave + spaced repetition (e.g. repeat something just going to bed)
-- learning “hacks” such as **visualizing** list items in a familiar place actually help “real learning” (i.e. it's not only a quick hack to memorize lists)
+- learning "hacks" such as **visualizing** list items in a familiar place actually help "real learning" (i.e. it's not only a quick hack to memorize lists)
 - tip: **funny** visualizations are more efficient
 - memory = long term memory + working memory
 - use **groups/associations** (between numbers and familiar dates, for example)
 - **metaphors/analogies**
-- **Einstellung** is “the development of a mechanized state of mind. Often called a problem solving set, Einstellung refers to a person's predisposition to solve a given problem in a specific manner even though better or more appropriate methods of solving the problem exist.” = “being blocked by thinking about a problem in the wrong way”
+- **Einstellung** is "the development of a mechanized state of mind. Often called a problem solving set, Einstellung refers to a person's predisposition to solve a given problem in a specific manner even though better or more appropriate methods of solving the problem exist." = "being blocked by thinking about a problem in the wrong way"
 - being **smart/intelligent** might mean being able to hold more things in your working memory (e.g. 9 instead of 4), but it also makes being **creative** more difficult, because you are more likely to get stuck by **Einstellung**
 - imposter syndrome is very common
 - perseverance = the virtue of the less brilliant (actually a good thing to go further than what your intelligence alone allows you to go)
 - studying with others: allows to check if you really understood something or not
-- tests: revisit your answers (take a **“big picture”** perspective)
+- tests: revisit your answers (take a **"big picture"** perspective)
 - tests: begin with **hard problems first**, quickly switch to easy problems if stuck (to trigger the diffuse mode) = **hard start - jump to easy**
 - **calm yourself** by deep breathing (belly must move, not the chest)
 - procrastination tip: set **appointments with yourself**

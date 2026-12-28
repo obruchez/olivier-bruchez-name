@@ -20,7 +20,7 @@ Mais que disent les études et, surtout, les [méta-analyses](https://fr.wikiped
 
 Durant mes recherches, je suis rapidement tombé sur une méta-analyse connue et souvent citée, datant de 2005 : ["Electromagnetic Hypersensitivity: A Systematic Review of Provocation Studies"](http://www.psychosomaticmedicine.org/content/67/2/224.short). Cette méta-analyse couvre 725 participants électro-hypersensibles et conclut :
 
-> *"The symptoms described by “electromagnetic hypersensitivity” sufferers can be severe and are sometimes disabling. However, it has proved difficult to show under blind conditions that exposure to EMF can trigger these symptoms. This suggests that “electromagnetic hypersensitivity” is unrelated to the presence of EMF, although more research into this phenomenon is required."*
+> *"The symptoms described by "electromagnetic hypersensitivity" sufferers can be severe and are sometimes disabling. However, it has proved difficult to show under blind conditions that exposure to EMF can trigger these symptoms. This suggests that "electromagnetic hypersensitivity" is unrelated to the presence of EMF, although more research into this phenomenon is required."*
 
 Autrement dit, nous avons bien affaire à un effet nocebo, jusqu'à preuve du contraire.
 

@@ -7,7 +7,7 @@ The first encouraging observation is that, even if it is not an issue that peopl
 
 I take this opportunity to quote a [tweet by @BoredElonMusk](https://twitter.com/BoredElonMusk/status/589170615283802112), which illustrates that the annoyance caused by road noise and, in particular, the one caused by motorcycles, is indeed universal:
 
-> *“Service that lets you hire loud motorcycles to follow other loud motorcycles to sit outside their house and just rev for an extended period.”*
+> *"Service that lets you hire loud motorcycles to follow other loud motorcycles to sit outside their house and just rev for an extended period."*
 
 I would pay a lot for such a service...
 

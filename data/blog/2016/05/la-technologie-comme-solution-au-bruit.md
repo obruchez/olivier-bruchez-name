@@ -6,7 +6,7 @@ Le premier constat encourageant, c'est que, même si ça n'est pas une probléma
 
 J'en profite ici pour citer un [tweet de @BoredElonMusk](https://twitter.com/BoredElonMusk/status/589170615283802112), qui illustre que l'agacement provoqué par le bruit routier et, en particulier, celui causé par les motos, est bien universel :
 
-> *“Service that lets you hire loud motorcycles to follow other loud motorcycles to sit outside their house and just rev for an extended period.”*
+> *"Service that lets you hire loud motorcycles to follow other loud motorcycles to sit outside their house and just rev for an extended period."*
 
 Je paierais cher pour un tel service...
 

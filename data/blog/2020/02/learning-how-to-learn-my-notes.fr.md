@@ -11,12 +11,12 @@ Voici mes notes pour le [cours Coursera "Learning How to Learn"](https://www.cou
 - **exercice physique** : aide le cerveau (aide de nouveaux neurones à être utilisés/créés)
 - on ne peut garder que 4 informations en même temps dans notre esprit conscient
 - lien entre anxiété/dépression et procrastination, perfectionnisme, peur de l'échec, habitude, évitement de la douleur, etc.
-- créativité/problèmes : ça aide de zoomer et de dézoomer pour avoir des perspectives différentes (c.-à-d. regarder les détails mais aussi se demander “Pourquoi est-ce que je fais ça ?”, etc.) ; dézoomer = faire consciemment ce que dormir/marcher/rêvasser fait inconsciemment
+- créativité/problèmes : ça aide de zoomer et de dézoomer pour avoir des perspectives différentes (c.-à-d. regarder les détails mais aussi se demander "Pourquoi est-ce que je fais ça ?", etc.) ; dézoomer = faire consciemment ce que dormir/marcher/rêvasser fait inconsciemment
 - conseils d'écriture
   - ne pas corriger (c.-à-d. relire) pendant qu'on écrit ⇒ cacher ce qui précède ce qu'on est en train d'écrire
   - ne pas faire de plan (vraiment ?)
   - essayer d'être en mode diffus (plutôt qu'en mode concentré) pendant qu'on écrit le cœur du texte, puis se relire (c.-à-d. corriger)
-- pratique + répétition ⇒ blocs de connaissance (moi : “Les blocs sont de petits réseaux d'informations qui deviennent peu à peu des unités de connaissance par la pratique et la répétition”)
+- pratique + répétition ⇒ blocs de connaissance (moi : "Les blocs sont de petits réseaux d'informations qui deviennent peu à peu des unités de connaissance par la pratique et la répétition")
 - blocs = éléments faciles d'accès
 - former des blocs : morceau par morceau, étape par étape, répétition
 
@@ -46,7 +46,7 @@ Voici mes notes pour le [cours Coursera "Learning How to Learn"](https://www.cou
   - la **croyance** (il faut changer nos croyances profondes pour développer des habitudes)
     - prendre confiance dans son nouveau système
 - s'attaquer à la procrastination : avancer petit à petit, jour après jour
-- conseil : se concentrer sur le **processus**, pas sur le **produit** (p. ex. viser 20 minutes de travail, au lieu de finir quelque chose) ⇒ il est important de “simplement commencer” quelque chose (d'où l'efficacité du pomodoro)
+- conseil : se concentrer sur le **processus**, pas sur le **produit** (p. ex. viser 20 minutes de travail, au lieu de finir quelque chose) ⇒ il est important de "simplement commencer" quelque chose (d'où l'efficacité du pomodoro)
 - conseil : endroit calme (ou casque antibruit)
 - volonté : nécessaire seulement pour changer sa **réaction** au **signal**
 - listes de tâches hebdomadaires/quotidiennes
@@ -58,17 +58,17 @@ Voici mes notes pour le [cours Coursera "Learning How to Learn"](https://www.cou
   - commencer par ce qu'on a le moins envie de faire (au moins pendant un moment) peut être une bonne idée
 - conseil pour apprendre : visualiser les choses, utiliser aussi les sons (c.-à-d. dire les choses à voix haute)
 - conseil pour apprendre : utiliser des cartes mémoire ⇒ entrelacement + répétition espacée (p. ex. répéter quelque chose juste avant d'aller au lit)
-- les “astuces” d'apprentissage comme **visualiser** les éléments d'une liste dans un lieu familier aident réellement le “vrai apprentissage” (c.-à-d. ce n'est pas seulement une astuce rapide pour mémoriser des listes)
+- les "astuces" d'apprentissage comme **visualiser** les éléments d'une liste dans un lieu familier aident réellement le "vrai apprentissage" (c.-à-d. ce n'est pas seulement une astuce rapide pour mémoriser des listes)
 - conseil : les visualisations **drôles** sont plus efficaces
 - mémoire = mémoire à long terme + mémoire de travail
 - utiliser des **groupes/associations** (entre des nombres et des dates familières, par exemple)
 - **métaphores/analogies**
-- **Einstellung** est “le développement d'un état d'esprit mécanisé. Souvent appelé schéma de résolution de problèmes, l'Einstellung désigne la prédisposition d'une personne à résoudre un problème donné d'une manière précise alors même qu'il existe des méthodes meilleures ou plus appropriées pour le résoudre.”<translated/> = “être bloqué parce qu'on pense à un problème de la mauvaise manière”
+- **Einstellung** est "le développement d'un état d'esprit mécanisé. Souvent appelé schéma de résolution de problèmes, l'Einstellung désigne la prédisposition d'une personne à résoudre un problème donné d'une manière précise alors même qu'il existe des méthodes meilleures ou plus appropriées pour le résoudre."<translated/> = "être bloqué parce qu'on pense à un problème de la mauvaise manière"
 - être **intelligent** pourrait vouloir dire être capable de garder plus de choses dans sa mémoire de travail (p. ex. 9 au lieu de 4), mais cela rend aussi plus difficile d'être **créatif**, parce qu'on a plus de chances de rester bloqué par l'**Einstellung**
 - le syndrome de l'imposteur est très courant
 - persévérance = la vertu des moins brillants (en fait une bonne chose pour aller plus loin que ce que l'intelligence seule permet)
 - étudier avec d'autres : permet de vérifier si on a vraiment compris quelque chose ou non
-- examens : revoir ses réponses (prendre une perspective de **“vue d'ensemble”**)
+- examens : revoir ses réponses (prendre une perspective de **"vue d'ensemble"**)
 - examens : commencer par les **problèmes difficiles**, passer rapidement aux problèmes faciles si on est bloqué (pour déclencher le mode diffus) = **commencer par le difficile, passer au facile**
 - **se calmer** en respirant profondément (le ventre doit bouger, pas la poitrine)
 - conseil contre la procrastination : fixer des **rendez-vous avec soi-même**
