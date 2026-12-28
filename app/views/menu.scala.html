@@ -22,7 +22,7 @@
               @summary.flatMap(_.latestItem).filter(_ => page == Sitemap.lists) match {
                 case Some(latestItem) => {
                   <span class="index-date">@ItemTitles.date(latestItem).getOrElse(latestItem.date.shortString(withYear = true))</span>
-                  <p class="index-note"><span class="index-label">@Ui("lists.latest")</span>@ItemTitles.title(latestItem).html</p>
+                  <p class="index-note"><span class="index-label">@Ui("lists.latest")</span>@itemTitle(ItemTitles.title(latestItem))</p>
                 }
                 case None => {
                   @summary.flatMap(_.introduction).map { introduction => <p class="index-note">@introduction.shortVersion.html</p> }

@@ -1,7 +1,7 @@
 @import models.blog.Post
 @import util.Date._
 
-@(rightNow: Seq[(Page, Seq[ListItem])], upcoming: Seq[(Page, HtmlContent, Option[String])], lately: Seq[(Page, ListItem, HtmlContent, Option[String])], posts: Seq[Post])(implicit language: Language)
+@(rightNow: Seq[(Page, Seq[ListItem])], upcoming: Seq[(Page, ItemTitles.Parts, Option[String])], lately: Seq[(Page, ListItem, ItemTitles.Parts, Option[String])], posts: Seq[Post])(implicit language: Language)
 
 @main(Sitemap.home, image = Some(routes.Assets.at("img/louvie.jpg").url)) {
   <section class="hello">
@@ -35,7 +35,7 @@
             <dt><a class="with-icon" href="@page.url#next">@Html(ListIcons.svg(page))@Sitemap.nextItemsTitle(page)</a></dt>
             <dd>
               @items.map { item =>
-                <p><a class="feed-item" href="@page.url#next">@item.representation.html</a>@if(!item.date.emptyDate) {<span class="now-date">, @item.date.shortString(withYear = true)</span>}</p>
+                <p>@itemTitle(ItemTitles.title(item), Some(page.url + "#next"))@if(!item.date.emptyDate) {<span class="now-date">&nbsp;&middot; @item.date.shortString(withYear = true)</span>}</p>
               }
             </dd>
           </div>
@@ -51,7 +51,7 @@
         @upcoming.map { case (page, title, date) =>
           <div>
             <dt><a class="with-icon" href="@page.url">@Html(ListIcons.svg(page))@Sitemap.itemName(page)</a></dt>
-            <dd><p>@title.html@date.map { date =><span class="now-date">, @date</span>}</p></dd>
+            <dd><p>@itemTitle(title)@date.map { date =><span class="now-date">&nbsp;&middot; @date</span>}</p></dd>
           </div>
         }
       </dl>
@@ -64,7 +64,7 @@
       @lately.map { case (page, item, title, date) =>
         <div>
           <dt><a class="with-icon" href="@page.url">@Html(ListIcons.svg(page))@Sitemap.itemName(page)</a></dt>
-          <dd><p><a class="feed-item" href="@language.url(item.itemUrl.getOrElse(page.path))">@title.html</a>@date.map { date =><span class="now-date">, @date</span>}</p></dd>
+          <dd><p>@itemTitle(title, Some(language.url(item.itemUrl.getOrElse(page.path))))@date.map { date =><span class="now-date">&nbsp;&middot; @date</span>}</p></dd>
         </div>
       }
     </dl>

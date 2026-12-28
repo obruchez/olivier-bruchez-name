@@ -1,0 +1,2 @@
+@* An entry in one line: what it is, then what places it (its author, where it took place) *@
+@(title: controllers.ItemTitles.Parts, url: Option[String] = None)@url.map { url =><a class="feed-item item-main" href="@url">@title.main</a>}.getOrElse {<span class="item-main">@title.main</span>}@title.detail.map { detail =><span class="item-detail">&nbsp;&middot; @detail</span>}

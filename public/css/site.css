@@ -1198,6 +1198,11 @@ a.rating-note:hover {
   margin: 0;
 }
 
+/* An entry in one line: what places it (its author, the venue) is quieter than what it is */
+.item-detail {
+  color: var(--muted);
+}
+
 .now-date {
   white-space: nowrap;
   font-family: var(--sans);
