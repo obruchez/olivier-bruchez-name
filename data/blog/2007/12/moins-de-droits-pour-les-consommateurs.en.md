@@ -1,0 +1,8 @@
+<!-- translation="auto" of="9b732d00b47f" -->
+The Swiss are once again about to be taken for fools, with the media not caring at all. And the Swiss population even less. The modification of the federal law on copyright and related rights was indeed accepted by the parliament and the national council on October 5.
+
+Under the cover of protecting the rights of authors, this modification of the law purely and simply encourages what are called copy protection systems. You know, the thing that means you cannot play some of your CDs on your car radio. Or that the songs bought on Apple's iTunes store can only be played on an iPod and not on another digital music player. These are only two examples among the best known. In reality, they claim to protect authors, but they mostly protect the record companies, which do not need it (contrary to what they claim, they are doing very well). In short, these copy protection systems do not work and only make the life of consumers more difficult. And the law that has just been accepted makes circumventing these systems simply illegal.
+
+We have to react. So go to [the no-dmca.ch site](https://web.archive.org/web/20080611072134/http://no-dmca.ch/index.fr.html), download the [form](http://www.no-dmca.ch/RUrheberRG_Unterschriftenliste_f.pdf) and get it signed! A referendum is still possible! And, while you are at it, talk about it around you, to your friends, to your family, at work, etc. Hand out the signature form in your building. Inform your friends on Facebook ([a group about this law](http://www.facebook.com/group.php?gid=9134320836) exists).
+
+See also [my brother's article on the same subject](http://ebruchez.blogspot.com/2007/12/contre-le-dmca-suisse.html).

@@ -1,0 +1,26 @@
+<!-- translation="auto" of="f8a36e8e3724" -->
+A few months ago, in December, I took the step: I bought a few Z-Wave devices and installed [Domoticz](https://domoticz.com/) on my Linux server. I had been thinking about it for years. A discussion with a friend in spring 2016 had revived my interest in the thing a bit. And then there were these lamps that we installed behind our couch, hard to reach. I immediately thought of installing a wireless switch. Then came the question of whether I was going to buy a proprietary system, cheaper, just for the lamps, or think about a more global solution ([Z-Wave](http://www.z-wave.com/), [Zigbee](http://www.zigbee.org/), etc.). I quickly chose the second option.
+
+After comparing (quickly, I admit) the Z-Wave and Zigbee solutions, I finally chose Z-Wave, which had been recommended to me by my friend and seemed more promising to me.
+
+In practice, I installed a USB Z-Wave controller on my Linux server ([Z-Stick ZW090, generation 5, by Aeon Labs](https://www.amazon.com/Aeotec-Aeon-Labs-ZW090-Stick/dp/B00X0AWA6E)), then installed Domoticz, on Ubuntu. Let's say it right away: the installation of the software part is not very *user-friendly*. I don't know if I missed something, but I had to compile [OpenZWave](https://github.com/openzwave/), then Domoticz, from the source code. As far as I can see, there are neither releases nor packages. If I am wrong, in that case, the documentation is clearly incomplete.
+
+The detection of the Z-Wave controller in Domoticz is relatively trivial. On the other hand, the installation of the different Z-Wave devices (remote-controlled plugs, temperature/humidity sensors, etc.) is a bit confusing. You have to unplug the Z-Wave controller (which also works on battery), press a button on the controller side, then on the Z-Wave device side. I never remember which blinking code of the LED on the controller means that the connection between the controller and the device has been made successfully. Nor whether you have to press the buttons briefly or for a long time, at the same time or one after the other. I have to read the documentation again each time. Adding the devices in Domoticz is even more confusing. The navigation is very unclear. You then end up with very long lists of devices and functions, with identifiers that don't tell you much (in hexadecimal, but not always formatted in the same way, etc.). In short, it is really not user-friendly. If I find this confusing (I am a developer), I hardly dare to imagine the "general public"...
+
+The other *hardware* controller that I installed is used to control the three electric blinds that we have in our apartment and that unfortunately do not comply with the Z-Wave standard. This time it is a [RFXtrx433E](http://www.rfxcom.com/RFXtrx433E-USB-43392MHz-Transceiver/en) controller (very ugly and bulky). Its configuration was even more painful. The utilities that allow you to add the blinds to the controller only work on Windows. Impossible to make them work on Linux with [Wine](https://www.winehq.org/) or [Mono](http://www.mono-project.com/) (I tried - it crashes...).
+
+I also bought a [Fibaro button](https://www.fibaro.com/en/products/the-button/), to control the lights behind our couch. Because I have to admit that a smartphone application (for now I use Pilot, a free application on iOS) is not very practical to quickly turn lamps on or off. You have to get hold of your smartphone, unlock it, launch the application, find the right Z-Wave device, etc.
+
+And there, disappointment: I didn't try very hard, but, apparently, the Fibaro button cannot be integrated into Domoticz yet (or at least not easily). The next version of OpenZWave should solve the problem.
+
+Also worth noting: the first version of Domoticz that I installed was quite unstable, crashing regularly. A crontab automatically restarting the domoticz service every night had improved things a bit. Since a recent update, the situation seems to have stabilized.
+
+So things are still a bit chaotic, but there is hope. Last summer, it was announced that Z-Wave should become a bit more open: ["Z-Wave (part of it, at least) becomes an open smart-home standard"](http://www.pcworld.idg.com.au/article/606020/z-wave-part-it-least-becomes-an-open-smart-home-standard/). Documentation should be made public (or has it already been?), which should greatly facilitate the work of the OpenZWave developers, who until then had to spend a lot of time doing *reverse engineering*.
+
+A few other problems: Z-Wave devices remain expensive. More than 60 CHF (so nearly 60 EUR) for a switchable plug. In Switzerland, which has a particular system of plugs compared to the rest of Europe, there is in fact only one model of switchable plug that includes grounding and this model remains very bulky (not very aesthetic, not suited to power strips because it overlaps the neighboring sockets, etc.).
+
+At the moment, I use Domoticz to control two lamps behind our couch, to raise and lower the blinds automatically according to sunrise and sunset, to automatically turn the cat's water fountain on and off, as well as to monitor the temperature, humidity and brightness of three places in our apartment.
+
+The next step is to integrate the Fibaro button.
+
+The more complex scenarios (intrusion detection, etc.) will wait a while longer.

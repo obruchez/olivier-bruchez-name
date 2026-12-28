@@ -1,0 +1,12 @@
+<!-- translation="auto" of="06777e316448" -->
+Eight years ago, [I gave a big "dunce cap"](https://web.archive.org/web/20131203211352/http://bruchez.blogspot.ch/2007/10/ma-mauvaise-exprience-chez-abbo.html) (in the style of the [Fédération Romande des Consommateurs](https://www.frc.ch/temoigner-denoncer/)) to a computer store in Geneva. Today, I would like to give a small one to [Mémoire Vive](http://www.memoirevive.ch/), a computer store in Lausanne.
+
+On January 14, 2015, I went to drop off my laptop at their store, for a quote, because of a Wi-Fi problem. First bad point: I am told that the quote is not free (90 Swiss francs). What surprises me is not so much that the quote is not free (I can understand the principle), it is that I was not told so when I had contacted them. Could do better in terms of communication, but fine: I should have thought of it.
+
+Second problem: it took Mémoire Vive fifteen days to give me a diagnosis and a quote, after several phone calls from me. A more or less funny anecdote: one of the symptoms I had described to them was that the Wi-Fi connection of my laptop dropped completely beyond five meters from an access point. At one point, they called me to say that everything was fine: the Wi-Fi connection always lasted more than "five minutes" according to their tests...
+
+Third problem: Mémoire Vive took the liberty of testing my hard drive (rather positive, in principle), told me that it had to be replaced, because it was close to the end of its life, and gave me the price of the replacement (not cheap). After getting my laptop back, without any repair, two days ago, I tested my hard drive with several tools. A *[SMART extended self test](https://en.wikipedia.org/wiki/S.M.A.R.T.#Self-tests)* showed absolutely no error. So I asked Mémoire Vive for details, and they simply answered: "We had a smart failed status."<translated/> Not very talkative... New request for details. I am told that the tool used to test the hard drive is a "pro" tool, not commercially available.
+
+A more effective tool? Or a tool that finds problems that do not exist and that benefits repair shops financially?
+
+Without more information, I will give Mémoire Vive the benefit of the doubt. [To err is human](https://fr.wikipedia.org/wiki/Rasoir_d%27Hanlon), after all. But how many people agree to replace/repair parts that still work very well, without asking more questions?

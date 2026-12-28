@@ -1,0 +1,24 @@
+<!-- translation="auto" of="a6d1afbb2b35" -->
+The situation of mobile telephony in Switzerland is not good for the consumer. To simplify, one could say that the choice is between, on one side, good network coverage and high prices (Swisscom) and, on the other, bad network coverage and prices that are barely lower (Orange and Sunrise). It is hard to compare the operators' different offers directly, anyway.
+
+In any case, if you access the Internet with your mobile phone, there are ways to save money, in several cases.
+
+Take SMS at Swisscom, for example. If you have a [NATEL liberty](https://web.archive.org/web/20091125140932/http://www.swisscom.ch/res/mobile/tarife/surfen-telefonieren/index.htm?languageId=fr) subscription, each SMS will cost you 20 centimes. A fortune, in other words. On Android, BlackBerry, iPhone and Nokia, an application called [WhatsApp](http://www.whatsapp.com/) lets you easily send messages to your contacts (who must have installed the same application beforehand). On iPhone, this application costs 1.10 francs. Less than six SMS at Swisscom! Other solutions exist, like [Boxcar](https://web.archive.org/web/20100207181934/http://itunes.apple.com:80/us/app/boxcar/id321493542?) (it can interface with Twitter, Facebook, etc. and their direct message systems). When a message does not need to be read right away, an email will do just as well, of course.
+
+For MMS, Swisscom's rates are just as ridiculous: 50 centimes for an MMS up to 30 KB and 90 centimes for an MMS up to 300 KB. In the worst case, with a NATEL liberty subscription, if you have used up your monthly data quota (100 MB, 250 MB or 1 GB), each additional block of 100 KB will cost you 1 centime. So sending an image up to 30 KB (via WhatsApp, email or something else) will cost you 1 centime (and not 50 centimes). For an image up to 300 KB, you will have to count 3 centimes (and not 90 centimes). Do the math: Swisscom sells its MMS at a price that is at least several dozen or several hundred times higher than Internet data. Something is wrong here...
+
+For phone calls, the situation is a bit more complicated. If you are connected to a Wi-Fi network (at home, for example) and the person you are calling has Skype or a similar VoIP application (fring, iCall, etc.), there is almost no question: you should use the VoIP application (free call) instead of going through Swisscom & Co.
+
+If the person you are calling has a landline phone, then the cost of the call with a NATEL liberty grande or mezzo subscription is 50 centimes per started block of 60 minutes. A price almost as ridiculous as that of SMS and MMS, unless you usually make long calls. Via Skype, [the current price](https://web.archive.org/web/20101125214538/http://www.skype.com:80/intl/en-us/prices/payg-rates/) is 6.8 centimes (connection fee), then 3.3 centimes per started minute. As a result, up to 13 minutes, a call via Skype will be cheaper.
+
+If the person you are calling has a mobile phone on the Swisscom network, in that case, Skype becomes less advantageous (6.8 centimes, then 54.7 centimes per minute, against 50 centimes per hour via Swisscom). In the last case (the person is on the Orange or Sunrise mobile network), Swisscom is also cheaper (10 centimes per block of 12 seconds).
+
+Now let's imagine that you don't have access to a Wi-Fi network, but that you have good access to the 3G network (not a given!) and that you want to call a landline phone. According to [the information I was able to find](https://web.archive.org/web/20100328142832/http://forum.skype.com/index.php?showtopic=32510), a Skype call needs, in the worst case, 70 kbps of bandwidth, so 8750 bytes per second. A block of 100 KB (1 centime at most) will therefore be "consumed" in a little more than 11 seconds. Via Skype, 4 minutes of conversation will therefore cost you 6.8 centimes of connection fee, plus 3.3 centimes per minute x 4 minutes, plus 21 centimes of data (at 1 centime per block of 100 KB), that is 41 centimes. Beyond 4 minutes, Swisscom becomes cheaper again.
+
+(I took the Swisscom plans as a basis here, but I imagine that similar calculations can be made for Orange and Sunrise.)
+
+So it is easier to save on SMS/MMS (hugely overpriced!) than on phone calls, but it is a start. If the hundreds of thousands (millions?) of Swiss smartphone users took advantage of the alternatives available to them (applications, etc.), they could probably save millions of francs per year overall.
+
+**Update (December 3, 2010).** [Kik Messenger](http://www.kik.com/) is another instant messaging application (meant to replace SMS), a free one, similar to WhatsApp and available for Android, BlackBerry and iPhone. Thanks to Miguel for the information!
+
+**Update (January 18, 2011).** I corrected the article to take into account that the connection fee charged by Skype is 6.8 centimes (with VAT) and not 5.9 centimes (without VAT).

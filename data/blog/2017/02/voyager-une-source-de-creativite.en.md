@@ -1,0 +1,34 @@
+<!-- translation="auto" of="6f3c9684d267" -->
+While reading [*The Subtle Art of Not Giving a F*ck*](https://books.google.ch/books/about/The_Subtle_Art_of_Not_Giving_a_F_ck.html?id=yng_CwAAQBAJ), these last few weeks, a recurring idea came back to my mind. [I like to travel](http://olivier.bruchez.name/trips). I am far from having been around the world or even from having set foot on every continent, but I like to go regularly to countries near or far. Now, in his book, Mark Manson talks about his trip around the world (55 countries) as something that brought him a lot, but also, if I understood correctly, as something negative. Visiting one more country, when you have already visited forty or fifty of them, brings less. So there was a certain addictive, collector side to his approach. For him, traveling was also a way to escape something. His responsibilities. It was a way for him to avoid committing. To relationships or to a job.
+
+This reflection made me wonder whether taking several trips a year is not a bad way to spend my time and my money. Do these trips I take really bring me something? Isn't it a kind of compulsion, which consists in wanting to visit as many cities as possible, as many countries as possible? A kind of implicit competition with my colleagues, with [my contacts on Facebook](http://www.newyorker.com/tech/elements/how-facebook-makes-us-unhappy)? Something unhealthy, in other words?
+
+And then, there is this discovery a few months ago of the concept of [effective altruism](https://fr.wikipedia.org/wiki/Altruisme_efficace). Is it really ethical to spend my money to go to the other side of the planet when I could give this money to charities? Or is it rather a way to take care of myself first, to be better able to take care of others afterwards?
+
+From an ecological point of view (which indirectly comes down to an ethical point of view), the question also arises: a flight has an environmental impact that is far from negligible.
+
+Finally, there is the duration of a trip: a few days, a few weeks, then it comes to an end. The photos remain, but the experience itself is over. Isn't it a bad investment?
+
+In short, all these questions regularly come back to my mind, these last few years.
+
+On the other hand, and this is something I notice every time, traveling does me a world of good. I have the impression of seeing things differently. Travel gives a unique perspective on my daily life, my work, my relationships, my habits, etc. A perspective that seems difficult, even impossible, to have when I am not traveling. Sometimes, I even have the impression that my creativity is heightened. That I get ideas more easily while traveling than in normal times.
+
+Is there an explanation for this phenomenon?
+
+There are a few concepts from artificial neural networks that make me think that this positive feeling of renewal caused by the change of scenery of a trip could well have its source in the primordial, basic way neurons behave.
+
+I make a small technical digression here. When you combine [deep learning](https://en.wikipedia.org/wiki/Deep_learning) with [Q-learning](https://en.wikipedia.org/wiki/Q-learning), as a team at [DeepMind](https://en.wikipedia.org/wiki/DeepMind) did to teach a neural network to play Atari games, it is apparently necessary, to help learning, to "replay" "game memories" in a random order. If I understand correctly, this allows the [gradient descent](https://en.wikipedia.org/wiki/Gradient_descent) algorithm to more easily avoid getting stuck in [local optima](https://en.wikipedia.org/wiki/Local_optimum) or running into [*vanishing gradients* problems](https://en.wikipedia.org/wiki/Vanishing_gradient_problem). In other words, presenting too many inputs that are similar to each other to the neural network prevents it from learning efficiently.
+
+So a neural network learns better if you give it inputs that tend to change its state a bit more than usual (larger gradients, etc.).
+
+In yet other words, and I am simplifying: exposing your brain to stimuli that are very different from what it is used to perceiving helps to get it out of "dead ends".
+
+Traveling, seeing something other than your daily life, is therefore a way to "reset" your brain so that it is more receptive to new experiences.
+
+And in fact, it is not even necessary to call on artificial intelligence to understand that comparing your daily life with other cultures, other languages, other people, other landscapes, other climates, etc. lets you see that things you considered normal until then are not necessarily so. And as a result to trigger a reflection, a creative process, etc. And I would say, intuitively, that the more exotic and disorienting the trip is, the stronger this phenomenon is.
+
+Personally, I like to arrive "abruptly" in a totally different country, so that the shock, the "reset", is more effective. From this point of view, the plane, although not very commendable ecologically, is really ideal.
+
+As for the problem of the limited duration of trips, the idea proposed by the video ["How to Travel in your Mind"](https://www.youtube.com/watch?v=j_4FkpUIh_Q), although romantic, is maybe a good lead: we often move on to something else much too quickly, after a trip, but it is always possible to "go back" there, in a way, simply by using our imagination. Or by looking at the photos we bring back from it. No need to fall into nostalgia: the idea is, I imagine, simply to remember that at any moment, there are other places, other countries, other cultures. To, once again, step back from our daily life.
+
+In the end, to refer to another book I read recently, [*Disparaître de soi*](http://olivier.bruchez.name/books#2017-01-01), travel can also be a way to reach what [David Le Breton](https://fr.wikipedia.org/wiki/David_Le_Breton) calls whiteness, namely an approach that consists in losing yourself to better find yourself again: "To keep taking part in the movements of the world, you have to stop engaging in it for a moment."<translated/> In his book, Le Breton describes more or less unhealthy approaches (depression, video games, *[binge drinking](https://en.wikipedia.org/wiki/Binge_drinking)*, [voluntary disappearance](http://fr.wikihow.com/dispara%C3%AEtre-compl%C3%A8tement), [choking games](https://fr.wikipedia.org/wiki/Jeu_de_non-oxyg%C3%A9nation), etc), but the concept can also be much happier: "Writing, reading, creation in general, walking, travel, meditation, etc. are all refuges with less sharp outlines than those we have often walked through in the course of this book. They are places where nobody has to answer to anyone anymore, a happy and joyful suspension of the self, a detour that brings you back to yourself after a few hours or a few days, or more. Deliberate ways to find your vitality, your inner life, the taste for living again."<translated/>

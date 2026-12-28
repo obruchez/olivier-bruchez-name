@@ -1,0 +1,10 @@
+<!-- translation="auto" of="671bb5623a87" -->
+I don't know what happened to me yesterday. It was after 1 pm and I had not eaten anything all day. I suddenly wanted a fondue. An irrepressible craving. Some people know what I am talking about, I am sure. I went to the nearest food store with my girlfriend, who wanted something light (what a good idea!), and so I fell back on an individual portion: a [Gerber "L'Original" fondue, "special" version for the microwave oven](https://web.archive.org/web/20160514092206/https://group.emmi.com/de/produktwelt/productdb/Products/gerber-fondue-2/fondue-gerber-loriginal-200-g-pour-le-four-a-micro-ondes/). Let me say right away that Gerber is a Swiss German brand, that in French the name sounds like a slang word for "to throw up", and that I will not allow myself any dubious pun about it.
+
+In any case, the experience was somewhat frustrating: [my microwave oven did not come out of it unharmed](http://www.flickr.com/photos/bruchez/2304431250/in/datetaken/), [some rewarding parts of the fondue, like the "religieuse" (the crust of cheese at the bottom of the pot), were obviously missing](http://www.flickr.com/photos/bruchez/2304432256/in/datetaken/) and, needless to say, the taste of the thing was rather... worrying... The bad smell in the apartment, on the other hand, was definitely there. All afternoon. I was well punished, I suppose.
+
+This experience vaguely reminded me of the chocolate chewing gum that Stimorol had launched a few years ago. Being rather open-minded, I had also given that product a chance. I had quickly regretted it.
+
+To conclude, you will have understood that I strongly advise against buying and eating microwave "fondues". If you ever feel the urge, pour a bucket of cold water over your head instead. You will feel less stupid. I should mention that I live in Switzerland. I don't know if this abomination is available outside this country and I sincerely hope, for the peace of nations, that it is not.
+
+If you want to share your worst food experiences, feel free to leave a comment on this blog!

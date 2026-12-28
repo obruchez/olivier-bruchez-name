@@ -1,0 +1,22 @@
+<!-- translation="auto" of="f55f2a602f87" -->
+While listening to an [interview with Eric Leeds](http://podcastjuice.net/the-prince-podcast-eric-leeds-interview-part-2/) (Prince's saxophonist in 1984-89, as well as in 1994-96 and 2002-03), I was surprised to hear him say that he "no longer had interest in music":
+
+> *"I've got to to be absolutely honest with you. I no longer have interest in music. I mean, as far as the music that I love, which was basically R&B and jazz. I still listen to some young jazz artists, but I don't seek out new music any longer. Which doesn't mean that if I stumble upon something that I wouldn't enjoy it. It's just that, for me, I've heard it all."*
+
+It's a manner of speaking, I suppose. What it means is that, at 65, he no longer actively tries to discover new musicians and that he considers he has explored the world of music enough. I imagine that he still enjoys playing, though, as well as listening to the musicians and albums he knows and likes.
+
+I must admit that I have some sympathy for this way of thinking, even if I'm not yet at Eric's stage.
+
+First, there is the effect of age: [the music we listen to during our teenage years leaves a particular mark in our brain](http://www.slate.com/articles/health_and_science/science/2014/08/musical_nostalgia_the_psychology_and_neuroscience_for_song_preference_and.html). This is a [cognitive bias](https://fr.wikipedia.org/wiki/Biais_cognitif) that makes us like that music much more than the music we discover later. I suspect that this phenomenon is present, in a more subtle way, throughout our life. As a result, this strongly reduces the potential musical "favorites" from a certain age on.
+
+Then, there is a purely physical, almost mathematical phenomenon: the space of musical possibilities is limited. It's almost sad to say, but, knowing Miles Davis, I have less interest in all these young trumpet players you come across in small festivals, in clubs, etc., even if they are good, even if they are enthusiastic. Many excellent musicians have already "opened the way". After a while, it becomes difficult to innovate, to find a new musical vocabulary, new approaches. Conversely, as long as you haven't come across a Keith Jarrett, it is easier to get enthusiastic about a gifted young pianist.
+
+I know that I inevitably sound a bit jaded, but I'm not saying that there is room for only one guitarist, only one saxophonist, only one rock band, etc. on this planet. I'm simply saying that a John Coltrane makes the task of a new saxophonist more difficult. There isn't infinite room in the world of music. Our ears are too limited for that. It's not a problem of talent. Many people have talent. But, after a while, talent, faced with the genius of some, is not enough.
+
+The phenomenon doesn't apply only to musicians, by the way, but also to musical genres. You can see that we sometimes reach the limits, purely physical, again, of exploration: after [4'33"](https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3) by John Cage, [*noise music*](https://en.wikipedia.org/wiki/Noise_music) ([Merzbow](https://en.wikipedia.org/wiki/Merzbow), etc.), [*black MIDI*](https://en.wikipedia.org/wiki/Black_MIDI), etc., can we really imagine something truly innovative?
+
+Finally, there is our finitude. Yes, I mean death. It's not very cheerful, but our time is limited. It can actually be useful to [represent each week of your life in the form of a table](http://busterbenson.com/) to convince yourself, intuitively, at gut level, that life is short, very short, and that, consequently, our time is precious, too precious to waste it on bad music, bad movies, bad books, bad relationships, etc. Or not necessarily bad, but just average.
+
+In this spirit, and after seeing [*La La Land*](http://www.imdb.com/title/tt3783958/), I felt like seriously diving back into jazz. It's a music that I like and that I know, but not enough, I realized. In 2017, I'm therefore going to discover or rediscover jazz classics: the essentials that I already know, like *Kind of Blue* by Miles Davis, *A Love Supreme* by John Coltrane, *Time Out* by Dave Brubeck or *The Shape of Jazz to Come* by Ornette Coleman, but also the dozens of other albums that I know only by name, but that I never took the time to listen to, and all the others, whose very existence I didn't know about.
+
+Because, unlike Eric Leeds, I haven't heard it all yet.

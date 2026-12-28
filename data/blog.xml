@@ -3,6 +3,7 @@
   <post>
     <date>2026-12-27</date>
     <title>Deuil à retardement</title>
+    <title lang="en" translation="auto" of="739a4465470b">Delayed grief</title>
     <path>2026/12/deuil-a-retardement</path>
     <language>fr</language>
     <ail>0</ail>
@@ -12,6 +13,7 @@
   <post>
     <date>2026-10-22</date>
     <title>Films du moment</title>
+    <title lang="en" translation="auto" of="6e2c09fcfbb7">Movies of the Moment</title>
     <path>2026/10/films-du-moment</path>
     <language>fr</language>
     <label>movies</label>
@@ -22,6 +24,7 @@
   <post>
     <date>2026-01-25</date>
     <title>2025 en chiffres</title>
+    <title lang="en" translation="auto" of="af3a357ba49f">2025 in numbers</title>
     <path>2026/01/2025-en-chiffres</path>
     <language>fr</language>
     <label>year in review</label>
@@ -32,6 +35,7 @@
   <post>
     <date>2025-12-07</date>
     <title>Laisser le cerveau respirer</title>
+    <title lang="en" translation="auto" of="7e9ec55c28a6">Letting the brain breathe</title>
     <path>2025/12/laisser-le-cerveau-respirer</path>
     <language>fr</language>
     <label>health</label>
@@ -42,6 +46,7 @@
   <post>
     <date>2025-10-19</date>
     <title>Comment je me vide la tête depuis plus de 30 ans</title>
+    <title lang="en" translation="auto" of="f7297eaedb4e">How I have been emptying my head for more than 30 years</title>
     <path>2025/10/comment-je-me-vide-la-tete-depuis-plus</path>
     <language>fr</language>
     <label>gtd</label>
@@ -52,6 +57,7 @@
   <post>
     <date>2025-08-31</date>
     <title>Ecrire sur n'importe quoi 2</title>
+    <title lang="en" translation="auto" of="15254e8d097f">Writing about anything 2</title>
     <path>2025/08/ecrire-sur-nimporte-quoi-2</path>
     <language>fr</language>
     <label>writing</label>
@@ -62,6 +68,7 @@
   <post>
     <date>2025-02-22</date>
     <title>Top IMDb : 2 ans plus tard</title>
+    <title lang="en" translation="auto" of="94a2de63ae23">IMDb Top: 2 years later</title>
     <path>2025/02/top-imdb-2-ans-plus-tard</path>
     <language>fr</language>
     <label>movies</label>
@@ -72,6 +79,7 @@
   <post>
     <date>2024-12-31</date>
     <title>Intelligence artificielle générale : sommes-nous prêts ?</title>
+    <title lang="en" translation="auto" of="f3b62d536deb">Artificial general intelligence: are we ready?</title>
     <path>2024/12/intelligence-artificielle-generale</path>
     <language>fr</language>
     <label>ai</label>
@@ -84,6 +92,7 @@
   <post>
     <date>2024-12-29</date>
     <title>Grippe</title>
+    <title lang="en" translation="auto" of="8d40cddb88d4">Flu</title>
     <path>2024/12/grippe</path>
     <language>fr</language>
     <label>health</label>
@@ -94,6 +103,7 @@
   <post>
     <date>2024-12-28</date>
     <title>Ecrire sur n'importe quoi</title>
+    <title lang="en" translation="auto" of="989d0c0eef0f">Writing about anything</title>
     <path>2024/12/ecrire-sur-nimporte-quoi</path>
     <language>fr</language>
     <label>writing</label>
@@ -104,6 +114,7 @@
   <post>
     <date>2022-12-30</date>
     <title>4 mois sans me tenir au courant de l'actualité</title>
+    <title lang="en" translation="auto" of="c80b0f86e307">4 months without keeping up with the news</title>
     <path>2022/12/4-mois-sans-me-tenir-au-courant-de</path>
     <language>fr</language>
     <label>health</label>
@@ -114,6 +125,7 @@
   <post>
     <date>2022-05-28</date>
     <title>Un mois sans alcool et caféine</title>
+    <title lang="en" translation="auto" of="8b22adc85730">A month without alcohol and caffeine</title>
     <path>2022/05/un-mois-sans-alcool-et-cafeine</path>
     <language>fr</language>
     <label>health</label>
@@ -124,6 +136,7 @@
   <post>
     <date>2022-03-08</date>
     <title>Premier café après un mois</title>
+    <title lang="en" translation="auto" of="5015c2c56b1f">First coffee after a month</title>
     <path>2022/03/premier-cafe-apres-un-mois</path>
     <language>fr</language>
     <label>health</label>
@@ -134,6 +147,7 @@
   <post>
     <date>2022-02-22</date>
     <title>Point méditation : 2022</title>
+    <title lang="en" translation="auto" of="0dde33f61b1c">Meditation update: 2022</title>
     <path>2022/02/point-meditation-2022</path>
     <language>fr</language>
     <label>meditation</label>
@@ -144,6 +158,7 @@
   <post>
     <date>2021-06-14</date>
     <title>Faire des Zoom en marchant</title>
+    <title lang="en" translation="auto" of="302b7301a6f5">Doing Zoom calls while walking</title>
     <path>2021/06/faire-des-zoom-en-marchant</path>
     <language>fr</language>
     <label>technology</label>
@@ -154,6 +169,7 @@
   <post>
     <date>2021-05-05</date>
     <title>The Softy</title>
+    <title lang="en" translation="auto" of="62dbaee69b53">The Softy</title>
     <path>2021/05/the-softy</path>
     <language>fr</language>
     <label>vegetarianism</label>
@@ -164,6 +180,7 @@
   <post>
     <date>2020-12-17</date>
     <title>La méditation rétrospective</title>
+    <title lang="en" translation="auto" of="d11bf6f850aa">Retrospective meditation</title>
     <path>2020/12/la-meditation-retrospective</path>
     <language>fr</language>
     <label>meditation</label>
@@ -174,6 +191,7 @@
   <post>
     <date>2020-06-27</date>
     <title>A Guide to the Good Life: my notes</title>
+    <title lang="fr" translation="auto" of="df1c544511d2">A Guide to the Good Life : mes notes</title>
     <path>2020/06/a-guide-to-good-life-my-notes</path>
     <language>en</language>
     <label>books</label>
@@ -185,6 +203,7 @@
   <post>
     <date>2020-05-03</date>
     <title>COVID-19 : le point après sept semaines de semi-confinement</title>
+    <title lang="en" translation="auto" of="b221cbaa6ab8">COVID-19: an update after seven weeks of semi-lockdown</title>
     <path>2020/05/covid-19-le-point-apres-sept-semaines</path>
     <language>fr</language>
     <label>covid</label>
@@ -195,6 +214,7 @@
   <post>
     <date>2020-04-22</date>
     <title>Partager ses voyages</title>
+    <title lang="en" translation="auto" of="a3056e493865">Sharing your travels</title>
     <path>2020/04/partager-ses-voyages</path>
     <language>fr</language>
     <label>podcasts</label>
@@ -206,6 +226,7 @@
   <post>
     <date>2020-04-04</date>
     <title>De l'inutilité de l'armée suisse</title>
+    <title lang="en" translation="auto" of="5f112f1e8b53">On the uselessness of the Swiss army</title>
     <path>2020/04/de-linutilite-de-larmee-suisse</path>
     <language>fr</language>
     <label>politics</label>
@@ -217,6 +238,7 @@
   <post>
     <date>2020-03-29</date>
     <title>COVID-19 : le point après deux semaines de travail à domicile</title>
+    <title lang="en" translation="auto" of="a2a53e3523b1">COVID-19: where things stand after two weeks of working from home</title>
     <path>2020/03/covid-19-le-point-apres-deux-semaines</path>
     <language>fr</language>
     <label>covid</label>
@@ -227,6 +249,7 @@
   <post>
     <date>2020-03-22</date>
     <title>Point méditation : début 2020</title>
+    <title lang="en" translation="auto" of="d42f77618b0c">Meditation update: early 2020</title>
     <path>2020/03/point-meditation-debut-2020</path>
     <language>fr</language>
     <label>meditation</label>
@@ -237,6 +260,7 @@
   <post>
     <date>2020-02-28</date>
     <title>Les podcasts que j'écoute (encore)</title>
+    <title lang="en" translation="auto" of="290028f334e9">The Podcasts I (Still) Listen To</title>
     <path>2020/02/les-podcasts-que-jecoute-encore</path>
     <language>fr</language>
     <label>podcasts</label>
@@ -247,6 +271,7 @@
   <post>
     <date>2020-02-17</date>
     <title>Ecrire plus librement</title>
+    <title lang="en" translation="auto" of="77d5e9009e23">Writing more freely</title>
     <path>2020/02/ecrire-plus-librement</path>
     <language>fr</language>
     <label>writing</label>
@@ -257,6 +282,7 @@
   <post>
     <date>2020-02-03</date>
     <title>Learning How to Learn: my notes</title>
+    <title lang="fr" translation="auto" of="efec47e5c5a8">Learning How to Learn : mes notes</title>
     <path>2020/02/learning-how-to-learn-my-notes</path>
     <language>en</language>
     <label>education</label>
@@ -266,6 +292,7 @@
   <post>
     <date>2020-01-18</date>
     <title>Le streaming va-t-il tuer la musique ?</title>
+    <title lang="en" translation="auto" of="4b31c8780468">Will streaming kill music?</title>
     <path>2020/01/le-streaming-va-t-il-tuer-la-musique</path>
     <language>fr</language>
     <label>music</label>
@@ -276,6 +303,7 @@
   <post>
     <date>2020-01-12</date>
     <title>Lire plus de fiction II</title>
+    <title lang="en" translation="auto" of="82ca145a6c38">Reading More Fiction II</title>
     <path>2020/01/lire-plus-de-fiction-ii</path>
     <language>fr</language>
     <label>books</label>
@@ -286,6 +314,7 @@
   <post>
     <date>2019-12-28</date>
     <title>Lire plus de fiction</title>
+    <title lang="en" translation="auto" of="09c2f03fe1f4">Reading more fiction</title>
     <path>2019/12/lire-plus-de-fiction</path>
     <language>fr</language>
     <label>books</label>
@@ -296,6 +325,7 @@
   <post>
     <date>2019-12-14</date>
     <title>Getting Things Done (GTD) : point 2019</title>
+    <title lang="en" translation="auto" of="bd37dd0230e4">Getting Things Done (GTD): 2019 update</title>
     <path>2019/12/getting-things-done-gtd-point-2019</path>
     <language>fr</language>
     <label>gtd</label>
@@ -306,6 +336,7 @@
   <post>
     <date>2019-11-30</date>
     <title>Top IMDb</title>
+    <title lang="en" translation="auto" of="30f99e853871">IMDb Top</title>
     <path>2019/11/top-imdb</path>
     <language>fr</language>
     <label>movies</label>
@@ -316,6 +347,7 @@
   <post>
     <date>2019-11-22</date>
     <title>Mr. Robot</title>
+    <title lang="en" translation="auto" of="1a252835aac5">Mr. Robot</title>
     <path>2019/11/mr-robot</path>
     <language>fr</language>
     <label>tv shows</label>
@@ -326,6 +358,7 @@
   <post>
     <date>2019-10-03</date>
     <title>Cap Nord</title>
+    <title lang="en" translation="auto" of="9bbd1c900181">North Cape</title>
     <path>2019/10/cap-nord</path>
     <language>fr</language>
     <label>trip</label>
@@ -336,6 +369,7 @@
   <post>
     <date>2019-03-31</date>
     <title>Point méditation : début 2019</title>
+    <title lang="en" translation="auto" of="55962b2c09b0">Meditation update: early 2019</title>
     <path>2019/03/point-meditation-debut-2019</path>
     <language>fr</language>
     <label>meditation</label>
@@ -346,6 +380,7 @@
   <post>
     <date>2019-01-24</date>
     <title>2018 en chiffres</title>
+    <title lang="en" translation="auto" of="93311c9c0a50">2018 in numbers</title>
     <path>2019/01/2018-en-chiffres</path>
     <language>fr</language>
     <label>year in review</label>
@@ -356,6 +391,7 @@
   <post>
     <date>2018-11-24</date>
     <title>Retraite Vipassana : après</title>
+    <title lang="en" translation="auto" of="84669f894d45">Vipassana retreat: after</title>
     <path>2018/11/retraite-vipassana-apres</path>
     <language>fr</language>
     <label>meditation</label>
@@ -366,6 +402,7 @@
   <post>
     <date>2018-10-17</date>
     <title>Cheapest vegan omega-3 supplements on the market</title>
+    <title lang="fr" translation="auto" of="5ddf7c78465e">Les compléments d'oméga-3 végans les moins chers du marché</title>
     <path>2018/10/cheapest-vegan-omega-3-supplements-on</path>
     <language>en</language>
     <label>health</label>
@@ -377,6 +414,7 @@
   <post>
     <date>2018-08-22</date>
     <title>Retraite Vipassana : avant</title>
+    <title lang="en" translation="auto" of="37d0ada96e3a">Vipassana retreat: before</title>
     <path>2018/08/retraite-vipassana-avant</path>
     <language>fr</language>
     <label>meditation</label>
@@ -387,6 +425,7 @@
   <post>
     <date>2018-04-25</date>
     <title>LASIK + 13 : retour aux lunettes</title>
+    <title lang="en" translation="auto" of="ef0eb40e3def">LASIK + 13: back to glasses</title>
     <path>2018/04/lasik-13-retour-aux-lunettes</path>
     <language>fr</language>
     <label>health</label>
@@ -397,6 +436,7 @@
   <post>
     <date>2018-04-13</date>
     <title>La vie est trop courte, mais de combien exactement ?</title>
+    <title lang="en" translation="auto" of="613d16fe1cc9">Life is too short, but by how much exactly?</title>
     <path>2018/04/la-vie-est-trop-courte-mais-de-combien</path>
     <language>fr</language>
     <label>books</label>
@@ -410,6 +450,7 @@
   <post>
     <date>2018-04-01</date>
     <title>Point Facebook</title>
+    <title lang="en" translation="auto" of="a9ec11678358">Facebook update</title>
     <path>2018/04/point-facebook</path>
     <language>fr</language>
     <label>facebook</label>
@@ -420,6 +461,7 @@
   <post>
     <date>2018-02-28</date>
     <title>"That's it"</title>
+    <title lang="en" translation="auto" of="68b9357e761b">"That's it"</title>
     <path>2018/02/thats-it</path>
     <language>fr</language>
     <label>music</label>
@@ -430,6 +472,7 @@
   <post>
     <date>2018-01-24</date>
     <title>2017 en chiffres</title>
+    <title lang="en" translation="auto" of="b85f5161179a">2017 in numbers</title>
     <path>2018/01/2017-en-chiffres</path>
     <language>fr</language>
     <label>year in review</label>
@@ -440,6 +483,7 @@
   <post>
     <date>2017-12-21</date>
     <title>Having fun with the IMDb dataset files</title>
+    <title lang="fr" translation="auto" of="19491e69a74e">S'amuser avec les fichiers de données d'IMDb</title>
     <path>2017/12/having-fun-with-imdb-dataset-files</path>
     <language>en</language>
     <label>movies</label>
@@ -450,6 +494,7 @@
   <post>
     <date>2017-12-06</date>
     <title>L'œuvre et l'artiste #MeToo</title>
+    <title lang="en" translation="auto" of="3e53fe9b51ba">The Work and the Artist #MeToo</title>
     <path>2017/12/luvre-et-lartiste-metoo</path>
     <language>fr</language>
     <label>ethics</label>
@@ -460,6 +505,7 @@
   <post>
     <date>2017-11-10</date>
     <title>Mon plan pour résister à la canicule</title>
+    <title lang="en" translation="auto" of="c63f95af5afc">My plan to withstand the heat wave</title>
     <path>2017/11/mon-plan-pour-resister-la-canicule</path>
     <language>fr</language>
     <label>health</label>
@@ -470,6 +516,7 @@
   <post>
     <date>2017-10-26</date>
     <title>Plus de deux ans sans Facebook</title>
+    <title lang="en" translation="auto" of="e3edcc25861a">More than two years without Facebook</title>
     <path>2017/10/plus-de-deux-ans-sans-facebook</path>
     <language>fr</language>
     <label>facebook</label>
@@ -480,6 +527,7 @@
   <post>
     <date>2017-09-10</date>
     <title>Les podcasts et la crise de la quarantaine</title>
+    <title lang="en" translation="auto" of="0dcc0eff2839">Podcasts and the midlife crisis</title>
     <path>2017/09/les-podcasts-et-la-crise-de-la</path>
     <language>fr</language>
     <label>mortality</label>
@@ -491,6 +539,7 @@
   <post>
     <date>2017-05-17</date>
     <title>Confort et Bois / Centre Romand de la Literie / Idealit : notre mauvaise expérience</title>
+    <title lang="en" translation="auto" of="ee497bb61b6e">Confort et Bois / Centre Romand de la Literie / Idealit: our bad experience</title>
     <path>2017/05/confort-et-bois-centre-romand-de-la</path>
     <language>fr</language>
     <label>consumer rights</label>
@@ -501,6 +550,7 @@
   <post>
     <date>2017-05-14</date>
     <title>Just asking questions</title>
+    <title lang="en" translation="auto" of="2aac1ea5096c">Just asking questions</title>
     <path>2017/05/just-asking-questions</path>
     <language>fr</language>
     <label>science</label>
@@ -512,6 +562,7 @@
   <post>
     <date>2017-04-05</date>
     <title>Premiers pas dans la domotique</title>
+    <title lang="en" translation="auto" of="f8a36e8e3724">First Steps in Home Automation</title>
     <path>2017/04/premiers-pas-dans-la-domotique</path>
     <language>fr</language>
     <label>technology</label>
@@ -522,6 +573,7 @@
   <post>
     <date>2017-03-07</date>
     <title>I've heard it all</title>
+    <title lang="en" translation="auto" of="f55f2a602f87">I've heard it all</title>
     <path>2017/03/ive-heard-it-all</path>
     <language>fr</language>
     <label>music</label>
@@ -532,6 +584,7 @@
   <post>
     <date>2017-02-18</date>
     <title>Voyager : une source de créativité ?</title>
+    <title lang="en" translation="auto" of="6f3c9684d267">Traveling: a source of creativity?</title>
     <path>2017/02/voyager-une-source-de-creativite</path>
     <language>fr</language>
     <label>trip</label>
@@ -542,6 +595,7 @@
   <post>
     <date>2017-01-22</date>
     <title>2016 en chiffres</title>
+    <title lang="en" translation="auto" of="222f196c3c0e">2016 in numbers</title>
     <path>2017/01/2016-en-chiffres</path>
     <language>fr</language>
     <label>year in review</label>
@@ -552,6 +606,7 @@
   <post>
     <date>2016-12-20</date>
     <title>Troublant Bernard Stiegler...</title>
+    <title lang="en" translation="auto" of="93a3a5d51a87">Bernard Stiegler, puzzling...</title>
     <path>2016/12/troublant-bernard-stiegler</path>
     <language>fr</language>
     <label>ai</label>
@@ -562,6 +617,7 @@
   <post>
     <date>2016-11-29</date>
     <title>Végétarisme/véganisme : vers une démarche efficace</title>
+    <title lang="en" translation="auto" of="576e6ef914a8">Vegetarianism/veganism: toward an effective approach</title>
     <path>2016/11/vegetarismeveganisme-vers-une-demarche</path>
     <language>fr</language>
     <label>vegetarianism</label>
@@ -572,6 +628,7 @@
   <post>
     <date>2016-10-25</date>
     <title>L'écriture spontanée : une alternative à la méditation ?</title>
+    <title lang="en" translation="auto" of="399172a6ac3b">Free writing: an alternative to meditation?</title>
     <path>2016/10/lecriture-spontanee-une-alternative-la</path>
     <language>fr</language>
     <label>meditation</label>
@@ -583,6 +640,7 @@
   <post>
     <date>2016-10-05</date>
     <title>Le purisme végétarien</title>
+    <title lang="en" translation="auto" of="84ae3d3cc203">Vegetarian purism</title>
     <path>2016/10/le-purisme-vegetarien</path>
     <language>fr</language>
     <label>vegetarianism</label>
@@ -593,6 +651,7 @@
   <post>
     <date>2016-09-20</date>
     <title>10 ans</title>
+    <title lang="en" translation="auto" of="acc4bc6dd400">10 years</title>
     <path>2016/09/10-ans</path>
     <language>fr</language>
     <label>ai</label>
@@ -605,6 +664,7 @@
   <post>
     <date>2016-08-30</date>
     <title>Le paysan qui tue ses bœufs les yeux dans les yeux</title>
+    <title lang="en" translation="auto" of="202bed3f9743">The farmer who kills his oxen while looking them in the eyes</title>
     <path>2016/08/le-paysan-qui-tue-ses-bufs-les-yeux</path>
     <language>fr</language>
     <label>vegetarianism</label>
@@ -615,6 +675,7 @@
   <post>
     <date>2016-07-04</date>
     <title>Daniel Dennett, les philosophes et les scientifiques</title>
+    <title lang="en" translation="auto" of="84fed59f5223">Daniel Dennett, philosophers and scientists</title>
     <path>2016/07/daniel-dennett-les-philosophes-et-les</path>
     <language>fr</language>
     <label>free will</label>
@@ -626,6 +687,7 @@
   <post>
     <date>2016-06-26</date>
     <title>Travail, intelligence artificielle et revenu de base inconditionnel (RBI)</title>
+    <title lang="en" translation="auto" of="8e4fbf1bfa61">Work, artificial intelligence and unconditional basic income (UBI)</title>
     <path>2016/06/travail-intelligence-artificielle-et</path>
     <language>fr</language>
     <label>ai</label>
@@ -637,6 +699,7 @@
   <post>
     <date>2016-05-28</date>
     <title>La technologie comme solution au bruit routier</title>
+    <title lang="en" translation="auto" of="e83d5aa220b5">Technology as a solution to road noise</title>
     <path>2016/05/la-technologie-comme-solution-au-bruit</path>
     <language>fr</language>
     <label>technology</label>
@@ -647,6 +710,7 @@
   <post>
     <date>2016-05-14</date>
     <title>Three days in Copenhagen</title>
+    <title lang="fr" translation="auto" of="b94048b33595">Trois jours à Copenhague</title>
     <path>2016/05/three-days-in-copenhagen</path>
     <language>en</language>
     <label>trip</label>
@@ -657,6 +721,7 @@
   <post>
     <date>2016-04-29</date>
     <title>Le deuil</title>
+    <title lang="en" translation="auto" of="3c6f630b4e42">Grief</title>
     <path>2016/04/le-deuil</path>
     <language>fr</language>
     <label>mortality</label>
@@ -669,6 +734,7 @@
   <post>
     <date>2016-04-25</date>
     <title>Sometimes It Snows In April : une playlist hommage à Prince</title>
+    <title lang="en" translation="auto" of="43630d75791a">Sometimes It Snows In April: a Prince tribute playlist</title>
     <path>2016/04/sometimes-it-snows-in-april-une</path>
     <language>fr</language>
     <label>music</label>
@@ -680,6 +746,7 @@
   <post>
     <date>2016-04-05</date>
     <title>Viande artificielle et éthique : ma position en résumé</title>
+    <title lang="en" translation="auto" of="f4001e4c7906">Artificial meat and ethics: my position in short</title>
     <path>2016/04/viande-artificielle-et-ethique-ma</path>
     <language>fr</language>
     <label>ethics</label>
@@ -692,6 +759,7 @@
   <post>
     <date>2016-03-29</date>
     <title>Un superordinateur dans ma poche</title>
+    <title lang="en" translation="auto" of="fb8f585e1da2">A supercomputer in my pocket</title>
     <path>2016/03/un-superordinateur-dans-ma-poche</path>
     <language>fr</language>
     <label>technology</label>
@@ -702,6 +770,7 @@
   <post>
     <date>2016-03-07</date>
     <title>Elon Musk on education</title>
+    <title lang="fr" translation="auto" of="312871d93769">Elon Musk et l'éducation</title>
     <path>2016/03/elon-musk-on-education</path>
     <language>en</language>
     <label>education</label>
@@ -712,6 +781,7 @@
   <post>
     <date>2016-02-21</date>
     <title>Milan Kundera et la modernité</title>
+    <title lang="en" translation="auto" of="f3a6bb8aecb6">Milan Kundera and modernity</title>
     <path>2016/02/milan-kundera-et-la-modernite</path>
     <language>fr</language>
     <label>books</label>
@@ -722,6 +792,7 @@
   <post>
     <date>2016-02-02</date>
     <title>Point méditation : trois ans de pratique</title>
+    <title lang="en" translation="auto" of="a5db09b35a27">Meditation update: three years of practice</title>
     <path>2016/02/point-meditation-trois-ans-de-pratique</path>
     <language>fr</language>
     <label>meditation</label>
@@ -732,6 +803,7 @@
   <post>
     <date>2016-01-23</date>
     <title>2015 en chiffres</title>
+    <title lang="en" translation="auto" of="d81ace1e9742">2015 in numbers</title>
     <path>2016/01/2015-en-chiffres</path>
     <language>fr</language>
     <label>year in review</label>
@@ -742,6 +814,7 @@
   <post>
     <date>2015-12-31</date>
     <title>L'esprit de Noël</title>
+    <title lang="en" translation="auto" of="786360d479b8">The Christmas spirit</title>
     <path>2015/12/lesprit-de-noel</path>
     <language>fr</language>
     <label>atheism</label>
@@ -753,6 +826,7 @@
   <post>
     <date>2015-12-15</date>
     <title>La sensibilité électromagnétique : phénomène réel ou pseudo-science ?</title>
+    <title lang="en" translation="auto" of="0772920d2b30">Electromagnetic sensitivity: real phenomenon or pseudoscience?</title>
     <path>2015/12/la-sensibilite-electromagnetique</path>
     <language>fr</language>
     <label>science</label>
@@ -764,6 +838,7 @@
   <post>
     <date>2015-11-10</date>
     <title>Getting Things Done (GTD) : mon système actuel</title>
+    <title lang="en" translation="auto" of="89d399d4a1ce">Getting Things Done (GTD): my current system</title>
     <path>2015/11/getting-things-done-gtd-mon-systeme</path>
     <language>fr</language>
     <label>gtd</label>
@@ -774,6 +849,7 @@
   <post>
     <date>2015-10-16</date>
     <title>LASIK : 10 ans après</title>
+    <title lang="en" translation="auto" of="dae3f30a54a3">LASIK: 10 years later</title>
     <path>2015/10/lasik-10-ans-apres</path>
     <language>fr</language>
     <label>health</label>
@@ -784,6 +860,7 @@
   <post>
     <date>2015-10-07</date>
     <title>Smart democracy</title>
+    <title lang="en" translation="auto" of="41ac444940d7">Smart democracy</title>
     <path>2015/10/smart-democracy</path>
     <language>fr</language>
     <label>politics</label>
@@ -794,6 +871,7 @@
   <post>
     <date>2015-09-30</date>
     <title>Souffrances bovines et esclavagisme</title>
+    <title lang="en" translation="auto" of="9ccb2b322749">Bovine Suffering and Slavery</title>
     <path>2015/09/souffrances-bovines-et-esclavagisme</path>
     <language>fr</language>
     <label>ethics</label>
@@ -805,6 +883,7 @@
   <post>
     <date>2015-09-27</date>
     <title>Ma rencontre avec Prince</title>
+    <title lang="en" translation="auto" of="890a879323f9">My encounter with Prince</title>
     <path>2015/09/ma-rencontre-avec-prince</path>
     <language>fr</language>
     <label>meditation</label>
@@ -817,6 +896,7 @@
   <post>
     <date>2015-09-12</date>
     <title>Rencontre avec Matthieu Ricard</title>
+    <title lang="en" translation="auto" of="9bd516c62be8">Meeting Matthieu Ricard</title>
     <path>2015/09/rencontre-avec-matthieu-ricard</path>
     <language>fr</language>
     <label>meditation</label>
@@ -828,6 +908,7 @@
   <post>
     <date>2015-06-30</date>
     <title>Les livres et la fuite du temps</title>
+    <title lang="en" translation="auto" of="6d8f7da71174">Books and the passing of time</title>
     <path>2015/06/les-livres-et-la-fuite-du-temps</path>
     <language>fr</language>
     <label>books</label>
@@ -839,6 +920,7 @@
   <post>
     <date>2015-03-29</date>
     <title>Vivre à l'hôtel et le minimalisme : 14 semaines plus tard</title>
+    <title lang="en" translation="auto" of="7f30b0b5cf0d">Living in a hotel and minimalism: 14 weeks later</title>
     <path>2015/03/vivre-lhotel-et-le-minimalisme-14</path>
     <language>fr</language>
     <label>minimalism</label>
@@ -849,6 +931,7 @@
   <post>
     <date>2015-02-01</date>
     <title>Mémoire Vive (Lausanne) : incitation à des réparations inutiles ?</title>
+    <title lang="en" translation="auto" of="06777e316448">Mémoire Vive (Lausanne): pushing customers toward unnecessary repairs?</title>
     <path>2015/02/memoire-vive-lausanne-incitation-des</path>
     <language>fr</language>
     <label>consumer rights</label>
@@ -860,6 +943,7 @@
   <post>
     <date>2015-01-03</date>
     <title>2014 en chiffres</title>
+    <title lang="en" translation="auto" of="8ec2f9535fd2">2014 in numbers</title>
     <path>2015/01/2014-en-chiffres</path>
     <language>fr</language>
     <label>year in review</label>
@@ -870,6 +954,7 @@
   <post>
     <date>2014-12-29</date>
     <title>Ma vision du monde 2.0</title>
+    <title lang="en" translation="auto" of="7c568e5e949a">My worldview 2.0</title>
     <path>2014/12/ma-vision-du-monde-20</path>
     <language>fr</language>
     <label>philosophy</label>
@@ -880,6 +965,7 @@
   <post>
     <date>2014-11-22</date>
     <title>La burka est un vêtement comme les autres</title>
+    <title lang="en" translation="auto" of="5128b7ef24a1">The burka is a garment like any other</title>
     <path>2014/11/la-burka-est-un-vetement-comme-les</path>
     <language>fr</language>
     <label>politics</label>
@@ -891,6 +977,7 @@
   <post>
     <date>2014-11-04</date>
     <title>Vivre à l'hôtel et le minimalisme</title>
+    <title lang="en" translation="auto" of="8c1d17038b40">Living in a Hotel and Minimalism</title>
     <path>2014/11/vivre-lhotel-et-le-minimalisme</path>
     <language>fr</language>
     <label>minimalism</label>
@@ -901,6 +988,7 @@
   <post>
     <date>2014-10-21</date>
     <title>Waking Up</title>
+    <title lang="en" translation="auto" of="8d3cbc45b4d7">Waking Up</title>
     <path>2014/10/waking-up</path>
     <language>fr</language>
     <label>atheism</label>
@@ -913,6 +1001,7 @@
   <post>
     <date>2014-06-29</date>
     <title>Point lecture (premier semestre 2014)</title>
+    <title lang="en" translation="auto" of="8d194f7cf9a4">Reading update (first half of 2014)</title>
     <path>2014/06/point-lecture-premier-semestre-2014</path>
     <language>fr</language>
     <label>books</label>
@@ -923,6 +1012,7 @@
   <post>
     <date>2014-06-25</date>
     <title>Déménagement, dématérialisation et décroissance</title>
+    <title lang="en" translation="auto" of="a0b04844018f">Moving, dematerialization and degrowth</title>
     <path>2014/06/demenagement-dematerialisation-et</path>
     <language>fr</language>
     <label>books</label>
@@ -936,6 +1026,7 @@
   <post>
     <date>2014-02-24</date>
     <title>Un pas vers le végétalisme / véganisme</title>
+    <title lang="en" translation="auto" of="5925dc03af45">A Step Toward Veganism</title>
     <path>2014/02/un-pas-vers-le-vegetalisme-veganisme</path>
     <language>fr</language>
     <label>vegetarianism</label>
@@ -946,6 +1037,7 @@
   <post>
     <date>2014-01-11</date>
     <title>2013 en chiffres</title>
+    <title lang="en" translation="auto" of="4e4d1a9b42d6">2013 in numbers</title>
     <path>2014/01/2013-en-chiffres</path>
     <language>fr</language>
     <label>year in review</label>
@@ -956,6 +1048,7 @@
   <post>
     <date>2014-01-04</date>
     <title>Mes lectures de 2013</title>
+    <title lang="en" translation="auto" of="66a94a69f893">My reading in 2013</title>
     <path>2014/01/mes-lectures-de-2013</path>
     <language>fr</language>
     <label>books</label>
@@ -966,6 +1059,7 @@
   <post>
     <date>2013-12-30</date>
     <title>Ce que je crois</title>
+    <title lang="en" translation="auto" of="ca30ff6f9a3b">What I Believe</title>
     <path>2013/12/ce-que-je-crois</path>
     <language>fr</language>
     <label>philosophy</label>
@@ -976,6 +1070,7 @@
   <post>
     <date>2013-12-25</date>
     <title>Sony, Prince et la madeleine de Proust</title>
+    <title lang="en" translation="auto" of="7f6908b6ae5e">Sony, Prince and Proust's madeleine</title>
     <path>2013/12/sony-prince-et-la-madeleine-de-proust</path>
     <language>fr</language>
     <label>music</label>
@@ -987,6 +1082,7 @@
   <post>
     <date>2013-12-05</date>
     <title>Rituel matinal : 30 jours plus tard</title>
+    <title lang="en" translation="auto" of="1657d319e160">Morning ritual: 30 days later</title>
     <path>2013/12/rituel-matinal-30-jours-plus-tard</path>
     <language>fr</language>
     <label>meditation</label>
@@ -997,6 +1093,7 @@
   <post>
     <date>2013-11-24</date>
     <title>Choosing a definition of free will</title>
+    <title lang="fr" translation="auto" of="b1907fa37f3a">Choisir une définition du libre arbitre</title>
     <path>2013/11/choosing-definition-of-free-will</path>
     <language>en</language>
     <label>free will</label>
@@ -1008,6 +1105,7 @@
   <post>
     <date>2013-11-05</date>
     <title>Rituel matinal</title>
+    <title lang="en" translation="auto" of="ad4cafe5ba30">Morning ritual</title>
     <path>2013/11/rituel-matinal</path>
     <language>fr</language>
     <label>meditation</label>
@@ -1018,6 +1116,7 @@
   <post>
     <date>2013-10-04</date>
     <title>Viande artificielle, végétarisme et éthique</title>
+    <title lang="en" translation="auto" of="41b3e4cc6e0e">Artificial meat, vegetarianism and ethics</title>
     <path>2013/10/viande-artificielle-vegetarisme-et</path>
     <language>fr</language>
     <label>vegetarianism</label>
@@ -1028,6 +1127,7 @@
   <post>
     <date>2013-09-29</date>
     <title>De la difficulté de méditer</title>
+    <title lang="en" translation="auto" of="e49cca04c7db">On the difficulty of meditating</title>
     <path>2013/09/de-la-difficulte-de-mediter</path>
     <language>fr</language>
     <label>meditation</label>
@@ -1038,6 +1138,7 @@
   <post>
     <date>2013-08-26</date>
     <title>Selected quotes from "A Universe from Nothing"</title>
+    <title lang="fr" translation="auto" of="1a03928aca10">Citations choisies de "A Universe from Nothing"</title>
     <path>2013/08/selected-quotes-from-universe-from</path>
     <language>en</language>
     <label>books</label>
@@ -1048,6 +1149,7 @@
   <post>
     <date>2013-06-16</date>
     <title>Selected quotes from books I've read in 2011-2013</title>
+    <title lang="fr" translation="auto" of="1cea68e3ef58">Citations choisies de livres que j'ai lus en 2011-2013</title>
     <path>2013/06/selected-quotes-from-books-ive-read-in</path>
     <language>en</language>
     <label>books</label>
@@ -1057,6 +1159,7 @@
   <post>
     <date>2013-04-28</date>
     <title>Our trip to Mexico (2010)</title>
+    <title lang="fr" translation="auto" of="ce3efd8998ff">Notre voyage au Mexique (2010)</title>
     <path>2013/04/our-trip-to-mexico-2010</path>
     <language>en</language>
     <label>trip</label>
@@ -1067,6 +1170,7 @@
   <post>
     <date>2013-01-14</date>
     <title>2012 en chiffres</title>
+    <title lang="en" translation="auto" of="d3f46a6b9da9">2012 in numbers</title>
     <path>2013/01/2012-en-chiffres</path>
     <language>fr</language>
     <label>year in review</label>
@@ -1077,6 +1181,7 @@
   <post>
     <date>2012-11-29</date>
     <title>Miles Davis' "Tutu" 2002 remix (DVD-Audio)</title>
+    <title lang="fr" translation="auto" of="f4d7a574a68d">Le remix 2002 de "Tutu" de Miles Davis (DVD-Audio)</title>
     <path>2012/11/miles-davis-tutu-2002-remix-dvd-audio</path>
     <language>en</language>
     <label>music</label>
@@ -1087,8 +1192,9 @@
   <post>
     <date>2012-09-30</date>
     <title>Journée du blasphème</title>
+    <title lang="en" translation="auto" of="8c05826f3203">Blasphemy Day</title>
     <path>2012/09/journee-du-blaspheme</path>
-    <language>en</language>
+    <language>fr</language>
     <label>atheism</label>
     <label>religion</label>
     <original>https://bruchez.blogspot.com/2012/09/journee-du-blaspheme.html</original>
@@ -1098,6 +1204,7 @@
   <post>
     <date>2012-09-30</date>
     <title>Nous ne sommes pas si intelligents</title>
+    <title lang="en" translation="auto" of="f1ef17a34337">We Are Not So Smart</title>
     <path>2012/09/nous-ne-sommes-pas-si-intelligents</path>
     <language>fr</language>
     <label>books</label>
@@ -1109,6 +1216,7 @@
   <post>
     <date>2012-09-30</date>
     <title>You are not so smart</title>
+    <title lang="fr" translation="auto" of="554c32a23000">You are not so smart</title>
     <path>2012/09/you-are-not-so-smart</path>
     <language>en</language>
     <label>books</label>
@@ -1120,6 +1228,7 @@
   <post>
     <date>2012-09-30</date>
     <title>Militer pour plus de raison</title>
+    <title lang="en" translation="auto" of="b81cc2dd2f75">Campaigning for more reason</title>
     <path>2012/09/militer-pour-plus-de-raison</path>
     <language>fr</language>
     <label>atheism</label>
@@ -1132,6 +1241,7 @@
   <post>
     <date>2012-04-10</date>
     <title>Bad Science: some excerpts</title>
+    <title lang="fr" translation="auto" of="7c5e2d87e091">Bad Science : quelques extraits</title>
     <path>2012/04/bad-science-some-excerpts</path>
     <language>en</language>
     <label>books</label>
@@ -1144,6 +1254,7 @@
   <post>
     <date>2012-04-09</date>
     <title>Bad Science : lutter contre la "mauvaise" science</title>
+    <title lang="en" translation="auto" of="1a5964f5db5f">Bad Science: fighting "bad" science</title>
     <path>2012/04/bad-science-lutter-contre-la-mauvaise</path>
     <language>fr</language>
     <label>books</label>
@@ -1156,6 +1267,7 @@
   <post>
     <date>2012-03-12</date>
     <title>Driverless cars and speech recognition that "work"</title>
+    <title lang="fr" translation="auto" of="ba3b86211b55">Voitures sans conducteur et reconnaissance vocale qui "marchent"</title>
     <path>2012/03/driverless-cars-and-speech-recognition</path>
     <language>en</language>
     <label>ai</label>
@@ -1167,6 +1279,7 @@
   <post>
     <date>2012-03-10</date>
     <title>City Disc et le prix unique du livre</title>
+    <title lang="en" translation="auto" of="ccb15b87752b">City Disc and fixed book prices</title>
     <path>2012/03/city-disc-et-le-prix-unique-du-livre</path>
     <language>fr</language>
     <label>books</label>
@@ -1180,6 +1293,7 @@
   <post>
     <date>2012-02-28</date>
     <title>Le juste milieu</title>
+    <title lang="en" translation="auto" of="7468ace4ee52">The Middle Ground</title>
     <path>2012/02/le-juste-milieu</path>
     <language>fr</language>
     <label>skepticism</label>
@@ -1190,6 +1304,7 @@
   <post>
     <date>2012-02-12</date>
     <title>Metropolis</title>
+    <title lang="en" translation="auto" of="99aeed4fe456">Metropolis</title>
     <path>2012/02/metropolis</path>
     <language>fr</language>
     <label>movies</label>
@@ -1200,6 +1315,7 @@
   <post>
     <date>2011-10-23</date>
     <title>Les médecines alternatives, une nouvelle religion ?</title>
+    <title lang="en" translation="auto" of="4c789fcfaed6">Alternative medicine, a new religion?</title>
     <path>2011/10/les-medecines-alternatives-une-nouvelle</path>
     <language>fr</language>
     <label>atheism</label>
@@ -1212,6 +1328,7 @@
   <post>
     <date>2011-01-17</date>
     <title>fring : encore un moyen de donner moins d'argent à Swisscom</title>
+    <title lang="en" translation="auto" of="d3e7ccf50168">fring: yet another way to give less money to Swisscom</title>
     <path>2011/01/fring-encore-un-moyen-de-donner-moins</path>
     <language>fr</language>
     <label>switzerland</label>
@@ -1223,6 +1340,7 @@
   <post>
     <date>2010-12-02</date>
     <title>Téléphonie mobile : comment donner moins d'argent à Swisscom &amp; Co.</title>
+    <title lang="en" translation="auto" of="a6d1afbb2b35">Mobile telephony: how to give less money to Swisscom &amp; Co.</title>
     <path>2010/12/telephonie-mobile-comment-donner-moins</path>
     <language>fr</language>
     <label>switzerland</label>
@@ -1234,6 +1352,7 @@
   <post>
     <date>2010-11-15</date>
     <title>Streaming music from Squeezebox Server to an iOS device</title>
+    <title lang="fr" translation="auto" of="15bb40a0f887">Diffuser de la musique en streaming depuis Squeezebox Server vers un appareil iOS</title>
     <path>2010/11/streaming-music-from-squeezebox-server</path>
     <language>en</language>
     <label>music</label>
@@ -1245,6 +1364,7 @@
   <post>
     <date>2010-05-29</date>
     <title>How I rescued my corrupted RAID 5 array</title>
+    <title lang="fr" translation="auto" of="5c118c0bd161">Comment j'ai sauvé ma grappe RAID 5 corrompue</title>
     <path>2010/05/how-i-rescued-my-corrupted-raid-5-array</path>
     <language>en</language>
     <label>technology</label>
@@ -1255,6 +1375,7 @@
   <post>
     <date>2010-05-11</date>
     <title>Les végétariens ne mangent pas de poisson</title>
+    <title lang="en" translation="auto" of="2514dd2f26f5">Vegetarians do not eat fish</title>
     <path>2010/05/les-vegetariens-ne-mangent-pas-de</path>
     <language>fr</language>
     <label>vegetarianism</label>
@@ -1265,6 +1386,7 @@
   <post>
     <date>2009-11-08</date>
     <title>Non, l'athéisme n'est pas une religion</title>
+    <title lang="en" translation="auto" of="439750392e20">No, atheism is not a religion</title>
     <path>2009/11/non-latheisme-nest-pas-une-religion</path>
     <language>fr</language>
     <label>atheism</label>
@@ -1276,6 +1398,7 @@
   <post>
     <date>2009-03-04</date>
     <title>Flagrant délit de manipulation</title>
+    <title lang="en" translation="auto" of="7ab1e39fe1c9">Caught in the act of manipulation</title>
     <path>2009/03/flagrant-delit-de-manipulation</path>
     <language>fr</language>
     <label>skepticism</label>
@@ -1286,6 +1409,7 @@
   <post>
     <date>2008-11-01</date>
     <title>"Little Miss Lover" sample in "Tick, Tick, Bang"</title>
+    <title lang="fr" translation="auto" of="1dc6e4a1a519">Sample de "Little Miss Lover" dans "Tick, Tick, Bang"</title>
     <path>2008/11/little-miss-lover-sample-in-tick-tick</path>
     <language>en</language>
     <label>music</label>
@@ -1297,6 +1421,7 @@
   <post>
     <date>2008-09-01</date>
     <title>Rivella Jaune + Ragusa Noir = ?</title>
+    <title lang="en" translation="auto" of="b01332204b34">Rivella Jaune + Ragusa Noir = ?</title>
     <path>2008/09/rivella-jaune-ragusa-noir</path>
     <language>fr</language>
     <label>food</label>
@@ -1308,8 +1433,9 @@
   <post>
     <date>2008-08-17</date>
     <title>How to make a bootable USB key with a Debian installer from Windows</title>
+    <title lang="fr" translation="auto" of="6fdb0ff30003">Comment créer une clé USB bootable avec un installeur Debian depuis Windows</title>
     <path>2008/08/how-to-make-bootable-usb-key-with</path>
-    <language>fr</language>
+    <language>en</language>
     <label>technology</label>
     <original>https://bruchez.blogspot.com/2008/08/how-to-make-bootable-usb-key-with.html</original>
     <id>tag:blogger.com,1999:blog-3497105234617179295.post-725865688966842176</id>
@@ -1318,6 +1444,7 @@
   <post>
     <date>2008-05-13</date>
     <title>Delia Derbyshire and Prince (Jamie Starr's a thief)</title>
+    <title lang="fr" translation="auto" of="e79a9c93a578">Delia Derbyshire et Prince (Jamie Starr's a thief)</title>
     <path>2008/05/delia-derbyshire-and-prince-jamie</path>
     <language>en</language>
     <label>music</label>
@@ -1329,6 +1456,7 @@
   <post>
     <date>2008-04-28</date>
     <title>A user manual for my life</title>
+    <title lang="fr" translation="auto" of="b4c7f288e664">Un mode d'emploi pour ma vie</title>
     <path>2008/04/user-manual-for-my-life</path>
     <language>en</language>
     <label>gtd</label>
@@ -1339,6 +1467,7 @@
   <post>
     <date>2008-03-14</date>
     <title>Read "Getting Things Done": done.</title>
+    <title lang="fr" translation="auto" of="45b76f0fc1fb">Lire "Getting Things Done" : fait.</title>
     <path>2008/03/read-getting-things-done-done</path>
     <language>en</language>
     <label>gtd</label>
@@ -1349,6 +1478,7 @@
   <post>
     <date>2008-03-02</date>
     <title>J'ai testé pour vous : la fondue pour micro-ondes</title>
+    <title lang="en" translation="auto" of="671bb5623a87">I tested for you: microwave fondue</title>
     <path>2008/03/jai-test-pour-vous-la-fondue-pour-micro</path>
     <language>fr</language>
     <label>food</label>
@@ -1360,6 +1490,7 @@
   <post>
     <date>2008-02-26</date>
     <title>Don't fly Austrian Airlines, if you're a vegetarian</title>
+    <title lang="fr" translation="auto" of="53fad8109245">Ne prenez pas Austrian Airlines si vous êtes végétarien</title>
     <path>2008/02/dont-fly-austrian-airlines-if-youre</path>
     <language>en</language>
     <label>vegetarianism</label>
@@ -1370,6 +1501,7 @@
   <post>
     <date>2008-02-10</date>
     <title>Les Liaisons Dangereuses au Pulloff</title>
+    <title lang="en" translation="auto" of="5dbcfd0d8f6e">Les Liaisons Dangereuses at the Pulloff</title>
     <path>2008/02/les-liaisons-dangereuses-au-pulloff</path>
     <language>fr</language>
     <label>plays</label>
@@ -1380,6 +1512,7 @@
   <post>
     <date>2008-02-06</date>
     <title>Google classifies its own e-mails as spam</title>
+    <title lang="fr" translation="auto" of="7873dad3bdba">Google classe ses propres e-mails comme spam</title>
     <path>2008/02/google-classifies-its-own-e-mails-as</path>
     <language>en</language>
     <label>technology</label>
@@ -1390,6 +1523,7 @@
   <post>
     <date>2008-02-01</date>
     <title>Copyright infringement is not theft</title>
+    <title lang="fr" translation="auto" of="739d1194756f">La violation du droit d'auteur n'est pas du vol</title>
     <path>2008/02/copyright-infringement-is-not-theft</path>
     <language>en</language>
     <label>copyright</label>
@@ -1400,6 +1534,7 @@
   <post>
     <date>2007-12-16</date>
     <title>Apple iPhone / iPod Touch as SlimServer clients</title>
+    <title lang="fr" translation="auto" of="81185797a886">L'iPhone et l'iPod Touch d'Apple comme clients SlimServer</title>
     <path>2007/12/apple-iphone-ipod-touch-as-slimserver</path>
     <language>en</language>
     <label>music</label>
@@ -1411,6 +1546,7 @@
   <post>
     <date>2007-12-15</date>
     <title>Hypocrisie de Noël</title>
+    <title lang="en" translation="auto" of="a2f1a1f71561">Christmas hypocrisy</title>
     <path>2007/12/hypocrisie-de-nol</path>
     <language>fr</language>
     <label>ethics</label>
@@ -1423,6 +1559,7 @@
   <post>
     <date>2007-12-05</date>
     <title>Moins de droits pour les consommateurs suisses</title>
+    <title lang="en" translation="auto" of="9b732d00b47f">Fewer rights for Swiss consumers</title>
     <path>2007/12/moins-de-droits-pour-les-consommateurs</path>
     <language>fr</language>
     <label>copyright</label>
@@ -1435,6 +1572,7 @@
   <post>
     <date>2007-12-03</date>
     <title>More than 400 days without a hard drive crash</title>
+    <title lang="fr" translation="auto" of="926af06f4597">Plus de 400 jours sans crash de disque dur</title>
     <path>2007/12/more-than-400-days-without-hard-drive</path>
     <language>en</language>
     <label>technology</label>
@@ -1445,6 +1583,7 @@
   <post>
     <date>2007-10-11</date>
     <title>Le "piratage" de la musique est légal en Suisse</title>
+    <title lang="en" translation="auto" of="dc840b35ddbc">Music "piracy" is legal in Switzerland</title>
     <path>2007/07/le-piratage-de-la-musique-est-lgal-en</path>
     <language>fr</language>
     <label>copyright</label>
@@ -1457,6 +1596,7 @@
   <post>
     <date>2007-07-04</date>
     <title>"La fin programmée du cinéma Atlantic"</title>
+    <title lang="en" translation="auto" of="94fac210cd12">"The planned end of the Atlantic movie theater"</title>
     <path>2007/07/la-fin-programme-du-cinma-atlantic</path>
     <language>fr</language>
     <label>movies</label>
@@ -1468,6 +1608,7 @@
   <post>
     <date>2007-03-26</date>
     <title>The God Delusion</title>
+    <title lang="en" translation="auto" of="37136abb38f2">The God Delusion</title>
     <path>2007/02/god-delusion</path>
     <language>fr</language>
     <label>books</label>
@@ -1481,6 +1622,7 @@
   <post>
     <date>2006-10-31</date>
     <title>Geotagging with map.search.ch</title>
+    <title lang="fr" translation="auto" of="03c77679638c">Géotagging avec map.search.ch</title>
     <path>2006/10/geotagging-with-mapsearchch</path>
     <language>en</language>
     <label>switzerland</label>
@@ -1492,6 +1634,7 @@
   <post>
     <date>2006-10-02</date>
     <title>Près d’un tiers des Suisses renient leurs origines animales</title>
+    <title lang="en" translation="auto" of="4ae0ea2227c0">Nearly a third of the Swiss deny their animal origins</title>
     <path>2006/10/prs-dun-tiers-des-suisses-renient-leurs</path>
     <language>fr</language>
     <label>education</label>
@@ -1504,6 +1647,7 @@
   <post>
     <date>2006-09-20</date>
     <title>La Singularité est proche... Et alors ?</title>
+    <title lang="en" translation="auto" of="7dc3d7e03a94">The Singularity Is Near... So What?</title>
     <path>2006/09/la-singularit-est-proche-et-alors</path>
     <language>fr</language>
     <label>books</label>
