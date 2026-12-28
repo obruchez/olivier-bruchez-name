@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Words of the data that are not the same in French as in English. The data is written with the English word
+     ("Switzerland", "drums"); a page in French shows the French one. A word that is not listed here is shown as it
+     is written: names of people, of works and of venues, and words that are the same in both languages ("piano").
+     Written by hand: when a new word comes with a new entry of a list, it is added here. -->
+<vocabulary>
+  <!-- Countries, regions and cities, as they are written in the places of concerts, plays, exhibitions, trips, hikes, movie theaters... -->
+  <group name="place">
+    <term en="Austria" fr="Autriche"/>
+    <term en="Croatia" fr="Croatie"/>
+    <term en="Czech Republic" fr="République tchèque"/>
+    <term en="Denmark" fr="Danemark"/>
+    <term en="Egypt" fr="Égypte"/>
+    <term en="England" fr="Angleterre"/>
+    <term en="French Polynesia" fr="Polynésie française"/>
+    <term en="Germany" fr="Allemagne"/>
+    <term en="Ireland" fr="Irlande"/>
+    <term en="Italy" fr="Italie"/>
+    <term en="Japan" fr="Japon"/>
+    <term en="Mexico" fr="Mexique"/>
+    <term en="Namibia" fr="Namibie"/>
+    <term en="Netherlands" fr="Pays-Bas"/>
+    <term en="Northern Norway" fr="Norvège du Nord"/>
+    <term en="Norway" fr="Norvège"/>
+    <term en="Spain" fr="Espagne"/>
+    <term en="Sweden" fr="Suède"/>
+    <term en="Switzerland" fr="Suisse"/>
+    <term en="UK" fr="Royaume-Uni"/>
+    <term en="US" fr="États-Unis"/>
+    <term en="USA" fr="États-Unis"/>
+    <term en="Andalusia" fr="Andalousie"/>
+    <term en="Balearic Islands" fr="îles Baléares"/>
+    <term en="British Columbia" fr="Colombie-Britannique"/>
+    <term en="Brittany" fr="Bretagne"/>
+    <term en="California" fr="Californie"/>
+    <term en="Canary Islands" fr="îles Canaries"/>
+    <term en="Catalonia" fr="Catalogne"/>
+    <term en="East coast" fr="côte Est"/>
+    <term en="Lake Tahoe" fr="lac Tahoe"/>
+    <term en="Liguria" fr="Ligurie"/>
+    <term en="Mallorca" fr="Majorque"/>
+    <term en="New Brunswick" fr="Nouveau-Brunswick"/>
+    <term en="Piedmont" fr="Piémont"/>
+    <term en="Ticino" fr="Tessin"/>
+    <term en="Tuscany" fr="Toscane"/>
+    <term en="from Florida to New York" fr="de la Floride à New York"/>
+    <term en="Basel" fr="Bâle"/>
+    <term en="Bern" fr="Berne"/>
+    <term en="Copenhagen" fr="Copenhague"/>
+    <term en="Dresden" fr="Dresde"/>
+    <term en="Geneva" fr="Genève"/>
+    <term en="Leukerbad" fr="Loèche-les-Bains"/>
+    <term en="Lisbon" fr="Lisbonne"/>
+    <term en="London" fr="Londres"/>
+    <term en="New Orleans" fr="La Nouvelle-Orléans"/>
+    <term en="Pisa" fr="Pise"/>
+    <term en="Saint Gall" fr="Saint-Gall"/>
+    <term en="Schaffhausen" fr="Schaffhouse"/>
+    <term en="St. Gallen" fr="Saint-Gall"/>
+    <term en="Venice" fr="Venise"/>
+    <term en="Verona" fr="Vérone"/>
+    <term en="Vienna" fr="Vienne"/>
+  </group>
+  <!-- Instruments and roles of the musicians of concerts and operas (the inst attribute) -->
+  <group name="instrument">
+    <term en="accordion" fr="accordéon"/>
+    <term en="acoustic double bass" fr="contrebasse acoustique"/>
+    <term en="acoustic double bass (?)" fr="contrebasse acoustique (?)"/>
+    <term en="acoustic guitar" fr="guitare acoustique"/>
+    <term en="alphorn" fr="cor des Alpes"/>
+    <term en="alto flutes" fr="flûtes alto"/>
+    <term en="alto sax" fr="sax alto"/>
+    <term en="alto saxophone" fr="saxophone alto"/>
+    <term en="alto saxophones" fr="saxophones alto"/>
+    <term en="alto violin" fr="alto"/>
+    <term en="background vocals" fr="chœurs"/>
+    <term en="backing vocals" fr="chœurs"/>
+    <term en="bandoneon" fr="bandonéon"/>
+    <term en="baritone sax" fr="sax baryton"/>
+    <term en="baritone saxophone" fr="saxophone baryton"/>
+    <term en="bass" fr="basse"/>
+    <term en="bass clarinet" fr="clarinette basse"/>
+    <term en="bass guitar" fr="guitare basse"/>
+    <term en="bass trombone" fr="trombone basse"/>
+    <term en="bass-baritone" fr="baryton-basse"/>
+    <term en="bassist" fr="bassiste"/>
+    <term en="brass section" fr="section de cuivres"/>
+    <term en="cello" fr="violoncelle"/>
+    <term en="children's choir" fr="chœur d'enfants"/>
+    <term en="choir" fr="chœur"/>
+    <term en="choir director" fr="chef de chœur"/>
+    <term en="clarinet" fr="clarinette"/>
+    <term en="computers" fr="ordinateurs"/>
+    <term en="conductor" fr="direction"/>
+    <term en="cowbell" fr="cloche"/>
+    <term en="dance" fr="danse"/>
+    <term en="director" fr="mise en scène"/>
+    <term en="double bass" fr="contrebasse"/>
+    <term en="drums" fr="batterie"/>
+    <term en="effects" fr="effets"/>
+    <term en="electric bass" fr="basse électrique"/>
+    <term en="electric guitar" fr="guitare électrique"/>
+    <term en="electro pad" fr="pad électronique"/>
+    <term en="electronic pad" fr="pad électronique"/>
+    <term en="electronics" fr="électronique"/>
+    <term en="flamenco dancer" fr="danse flamenco"/>
+    <term en="flugelhorn" fr="bugle"/>
+    <term en="flute" fr="flûte"/>
+    <term en="guest" fr="en invité"/>
+    <term en="guitar" fr="guitare"/>
+    <term en="guitars" fr="guitares"/>
+    <term en="harp" fr="harpe"/>
+    <term en="horn" fr="cor"/>
+    <term en="horns" fr="cuivres"/>
+    <term en="keyboard" fr="clavier"/>
+    <term en="keyboards" fr="claviers"/>
+    <term en="keyboards (?)" fr="claviers (?)"/>
+    <term en="laptop" fr="ordinateur portable"/>
+    <term en="laptops" fr="ordinateurs portables"/>
+    <term en="magician" fr="magicien"/>
+    <term en="mandolin" fr="mandoline"/>
+    <term en="master of ceremony" fr="maître de cérémonie"/>
+    <term en="megaphone" fr="mégaphone"/>
+    <term en="musical director" fr="direction musicale"/>
+    <term en="musical saw" fr="scie musicale"/>
+    <term en="narrator" fr="récitant"/>
+    <term en="orchestra" fr="orchestre"/>
+    <term en="organ" fr="orgue"/>
+    <term en="percussion" fr="percussions"/>
+    <term en="percussions director" fr="direction des percussions"/>
+    <term en="puppeteer" fr="marionnettiste"/>
+    <term en="rythm guitar" fr="guitare rythmique"/>
+    <term en="soprano sax" fr="sax soprano"/>
+    <term en="soprano saxophone" fr="saxophone soprano"/>
+    <term en="sound effects" fr="effets sonores"/>
+    <term en="tambourine" fr="tambourin"/>
+    <term en="tenor" fr="ténor"/>
+    <term en="tenor sax" fr="sax ténor"/>
+    <term en="tenor saxophone" fr="saxophone ténor"/>
+    <term en="tenor saxophones" fr="saxophones ténor"/>
+    <term en="trumpet" fr="trompette"/>
+    <term en="turntables" fr="platines"/>
+    <term en="ukulele" fr="ukulélé"/>
+    <term en="vibes" fr="vibraphone"/>
+    <term en="viola" fr="alto"/>
+    <term en="violin" fr="violon"/>
+    <term en="vocal percussion" fr="percussion vocale"/>
+    <term en="vocals" fr="chant"/>
+    <term en="voice" fr="voix"/>
+    <term en="vox" fr="voix"/>
+  </group>
+  <!-- Labels of the blog posts -->
+  <group name="label">
+    <term en="ai" fr="ia"/>
+    <term en="atheism" fr="athéisme"/>
+    <term en="books" fr="livres"/>
+    <term en="consumer rights" fr="droits des consommateurs"/>
+    <term en="copyright" fr="droit d'auteur"/>
+    <term en="education" fr="éducation"/>
+    <term en="ethics" fr="éthique"/>
+    <term en="evolution" fr="évolution"/>
+    <term en="food" fr="alimentation"/>
+    <term en="free will" fr="libre arbitre"/>
+    <term en="health" fr="santé"/>
+    <term en="meditation" fr="méditation"/>
+    <term en="minimalism" fr="minimalisme"/>
+    <term en="movies" fr="films"/>
+    <term en="mortality" fr="mortalité"/>
+    <term en="music" fr="musique"/>
+    <term en="philosophy" fr="philosophie"/>
+    <term en="plays" fr="théâtre"/>
+    <term en="politics" fr="politique"/>
+    <term en="singularity" fr="singularité"/>
+    <term en="skepticism" fr="scepticisme"/>
+    <term en="switzerland" fr="suisse"/>
+    <term en="technology" fr="technologie"/>
+    <term en="trip" fr="voyages"/>
+    <term en="tv shows" fr="séries"/>
+    <term en="vegetarianism" fr="végétarisme"/>
+    <term en="writing" fr="écriture"/>
+    <term en="year in review" fr="bilan annuel"/>
+  </group>
+  <!-- Titles and items of the profile -->
+  <group name="profile">
+    <term en="Activities" fr="Activités"/>
+    <term en="Bandes dessinées / comics" fr="Bandes dessinées"/>
+    <term en="Comedians" fr="Humoristes"/>
+    <term en="Directors" fr="Réalisateurs"/>
+    <term en="Food" fr="Alimentation"/>
+    <term en="Interests" fr="Centres d'intérêt"/>
+    <term en="Musicians" fr="Musiciens"/>
+    <term en="Painters" fr="Peintres"/>
+    <term en="People who inspire me / thinkers / bloggers" fr="Personnes qui m'inspirent / penseurs / blogueurs"/>
+    <term en="Philosophical views" fr="Positions philosophiques"/>
+    <term en="Places" fr="Lieux"/>
+    <term en="TV shows" fr="Séries TV"/>
+    <term en="Web comics" fr="Webcomics"/>
+    <term en="Writers" fr="Écrivains"/>
+    <term en="Blogging" fr="Bloguer"/>
+    <term en="Going to concerts" fr="Aller au concert"/>
+    <term en="Going to the museum" fr="Aller au musée"/>
+    <term en="Going to the opera" fr="Aller à l'opéra"/>
+    <term en="Going to the theatre" fr="Aller au théâtre"/>
+        <term en="Meditating" fr="Méditer"/>
+    <term en="Reading" fr="Lire"/>
+    <term en="Traveling" fr="Voyager"/>
+    <term en="F'Murr (aka Richard Peyzaret)" fr="F'Murr (alias Richard Peyzaret)"/>
+    <term en="Greg (aka Michel Régnier)" fr="Greg (alias Michel Régnier)"/>
+    <term en="Lewis Trondheim (aka Laurent Chabosy)" fr="Lewis Trondheim (alias Laurent Chabosy)"/>
+    <term en="Beer" fr="Bière"/>
+    <term en="Non-alcoholic beer" fr="Bière sans alcool"/>
+    <term en="Chocolate" fr="Chocolat"/>
+    <term en="Dark chocolate" fr="Chocolat noir"/>
+    <term en="Coffee" fr="Café"/>
+    <term en="Tea" fr="Thé"/>
+    <term en="Green tea" fr="Thé vert"/>
+    <term en="Vegan cuisine" fr="Cuisine végane"/>
+    <term en="Vegetarian cuisine" fr="Cuisine végétarienne"/>
+    <term en="Wine" fr="Vin"/>
+    <term en="Archiving" fr="Archivage"/>
+    <term en="Artificial intelligence" fr="Intelligence artificielle"/>
+    <term en="Machine learning" fr="Apprentissage automatique"/>
+    <term en="Astronomy" fr="Astronomie"/>
+    <term en="Basic income" fr="Revenu de base"/>
+    <term en="Consumer rights" fr="Droits des consommateurs"/>
+    <term en="Crowdfunding" fr="Financement participatif"/>
+    <term en="Dietary supplements" fr="Compléments alimentaires"/>
+    <term en="Herbal medicine" fr="Phytothérapie"/>
+    <term en="Nootropics" fr="Nootropes"/>
+    <term en="Effective altruism" fr="Altruisme efficace"/>
+    <term en="Electric cars" fr="Voitures électriques"/>
+    <term en="Self-driving cars" fr="Voitures autonomes"/>
+    <term en="Futurology" fr="Futurologie"/>
+    <term en="Going paperless" fr="Zéro papier"/>
+    <term en="E-books" fr="Livres numériques"/>
+    <term en="Health" fr="Santé"/>
+    <term en="Life extension" fr="Prolongation de la vie"/>
+    <term en="Longevity" fr="Longévité"/>
+    <term en="Home automation" fr="Domotique"/>
+    <term en="Minimalism / simple living" fr="Minimalisme / simplicité volontaire"/>
+    <term en="Philosophy" fr="Philosophie"/>
+    <term en="Consciousness" fr="Conscience"/>
+    <term en="Ethics" fr="Éthique"/>
+    <term en="Free will" fr="Libre arbitre"/>
+    <term en="Personal identity" fr="Identité personnelle"/>
+    <term en="Programming" fr="Programmation"/>
+    <term en="Software development" fr="Développement logiciel"/>
+    <term en="Functional programming" fr="Programmation fonctionnelle"/>
+    <term en="Mathematics" fr="Mathématiques"/>
+    <term en="Fractals" fr="Fractales"/>
+    <term en="Mandelbrot set" fr="Ensemble de Mandelbrot"/>
+    <term en="Technology" fr="Technologie"/>
+    <term en="Computers" fr="Informatique"/>
+    <term en="Absurdism" fr="Absurdisme"/>
+    <term en="Agnosticism" fr="Agnosticisme"/>
+    <term en="Atheism" fr="Athéisme"/>
+    <term en="Consequentialism" fr="Conséquentialisme"/>
+    <term en="Determinism" fr="Déterminisme"/>
+    <term en="Empiricism" fr="Empirisme"/>
+    <term en="Existentialism" fr="Existentialisme"/>
+    <term en="Humanism" fr="Humanisme"/>
+    <term en="Moral realism" fr="Réalisme moral"/>
+    <term en="Naturalism" fr="Naturalisme"/>
+    <term en="Singularitarianism" fr="Singularitarisme"/>
+    <term en="Skepticism" fr="Scepticisme"/>
+    <term en="Stoicism" fr="Stoïcisme"/>
+    <term en="Transhumanism" fr="Transhumanisme"/>
+    <term en="Utilitarianism" fr="Utilitarisme"/>
+    <term en="Veganism" fr="Véganisme"/>
+    <term en="Vegetarianism" fr="Végétarisme"/>
+    <term en="Fitness (gym)" fr="Fitness (salle de sport)"/>
+    <term en="Hiking" fr="Randonnée"/>
+    <term en="Running" fr="Course à pied"/>
+    <term en="Skiing" fr="Ski"/>
+  </group>
+  <!-- Section headings of the pages that are shown as they are written in both languages: Books to read, Movies to
+       watch, Trips to take (written in English) and Seen on TV (written in French, so read from fr to en). A
+       heading that is not listed here is shown as it is written. -->
+  <group name="heading">
+    <term en="Atheism / religion" fr="Athéisme / religion"/>
+    <term en="Biography" fr="Biographies"/>
+    <term en="Business / entrepreneurship" fr="Affaires / entrepreneuriat"/>
+    <term en="Comics" fr="Bandes dessinées"/>
+    <term en="Computer science / software" fr="Informatique / logiciel"/>
+    <term en="Economics" fr="Économie"/>
+    <term en="Education" fr="Éducation"/>
+    <term en="Essays" fr="Essais"/>
+    <term en="Health" fr="Santé"/>
+    <term en="History / anthropology" fr="Histoire / anthropologie"/>
+    <term en="Humor" fr="Humour"/>
+    <term en="Interviews" fr="Entretiens"/>
+    <term en="Meditation" fr="Méditation"/>
+    <term en="Misc" fr="Divers"/>
+    <term en="Music" fr="Musique"/>
+    <term en="Parenthood" fr="Parentalité"/>
+    <term en="Personal development" fr="Développement personnel"/>
+    <term en="Philosophy" fr="Philosophie"/>
+    <term en="Physics / cosmology" fr="Physique / cosmologie"/>
+    <term en="Psychology" fr="Psychologie"/>
+    <term en="Social sciences / sociology / politics" fr="Sciences sociales / sociologie / politique"/>
+    <term en="Technology" fr="Technologie"/>
+    <term en="Travel" fr="Voyage"/>
+    <term en="Vegetarianism" fr="Végétarisme"/>
+    <term en="Selections from" fr="Sélection tirée de"/>
+    <term en="Cities" fr="Villes"/>
+    <term en="Cities (already visited, to visit again)" fr="Villes (déjà visitées, à revoir)"/>
+    <term en="Countries" fr="Pays"/>
+    <term en="Islands" fr="Îles"/>
+    <term en="Museums" fr="Musées"/>
+    <term en="Regions" fr="Régions"/>
+    <term en="Roads" fr="Routes"/>
+    <term en="Switzerland" fr="Suisse"/>
+    <term en="Themes" fr="Thèmes"/>
+    <term en="TV series" fr="Séries"/>
+    <term en="Unknown TV series" fr="Séries inconnues"/>
+    <term en="Cartoons" fr="Dessins animés"/>
+    <term en="Movies / TV movies" fr="Films / téléfilms"/>
+    <term en="TV programs" fr="Emissions"/>
+    <term en="To do" fr="A faire"/>
+  </group>
+</vocabulary>
