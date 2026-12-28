@@ -76,13 +76,15 @@ class BlogPostsController @Inject() (implicit
           {
           latest.zip(contents).map { case (post, html) =>
             <entry>
-              <title>{post.title}</title>
+              <title>{HtmlContent.typographic(post.title)}</title>
               <id>{post.feedId.getOrElse(absolute(post.url))}</id>
               <link href={absolute(post.url)}/>
               <updated>{atomDate(post)}</updated>
               {
               html.toSeq.map(html =>
-                <content type="html">{absoluteLinks(html.htmlString, absolute)}</content>
+                <content type="html">{
+                  absoluteLinks(HtmlContent.withTypography(html.html).body, absolute)
+                }</content>
               )
             }
             </entry>

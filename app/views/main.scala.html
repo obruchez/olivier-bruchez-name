@@ -4,13 +4,15 @@
 @pageTitle = @{ if (page == Sitemap.home) "Olivier Bruchez" else page.title }
 @* The address of this page in a given language *@
 @absoluteUrl(version: Language) = @{ util.Configuration.siteUrl + version.url(page.path) }
+@* Everything a page shows: the curly apostrophe and the ellipsis (the data is written with the straight ones) *@
+@typo(html: Html) = @{ HtmlContent.withTypography(html) }
 
 <!DOCTYPE html>
 <html lang="@language.code">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>@if(page == Sitemap.home) {Olivier Bruchez} else {@page.title - Olivier Bruchez}</title>
+  <title>@if(page == Sitemap.home) {Olivier Bruchez} else {@HtmlContent.typographic(page.title) - Olivier Bruchez}</title>
   <meta name="description" content="@pageDescription">
   <meta name="author" content="Olivier Bruchez">
   <meta name="color-scheme" content="light dark">
@@ -25,7 +27,7 @@
   @* What a link to this page looks like when it is shared (Open Graph) *@
   <meta property="og:site_name" content="Olivier Bruchez">
   <meta property="og:type" content="@if(article) {article} else {website}">
-  <meta property="og:title" content="@pageTitle">
+  <meta property="og:title" content="@HtmlContent.typographic(pageTitle)">
   <meta property="og:description" content="@pageDescription">
   <meta property="og:url" content="@absoluteUrl(language)">
   @* Only the pages that have an image of their own (home page, blog posts) *@
@@ -66,7 +68,7 @@
           @* Drawn here: Bootstrap's own close button gets its cross from a data: image, which the CSP forbids *@
           <button type="button" class="menu-close d-lg-none" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="@Ui("main.close")"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
         </div>
-        @navigation(page)
+        @typo(navigation(page))
         <div class="sidebar-foot">
           @* The languages, each named in itself: the one of the page is marked, the other leads to the same page *@
           <div class="language-switch" role="group" aria-label="@Ui("language.label")">
@@ -89,11 +91,11 @@
 
     <div class="main">
       <main id="content" class="content">
-        @breadcrumbs(page)
-        @if(page != Sitemap.home) { <h1 class="page-title">@page.title</h1> }
-        @HtmlContent.withLocalLinks(HtmlContent.withFrenchSpaces(HtmlContent.withTranslatedMarks(content, quoteMark(page))))
+        @typo(breadcrumbs(page))
+        @if(page != Sitemap.home) { <h1 class="page-title">@HtmlContent.typographic(page.title)</h1> }
+        @HtmlContent.withLocalLinks(HtmlContent.withFrenchSpaces(typo(HtmlContent.withTranslatedMarks(content, quoteMark(page)))))
       </main>
-      @footer(page)
+      @typo(footer(page))
     </div>
   </div>
 </body>

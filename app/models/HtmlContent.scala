@@ -81,6 +81,73 @@ object HtmlContent {
     Html(result.toString)
   }
 
+  /** The data is written with the characters of a keyboard: the straight apostrophe, three dots. A
+    * page shows the ones of a printed text: the curly apostrophe (’), the ellipsis (…), and curly
+    * marks around what is between single quotes (‘like this’). Minutes and feet (5') are left
+    * alone.
+    */
+  def typographic(text: String): String = {
+    val withEllipses = Ellipsis.replaceAllIn(text, "…")
+
+    if (!withEllipses.contains('\'')) withEllipses
+    else {
+      val result = new java.lang.StringBuilder(withEllipses.length)
+
+      def isOpening(index: Int): Boolean = {
+        val before = if (index == 0) ' ' else withEllipses.charAt(index - 1)
+        val after = if (index + 1 < withEllipses.length) withEllipses.charAt(index + 1) else ' '
+
+        (before.isWhitespace || before == '\u00a0' || OpeningMarks.indexOf(before) >= 0) &&
+        after.isLetter && isClosed(index + 1)
+      }
+
+      // Something is between single quotes only if a closing one comes later: one that ends a word
+      def isClosed(from: Int): Boolean =
+        (from until withEllipses.length).exists { index =>
+          withEllipses.charAt(index) == '\'' && index > from && {
+            val before = withEllipses.charAt(index - 1)
+            val after = if (index + 1 < withEllipses.length) withEllipses.charAt(index + 1) else ' '
+
+            !before.isWhitespace && !after.isLetterOrDigit
+          }
+        }
+
+      for (index <- 0 until withEllipses.length) {
+        val character = withEllipses.charAt(index)
+
+        if (character != '\'') result.append(character)
+        else {
+          val before = if (index == 0) ' ' else withEllipses.charAt(index - 1)
+          val after = if (index + 1 < withEllipses.length) withEllipses.charAt(index + 1) else ' '
+
+          if (before.isDigit && !after.isLetter) result.append('\'')
+          else if (isOpening(index)) result.append('‘')
+          else result.append('’')
+        }
+      }
+
+      result.toString
+    }
+  }
+
+  /** The same for every text of a page. Tags are left alone, and so is what must stay exactly as
+    * written (code, scripts).
+    */
+  def withTypography(html: Html): Html = {
+    val matcher = Segment.pattern.matcher(html.body)
+    val result = new java.lang.StringBuilder(html.body.length + 64)
+
+    while (matcher.find()) {
+      val segment = matcher.group()
+      result.append(
+        if (segment.startsWith("<")) segment
+        else typographic(ApostropheEntity.replaceAllIn(segment, "'"))
+      )
+    }
+
+    Html(result.toString)
+  }
+
   /** In a machine translation, a quotation that was translated with the text around it is followed
     * by <translated/>, in the XML files as in the Markdown ones. That element is replaced here by
     * the mark of a machine translation, for the whole page at once.
@@ -128,6 +195,13 @@ object HtmlContent {
   private val Segment = "(?is)<(script|style|pre|code|textarea)\\b.*?</\\1>|<[^>]*>|[^<]+".r
   // The slash too: "Basel / Berlin" does not start a line with its slash
   private val BeforePunctuation = " ([:;!?»/])".r
+
+  // The first three dots of a row: "...." is an ellipsis and the full stop of its sentence
+  private val Ellipsis = """(?<!\.)\.\.\.""".r
+  // The apostrophe as templates and XML write it
+  private val ApostropheEntity = "&#x27;|&#39;|&apos;".r
+  // What can stand right before an opening quotation mark
+  private val OpeningMarks = "([{«“\"‘-/"
   private val AfterGuillemet = "« ".r
 
   private val charactersWithNonBreakingSpaces = Seq(';', ':', '!', '?', '/', '–', '—', '»')

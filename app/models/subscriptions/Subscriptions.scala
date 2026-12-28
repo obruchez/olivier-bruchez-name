@@ -2,7 +2,7 @@ package models.subscriptions
 
 import controllers.routes
 import models.blog.Post
-import models.{Language, Ui}
+import models.{HtmlContent, Language, Ui}
 import org.apache.commons.text.StringEscapeUtils.escapeHtml4
 import play.api.Logging
 import play.api.libs.json.{Json, OFormat}
@@ -367,13 +367,16 @@ object Subscriptions extends Logging {
       routes.SubscriptionsController.unsubscribeForm(subscriber.token).url
     )
     val date = post.date.shortString(withYear = true)
+    // As on the site: the curly apostrophe, the ellipsis
+    val title = HtmlContent.typographic(post.title)
+    val text = HtmlContent.typographic(excerpt)
 
     Mail(
       to = subscriber.email,
-      subject = post.title,
+      subject = title,
       text = Seq(
-        s"${post.title}\n$date",
-        excerpt,
+        s"${title}\n$date",
+        text,
         s"${Ui("mail.post.more")}\n$url",
         s"-- \n${Ui("mail.post.footer")}\n${Ui("mail.post.unsubscribe")}\n$unsubscribeUrl"
       ).mkString("\n\n") + "\n",
@@ -381,9 +384,9 @@ object Subscriptions extends Logging {
         Seq(
           s"""<strong style="font-size:20px">${link(
               url,
-              post.title
+              title
             )}</strong><br><span style="font-size:13px;color:#777">${escapeHtml4(date)}</span>""",
-          escapeHtml4(excerpt),
+          escapeHtml4(text),
           link(url, Ui("mail.post.more"))
         ),
         footer = Seq(

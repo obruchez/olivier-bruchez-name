@@ -104,7 +104,9 @@ class Application @Inject() (implicit
             val kind = Sitemap.itemName(page)
             <entry>
               <title>{
-              s"$kind: ${org.jsoup.Jsoup.parse(item.shortRepresentation.htmlString).text()}"
+              HtmlContent.typographic(
+                s"$kind: ${org.jsoup.Jsoup.parse(item.shortRepresentation.htmlString).text()}"
+              )
             }</title>
               <id>{url}</id>
               <link href={url}/>

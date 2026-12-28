@@ -140,10 +140,13 @@
     });
   }
 
-  // Lower case, without accents, single spaces: "Béjart  Ballet" matches "bejart ballet"
+  // Lower case, without accents, single spaces: "Béjart  Ballet" matches "bejart ballet".
+  // The page shows curly apostrophes and ellipses, a keyboard types straight ones: the same here.
   function normalize(text) {
     return text
       .toLowerCase()
+      .replace(/[\u2018\u2019]/g, "'")
+      .replace(/\u2026/g, "...")
       .normalize("NFD")
       .replace(/[̀-ͯ]/g, "")
       .replace(/\s+/g, " ")
