@@ -83,8 +83,8 @@ object HtmlContent {
 
   /** The data is written with the characters of a keyboard: the straight apostrophe, three dots. A
     * page shows the ones of a printed text: the curly apostrophe (’), the ellipsis (…), and curly
-    * marks around what is between single quotes (‘like this’). Minutes and feet (5') are left
-    * alone.
+    * marks around what is between single quotes (‘like this’). Minutes and feet (4'33") are left
+    * alone; the apostrophe between thousands (20'000) is not.
     */
   def typographic(text: String): String = {
     val withEllipses = Ellipsis.replaceAllIn(text, "…")
@@ -112,6 +112,10 @@ object HtmlContent {
           }
         }
 
+      // 20'000: the apostrophe that separates thousands, followed by exactly three digits
+      def isThousands(index: Int): Boolean =
+        withEllipses.drop(index + 1).takeWhile(_.isDigit).length == 3
+
       for (index <- 0 until withEllipses.length) {
         val character = withEllipses.charAt(index)
 
@@ -120,7 +124,7 @@ object HtmlContent {
           val before = if (index == 0) ' ' else withEllipses.charAt(index - 1)
           val after = if (index + 1 < withEllipses.length) withEllipses.charAt(index + 1) else ' '
 
-          if (before.isDigit && !after.isLetter) result.append('\'')
+          if (before.isDigit && !after.isLetter && !isThousands(index)) result.append('\'')
           else if (isOpening(index)) result.append('‘')
           else result.append('’')
         }
