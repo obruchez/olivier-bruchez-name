@@ -78,7 +78,7 @@ class BlogPostsController @Inject() (implicit
             <entry>
               <title>{HtmlContent.typographic(post.title)(using written(post))}</title>
               <id>{post.feedId.getOrElse(absolute(post.url))}</id>
-              <link href={absolute(post.url)}/>
+              <link href={absolute(written(post).url(post.url))}/>
               <updated>{atomDate(post)}</updated>
               {
               html.toSeq.map(html =>
@@ -96,7 +96,7 @@ class BlogPostsController @Inject() (implicit
         </feed>
 
       Ok("""<?xml version="1.0" encoding="UTF-8"?>""" + "\n" + xml.toString)
-        .as("application/atom+xml")
+        .as("application/atom+xml; charset=utf-8")
     }
   }
 
@@ -148,7 +148,9 @@ class BlogPostsController @Inject() (implicit
 object BlogPostsController {
   private val FeedSize = 10
 
-  // The feed gives each post as it was written: its typography is the one of its language
+  // The feed gives each post as it was written: its typography is the one of its language, and its
+  // link goes to the page in that language. Its id stays the address in English, so that feed
+  // readers do not take the posts they know as new ones.
   private def written(post: Post): Language = post.writtenIn.getOrElse(Language.Default)
 
   // Feed readers show the posts away from the site: links and images within the site need its address
