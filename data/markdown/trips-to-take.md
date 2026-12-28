@@ -2,6 +2,9 @@
 
 See also [1000 places to see before you die](http://1000places.com/).
 
+<!-- lang="fr" -->
+Voir aussi [1000 places to see before you die](http://1000places.com/).
+
 ## Attractions
 
 * [Great Wall of China](https://en.wikipedia.org/wiki/Great_Wall_of_China)

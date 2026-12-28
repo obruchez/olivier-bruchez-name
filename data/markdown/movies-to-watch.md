@@ -2,6 +2,9 @@
 
 Pretty much everything from [IMDb's Top 250](http://www.imdb.com/chart/top), [Letterboxd's Top 500](https://letterboxd.com/official/list/letterboxds-top-500-films/), and [Phi Phenomenon](http://www.phi-phenomenon.org/). See also [List of films considered the best](https://en.wikipedia.org/wiki/List_of_films_considered_the_best), [Metacritic's top movies](http://www.metacritic.com/browse/movies/score/metascore/all/filtered), [Rotten Tomatoes' best movies of all time](https://editorial.rottentomatoes.com/guide/best-movies-of-all-time/), and [The Greatest Films of All Time](https://www.bfi.org.uk/sight-and-sound/greatest-films-all-time).
 
+<!-- lang="fr" -->
+À peu près tout ce qui figure dans le [Top 250 d'IMDb](http://www.imdb.com/chart/top), le [Top 500 de Letterboxd](https://letterboxd.com/official/list/letterboxds-top-500-films/) et [Phi Phenomenon](http://www.phi-phenomenon.org/). Voir aussi [List of films considered the best](https://en.wikipedia.org/wiki/List_of_films_considered_the_best), [les meilleurs films selon Metacritic](http://www.metacritic.com/browse/movies/score/metascore/all/filtered), [les meilleurs films de tous les temps selon Rotten Tomatoes](https://editorial.rottentomatoes.com/guide/best-movies-of-all-time/) et [The Greatest Films of All Time](https://www.bfi.org.uk/sight-and-sound/greatest-films-all-time).
+
 ## [Agnès Varda](http://www.imdb.com/name/nm0889513)
 
 * [Sans toit ni loi](http://www.imdb.com/title/tt0089960) (7.8)

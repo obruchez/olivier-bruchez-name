@@ -1,6 +1,6 @@
 # Votations
 
-My votes (in French). En Suisse, on ne plaisante pas avec la démocratie directe. :) J'essaie ici de documenter et de justifier la façon dont je me positionne par rapport aux votations fédérales, qui ont lieu jusqu'à quatre fois par année.
+En Suisse, on ne plaisante pas avec la démocratie directe. :) J'essaie ici de documenter et de justifier la façon dont je me positionne par rapport aux votations fédérales, qui ont lieu jusqu'à quatre fois par année.
 
 ## [Votation fédérale du 29 novembre 2026](https://www.admin.ch/fr/votation-populaire-du-29-novembre-2026)
 
@@ -36,7 +36,7 @@ Non. Résultat : non (70.16%).
 
 Oui. Résultat : non (72.53%).
 
-## [Votation cantonale (Vaud) du 27 septembre 2026](https://www.vd.ch/etat-droit-finances/votations-et-elections/votations-federale-et-cantonale-du-27-septembre-2026)
+## [Votation cantonale (Vaud) du 27 septembre 2026](https://www.vd.ch/actualites/actualite/news/26643-resultats-finaux-de-la-votation-cantonale-du-27-septembre)
 
 ### Acceptez-vous l’initiative populaire « Baisse d’impôts pour tous – Redonner du pouvoir d’achat à la classe moyenne » ?
 
@@ -52,7 +52,7 @@ Non. Résultat : non (54.79%).
 
 Non. Résultat : oui (52.46%).
 
-## [Votation fédérale du 8 mars 2026](https://www.admin.ch/gov/fr/accueil/documentation/votations/20260308.html)
+## [Votation fédérale du 8 mars 2026](https://www.admin.ch/fr/votation-populaire-du-8-mars-2026)
 
 ### Acceptez-vous l’initiative populaire « Oui à une monnaie suisse libre et indépendante sous forme de pièces ou de billets  (l’argent liquide, c’est la liberté) » ?
 
@@ -158,7 +158,7 @@ Oui. Résultat : oui (58.24%).
 
 Non. Résultat : non (74.72%).
 
-## [Votation fédérale du 18 juin 2023](https://www.admin.ch/gov/fr/accueil/documentation/votations/20230618.html)
+## [Votation fédérale du 18 juin 2023](https://www.admin.ch/fr/votation-populaire-du-18-juin-2023)
 
 ### Acceptez-vous l’arrêté fédéral du 16 décembre 2022 sur une imposition particulière des grands groupes d’entreprises (mise en oeuvre du projet conjoint de l’OCDE et du G20 sur l’imposition des grands groupes d’entreprises) ?
 
@@ -172,7 +172,7 @@ Oui. Résultat : oui (59.1%)
 
 Oui. Résultat : oui (61.9%)
 
-## [Votation fédérale du 25 septembre 2022](https://www.admin.ch/gov/fr/accueil/documentation/votations/20220925.html)
+## [Votation fédérale du 25 septembre 2022](https://www.admin.ch/fr/votation-populaire-du-25-septembre-2022)
 
 ### Acceptez-vous l’initiative populaire « Non à l’élevage intensif en Suisse (initiative sur l’élevage intensif) » ?
 
@@ -196,7 +196,7 @@ Non. Résultat : oui (50.5%)
 
 Non. Résultat : non (52.0%)
 
-## [Votation fédérale du 15 mai 2022](https://www.admin.ch/gov/fr/accueil/documentation/votations/20220515.html)
+## [Votation fédérale du 15 mai 2022](https://www.admin.ch/fr/votation-populaire-du-15-mai-2022)
 
 ### Acceptez-vous la modification du 1er octobre 2021 de la loi fédérale sur la culture et la production cinématographiques (loi sur le cinéma, LCin) ?
 
@@ -219,7 +219,7 @@ Oui. Résultat : oui (71.5%)
 - Je vote ici oui en partant du principe qu'il vaut mieux participer à un système que l'on veut améliorer que risquer de s'en exclure.
 - Je ne sais pas si une exclusion de Schengen est plausible, mais je ne pense pas qu'en ce moment, il soit opportun pour la Suisse d'aller une nouvelle fois à l'encontre de l'UE.
 
-## [Votation fédérale du 13 février 2022](https://www.admin.ch/gov/fr/accueil/documentation/votations/20220213.html)
+## [Votation fédérale du 13 février 2022](https://www.admin.ch/fr/votation-populaire-du-13-fevrier-2022)
 
 ### Acceptez-vous l’initiative « Oui à l’interdiction de l’expérimentation animale et humaine – Oui aux approches de recherche qui favorisent la sécurité et le progrès » ? 
 
@@ -237,7 +237,7 @@ Oui. Résultat : non (62.6%)
 
 Oui. Résultat : non (54.6%)
 
-## [Votation fédérale du 28 novembre 2021](https://www.admin.ch/gov/fr/accueil/documentation/votations/20211128.html)
+## [Votation fédérale du 28 novembre 2021](https://www.admin.ch/fr/votation-populaire-du-28-novembre-2021)
 
 ### Acceptez-vous l’initiative populaire « Pour des soins infirmiers forts (initiative sur les soins infirmiers) » ?
 
@@ -254,7 +254,7 @@ Oui. Résultat : non (68.07%)
 
 Oui. Résultat : oui (62.01%)
 
-## [Votation fédérale du 26 septembre 2021](https://www.admin.ch/gov/fr/accueil/documentation/votations/20210926.html)
+## [Votation fédérale du 26 septembre 2021](https://www.admin.ch/fr/votation-populaire-du-26-septembre-2021)
 
 ### Acceptez-vous l’initiative populaire « Alléger les impôts sur les salaires, imposer équitablement le capital » ?
 
@@ -264,7 +264,7 @@ Oui. Résultat : non (64.9%)
 
 Oui. Résultat : oui (64.1%)
 
-## [Votation fédérale du 13 juin 2021](https://www.admin.ch/gov/fr/accueil/documentation/votations/20210613.html)
+## [Votation fédérale du 13 juin 2021](https://www.admin.ch/fr/votation-populaire-du-13-juin-2021)
 
 ### Acceptez-vous l’initiative populaire « Pour une eau potable propre et une alimentation saine – Pas de subventions pour l’utilisation de pesticides et l’utilisation d’antibiotiques à titre prophylactique » ?
 
@@ -298,7 +298,7 @@ Non. Résultat : oui (56.6%)
 - Je ne suis pas contre une surveillance accrue de la population, si cela s'avère nécessaire.
 - L'argument qui me fait pencher (très légèrement et sans conviction) du côté du "non" est celui de la définition ambiguë du concept de terrorisme. Je ne suis pourtant en général pas fan des arguments de type "C'est la porte ouverte à...".
 
-## [Votation fédérale du 7 mars 2021](https://www.admin.ch/gov/fr/accueil/documentation/votations/20210307.html)
+## [Votation fédérale du 7 mars 2021](https://www.admin.ch/fr/votation-populaire-du-7-mars-2021)
 
 ### Acceptez-vous l’initiative populaire « Oui à l’interdiction de se dissimuler le visage » ?
 
@@ -322,7 +322,7 @@ Non. Résultat : oui (51.6%)
 
 - L'argument qui fait mouche, pour moi, est le fait que les autorités de certification locales (i.e. en Indonésie) sont largement dysfonctionnelles. Ce qui serait accepté comme "preuve" du caractère durable de l'huile de palme importée n'aurait alors en réalité rien d'une preuve.
 
-## [Votation fédérale du 29 novembre 2020](https://www.admin.ch/gov/fr/accueil/documentation/votations/20201129.html)
+## [Votation fédérale du 29 novembre 2020](https://www.admin.ch/fr/votation-populaire-du-29-novembre-2020)
 
 ### Acceptez-vous l’initiative populaire « Entreprises responsables – pour protéger l’être humain et l’environnement » ?
 
@@ -332,7 +332,7 @@ Oui. Résultat : oui (50.7%)
 
 Oui. Résultat : non (57.4%)
 
-## [Votation fédérale du 27 septembre 2020](https://www.admin.ch/gov/fr/accueil/documentation/votations/20200927.html)
+## [Votation fédérale du 27 septembre 2020](https://www.admin.ch/fr/votation-populaire-du-27-septembre-2020)
 
 ### Acceptez-vous l’initiative populaire « Pour une immigration modérée (initiative de limitation) » ?
 
@@ -354,7 +354,7 @@ Oui. Résultat : oui (60.3%)
 
 Non. Résultat : oui (50.1%)
 
-## [Votation fédérale du 9 février 2020](https://www.admin.ch/gov/fr/accueil/documentation/votations/20200209.html)
+## [Votation fédérale du 9 février 2020](https://www.admin.ch/fr/votation-populaire-du-9-fevrier-2020)
 
 ### Acceptez-vous l'initiative populaire « Davantage de logements abordables » ?
 
@@ -364,7 +364,7 @@ Oui. Résultat : non (57.1%)
 
 Oui. Résultat : oui (63.1%)
 
-## [Votation fédérale du 19 mai 2019](https://www.admin.ch/gov/fr/accueil/documentation/votations/20190519.html)
+## [Votation fédérale du 19 mai 2019](https://www.admin.ch/fr/votation-populaire-du-19-mai-2019)
 
 ### Acceptez-vous la loi fédérale du 28 septembre 2018 relative à la réforme fiscale et au financement de l’AVS (RFFA) ? 
 
@@ -376,13 +376,13 @@ Non. Résultat : oui (66.4%)
 
 Oui. Résultat : oui (63.7%).
 
-## [Votation fédérale du 10 février 2019](https://www.admin.ch/gov/fr/accueil/documentation/votations/20190210.html)
+## [Votation fédérale du 10 février 2019](https://www.admin.ch/fr/initiative-contre-mitage)
 
 ### Acceptez-vous l’initiative populaire « Stopper le mitage – pour un développement durable du milieu bâti (initiative contre le mitage) » ?
 
 Non. Résultat : non (63.7%).
 
-## [Votation fédérale du 25 novembre 2018](https://www.admin.ch/gov/fr/accueil/documentation/votations/20181125.html)
+## [Votation fédérale du 25 novembre 2018](https://www.admin.ch/fr/votation-populaire-du-25-novembre-2018)
 
 ### Acceptez-vous l’initiative populaire « Pour la dignité des animaux de rente agricoles (Initiative pour les vaches à cornes) » ?
 
@@ -407,7 +407,7 @@ Oui. Résultat : oui (64.7%).
 - On parle toutefois ici de l'encadrement légal de quelques centaines de cas par année.
 - Les limites prévues par la loi me semble raisonnables.
 
-## [Votation fédérale du 13 septembre 2018](https://www.admin.ch/gov/fr/accueil/documentation/votations/20180923.html)
+## [Votation fédérale du 23 septembre 2018](https://www.admin.ch/fr/votation-populaire-du-23-septembre-2018)
 
 ### Acceptez-vous l’arrêté fédéral du 13 mars 2018 concernant les voies cyclables et les chemins et sentiers pédestres ?
 
@@ -430,7 +430,7 @@ Non. Résultat : non (68.4%).
 - Une initiative avec de bons et de mauvais points. Appliquer les lois suisses aux produits importés est, à nouveau, une bonne chose (voir initiative précédente), mais interdire les OGM va trop loin. Les mouvements anti-OGM et anti-vaccins ont des similitudes que je ne développerai pas ici.
 - La baisse du nombre d'emplois dans l'agriculture est un argument étrange. Ce nombre ne cesse de diminuer dans tous les pays, depuis des siècles, grâce à l'automatisation. Ça n'est pas le nombre d'emplois qu'il faut augmenter, mais la qualité des produits (qualité environementale, éthique, gustative, etc.).
 
-## [Votation fédérale du 10 juin 2018](https://www.admin.ch/gov/fr/accueil/documentation/votations/20180610.html)
+## [Votation fédérale du 10 juin 2018](https://www.admin.ch/fr/votation-populaire-du-10-juin-2018)
 
 ### Acceptez-vous l’initiative populaire « Pour une monnaie à l’abri des crises : émission monétaire uniquement par la Banque nationale ! (Initiative Monnaie pleine) » ? 
 
@@ -440,7 +440,7 @@ Oui. Résultat : non (75.7%).
 
 Non. Résultat : oui (72.9%).
 
-## [Votation fédérale du 4 mars 2018](https://www.admin.ch/gov/fr/accueil/documentation/votations/20180304.html)
+## [Votation fédérale du 4 mars 2018](https://www.admin.ch/fr/votation-populaire-du-4-mars-2018)
 
 ### Acceptez-vous l’arrêté fédéral du 16 juin 2017 concernant le nouveau régime financier 2021 ?
 
@@ -456,7 +456,7 @@ Non. Résultat : non (71.6%).
 - La redevance baissera de toute manière dès 2019.
 - La redevance permet également de financer l'archivage de décennies d'émissions de radio et de télévision, qui font partie du patrimoine suisse.
 
-## [Votation fédérale du 24 septembre 2017](https://www.admin.ch/gov/fr/accueil/documentation/votations/20170924.html)
+## [Votation fédérale du 24 septembre 2017](https://www.admin.ch/fr/votation-populaire-du-24-septembre-2017)
 
 ### Acceptez-vous l’arrêté fédéral du 14 mars 2017 sur la sécurité alimentaire ?
 
@@ -487,7 +487,7 @@ Oui. Résultat : non (52.7%).
 - Pour moi, cette réforme est un premier pas. Elle n'est pas suffisante. Il s'agira de trouver des solutions plus ambitieuses, plus durables ces prochaines années. Mais il s'agit aussi de parer au plus pressé.
 - C'est donc un petit oui de ma part.
 
-## [Votation fédérale du 21 mai 2017](https://www.admin.ch/gov/fr/accueil/documentation/votations/20170521.html)
+## [Votation fédérale du 21 mai 2017](https://www.admin.ch/fr/loi-sur-l-energie)
 
 ### Acceptez-vous la loi du 30 septembre 2016 sur l’énergie (LEne) ?
 
@@ -500,7 +500,7 @@ Oui. Résultat : oui (58.2%).
 - Il faut aussi miser sur les avancées technologiques dans le domaine des batteries, par exemple. C'est un pari, certes, mais les pressions sont telles qu'il serait étonnant que des progrès importants ne soient pas réalisés dans les 10-15 prochaines années.
 - La loi proposée a des faiblesses, comme par exemple la mise à contribution exagérée des ménages et PME, comme le relève la Fédération Romande des Consommateurs (N° 98 de son magazine), mais cette dernière recommande tout de même d'accepter la loi. Je m'aligne sur son avis.
 
-## [Votation fédérale du 12 février 2017](https://www.admin.ch/gov/fr/accueil/documentation/votations/20170212.html)
+## [Votation fédérale du 12 février 2017](https://www.admin.ch/fr/votation-populaire-du-12-fevrier-2017)
 
 ### Acceptez-vous l’arrêté fédéral du 30 septembre 2016 concernant la naturalisation facilitée des étrangers de la troisième génération ?
 
@@ -543,7 +543,7 @@ Non. Résultat : non (59.1%).
 - En cas d'acceptation, il y aura environ 2.7 milliards de pertes fiscales.
 - Une étude mentionne 7 milliards de pertes en cas de refus.
 
-## [Votation fédérale du 27 novembre 2016](https://www.admin.ch/gov/fr/accueil/documentation/votations/20161127/initiative-sortir-du-nucleaire.html)
+## [Votation fédérale du 27 novembre 2016](https://www.admin.ch/fr/sortir-du-nucleaire)
 
 ### Acceptez-vous l’initiative populaire "Pour la sortie programmée de l’énergie nucléaire (Initiative "Sortir du nucléaire")" ?
 
@@ -553,7 +553,7 @@ Oui. Résultat : non (54.2%).
 - Je trouve néanmoins important de donner un signal fort à l'étranger (rôle de modèle). La Suisse peut se le permettre, financièrement.
 - C'est donc un petit oui de ma part pour cette initiative.
 
-## [Votation fédérale du 25 septembre 2016](https://www.admin.ch/gov/fr/accueil/documentation/votations/20160925.html)
+## [Votation fédérale du 25 septembre 2016](https://www.admin.ch/fr/votation-populaire-du-25-septembre-2016)
 
 ### Acceptez-vous l’initiative populaire "Pour une économie durable et fondée sur une gestion efficiente des ressources (économie verte)" ?
 
@@ -588,7 +588,7 @@ Oui. Résultat : oui (65.5%).
 - Un argument "contre" cette loi prétend qu'il est plus difficile de trouver des informations utiles dans une grosse masse de données, mais je pense que cet argument est infondé/dépassé (cf progrès du machine learning).
 - Un autre argument "contre" mentionne que la collaboration avec l'étranger met en danger la neutralité suisse. J'ai de la peine à voir en quoi c'est le cas. Il me semble logique et rationnel de collaborer avec des pays étrangers lorsqu'il s'agit de renseigmement.
 
-## [Votation fédérale du 5 juin 2016](https://www.admin.ch/gov/fr/accueil/documentation/votations/20160605.html)
+## [Votation fédérale du 5 juin 2016](https://www.admin.ch/fr/votation-populaire-du-5-juin-2016)
 
 ### Acceptez-vous l’initiative populaire "En faveur du service public" ?
 
@@ -665,7 +665,7 @@ Non. Résultat : oui (57%).
 - Il semble à l'heure actuelle plus sain de miser sur le [trafic ferroviaire](https://fr.wikipedia.org/wiki/Tunnel_de_base_du_Saint-Gothard) que sur le trafic routier.
 - Le coût de 3 milliards de francs suisses semble énorme et une partie de ce montant pourrait être [économisé en optant pour des solutions alternatives](http://www.2tunnel-non.ch/fr/arguments/absurde.html).
 
-## [Votation fédérale du 14 juin 2015](https://www.bk.admin.ch/themen/pore/va/20150614/index.html?lang=fr)
+## [Votation fédérale du 14 juin 2015](https://www.admin.ch/fr/votation-populaire-du-14-juin-2015)
 
 ### Acceptez-vous l’arrêté fédéral du 12 décembre 2014 concernant la modification de l’article constitutionnel relatif à la procréation médicalement assistée et au génie génétique dans le domaine humain ?
 
@@ -709,7 +709,7 @@ Oui. Résultat : oui (50.1%).
 - Toute simplification me semble bienvenue.
 - Je peux compatir avec les personnes qui ne paient pour l'instant aucune redevance, mais nous parlons ici d'un service public et les exceptions proposées me semblent raisonnables.
 
-## [Votation fédérale du 8 mars 2015](https://www.bk.admin.ch/themen/pore/va/20150308/index.html?lang=fr)
+## [Votation fédérale du 8 mars 2015](https://www.bk.admin.ch/ch/f/pore/va/20150308/index.html)
 
 ### Acceptez-vous l’initiative populaire "Aider les familles ! Pour des allocations pour enfant et des allocations de formation professionnelle exonérées de l’impôt" ?
 
@@ -719,7 +719,7 @@ Non. Résultat : non (75.4%).
 
 Non. Résultat : non (92%).
 
-## [Votation fédérale du 30 novembre 2014](https://www.bk.admin.ch/themen/pore/va/20141130/index.html?lang=fr)
+## [Votation fédérale du 30 novembre 2014](https://www.bk.admin.ch/ch/f/pore/va/20141130/index.html)
 
 ### Acceptez-vous l'initiative populaire "Halte aux privilèges fiscaux des millionnaires (abolition des forfaits fiscaux)" ?
 
@@ -748,7 +748,7 @@ Non. Résultat : non (74.1%).
 - L'initiative ne propose rien pour s'attaquer aux problèmes écologiques par lesquels elle est supposée être motivée (ressources, énergies, etc.).
 - Elle ne propose rien non plus concernant les autres problèmes liés à une population grandissante (infrastructures, transports, immobilier, etc.).
 - Bref, c'est le prototype même de l'initiative simpliste et non constructive, encourageant un repli sur soi au lieu d'une ouverture constructive et active au monde.
-- Enfin, cette initiative mettrait, une fois de plus, comme le [9 février 2014](https://www.bk.admin.ch/themen/pore/va/20140209/index.html?lang=fr), la Suisse en position très inconfortable par rapport à l'Europe, avec tous les dommages collatéraux que cela représente (financement de la recherche, etc.).
+- Enfin, cette initiative mettrait, une fois de plus, comme le [9 février 2014](https://www.bk.admin.ch/ch/f/pore/va/20140209/index.html), la Suisse en position très inconfortable par rapport à l'Europe, avec tous les dommages collatéraux que cela représente (financement de la recherche, etc.).
 
 ### Acceptez-vous l'initiative populaire "Sauvez l'or de la Suisse (Initiative sur l'or)" ?
 
@@ -757,7 +757,7 @@ Non. Résultat : non (77.3%).
 - La Banque nationale suisse (BNS) a des outils plus modernes que l'or pour mener à bien sa mission.
 - Difficile de comprendre les arguments du comité d'initiative (réaction irrationnelle de repli sur soi ?).
 
-## [Votation fédérale du 28 septembre 2014](https://www.bk.admin.ch/themen/pore/va/20140928/index.html?lang=fr)
+## [Votation fédérale du 28 septembre 2014](https://www.bk.admin.ch/ch/f/pore/va/20140928/index.html)
 
 ### Acceptez-vous l'initiative populaire "Stop à la TVA discriminatoire pour la restauration !" ?
 
@@ -780,7 +780,7 @@ Oui. Résultat : non (61.8%).
 - ["Les assureurs battent toujours campagne aux frais des assurés"](http://www.frc.ch/articles/les-assureurs-battent-toujours-campagne-aux-frais-des-assures/).
 - Les coûts élevés de la santé sont loin d'être exclusivement liés au système d'assurance obligatoire : mauvaise hygiène de vie moyenne de la population, manque de prévention, [dérives de l'industrie pharmaceutique](https://en.wikipedia.org/wiki/Bad_Pharma), coûts élevés des études pour valider de nouveaux traitements, etc. Simplifier le système de l'assurance de base permettrait de se focaliser sur des thématiques plus prioritaires que l'optimisation des risques et le marketing.
 
-## [Votation fédérale du 18 mai 2014](https://www.bk.admin.ch/themen/pore/va/20140518/index.html?lang=fr)
+## [Votation fédérale du 18 mai 2014](https://www.bk.admin.ch/ch/f/pore/va/20140518/index.html)
 
 ### Acceptez-vous l'arrêté fédéral du 19 septembre 2013 concernant les soins médicaux de base ? (Contre-projet direct à l'initiative populaire "Oui à la médecine de famille", qui a été retirée).
 
@@ -820,7 +820,7 @@ Non. Résultat : non (53.4%).
 - Il est étonnant qu'un petit pays comme la Suisse, en plein milieu de l'Europe, ne collabore pas beaucoup plus avec les pays voisins pour son aviation militaire, au lieu d'acheter lui-même des avions. Cela paraît totalement sous-optimal.
 - Quelques mois après s'être tiré une balle dans le pied (votations du 9 février 2014), il est complètement absurde pour la Suisse de consacrer plus de trois milliards de francs à des avions de combat, alors que la recherche et l'éducation pourraient en bénéficier.
 
-## [Votation fédérale du 9 février 2014](https://www.bk.admin.ch/themen/pore/va/20140209/index.html?lang=fr)
+## [Votation fédérale du 9 février 2014](https://www.bk.admin.ch/ch/f/pore/va/20140209/index.html)
 
 ### Acceptez-vous l'arrêté fédéral du 20 juin 2013 portant règlement du financement et de l'aménagement de l'infrastructure ferroviaire?
 
@@ -834,7 +834,7 @@ Non. Résultat : non (69.8%).
 
 Non. Résultat : oui (50.3%).
 
-## [Votation fédérale du 24 novembre 2013](https://www.bk.admin.ch/themen/pore/va/20131124/index.html?lang=fr)
+## [Votation fédérale du 24 novembre 2013](https://www.bk.admin.ch/ch/f/pore/va/20131124/index.html)
 
 ### Acceptez-vous l’initiative populaire "1:12 – Pour des salaires équitables" ?
 
@@ -885,7 +885,7 @@ Oui. Résultat : non (60.5%).
 - Une augmentation de 40 CHF à 100 CHF est importante, mais le nouveau prix semble très raisonnable par rapport aux coûts totaux liés à un véhicule, ainsi que par rapport aux prix dans les pays voisins.
 - Le seul argument contre qui m'a paru plus ou moins valable est celui selon lequel le modèle forfaitaire de la vignette est mauvais, qu'une taxation supplémentaire de l'essence, par exemple, déjà en place pour d'autres raisons, serait plus juste, de même que la suppression de la distinction entre routes nationales et cantonales. Refuser l'augmentation du prix de la vignette à 100 CHF forcerait donc à trouver d'autres solutions, ce qui mènerait peut-être à ces voies alternatives. Tout cela me paraît toutefois très hypothétique et très risqué.
 
-## [Votation fédérale du 22 septembre 2013](https://www.bk.admin.ch/themen/pore/va/20130922/index.html?lang=fr)
+## [Votation fédérale du 22 septembre 2013](https://www.bk.admin.ch/ch/f/pore/va/20130922/index.html)
 
 ### Acceptez-vous l'initiative populaire "Oui a l‘abrogation du service militaire obligatoire"? 
 
@@ -899,7 +899,7 @@ Oui. Résultat : oui (60.0%).
 
 Oui. Résultat : oui (55.8%).
 
-## [Votation fédérale du 9 juin 2013](https://www.bk.admin.ch/themen/pore/va/20130609/index.html?lang=fr)
+## [Votation fédérale du 9 juin 2013](https://www.bk.admin.ch/ch/f/pore/va/20130609/index.html)
 
 ### Acceptez-vous l'initiative populaire "Election du Conseil fédéral par le peuple" ?
 
@@ -909,7 +909,7 @@ Non. Résultat : non (76.3%).
 
 ?. Résultat : oui (78.4%).
 
-## [Votation fédérale du 3 mars 2013](https://www.bk.admin.ch/themen/pore/va/03032013/index.html?lang=fr)
+## [Votation fédérale du 3 mars 2013](https://www.bk.admin.ch/ch/f/pore/va/20130303/index.html)
 
 ### Acceptez-vous l'arrêté fédéral du 15 juin 2012 sur la politique familiale ?
 
