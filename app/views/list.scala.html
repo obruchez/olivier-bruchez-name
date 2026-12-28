@@ -22,6 +22,10 @@
     @defining(pastItems.groupBy(_._1.date.year).toSeq.sortBy(_._1).reverse) { byYear =>
       <div class="lead-in">
         @cacheable.introductions.in(language).map { introduction => <p @introduction.foreignTo(language).map { other => lang="@other.code" }>@introduction.value.fullVersion.html</p> }
+        @* Said once, at the top: what the mark next to some comments means *@
+        @if(entries.exists(_._2.body.contains("auto-translation"))) {
+          <p class="auto-note">@Html(Ui("translation.note", autoMark().body.trim))</p>
+        }
         <p class="list-total"><span data-total>@pastItems.size</span> @Ui.count("list.entries", pastItems.size)@byYear.flatMap(_._1).lastOption.map { firstYear => @Ui("list.since") <span data-since>@firstYear</span>}.</p>
       </div>
 

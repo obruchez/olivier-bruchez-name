@@ -2,17 +2,25 @@
 
 @(lifePrinciples: LifePrinciples)(implicit language: Language)
 
-@main(page = controllers.Sitemap.lifePrinciples, description = lifePrinciples.introduction.map(introduction => util.Strings.description(introduction.shortVersion.htmlString))) {
-  @lifePrinciples.introductions.in(language).map { introduction =>
-    <div class="lead-in"><p @introduction.foreignTo(language).map { other => lang="@other.code" }>@introduction.value.fullVersion.html</p></div>
-  }
+@* The language of a text is declared when it is not the one of the page *@
+@lang(version: Version[HtmlContent]) = {@version.foreignTo(language).map { other => lang="@other.code" }}
 
-  <div @if(language != Language.French) {lang="fr"}>
-    @lifePrinciples.lifePrinciples.map { lifePrinciple =>
-      <section class="statement-group" id="@lifePrinciple.slug">
-        <h2><a href="#@lifePrinciple.slug">@lifePrinciple.summary.html</a></h2>
-        <p>@lifePrinciple.details.html</p>
-      </section>
+@main(page = controllers.Sitemap.lifePrinciples, description = lifePrinciples.introduction.map(introduction => util.Strings.description(introduction.shortVersion.htmlString))) {
+  <div class="lead-in">
+    @lifePrinciples.introductions.in(language).map { introduction =>
+      <p @introduction.foreignTo(language).map { other => lang="@other.code" }>@introduction.value.fullVersion.html</p>
     }
+    @autoNote(controllers.Sitemap.lifePrinciples, lifePrinciples.automaticIn(language))
   </div>
+
+  @lifePrinciples.lifePrinciples.map { lifePrinciple =>
+    <section class="statement-group" id="@lifePrinciple.slug">
+      @lifePrinciple.summary.in(language).map { summary =>
+        <h2 @lang(summary)><a href="#@lifePrinciple.slug">@summary.value.html</a></h2>
+      }
+      @lifePrinciple.details.in(language).map { details =>
+        <p @lang(details)>@details.value.html</p>
+      }
+    </section>
+  }
 }

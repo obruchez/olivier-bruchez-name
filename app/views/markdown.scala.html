@@ -1,12 +1,22 @@
 @import models.{HtmlContent, Introduction}
 
-@(page: Page, introduction: Option[Introduction], content: HtmlContent)(implicit language: Language)
+@(page: Page, introduction: Option[Introduction], content: HtmlContent, foreign: Option[Language] = None, automatic: Boolean = false, ownIntroduction: Boolean = false)(implicit language: Language)
 
+@* foreign: the language of the text, when it is not the one of the page.
+   automatic: the text is a machine translation.
+   ownIntroduction: the introduction is in the language of the page, even when the text is not. *@
 @main(page, description = introduction.map(introduction => util.Strings.description(introduction.fullVersion.htmlString))) {
-  @introduction.map { introduction =>
-    <div class="lead-in">@introduction.fullVersion.html</div>
+  @if(introduction.nonEmpty || automatic) {
+    <div class="lead-in" @foreign.filter(_ => !ownIntroduction).map { other => lang="@other.code" }>
+      @if(automatic) {
+        @introduction.map { introduction => <p>@introduction.fullVersion.html</p> }
+        @autoNote(page, automatic)
+      } else {
+        @introduction.map { introduction => @introduction.fullVersion.html }
+      }
+    </div>
   }
-  <div class="prose">
+  <div class="prose" @foreign.map { other => lang="@other.code" }>
     @content.html
   </div>
 }

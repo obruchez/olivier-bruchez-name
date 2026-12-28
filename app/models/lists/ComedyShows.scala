@@ -33,6 +33,11 @@ case class ComedyShow(
     ) {
   type T = ComedyShow
 
+  override def representation(implicit language: Language): HtmlContent =
+    HtmlContent.fromNonHtmlString(
+      s"${group.getOrElse(comedians.mkString(", "))} - ${Vocabulary.words(Vocabulary.Place, location)}"
+    )
+
   override def withNext(next: Boolean): ComedyShow = copy(next = next)
   override def withSlug(slug: Option[String]): ComedyShow = copy(itemSlug = slug)
   override def withUrl(url: Option[String]): ComedyShow = copy(itemUrl = url)

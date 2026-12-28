@@ -6,13 +6,13 @@ import scala.util._
 import scala.xml.{Node, XML}
 import util._
 
-case class LifePrinciple(summary: HtmlContent, details: HtmlContent, slug: String)
+case class LifePrinciple(summary: Text, details: Text, slug: String)
 
 object LifePrinciple {
   def apply(rootNode: Node): Try[LifePrinciple] = Try {
     LifePrinciple(
-      summary = MarkdownContent(rootNode \@ "summary").toHtmlContent.get,
-      details = MarkdownContent(rootNode.text).toHtmlContent.get,
+      summary = Parsing.markdownTextFromNodes(rootNode \ "summary"),
+      details = Parsing.markdownTextFromNodes(rootNode \ "details"),
       slug = rootNode \@ "slug"
     )
   }
@@ -22,6 +22,9 @@ case class LifePrinciples(
     override val introductions: Localized[Introduction],
     lifePrinciples: Seq[LifePrinciple]
 ) extends Cacheable {
+  def automaticIn(language: Language): Boolean =
+    lifePrinciples.exists(p => p.summary.automaticIn(language) || p.details.automaticIn(language))
+
   def indexFromColumnNumber(columnNumber: Int, columnCount: Int): Int =
     math.round((columnNumber.toDouble / columnCount.toDouble) * lifePrinciples.size).toInt
 }

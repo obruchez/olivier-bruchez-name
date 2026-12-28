@@ -9,14 +9,22 @@ import util.Date._
 import util._
 
 case class WorldviewPosition(
-    summary: HtmlContent,
-    details: HtmlContent,
+    summary: Text,
+    details: Text,
     dateAdded: Partial,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false
-) extends ListItem(dateAdded, summary, itemSlug, itemUrl) {
+) extends ListItem(
+      dateAdded,
+      summary.original.map(_.value).getOrElse(HtmlContent.fromNonHtmlString("")),
+      itemSlug,
+      itemUrl
+    ) {
   type T = WorldviewPosition
+
+  override def representation(implicit language: Language): HtmlContent =
+    summary.in(language).map(_.value).getOrElse(shortRepresentation)
 
   override def withNext(next: Boolean): WorldviewPosition = copy(next = next)
   override def withSlug(slug: Option[String]): WorldviewPosition = copy(itemSlug = slug)
@@ -26,8 +34,8 @@ case class WorldviewPosition(
 object WorldviewPosition {
   def apply(rootNode: Node): Try[WorldviewPosition] = Try {
     WorldviewPosition(
-      summary = MarkdownContent(rootNode \@ "summary").toHtmlContent.get,
-      details = MarkdownContent(rootNode.text).toHtmlContent.get,
+      summary = Parsing.markdownTextFromNodes(rootNode \ "summary"),
+      details = Parsing.markdownTextFromNodes(rootNode \ "details"),
       dateAdded = Parsing.dateFromString((rootNode \@ "added").trim).get,
       itemSlug = Some((rootNode \@ "slug").trim)
     )
@@ -35,7 +43,7 @@ object WorldviewPosition {
 }
 
 case class WorldviewCategory(
-    description: HtmlContent,
+    description: Text,
     worldviewPositions: Seq[WorldviewPosition],
     slug: String
 )
@@ -45,7 +53,7 @@ object WorldviewCategory {
     val worldviewPositionsSeq = (rootNode \\ "position").map(WorldviewPosition(_).get)
 
     WorldviewCategory(
-      description = MarkdownContent(rootNode \@ "description").toHtmlContent.get,
+      description = Parsing.markdownTextFromNodes(rootNode \ "description"),
       worldviewPositions = worldviewPositionsSeq,
       slug = (rootNode \@ "slug").trim
     )
@@ -57,6 +65,14 @@ case class Worldview(
     worldviewCategories: Seq[WorldviewCategory],
     references: Seq[HtmlContent]
 ) extends Cacheable {
+  def automaticIn(language: Language): Boolean =
+    worldviewCategories.exists { category =>
+      category.description.automaticIn(language) ||
+      category.worldviewPositions.exists(p =>
+        p.summary.automaticIn(language) || p.details.automaticIn(language)
+      )
+    }
+
   override val listItems =
     worldviewCategories.flatMap(_.worldviewPositions).sortBy(_.dateAdded.yyyymmddString).reverse
 }

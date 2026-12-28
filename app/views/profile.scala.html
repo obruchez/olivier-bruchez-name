@@ -10,10 +10,10 @@
   <div class="profile-lists">
     @profile.profileLists.map { profileList =>
       <section id="@profileList.slug">
-        <h2><a href="#@profileList.slug">@profileList.title</a></h2>
+        <h2><a href="#@profileList.slug">@Vocabulary.word(Vocabulary.Profile, profileList.title)</a></h2>
         <ul>
           @profileList.profileItems.map { profileItem =>
-            <li>@profileItem.profileSubItems.zipWithIndex.map { case (profileSubItem, index) =>@if(index > 0) { / }<a href="@profileSubItem.url">@profileSubItem.description</a>}</li>
+            <li>@profileItem.profileSubItems.zipWithIndex.map { case (profileSubItem, index) =>@if(index > 0) { / }<a href="@profileSubItem.url">@Vocabulary.word(Vocabulary.Profile, profileSubItem.description)</a>}</li>
           }
         </ul>
       </section>

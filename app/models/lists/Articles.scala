@@ -8,12 +8,18 @@ import scala.util.Try
 import scala.xml.{Node, XML}
 import util._
 
+/** An article I read.
+  *
+  * @param notes
+  *   what I noted about it: my own words (<comments>) and passages of the article (<quote>), in the
+  *   order of the file
+  */
 case class Article(
     override val date: Partial,
     title: String,
     subtitle: Option[String],
     url: Option[URL],
-    comments: Text,
+    notes: Seq[Note],
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false
@@ -34,7 +40,7 @@ object Article {
       title = titleNode.text.trim,
       subtitle = Option((rootNode \\ "subtitle").text.trim).filter(_.nonEmpty),
       url = Option((titleNode \@ "url").trim).filter(_.nonEmpty).map(Url.parse),
-      comments = Parsing.textFromNodes(rootNode \\ "comments")
+      notes = Parsing.notesFromNode(rootNode)
     )
   }
 }

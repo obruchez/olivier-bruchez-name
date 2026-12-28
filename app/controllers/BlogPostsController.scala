@@ -33,8 +33,8 @@ class BlogPostsController @Inject() (implicit
       Cache.get(Posts).flatMap { posts =>
         posts.postFromPath(path) match {
           case Some(post) =>
-            content(post).map {
-              case Some(html) =>
+            content(post, Language.of(request)).map {
+              case Some((html, automatic)) =>
                 val index = posts.listItems.indexOf(post)
                 // The list is most recent first
                 val newer = posts.listItems.lift(index - 1)
@@ -43,7 +43,9 @@ class BlogPostsController @Inject() (implicit
                 // other post by its address in English: one thread of comments for both languages
                 val commentsUrl =
                   post.originalUrl.getOrElse(s"https://${request.host}${post.url}")
-                Ok(views.html.blogPost(post.page, post, html, newer, older, commentsUrl))
+                Ok(
+                  views.html.blogPost(post.page, post, html, automatic, newer, older, commentsUrl)
+                )
               case None =>
                 InternalServerError(views.html.error(post.page))
             }
@@ -61,7 +63,7 @@ class BlogPostsController @Inject() (implicit
     for {
       posts <- Cache.get(Posts)
       latest = posts.listItems.take(FeedSize)
-      contents <- Future.sequence(latest.map(content))
+      contents <- Future.sequence(latest.map(original))
     } yield {
       val xml =
         <feed xmlns="http://www.w3.org/2005/Atom">
@@ -93,14 +95,38 @@ class BlogPostsController @Inject() (implicit
     }
   }
 
-  private def content(post: Post): Future[Option[HtmlContent]] =
+  /** The text of a post for a page in `language`, and whether it is a machine translation: its
+    * translation when there is one that can be read, else the text as it was written.
+    */
+  private def content(post: Post, language: Language): Future[Option[(HtmlContent, Boolean)]] =
+    post.translationSource.filter(_ => post.translatedIn(language)) match {
+      case Some(source) =>
+        html(post, source).flatMap {
+          case Some(translation) => Future.successful(Some(translation))
+          case None              => original(post).map(_.map(_ -> false))
+        }
+      case None =>
+        original(post).map(_.map(_ -> false))
+    }
+
+  private def original(post: Post): Future[Option[HtmlContent]] =
+    html(post, post.fileSource).map(_.map(_._1))
+
+  /** A file made by the translation tool starts with a line that remembers the original it was made
+    * from: <!-- translation="auto" of="..." -->. Olivier removes it to make the translation his
+    * own.
+    */
+  private def isMark(line: String): Boolean =
+    line.trim.startsWith("<!--") && line.contains("translation=\"auto\"")
+
+  private def html(post: Post, source: FileSource): Future[Option[(HtmlContent, Boolean)]] =
     Cache
-      .fileContent(post.fileSource)
+      .fileContent(source)
       .map {
         case markdown: MarkdownContent =>
-          markdown.toHtmlBlocks match {
+          MarkdownContent(markdown.lines.filterNot(isMark)).toHtmlBlocks match {
             case Success(html) =>
-              Some(html)
+              Some(html -> markdown.lines.exists(isMark))
             case Failure(throwable) =>
               logger.error(s"Could not render the post ${post.path}", throwable)
               None

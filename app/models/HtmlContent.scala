@@ -56,5 +56,79 @@ object HtmlContent {
   def textWithNonBreakingSpaces(text: String): String =
     charactersWithNonBreakingSpaces.foldLeft(text) { case (s, c) => s.replace(s" $c", s"\u00a0$c") }
 
+  /** The spaces French puts next to its punctuation, replaced by `space`. */
+  def frenchSpaces(text: String, space: String): String =
+    AfterGuillemet.replaceAllIn(
+      BeforePunctuation
+        .replaceAllIn(text, m => java.util.regex.Matcher.quoteReplacement(space + m.group(1))),
+      java.util.regex.Matcher.quoteReplacement("«" + space)
+    )
+
+  /** Every text of a page, whatever it is (a comment, the title of a work, a place...) and whatever
+    * the language of the page: the space before a colon, a question mark, a slash... and the one
+    * inside guillemets never end a line. Only French writes such spaces before punctuation. Tags
+    * are left alone, and so is what must stay exactly as written (code, scripts).
+    */
+  def withFrenchSpaces(html: Html): Html = {
+    val matcher = Segment.pattern.matcher(html.body)
+    val result = new java.lang.StringBuilder(html.body.length + 1024)
+
+    while (matcher.find()) {
+      val segment = matcher.group()
+      result.append(if (segment.startsWith("<")) segment else frenchSpaces(segment, "&nbsp;"))
+    }
+
+    Html(result.toString)
+  }
+
+  /** In a machine translation, a quotation that was translated with the text around it is followed
+    * by <translated/>, in the XML files as in the Markdown ones. That element is replaced here by
+    * the mark of a machine translation, for the whole page at once.
+    */
+  val TranslatedElement = "translated"
+
+  def withTranslatedMarks(html: Html, mark: => Html): Html =
+    if (html.body.contains("<" + TranslatedElement))
+      Html(
+        Translated
+          .replaceAllIn(html.body, _ => java.util.regex.Matcher.quoteReplacement(mark.body.trim))
+      )
+    else html
+
+  /** A link of the data to a page of the site ("/blog/2008/03/...", "/movies#2026") is written
+    * once, as the address in English: on a page in another language, it leads to the page in that
+    * language. A link that names the language of its target (hreflang) is left alone: it leads to
+    * the other version on purpose.
+    */
+  def withLocalLinks(html: Html)(implicit language: Language): Html =
+    if (language.prefix.isEmpty) html
+    else
+      Html(
+        LocalLink.replaceAllIn(
+          html.body,
+          m => {
+            val (tag, path) = (m.group(0), m.group(1))
+            val leftAlone =
+              tag.contains("hreflang=") || Language.fromPath(path).nonEmpty ||
+                !Language.hasLanguages(path)
+
+            java.util.regex.Matcher.quoteReplacement(
+              if (leftAlone) tag
+              else tag.replace(s"""href="$path"""", s"""href="${language.url(path)}"""")
+            )
+          }
+        )
+      )
+
+  private val LocalLink = """<a\b[^>]*?\shref="(/[^"]*)"[^>]*>""".r
+
+  private val Translated =
+    s"\\s*<$TranslatedElement\\s*/>|\\s*<$TranslatedElement>\\s*</$TranslatedElement>".r
+
+  private val Segment = "(?is)<(script|style|pre|code|textarea)\\b.*?</\\1>|<[^>]*>|[^<]+".r
+  // The slash too: "Basel / Berlin" does not start a line with its slash
+  private val BeforePunctuation = " ([:;!?»/])".r
+  private val AfterGuillemet = "« ".r
+
   private val charactersWithNonBreakingSpaces = Seq(';', ':', '!', '?', '/', '–', '—', '»')
 }

@@ -16,7 +16,7 @@
   @entry(Sitemap.plays, item, item.rating, item.comments) {
     @item.name
   } {
-    <p>@item.location</p>
+    <p>@Vocabulary.words(Vocabulary.Place, item.location)</p>
     @credits(playCredits(item))
   }
 }

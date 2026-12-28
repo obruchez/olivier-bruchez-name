@@ -2,16 +2,24 @@
 @import models.blog.{AiInfluenceLevel, Post}
 @import util.Date._
 
-@(page: Page, post: Post, content: HtmlContent, newer: Option[Post], older: Option[Post], commentsUrl: String)(implicit language: Language)
+@(page: Page, post: Post, content: HtmlContent, automatic: Boolean, newer: Option[Post], older: Option[Post], commentsUrl: String)(implicit language: Language)
 
 @main(page, description = Some(util.Strings.description(content.htmlString)), image = post.cover.map(cover => routes.CoversController.blogImage(cover).url), article = true) {
   <article class="post">
     <p class="post-meta">
       <time datetime="@post.date.isoString">@post.date.shortString(withYear = true)</time>
-      @if(post.labels.nonEmpty) { <span class="post-labels">@post.labels.zipWithIndex.map { case (label, index) =>@if(index > 0) {, }<a href="@language.url(routes.Application.blogPosts)?label=@helper.urlEncode(label)">@label</a>}</span> }
+      @if(post.labels.nonEmpty) { <span class="post-labels">@post.labels.zipWithIndex.map { case (label, index) =>@if(index > 0) {, }<a href="@language.url(routes.Application.blogPosts)?label=@helper.urlEncode(label)">@Vocabulary.word(Vocabulary.Label, label)</a>}</span> }
       <span class="post-ail"><a href="@AiInfluenceLevel.Url" title="@AiInfluenceLevel.name(language == Language.French)">AIL @post.aiInfluenceLevel</a> @AiInfluenceLevel.description(post.aiInfluenceLevel, language == Language.French)</span>
     </p>
-    @* The text is in the language the post was written in *@
+    @* A translation says so, and leads to the post as it was written *@
+    @if(post.translatedIn(language)) {
+      @if(automatic) {
+        @autoNote(page, automatic)
+      } else {
+        <p class="auto-note">@Ui("post.translated." + language.other.code) <a href="@language.other.url(page.path)" hreflang="@language.other.code">@Ui("translation.original")</a></p>
+      }
+    }
+    @* Without a translation, the text is in the language the post was written in *@
     <div class="prose" @post.foreignTo(language).map { other => lang="@other.code" }>
       @post.cover.map { cover =>
         <a class="post-cover" href="@routes.CoversController.blogImage(cover)"><img src="@routes.CoversController.blogImage(cover)" alt=""></a>
@@ -30,7 +38,7 @@
   }
 
   <nav class="post-nav" aria-label="@Ui("post.nav")">
-    @older.map { post => <a class="post-nav-older" href="@language.url(post.url)"><span>@Ui("post.older")</span> @post.title</a> }
-    @newer.map { post => <a class="post-nav-newer" href="@language.url(post.url)"><span>@Ui("post.newer")</span> @post.title</a> }
+    @older.map { post => <a class="post-nav-older" href="@language.url(post.url)"><span>@Ui("post.older")</span> @post.titleIn(language)</a> }
+    @newer.map { post => <a class="post-nav-newer" href="@language.url(post.url)"><span>@Ui("post.newer")</span> @post.titleIn(language)</a> }
   </nav>
 }

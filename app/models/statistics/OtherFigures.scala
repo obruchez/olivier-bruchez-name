@@ -1,6 +1,6 @@
 package models.statistics
 
-import models.{Activity, YearNumbers}
+import models.{Activity, Language, Ui, YearNumbers}
 import org.joda.time.LocalDate
 
 import java.util.Locale
@@ -10,7 +10,7 @@ import java.util.Locale
   * @param key
   *   names the figure, and its pictogram: "albums", "sleep"
   * @param value
-  *   as shown: "6,192", "7 h 42"
+  *   as shown: "6,192" ("6 192" in French), "7 h 42"
   * @param change
   *   difference with the year before, as shown: "+1,223", "−2 min"
   */
@@ -28,23 +28,24 @@ object OtherFigures {
   // A year of sleep says something when at least half of its nights were measured
   private val MinimumNights = 183
 
-  private def number(value: Long): String = "%,d".formatLocal(Locale.ENGLISH, value)
+  // "6,192" in English; in French the thousands are set apart by a narrow space that does not break
+  private def number(value: Long)(implicit language: Language): String = {
+    val english = "%,d".formatLocal(Locale.ENGLISH, value)
+    if (language == Language.French) english.replace(",", "\u202f") else english
+  }
 
   /** "+44", "+0", "−4" (with a real minus sign) */
-  def signed(value: Int): String =
+  def signed(value: Int)(implicit language: Language): String =
     if (value < 0) s"\u2212${number(-value.toLong)}" else s"+${number(value.toLong)}"
 
-  private def plural(count: Long, one: String, several: String): String =
-    if (count == 1) one else several
-
   // "25 hours", "45 minutes"
-  private def duration(minutes: Double): String =
+  private def duration(minutes: Double)(implicit language: Language): String =
     if (minutes < 60) {
-      val rounded = math.round(minutes)
-      s"$rounded ${plural(rounded, "minute", "minutes")}"
+      val rounded = math.round(minutes).toInt
+      Ui.count("review.minutes", rounded)
     } else {
       val hours = math.round(minutes / 60)
-      s"${number(hours)} ${plural(hours, "hour", "hours")}"
+      Ui.count("review.hours", hours.toInt, number(hours))
     }
 
   private def daysInYear(year: Int): Int = new LocalDate(year, 1, 1).dayOfYear.getMaximumValue
@@ -52,7 +53,9 @@ object OtherFigures {
   /** @param numbers
     *   the numbers of every year
     */
-  def apply(numbers: Map[Int, YearNumbers], year: Int): Seq[OtherFigure] = {
+  def apply(numbers: Map[Int, YearNumbers], year: Int)(implicit
+      language: Language
+  ): Seq[OtherFigure] = {
     val over = year < YearlyReview.currentYear
 
     // Not given for the year in progress, which is not over, nor without the year before
@@ -65,9 +68,9 @@ object OtherFigures {
       else
         None
 
+    // The name of a figure is the interface text "review.<key>"
     def count(
         key: String,
-        name: String,
         value: YearNumbers => Option[Int],
         notes: Int => Seq[String] = _ => Seq(),
         url: Option[String] = None
@@ -75,7 +78,7 @@ object OtherFigures {
       numbers.get(year).flatMap(value).map { count =>
         OtherFigure(
           key,
-          name,
+          Ui(s"review.$key"),
           number(count.toLong),
           change = change(value).map(signed),
           notes = notes(count),
@@ -83,23 +86,22 @@ object OtherFigures {
         )
       }
 
+    // unit: "run" or "session", an interface text under "review.unit"
     def activity(
         key: String,
-        name: String,
         value: YearNumbers => Option[Activity],
-        one: String,
-        several: String
+        unit: String
     ): Option[OtherFigure] =
       numbers.get(year).flatMap(value).map { activity =>
         OtherFigure(
           key,
-          name,
+          Ui(s"review.$key"),
           number(activity.sessions.toLong),
-          unit = Some(plural(activity.sessions.toLong, one, several)),
+          unit = Some(Ui.count(s"review.unit.$unit", activity.sessions).trim),
           change = change(value(_).map(_.sessions)).map(signed),
           notes = Seq(
             activity.km.fold(duration(activity.minutes)) { km =>
-              s"${number(math.round(km))} km in ${duration(activity.minutes)}"
+              Ui("review.distance", number(math.round(km)), duration(activity.minutes))
             }
           )
         )
@@ -121,41 +123,39 @@ object OtherFigures {
 
         OtherFigure(
           "sleep",
-          "Sleep",
+          Ui("review.sleep"),
           s"${minutes / 60} h ${"%02d".format(minutes % 60)}",
-          unit = Some("a night"),
+          unit = Some(Ui("review.unit.night")),
           change = change(measuredSleep).map(signed(_) + " min"),
-          notes = if (over) Seq(s"${number(hours)} hours in all") else Seq()
+          notes = if (over) Seq(Ui("review.sleep.all", number(hours))) else Seq()
         )
       }
 
     Seq(
-      count("albums", "Albums bought", _.albums),
+      count("albums", _.albums),
       count(
         "tracks",
-        "Tracks listened to",
         _.tracks,
         url = Some(s"https://www.last.fm/user/obruchez/library?from=$year-01-01&to=$year-12-31")
       ),
       count(
         "photos",
-        "Photos taken",
         _.photos,
         url = Some("https://www.flickr.com/photos/bruchez/")
       ),
-      activity("running", "Running", _.running, "run", "runs"),
-      activity("swimming", "Swimming", _.swimming, "session", "sessions"),
-      activity("crosstrainer", "Crosstrainer", _.crosstrainer, "session", "sessions"),
+      activity("running", _.running, "run"),
+      activity("swimming", _.swimming, "session"),
+      activity("crosstrainer", _.crosstrainer, "session"),
       count(
         "steps",
-        "Steps",
         _.steps,
-        notes =
-          steps => if (over) Seq(s"${number(steps.toLong / daysInYear(year))} a day") else Seq()
+        notes = steps =>
+          if (over) Seq(Ui("review.steps.day", number(steps.toLong / daysInYear(year))))
+          else Seq()
       ),
       sleep,
-      activity("meditation", "Meditation", _.meditation, "session", "sessions"),
-      count("colds", "Colds", _.colds)
+      activity("meditation", _.meditation, "session"),
+      count("colds", _.colds)
     ).flatten
   }
 }

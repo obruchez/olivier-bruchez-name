@@ -238,36 +238,80 @@ class Application @Inject() (implicit
     } yield Ok(views.html.statistics(statistics))
   }
 
+  // A page shown as it is written in both languages (a list of titles and names): only its frame, the
+  // introduction and the section headings, is in the language of the page
+  private def framed(
+      page: Page,
+      introductions: Localized[Introduction],
+      content: HtmlContent,
+      written: Language
+  )(implicit language: Language): Result = {
+    val introduction = introductions.in(language)
+
+    Ok(
+      views.html.markdown(
+        page,
+        introduction.map(_.value),
+        Vocabulary.headings(content, written),
+        foreign = Some(written).filter(_ != language),
+        ownIntroduction = introduction.exists(_.foreignTo(language).isEmpty)
+      )
+    )
+  }
+
   def seenOnTv = Action.async { implicit request =>
     Cache.get(SeenOnTv) map { seenOnTv =>
-      Ok(views.html.markdown(Sitemap.seenOnTv, seenOnTv.introduction, seenOnTv.content))
+      framed(Sitemap.seenOnTv, seenOnTv.introductions, seenOnTv.content, SeenOnTv.language)
     }
   }
 
   def votes = Action.async { implicit request =>
     Cache.get(Votes) map { votes =>
-      Ok(views.html.markdown(Sitemap.votes, votes.introduction, votes.content))
+      val language = Language.of(request)
+      val content = votes.contents.in(language)
+
+      Ok(
+        views.html.markdown(
+          Sitemap.votes,
+          votes.introduction,
+          content.map(_.value).getOrElse(HtmlContent.fromNonHtmlString("")),
+          foreign = content.flatMap(_.foreignTo(language)),
+          automatic = content.exists(_.automatic)
+        )
+      )
     }
   }
 
   def booksToRead = Action.async { implicit request =>
     Cache.get(BooksToRead) map { booksToRead =>
-      Ok(views.html.markdown(Sitemap.booksToRead, booksToRead.introduction, booksToRead.content))
+      framed(
+        Sitemap.booksToRead,
+        booksToRead.introductions,
+        booksToRead.content,
+        BooksToRead.language
+      )
     }
   }
 
   def moviesToWatch = Action.async { implicit request =>
     Cache.get(MoviesToWatch) map { moviesToWatch =>
-      Ok(
-        views.html
-          .markdown(Sitemap.moviesToWatch, moviesToWatch.introduction, moviesToWatch.content)
+      framed(
+        Sitemap.moviesToWatch,
+        moviesToWatch.introductions,
+        moviesToWatch.content,
+        MoviesToWatch.language
       )
     }
   }
 
   def tripsToTake = Action.async { implicit request =>
     Cache.get(TripsToTake) map { tripsToTake =>
-      Ok(views.html.markdown(Sitemap.tripsToTake, tripsToTake.introduction, tripsToTake.content))
+      framed(
+        Sitemap.tripsToTake,
+        tripsToTake.introductions,
+        tripsToTake.content,
+        TripsToTake.language
+      )
     }
   }
 

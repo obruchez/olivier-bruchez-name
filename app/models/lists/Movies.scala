@@ -48,6 +48,10 @@ case class Movie(
     ) {
   type T = Movie
 
+  /** Seen during a flight: the place is then written "Flight LX 38, Swiss", "Paris-Miami flight".
+    */
+  def onPlane: Boolean = theater.left.exists(_.toLowerCase.contains("flight"))
+
   override def withNext(next: Boolean): Movie = copy(next = next)
   override def withSlug(slug: Option[String]): Movie = copy(itemSlug = slug)
   override def withUrl(url: Option[String]): Movie = copy(itemUrl = url)

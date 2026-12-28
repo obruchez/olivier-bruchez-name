@@ -8,7 +8,7 @@
 @* The director and the theater are unknown for part of the oldest entries *@
 @facts(movie: Movie) = @{
   val director = Some(movie.director.trim).filter(_.nonEmpty)
-  val seen = movie.theater.fold(theater => Some(theater.trim).filter(_.nonEmpty).map(theater => Ui("movies.theater", theater)), _ => Some(Ui("movies.home")))
+  val seen = movie.theater.fold(theater => Some(theater.trim).filter(_.nonEmpty).map(theater => Ui(if (movie.onPlane) "movies.plane" else "movies.theater", Vocabulary.words(Vocabulary.Place, theater))), _ => Some(Ui("movies.home")))
   val version = movie.version.map(version => Ui("movies.version", languageName(version)))
   val parts = Seq(director, seen, version).flatten
   parts.headOption.map(_.capitalize).toSeq ++ parts.drop(1)
@@ -17,10 +17,10 @@
 @* The rank in the IMDb top 250 when I saw the movie, with a link to the list as it was then *@
 @top250(movie: Movie) = {
   @movie.top250.map { top250 =>
-    @defining(s"No. ${top250.rank} in the IMDb top 250 when I saw it") { hint =>
+    @defining(Ui("movies.top250.hint", top250.rank)) { hint =>
       @top250.url match {
-        case Some(url) => { <a class="rating-note" href="@url" title="@hint">IMDb top 250 · #@top250.rank</a> }
-        case None => { <span class="rating-note" title="@hint">IMDb top 250 · #@top250.rank</span> }
+        case Some(url) => { <a class="rating-note" href="@url" title="@hint">@Ui("movies.top250", top250.rank)</a> }
+        case None => { <span class="rating-note" title="@hint">@Ui("movies.top250", top250.rank)</span> }
       }
     }
   }

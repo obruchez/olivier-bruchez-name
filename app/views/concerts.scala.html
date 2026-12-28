@@ -6,7 +6,7 @@
   // The line-up only adds something if it says more than the title already does
   val detailed = concert.musicians.exists(_.instrument.nonEmpty) || concert.band.nonEmpty || concert.musicians.exists(!_.main)
   if (detailed)
-    concert.musicians.map(musician => musician.name + musician.instrument.fold("")(instrument => s" ($instrument)")).mkString(", ")
+    concert.musicians.map(musician => musician.name + musician.instrument.fold("")(instrument => s" (${Vocabulary.words(Vocabulary.Instrument, instrument)})")).mkString(", ")
   else
     ""
 }
@@ -16,7 +16,7 @@
     @Musician.musiciansSummary(concert.band, concert.musicians, concert.event)@if(concert.concertType != NormalConcert) {<span class="entry-subtitle"> (@concert.concertType.id)</span>}
   } {
     @Some(lineUp(concert)).filter(_.nonEmpty).map { lineUp => <p>@lineUp</p> }
-    <p>@concert.location@concert.event.map { event =>, <em>@event</em>}</p>
+    <p>@Vocabulary.words(Vocabulary.Place, concert.location)@concert.event.map { event =>, <em>@event</em>}</p>
   }
 }
 

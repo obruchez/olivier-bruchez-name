@@ -16,7 +16,7 @@
   @entry(Sitemap.ballets, ballet, ballet.rating, ballet.comments) {
     @ballet.pieces.map(_.name).mkString(" / ")
   } {
-    <p>@ballet.location</p>
+    <p>@Vocabulary.words(Vocabulary.Place, ballet.location)</p>
     @credits(pieceCredits(ballet))
   }
 }

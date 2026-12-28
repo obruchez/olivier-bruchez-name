@@ -170,7 +170,7 @@ object Sitemap {
 
   // The numbers of the yearly reviews belong to no page of their own
   def fetchables: Seq[Fetchable] =
-    (allPages.flatMap(_.fetchables) :+ Years).distinct
+    (allPages.flatMap(_.fetchables) :+ Years :+ Vocabulary).distinct
 
   def allPages: Seq[Page] = {
     def currentAndChildren(page: Page): Seq[Page] =

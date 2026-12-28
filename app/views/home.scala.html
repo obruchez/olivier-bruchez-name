@@ -8,6 +8,7 @@
     <img class="hello-photo" src="@routes.Assets.at("img/louvie-small.jpg")" width="760" height="317" alt="@Ui("home.photo")">
     <h1>@Ui("home.hello")</h1>
     <p>@Ui("home.text")</p>
+    @autoNote(Sitemap.home, Ui.automatic("home"))
   </section>
 
   @if(posts.nonEmpty) {
@@ -17,7 +18,7 @@
         @posts.map { post =>
           <li>
             <time datetime="@post.date.isoString">@post.date.shortString(withYear = true)</time>
-            <a href="@language.url(post.url)" @post.foreignTo(language).map { other => lang="@other.code" }>@post.shortRepresentation.html</a>
+            <span><a class="post-title" href="@language.url(post.url)" @post.foreignTo(language).map { other => lang="@other.code" }>@post.representation.html</a>@if(post.automaticIn(language)) {<a class="auto-translation" href="@language.other.url(post.url)" hreflang="@language.other.code" title="@Ui("translation.auto." + language.other.code)" aria-label="@Ui("translation.auto." + language.other.code)">&nbsp;@Html(autoMark().body.trim)</a>}</span>
           </li>
         }
       </ul>

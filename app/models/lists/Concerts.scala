@@ -70,7 +70,7 @@ case class Concert(
 
   override def representation(implicit language: Language): HtmlContent =
     HtmlContent.fromNonHtmlString(
-      s"${Musician.musiciansSummary(band, musicians, event)} - $location"
+      s"${Musician.musiciansSummary(band, musicians, event)} - ${Vocabulary.words(Vocabulary.Place, location)}"
     )
 
   override def withNext(next: Boolean): Concert = copy(next = next)

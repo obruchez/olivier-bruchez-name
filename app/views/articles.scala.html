@@ -3,7 +3,7 @@
 @(articles: Articles)(implicit language: Language)
 
 @item(article: Article) = {
-  @entry(Sitemap.articles, article, comments = article.comments) {
+  @entry(Sitemap.articles, article, parts = article.notes) {
     @article.url match {
       case Some(url) => { <a href="@url.toString">@article.title</a> }
       case None => { @article.title }

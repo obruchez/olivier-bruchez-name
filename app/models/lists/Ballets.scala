@@ -40,6 +40,11 @@ case class Ballet(
     ) {
   type T = Ballet
 
+  override def representation(implicit language: Language): HtmlContent =
+    HtmlContent.fromNonHtmlString(
+      s"${Ballet.summary(company, pieces)} - ${Vocabulary.words(Vocabulary.Place, location)}"
+    )
+
   override def withNext(next: Boolean): Ballet = copy(next = next)
   override def withSlug(slug: Option[String]): Ballet = copy(itemSlug = slug)
   override def withUrl(url: Option[String]): Ballet = copy(itemUrl = url)

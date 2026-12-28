@@ -28,6 +28,9 @@ case class Play(
 ) extends ListItem(date, HtmlContent.fromNonHtmlString(s"$name - $location"), itemSlug, itemUrl) {
   type T = Play
 
+  override def representation(implicit language: Language): HtmlContent =
+    HtmlContent.fromNonHtmlString(s"$name - ${Vocabulary.words(Vocabulary.Place, location)}")
+
   override def withNext(next: Boolean): Play = copy(next = next)
   override def withSlug(slug: Option[String]): Play = copy(itemSlug = slug)
   override def withUrl(url: Option[String]): Play = copy(itemUrl = url)

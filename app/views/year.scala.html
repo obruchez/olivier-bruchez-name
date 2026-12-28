@@ -3,13 +3,13 @@
 
 @(page: Page, year: Int, years: Seq[Int], groups: Seq[(Label, Seq[YearlyReviews.Row])], others: Seq[OtherFigure], post: Option[Post], query: String = "")(implicit language: Language)
 
-@main(page, description = Some(s"$year in numbers, drawn from the lists: what I read, watched, listened to and visited that year.")) {
+@main(page, description = Some(Ui("review.description", year))) {
   <div class="lead-in">
-    <p>@year in numbers, drawn from the lists.@if(year == YearlyReview.currentYear) { The year is not over: these numbers still change.} else { The small numbers compare with @{year - 1}.}</p>
-    @post.map { post => <p>On the blog: <a href="@language.url(post.url)" lang="@post.language">@post.title</a>.</p> }
+    <p>@Ui("review.text", year) @if(year == YearlyReview.currentYear) {@Ui("review.text.current")} else {@Ui("review.text.past", year - 1)}</p>
+    @post.map { post => <p>@Ui("review.post") <a href="@language.url(post.url)" @post.foreignTo(language).map { other => lang="@other.code" }>@post.titleIn(language)</a>.</p> }
   </div>
 
-  <nav class="page-nav year-nav" aria-label="Years">
+  <nav class="page-nav year-nav" aria-label="@Ui("review.years")">
     @years.map { other => <a href="@language.url(routes.YearsController.year(other))@query" @if(other == year) {aria-current="page"}>@other</a> }
   </nav>
 
@@ -27,7 +27,7 @@
                 <p class="review-note review-best"><span class="index-label">@best.label</span>@best.entries.zipWithIndex.map { case ((title, url), index) =>@if(index > 0) {, }@url match {
                   case Some(url) => {<a href="@url">@title</a>}
                   case None => {@title}
-                }}@if(best.otherCount > 0) {, and <a href="@row.url">@best.otherCount more</a>}</p>
+                }}@if(best.otherCount > 0) {, @Ui("review.and") <a href="@row.url">@Ui.count("review.more", best.otherCount)</a>}</p>
               }
             </dd>
           </div>
@@ -38,7 +38,7 @@
 
   @if(others.nonEmpty) {
     <section class="home-section">
-      <h2>Other numbers</h2>
+      <h2>@Ui("review.others")</h2>
       <dl class="now-list review-list">
         @others.map { figure =>
           <div>

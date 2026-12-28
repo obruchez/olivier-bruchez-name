@@ -33,7 +33,9 @@ case class Trip(
     language match {
       case Language.English => shortRepresentation
       case Language.French  =>
-        HtmlContent.fromNonHtmlString(s"${Date.intervalString(from, to)}\u00a0: $place")
+        HtmlContent.fromNonHtmlString(
+          s"${Date.intervalString(from, to)}\u00a0: ${Vocabulary.words(Vocabulary.Place, place)}"
+        )
     }
 
   override def withNext(next: Boolean): Trip = copy(next = next)

@@ -18,12 +18,13 @@ object YearlyReviews {
     * @param url
     *   where the entries of the year are
     * @param unit
-    *   what is counted, when the name of the list does not say it ("seasons" for the TV shows)
+    *   what is counted, when the name of the list does not say it ("seasons" for the TV shows), in
+    *   the language of the page
     */
   case class Row(page: Page, url: String, unit: Option[String], figure: YearFigure)
 
-  def page(year: Int): Page =
-    Page(Label.Fixed(s"$year in review"), routes.YearsController.year(year).url)
+  def page(year: Int)(implicit language: Language): Page =
+    Page(Label.Fixed(Ui("page.year", year)), routes.YearsController.year(year).url)
 
   // The lists, grouped as in their index
   val listGroups: Seq[(Label, Seq[Page])] =
@@ -42,18 +43,19 @@ object YearlyReviews {
     Seq(movies, books, concerts, exhibitions, plays, shows, podcasts, hikes, trips)
   }
 
-  private val units: Map[Page, (String, String)] = Map(
-    Sitemap.shows -> ("season", "seasons"),
-    Sitemap.podcasts -> ("episode", "episodes"),
-    Sitemap.blog -> ("post", "posts"),
-    Sitemap.votes -> ("voting day", "voting days")
+  // Interface texts under "review.unit"
+  private val units: Map[Page, String] = Map(
+    Sitemap.shows -> "season",
+    Sitemap.podcasts -> "episode",
+    Sitemap.blog -> "post",
+    Sitemap.votes -> "votingday"
   )
 
-  def row(page: Page, url: String, figure: YearFigure): Row =
+  def row(page: Page, url: String, figure: YearFigure)(implicit language: Language): Row =
     Row(
       page,
       url,
-      units.get(page).map { case (one, several) => if (figure.count == 1) one else several },
+      units.get(page).map(unit => Ui.count(s"review.unit.$unit", figure.count).trim),
       figure
     )
 

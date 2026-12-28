@@ -1,6 +1,6 @@
 package models.statistics
 
-import models.{Language, ListItem}
+import models.{Language, ListItem, Ui, Vocabulary}
 import models.lists._
 import org.joda.time.{Days, LocalDate}
 import util.Date._
@@ -8,7 +8,8 @@ import util.Date._
 /** The entries of a year that left a mark.
   *
   * @param label
-  *   "Best", or "Best play" and "Best musical" when a list is judged in two parts
+  *   "Best", or "Best play" and "Best musical" when a list is judged in two parts, in the language
+  *   of the page
   * @param entries
   *   title and address
   * @param otherCount
@@ -21,7 +22,7 @@ case class Best(label: String, entries: Seq[(String, Option[String])], otherCoun
   * @param change
   *   difference with the year before, when the comparison means something
   * @param notes
-  *   what stands out, e.g. "72 at home, 6 at the cinema or elsewhere"
+  *   what stands out, e.g. "72 at home, 6 at the cinema or elsewhere", in the language of the page
   * @param bests
   *   the entries that left a mark
   */
@@ -95,13 +96,17 @@ object YearlyReview {
     }
 
     if (musicals.nonEmpty)
-      Seq(best("Best play", others), best("Best musical", musicals)).flatten
+      Seq(
+        best("review.best.play", others),
+        best("review.best.musical", musicals)
+      ).flatten
     else
-      best("Best", ofYear).toSeq
+      best("review.best", ofYear).toSeq
   }
 
   // Only what really left a mark: the entries with the highest rating of the year, if that rating
   // is high enough. The first ones of the year are named, the others counted.
+  // "Favorite" for one entry, "Favorites" for several: the label is a text of the interface
   private def best(label: String, ofYear: Seq[ListItem])(implicit
       language: Language
   ): Option[Best] = {
@@ -111,7 +116,7 @@ object YearlyReview {
       val best = rated.filter(_._2 == highest).map(_._1)
 
       Best(
-        label,
+        Ui.count(label, best.size),
         best.take(MaximumBestCount).map(item => title(item) -> item.itemUrl),
         math.max(0, best.size - MaximumBestCount)
       )
@@ -154,7 +159,9 @@ object YearlyReview {
       case _            => org.jsoup.Jsoup.parse(item.shortRepresentation.htmlString).text()
     }
 
-  private def notes(ofYear: Seq[ListItem], withCompany: Boolean): Seq[String] = {
+  private def notes(ofYear: Seq[ListItem], withCompany: Boolean)(implicit
+      language: Language
+  ): Seq[String] = {
     val movies = ofYear.collect { case movie: Movie => movie }
     val concerts = ofYear.collect { case concert: Concert => concert }
     val plays = ofYear.collect { case play: Play => play }
@@ -176,17 +183,17 @@ object YearlyReview {
   }
 
   // "72 at home, 6 at the cinema or elsewhere"
-  private def moviePlaces(movies: Seq[Movie]): Option[String] = {
+  private def moviePlaces(movies: Seq[Movie])(implicit language: Language): Option[String] = {
     val home = movies.count(_.theater == Right(Home))
-    val planes = movies.count(_.theater.left.exists(_.toLowerCase.contains("flight")))
+    val planes = movies.count(_.onPlane)
     val known =
       movies.count(movie => movie.theater.isRight || movie.theater.left.exists(_.nonEmpty))
     val elsewhere = known - home - planes
 
     val parts = Seq(
-      Option(home).filter(_ > 0).map(count => s"$count at home"),
-      Option(elsewhere).filter(_ > 0).map(count => s"$count at the cinema or elsewhere"),
-      Option(planes).filter(_ > 0).map(count => s"$count on a plane")
+      Option(home).filter(_ > 0).map(Ui("review.movies.home", _)),
+      Option(elsewhere).filter(_ > 0).map(Ui("review.movies.elsewhere", _)),
+      Option(planes).filter(_ > 0).map(Ui("review.movies.plane", _))
     ).flatten
 
     // Said only when it is known for every movie of the year
@@ -194,11 +201,11 @@ object YearlyReview {
   }
 
   // "7 by Paul Thomas Anderson, 6 by Darren Aronofsky"
-  private def movieDirectors(movies: Seq[Movie]): Option[String] = {
+  private def movieDirectors(movies: Seq[Movie])(implicit language: Language): Option[String] = {
     val directors = movies.flatMap(_.director.split("[,&]")).map(_.trim).filter(_.nonEmpty)
     val mostSeen =
       byCount(directors).filter(_._2 >= MinimumMoviesByDirector).map { case (director, count) =>
-        s"$count by $director"
+        Ui("review.movies.by", count, director)
       }
 
     Option(mostSeen.mkString(", ")).filter(_.nonEmpty)
@@ -206,54 +213,73 @@ object YearlyReview {
 
   // "Drama (36), Comedy (29), Adventure (13), Animation (9)": the most seen genres, then animation.
   // A movie has up to three genres, so the counts add up to more than the movies of the year.
-  private def movieGenres(movies: Seq[Movie]): Option[String] = {
+  private def movieGenres(movies: Seq[Movie])(implicit language: Language): Option[String] = {
     val genres = byCount(movies.flatMap(_.genres).filterNot(IgnoredGenres.contains))
     val mostSeen = genres.take(MaximumGenreCount)
     val animation = genres.filter(_._1 == AnimationGenre).filterNot(mostSeen.contains)
 
-    Option((mostSeen ++ animation).map { case (genre, count) => s"$genre ($count)" }.mkString(", "))
+    // The genres are named as IMDb names them; the interface texts may give them another name
+    def name(genre: String): String =
+      Option(s"genre.$genre").filter(Ui.has).fold(genre)(Ui(_))
+
+    Option(
+      (mostSeen ++ animation)
+        .map { case (genre, count) => s"${name(genre)} ($count)" }
+        .mkString(", ")
+    )
       .filter(_.nonEmpty)
   }
 
   // "6 from the IMDb top 250": the movies that were in the list when they were seen
-  private def moviesOfTop250(movies: Seq[Movie]): Option[String] =
+  private def moviesOfTop250(movies: Seq[Movie])(implicit language: Language): Option[String] =
     Option(movies.count(_.top250.nonEmpty))
       .filter(_ > 0)
-      .map(count => s"$count from the IMDb top 250")
+      .map(Ui("review.movies.top250", _))
 
   // "39 alone, 14 with wife and son, 7 with wife": said only on request, and for a year with tags
-  private def movieCompany(movies: Seq[Movie]): Option[String] = {
+  private def movieCompany(movies: Seq[Movie])(implicit language: Language): Option[String] = {
+    // "wife" in the data: "wife" or "ma femme" on the page
+    def name(role: String): String =
+      Option(s"review.role.$role").filter(Ui.has).fold(role)(Ui(_))
+
+    // The people a movie was seen with, as one text; empty for a movie seen alone
     val companies = byCount(movies.filter(_.company.nonEmpty).map { movie =>
-      movie.company match {
-        case Seq("alone") => "alone"
-        case Seq(one)     => s"with $one"
-        case init :+ last => s"with ${init.mkString(", ")} and $last"
+      movie.company.map(name) match {
+        case _ if movie.company == Seq("alone") => ""
+        case Seq(one)                           => one
+        case init :+ last => s"${init.mkString(", ")} ${Ui("review.and")} $last"
       }
-    }).map { case (company, count) => s"$count $company" }
+    }).map {
+      case ("", count)     => Ui("review.company.alone", count)
+      case (people, count) => Ui("review.company.with", count, people)
+    }
     val unknown = movies.count(_.company.isEmpty)
 
     Option(
-      (companies ++ Option(unknown).filter(_ > 0).map(count => s"$count not known")).mkString(", ")
+      (companies ++ Option(unknown).filter(_ > 0).map(Ui.count("review.company.unknown", _)))
+        .mkString(", ")
     )
       .filter(_ => companies.nonEmpty)
   }
 
   // "Cully Jazz Festival (4), Geneva (3)": the festival when there is one, the city otherwise
-  private def concertPlaces(concerts: Seq[Concert]): String =
-    byCount(concerts.map(concert => concert.event.getOrElse(city(concert.location))))
+  private def concertPlaces(concerts: Seq[Concert])(implicit language: Language): String =
+    byCount(
+      concerts.map(concert =>
+        concert.event.getOrElse(Vocabulary.word(Vocabulary.Place, city(concert.location)))
+      )
+    )
       .map { case (place, count) => if (count > 1) s"$place ($count)" else place }
       .mkString(", ")
 
   // "8 plays, 2 musicals": said only for a year with musicals
-  private def musicals(plays: Seq[Play]): Option[String] = {
+  private def musicals(plays: Seq[Play])(implicit language: Language): Option[String] = {
     val musicals = plays.count(_.musical)
     val others = plays.size - musicals
 
     val parts = Seq(
-      Option(others).filter(_ > 0).map(count => if (count == 1) "1 play" else s"$count plays"),
-      Option(musicals)
-        .filter(_ > 0)
-        .map(count => if (count == 1) "1 musical" else s"$count musicals")
+      Option(others).filter(_ > 0).map(Ui.count("review.plays", _)),
+      Option(musicals).filter(_ > 0).map(Ui.count("review.musicals", _))
     ).flatten
 
     Option(parts.mkString(", ")).filter(_ => musicals > 0)
@@ -272,7 +298,7 @@ object YearlyReview {
   }
 
   // "32 nights away"
-  private def tripNights(trips: Seq[Trip]): Option[String] = {
+  private def tripNights(trips: Seq[Trip])(implicit language: Language): Option[String] = {
     val nights = trips.flatMap { trip =>
       for {
         from <- localDate(trip.from.isoString)
@@ -280,16 +306,14 @@ object YearlyReview {
       } yield Days.daysBetween(from, to).getDays
     }.sum
 
-    Option(nights)
-      .filter(_ > 0)
-      .map(count => if (count == 1) "1 night away" else s"$count nights away")
+    Option(nights).filter(_ > 0).map(Ui.count("review.nights", _))
   }
 
   // "4 abroad": a trip counts as soon as one of its places is in another country
-  private def tripsAbroad(trips: Seq[Trip]): Option[String] =
+  private def tripsAbroad(trips: Seq[Trip])(implicit language: Language): Option[String] =
     Option(trips.count(trip => countries(trip.place).exists(_ != "Switzerland")))
       .filter(_ > 0)
-      .map(count => s"$count abroad")
+      .map(Ui("review.abroad", _))
 
   // "Basel, Switzerland / Europa-Park (Rust), Germany", "Croatia / Venice, Italy", "Iceland"
   private def countries(place: String): Seq[String] = {

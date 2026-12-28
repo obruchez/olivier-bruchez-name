@@ -864,6 +864,11 @@ blockquote {
   content: ":";
 }
 
+/* French: a space before the colon, which never ends a line */
+:lang(fr) .credits dt::after {
+  content: "\00a0:";
+}
+
 .entry-notes {
   margin-top: 0.5rem;
   max-width: var(--measure);
@@ -885,6 +890,17 @@ blockquote {
 
 .entry-description i,
 .entry-description em {
+  font-style: normal;
+}
+
+/* A passage quoted from an article, next to my own comment on it */
+.entry-quote {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.entry-quote i,
+.entry-quote em {
   font-style: normal;
 }
 
@@ -1003,10 +1019,15 @@ a.rating-note:hover {
   grid-template-columns: 7rem minmax(0, 1fr);
 }
 
-/* Same first column as "Right now" and "Lately" below, so that the titles of the home page line up */
+/* Same first column as "Right now" and "Lately" below, so that the titles of the home page line up.
+   It holds the longest label of either language on one line ("En cours de visionnage"). */
+.home-section {
+  --label-width: 12rem;
+}
+
 @media (min-width: 576px) {
   .home-section .dated-list li {
-    grid-template-columns: 11rem minmax(0, 1fr);
+    grid-template-columns: var(--label-width) minmax(0, 1fr);
     padding: 0.55rem 0;
   }
 }
@@ -1149,7 +1170,7 @@ a.rating-note:hover {
 
 .now-list > div {
   display: grid;
-  grid-template-columns: 11rem minmax(0, 1fr);
+  grid-template-columns: var(--label-width, 12rem) minmax(0, 1fr);
   column-gap: 1rem;
   padding: 0.55rem 0;
   border-bottom: 1px solid var(--rule);
@@ -1932,18 +1953,21 @@ a.rating-note:hover {
   /* The rail comes in addition to the page width. Pages without a rail keep its space free,
      so that the main column is exactly as wide on every page, whatever the screen. */
   .content {
-    max-width: calc(var(--page-width) + 7rem + 11rem);
+    /* The rail holds the longest section name of either language on one line ("Spectacles d'humour") */
+    --rail-width: 10rem;
+    --rail-gap: 3.5rem;
+    max-width: calc(var(--page-width) + 7rem + var(--rail-gap) + var(--rail-width));
   }
 
   .content:not(:has(.page-nav)) {
-    padding-right: calc(3.5rem + 11rem);
+    padding-right: calc(3.5rem + var(--rail-gap) + var(--rail-width));
   }
 
   .content > .entries:has(> .page-nav),
   .content:has(> .page-nav) {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 7.5rem;
-    column-gap: 3.5rem;
+    grid-template-columns: minmax(0, 1fr) var(--rail-width);
+    column-gap: var(--rail-gap);
     align-content: start;
   }
 
@@ -2198,7 +2222,8 @@ ul.prose,
 
 .language-switch {
   display: block;
-  padding: 0.8rem 1.75rem 0 2.9rem;
+  padding: 0.8rem 1.75rem 0;
+  text-align: center;
   color: var(--muted);
   text-decoration: none;
 }
@@ -2216,9 +2241,9 @@ ul.prose,
   color: var(--muted);
 }
 
-/* A machine translation: a discreet mark after the text, which leads to the original */
+/* A machine translation: a discreet mark after the text, which leads to the original. In an entry it
+   starts with a non-breaking space and does not wrap, so that it stays on the line of the last word. */
 .auto-translation {
-  margin-left: 0.35rem;
   font-family: var(--sans);
   font-size: 0.7rem;
   letter-spacing: 0.04em;
@@ -2227,6 +2252,33 @@ ul.prose,
   white-space: nowrap;
 }
 
-.auto-translation:hover {
+/* After the title of a post, in the list of the blog: a little apart from the title */
+.dated-list .post-title + .auto-translation {
+  margin-left: 0.3rem;
+}
+
+a.auto-translation:hover {
   color: var(--accent);
+}
+
+.auto-icon {
+  width: 1.05rem;
+  height: 1.05rem;
+  vertical-align: -0.2em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.auto-note {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.auto-note .auto-translation {
+  margin: 0 0.1rem;
+  font-size: inherit;
 }

@@ -1,15 +1,15 @@
 @(page: Page, columns: Seq[Page], counts: Seq[(Int, Seq[Int])])(implicit language: Language)
 
-@main(page, description = Some("Each year since 2007 in numbers, drawn from the lists: movies, books, concerts, exhibitions, plays, TV shows, podcasts, hikes and trips.")) {
+@main(page, description = Some(Ui("reviews.description"))) {
   <div class="lead-in">
-    <p>Each year in numbers, drawn from the lists. Pick a year to see what stood out.</p>
+    <p>@Ui("reviews.text")</p>
   </div>
 
   <div class="review-table-frame">
     <table class="review-table">
       <thead>
         <tr>
-          <th scope="col">Year</th>
+          <th scope="col">@Ui("reviews.year")</th>
           @columns.map { column => <th scope="col"><a href="@column.url">@column.title</a></th> }
         </tr>
       </thead>

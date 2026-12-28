@@ -41,6 +41,9 @@ case class Opera(
 ) extends ListItem(date, HtmlContent.fromNonHtmlString(s"$name - $location"), itemSlug, itemUrl) {
   type T = Opera
 
+  override def representation(implicit language: Language): HtmlContent =
+    HtmlContent.fromNonHtmlString(s"$name - ${Vocabulary.words(Vocabulary.Place, location)}")
+
   override def withNext(next: Boolean): Opera = copy(next = next)
   override def withSlug(slug: Option[String]): Opera = copy(itemSlug = slug)
   override def withUrl(url: Option[String]): Opera = copy(itemUrl = url)

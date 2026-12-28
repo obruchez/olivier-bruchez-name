@@ -6,7 +6,7 @@
   (if (opera.composers.isEmpty) Seq() else Seq(Ui("credits.composer") -> opera.composers.mkString(", "))) ++
     (if (opera.directors.isEmpty) Seq() else Seq(Ui("credits.director") -> opera.directors.mkString(", "))) ++
     Performer.byRole(opera.performers).map { case (role, names) =>
-      role.fold(Ui("credits.with"))(_.capitalize) -> names.mkString(", ")
+      role.fold(Ui("credits.with"))(role => Vocabulary.words(Vocabulary.Instrument, role).capitalize) -> names.mkString(", ")
     }
 }
 
@@ -14,7 +14,7 @@
   @entry(Sitemap.operas, opera, opera.rating, opera.comments) {
     @opera.name
   } {
-    <p>@opera.location</p>
+    <p>@Vocabulary.words(Vocabulary.Place, opera.location)</p>
     @credits(operaCredits(opera))
   }
 }

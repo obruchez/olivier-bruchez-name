@@ -15,11 +15,16 @@ object TripsToTake extends Fetchable {
   override val name = "Trips to take"
   override val sourceUrl = Configuration.baseUrlWithFile("markdown/trips-to-take.md").get
 
+  /** The language the page is written in. It is shown as it is in both languages: a list of titles
+    * and names. Only its frame (introduction, section headings) follows the language of the page.
+    */
+  val language: Language = Language.English
+
   override def fetch(): Try[TripsToTake] = apply(sourceUrlWithNoCacheParameter)
 
   def apply(url: URL): Try[TripsToTake] =
     for {
       markdownContent <- MarkdownContent(url)
-      (introduction, content) <- markdownContent.toIntroductionAndMainContent
+      (introduction, content) <- markdownContent.toIntroductionAndMainContent(Some(language))
     } yield TripsToTake(introduction, content)
 }

@@ -22,6 +22,9 @@ case class Exhibition(
 ) extends ListItem(date, HtmlContent.fromNonHtmlString(s"$name - $museum"), itemSlug, itemUrl) {
   type T = Exhibition
 
+  override def representation(implicit language: Language): HtmlContent =
+    HtmlContent.fromNonHtmlString(s"$name - ${Vocabulary.words(Vocabulary.Place, museum)}")
+
   override def withNext(next: Boolean): Exhibition = copy(next = next)
   override def withSlug(slug: Option[String]): Exhibition = copy(itemSlug = slug)
   override def withUrl(url: Option[String]): Exhibition = copy(itemUrl = url)

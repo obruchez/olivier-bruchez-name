@@ -1,0 +1,6 @@
+@(page: Page)(implicit language: Language)
+
+@* After a quotation that was translated by machine with the text around it (<translated/> in the
+   data): the same mark as after a translated comment, leading to the page in the original language.
+   It starts with a non-breaking space, so that it never begins a line on its own. *@
+<a class="auto-translation" href="@language.other.url(page.path)" hreflang="@language.other.code" title="@Ui("translation.quote." + language.other.code)" aria-label="@Ui("translation.quote." + language.other.code)">&nbsp;@Html(autoMark().body.trim)</a>

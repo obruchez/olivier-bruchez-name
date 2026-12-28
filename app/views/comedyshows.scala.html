@@ -13,7 +13,7 @@
   @entry(Sitemap.comedyShows, comedyShow, comedyShow.rating, comedyShow.comments) {
     @comedyShow.group.getOrElse(comedyShow.comedians.mkString(", "))@comedyShow.name.filter(_.nonEmpty).map { name =><span class="entry-subtitle">: @name</span>}
   } {
-    <p>@comedyShow.location</p>
+    <p>@Vocabulary.words(Vocabulary.Place, comedyShow.location)</p>
     @credits(showCredits(comedyShow))
   }
 }

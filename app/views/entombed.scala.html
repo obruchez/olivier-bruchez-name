@@ -5,56 +5,60 @@
   <script defer src="@util.Asset.url("vendor/entombed/main.js")"></script>
 }
 
-@* The page of the game only exists in English *@
+@row(label: String, text: String) = {
+  <div><dt>@label</dt><dd>@text</dd></div>
+}
+
+@* The texts of the page are in conf/messages. The game itself only speaks English: so do the
+   messages it writes below its screen. *@
 @main(Sitemap.entombed, scripts = scripts) {
-  <div @if(language != Language.English) {lang="en"}>
   <div class="lead-in">
-    <p>A platform game written for the Atari ST by Nick Concannon in 1991, which I ported to Scala 3. It runs right here, in your browser. You need a keyboard or a gamepad.</p>
+    <p>@Ui("entombed.intro")</p>
+    @autoNote(Sitemap.entombed, Ui.automatic("entombed"))
   </div>
 
   <div class="game">
     <canvas id="screen" width="960" height="600" tabindex="0" aria-label="Entombed"></canvas>
-    <p class="game-status" id="status" role="status"></p>
+    <p class="game-status" id="status" role="status" lang="en"></p>
     <div class="game-buttons">
-      <button type="button" id="save" title="F6">Save</button>
-      <button type="button" id="load" title="F7">Load</button>
-      <button type="button" id="god" title="F8">God mode</button>
-      <button type="button" id="tomb5" title="F4">Unlock tomb 5</button>
-      <button type="button" id="speed" title="F2">Speed: Atari ST / fast</button>
-      <button type="button" id="engine">Switch: Scala port / original code</button>
+      <button type="button" id="save" title="F6">@Ui("entombed.button.save")</button>
+      <button type="button" id="load" title="F7">@Ui("entombed.button.load")</button>
+      <button type="button" id="god" title="F8">@Ui("entombed.button.god")</button>
+      <button type="button" id="tomb5" title="F4">@Ui("entombed.button.tomb5")</button>
+      <button type="button" id="speed" title="F2">@Ui("entombed.button.speed")</button>
+      <button type="button" id="engine">@Ui("entombed.button.engine")</button>
     </div>
   </div>
 
   <section class="home-section">
-    <h2>Keys</h2>
+    <h2>@Ui("entombed.keys")</h2>
     <dl class="now-list">
-      <div><dt>Arrows</dt><dd>Walk, jump (up), climb ladders</dd></div>
-      <div><dt>Space or Ctrl</dt><dd>Fire: start, select a tomb, shoot arrows</dd></div>
-      <div><dt>P</dt><dd>Pause, any key to resume</dd></div>
-      <div><dt>1 to 9, 0</dt><dd>Use 1 to 10 seconds of hourglass time</dd></div>
-      <div><dt>S, L</dt><dd>The save game added in 1995 for the Smaky (during play only)</dd></div>
-      <div><dt>F6, F7</dt><dd>Save and load at any moment</dd></div>
-      <div><dt>F8</dt><dd>God mode: the man cannot die</dd></div>
+      @row(Ui("entombed.keys.arrows"), Ui("entombed.keys.arrows.text"))
+      @row(Ui("entombed.keys.fire"), Ui("entombed.keys.fire.text"))
+      @row("P", Ui("entombed.keys.pause.text"))
+      @row(Ui("entombed.keys.digits"), Ui("entombed.keys.digits.text"))
+      @row("S, L", Ui("entombed.keys.smaky.text"))
+      @row("F6, F7", Ui("entombed.keys.save.text"))
+      @row("F8", Ui("entombed.keys.god.text"))
     </dl>
-    <p class="more">The sound starts after the first key press.</p>
+    <p class="more">@Ui("entombed.sound")</p>
   </section>
 
   <section class="home-section">
-    <h2>The game</h2>
+    <h2>@Ui("entombed.game")</h2>
     <div class="prose">
-      <p>Four Egyptian tombs, in any order, then a fifth one. The tombs change while you play (they flicker before they do), and hourglasses let you delay those changes. Seven lives for the whole game and no saving: it was very hard. This port adds saving at any moment and a god mode.</p>
+      <p>@Ui("entombed.game.text")</p>
     </div>
   </section>
 
   <section class="home-section">
-    <h2>History</h2>
+    <h2>@Ui("entombed.history")</h2>
     <dl class="now-list">
-      <div><dt>1991</dt><dd>Nick Concannon releases Entombed as freeware.</dd></div>
-      <div><dt>1995</dt><dd>My brother Erik and I disassemble and comment it, then port it to the Smaky, a Swiss computer also based on the 68000.</dd></div>
-      <div><dt>1996</dt><dd>An attempt at a PC port through a 68000-to-C translator, never finished.</dd></div>
-      <div><dt>2026</dt><dd>This port, which can also run the original 68000 code through an interpreter: the button above switches between the two.</dd></div>
+      @row("1991", Ui("entombed.history.1991"))
+      @row("1995", Ui("entombed.history.1995"))
+      @row("1996", Ui("entombed.history.1996"))
+      @row("2026", Ui("entombed.history.2026"))
     </dl>
-    <p class="more">Entombed © 1991 Nick Concannon (freeware). The source code of the port is <a href="https://github.com/obruchez/entombed">on GitHub</a>.</p>
+    <p class="more">@Ui("entombed.credits") <a href="https://github.com/obruchez/entombed">@Ui("entombed.credits.link")</a>.</p>
   </section>
-  </div>
 }

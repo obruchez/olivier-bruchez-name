@@ -17,6 +17,10 @@ case class Version[+A](value: A, language: Option[Language], automatic: Boolean 
 
 /** A text of the data in the languages it exists in: the original, and possibly its translation. */
 case class Localized[+A](versions: Seq[Version[A]]) {
+
+  /** Whether the version shown in a language is a machine translation. */
+  def automaticIn(language: Language): Boolean = in(language).exists(_.automatic)
+
   def isEmpty: Boolean = versions.isEmpty
   def nonEmpty: Boolean = versions.nonEmpty
 

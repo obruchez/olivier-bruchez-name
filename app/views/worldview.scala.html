@@ -2,53 +2,68 @@
 
 @(worldview: Worldview)(implicit language: Language)
 
-@main(page = controllers.Sitemap.worldview, description = worldview.introduction.map(introduction => util.Strings.description(introduction.shortVersion.htmlString))) {
-  @worldview.introductions.in(language).map { introduction =>
-    <div class="lead-in"><p @introduction.foreignTo(language).map { other => lang="@other.code" }>@introduction.value.fullVersion.html</p></div>
-  }
+@* The language of a text is declared when it is not the one of the page *@
+@lang(version: Version[HtmlContent]) = {@version.foreignTo(language).map { other => lang="@other.code" }}
 
-  <div @if(language != Language.French) {lang="fr"}>
-    @toc("Sommaire") {
-      <ol>
-        @worldview.worldviewCategories.map { worldviewCategory =>
-          <li>
-            <a href="#@worldviewCategory.slug">@worldviewCategory.description.html</a>
-            <ol>
-              @worldviewCategory.worldviewPositions.map { worldviewPosition =>
-                <li>@worldviewPosition.itemSlug match {
-                  case Some(slug) => { <a href="#@slug">@worldviewPosition.summary.html</a> }
-                  case None => { @worldviewPosition.summary.html }
+@main(page = controllers.Sitemap.worldview, description = worldview.introduction.map(introduction => util.Strings.description(introduction.shortVersion.htmlString))) {
+  <div class="lead-in">
+    @worldview.introductions.in(language).map { introduction =>
+      <p @introduction.foreignTo(language).map { other => lang="@other.code" }>@introduction.value.fullVersion.html</p>
+    }
+    @autoNote(controllers.Sitemap.worldview, worldview.automaticIn(language))
+  </div>
+
+  @toc(Ui("worldview.contents")) {
+    <ol>
+      @worldview.worldviewCategories.map { worldviewCategory =>
+        <li>
+          @worldviewCategory.description.in(language).map { description =>
+            <a href="#@worldviewCategory.slug" @lang(description)>@description.value.html</a>
+          }
+          <ol>
+            @worldviewCategory.worldviewPositions.map { worldviewPosition =>
+              @worldviewPosition.summary.in(language).map { summary =>
+                <li @lang(summary)>@worldviewPosition.itemSlug match {
+                  case Some(slug) => { <a href="#@slug">@summary.value.html</a> }
+                  case None => { @summary.value.html }
                 }</li>
               }
-            </ol>
-          </li>
-        }
-        <li><a href="#references">Références</a></li>
-      </ol>
-    }
+            }
+          </ol>
+        </li>
+      }
+      <li><a href="#references">@Ui("worldview.references")</a></li>
+    </ol>
+  }
 
-    @worldview.worldviewCategories.map { worldviewCategory =>
-      <section class="statement-group" id="@worldviewCategory.slug">
-        <h2>@worldviewCategory.description.html</h2>
-        <div class="statements">
-          @worldviewCategory.worldviewPositions.map { worldviewPosition =>
-            <section @worldviewPosition.itemSlug.map { slug => id="@slug" }>
-              <h3>@worldviewPosition.itemSlug match {
-                case Some(slug) => { <a href="#@slug">@worldviewPosition.summary.html</a> }
-                case None => { @worldviewPosition.summary.html }
+  @worldview.worldviewCategories.map { worldviewCategory =>
+    <section class="statement-group" id="@worldviewCategory.slug">
+      @worldviewCategory.description.in(language).map { description =>
+        <h2 @lang(description)>@description.value.html</h2>
+      }
+      <div class="statements">
+        @worldviewCategory.worldviewPositions.map { worldviewPosition =>
+          <section @worldviewPosition.itemSlug.map { slug => id="@slug" }>
+            @worldviewPosition.summary.in(language).map { summary =>
+              <h3 @lang(summary)>@worldviewPosition.itemSlug match {
+                case Some(slug) => { <a href="#@slug">@summary.value.html</a> }
+                case None => { @summary.value.html }
               }</h3>
-              <p>@worldviewPosition.details.html</p>
-            </section>
-          }
-        </div>
-      </section>
-    }
-
-    <section class="statement-group" id="references">
-      <h2>Références</h2>
-      <ul class="prose">
-        @worldview.references.map { reference => <li>@reference.html</li> }
-      </ul>
+            }
+            @worldviewPosition.details.in(language).map { details =>
+              <p @lang(details)>@details.value.html</p>
+            }
+          </section>
+        }
+      </div>
     </section>
-  </div>
+  }
+
+  @* Titles of pages and of works: the same in both languages *@
+  <section class="statement-group" id="references">
+    <h2>@Ui("worldview.references")</h2>
+    <ul class="prose">
+      @worldview.references.map { reference => <li>@reference.html</li> }
+    </ul>
+  </section>
 }

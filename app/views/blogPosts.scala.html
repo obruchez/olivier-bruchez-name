@@ -19,7 +19,7 @@
           @if(labels.nonEmpty) {
             <div class="label-bar">
               @labels.zipWithIndex.map { case ((label, count), index) =>
-                <a class="label @if(index >= 12) {label-extra}" href="@language.url(routes.Application.blogPosts)?label=@helper.urlEncode(label)" data-label="@label">@label <span class="label-count">@count</span></a>
+                <a class="label @if(index >= 12) {label-extra}" href="@language.url(routes.Application.blogPosts)?label=@helper.urlEncode(label)" data-label="@label">@Vocabulary.word(Vocabulary.Label, label) <span class="label-count">@count</span></a>
               }
               @if(labels.size > 12) { <button type="button" class="label label-more">@Ui("blog.labels", labels.size)</button> }
             </div>
@@ -46,11 +46,11 @@
               <li data-labels="@post.labels.mkString("|")">
                 <time datetime="@post.date.isoString">@post.date.shortString(withYear = false)</time>
                 <div>
-                  <a class="post-title" href="@language.url(post.url)" @post.foreignTo(language).map { other => lang="@other.code" }>@post.shortRepresentation.html</a>
-                  @* A post written in the other language says so *@
+                  <a class="post-title" href="@language.url(post.url)" @post.foreignTo(language).map { other => lang="@other.code" }>@post.representation.html</a>@if(post.automaticIn(language)) {<a class="auto-translation" href="@language.other.url(post.url)" hreflang="@language.other.code" title="@Ui("translation.auto." + language.other.code)" aria-label="@Ui("translation.auto." + language.other.code)">&nbsp;@Html(autoMark().body.trim)</a>}
+                  @* A post that has no translation says which language it is written in *@
                   @post.foreignTo(language).map { other => <span class="post-language" title="@Ui("post.writtenin." + other.code)">@other.code.toUpperCase</span> }
                   @if(post.labels.nonEmpty) {
-                    <span class="post-chips">@post.labels.map { label =><a class="label" href="@language.url(routes.Application.blogPosts)?label=@helper.urlEncode(label)" data-label="@label">@label</a> }</span>
+                    <span class="post-chips">@post.labels.map { label =><a class="label" href="@language.url(routes.Application.blogPosts)?label=@helper.urlEncode(label)" data-label="@label">@Vocabulary.word(Vocabulary.Label, label)</a> }</span>
                   }
                 </div>
               </li>

@@ -47,6 +47,51 @@ object Parsing {
         .map(Version(_, languageOfNode(node), isAutomatic(node)))
     })
 
+  /** The comments (<comments>) and the quotations (<quote>) of an item, in the order of the file. A
+    * comment and its translation, which follows it, make one note.
+    */
+  def notesFromNode(node: Node): Seq[Note] =
+    node.child.foldLeft(Seq.empty[Note]) { (notes, child) =>
+      val version =
+        commentsFromString(child.child.mkString)
+          .map(Version(_, languageOfNode(child), isAutomatic(child)))
+
+      (child.label, version, notes.lastOption) match {
+        case ("quote", Some(quote), _) =>
+          notes :+ Note.Quote(quote)
+        // The same comment in another language
+        case ("comments", Some(comment), Some(Note.Comment(text)))
+            if !text.versions.exists(_.language == comment.language) =>
+          notes.init :+ Note.Comment(Localized(text.versions :+ comment))
+        case ("comments", Some(comment), _) =>
+          notes :+ Note.Comment(Localized(Seq(comment)))
+        case _ =>
+          notes
+      }
+    }
+
+  /** The same for texts written in Markdown (life principles, worldview). In a translation, a
+    * quotation that was translated with the text around it is followed by an empty element,
+    * <translated/>: it is kept as it is in the Markdown, and shown as a mark by the page
+    * (HtmlContent.withTranslatedMarks).
+    */
+  def markdownTextFromNodes(nodes: NodeSeq): Text =
+    Localized(nodes.flatMap { node =>
+      val text = node.child.map {
+        case element: scala.xml.Elem if element.label == HtmlContent.TranslatedElement =>
+          s"<${HtmlContent.TranslatedElement}/>"
+        case other => other.text
+      }.mkString
+
+      Option(text).map(_.trim).filter(_.nonEmpty).map { markdown =>
+        Version(
+          MarkdownContent(markdown).toHtmlContent.get,
+          languageOfNode(node),
+          isAutomatic(node)
+        )
+      }
+    })
+
   def picturesFromNode(node: Node): Seq[Pictures] =
     (node \\ "pictures").map { pictures =>
       Pictures(

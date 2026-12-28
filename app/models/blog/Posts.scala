@@ -12,6 +12,12 @@ import scala.xml.{Node, XML}
 
 /** A blog post: its metadata comes from the index (blog.xml), its text from a Markdown file.
   *
+  * A post is written in one language. Its translation, when there is one, is a second title in the
+  * index (<title lang="en">) and a second file next to the first, named after its language
+  * (name.en.md).
+  *
+  * @param translation
+  *   the title of the post in the other language, when the post is translated
   * @param path
   *   year/month/name, as in the post's URL and in the name of its Markdown file
   * @param cover
@@ -29,6 +35,7 @@ case class Post(
     title: String,
     path: String,
     language: String,
+    translation: Option[Version[String]],
     labels: Seq[String],
     cover: Option[String],
     originalUrl: Option[String],
@@ -47,25 +54,64 @@ case class Post(
   /** Its address in English; see Language.url for the other one. */
   def url: String = routes.BlogPostsController.blogPost(path).url
 
-  /** The language the post is written in, when it is not the one of the page that shows it. */
-  def foreignTo(language: Language): Option[Language] =
-    Language.fromCode(this.language).filter(_ != language)
+  /** The language the post was written in. */
+  def writtenIn: Option[Language] = Language.fromCode(language)
 
-  def page: Page = Page(Label.Fixed(title), url)
+  private def translationIn(language: Language): Option[Version[String]] =
+    translation.filter(_.language.contains(language))
+
+  /** True when the post is shown in `language` as a translation. */
+  def translatedIn(language: Language): Boolean = translationIn(language).nonEmpty
+
+  /** True when that translation is a machine translation Olivier has not made his own. */
+  def automaticIn(language: Language): Boolean = translationIn(language).exists(_.automatic)
+
+  /** The language the post is shown in on a page in `language`, when it is not that one: a post
+    * that has no translation.
+    */
+  def foreignTo(language: Language): Option[Language] =
+    writtenIn.filter(_ != language && !translatedIn(language))
+
+  def titleIn(language: Language): String = translationIn(language).fold(title)(_.value)
+
+  override def representation(implicit language: Language): HtmlContent =
+    HtmlContent.fromNonHtmlString(titleIn(language))
+
+  def page(implicit language: Language): Page = Page(Label.Fixed(titleIn(language)), url)
 
   def fileSource: FileSource =
     FileSource(name = title, sourceUrl = Configuration.baseUrlWithFile(s"blog/$path.md").get)
+
+  /** The file of the translation: the name of the original, with the code of the language. */
+  def translationSource: Option[FileSource] =
+    translation.flatMap(_.language).map { language =>
+      FileSource(
+        name = s"$title (${language.code})",
+        sourceUrl = Configuration.baseUrlWithFile(s"blog/$path.${language.code}.md").get
+      )
+    }
 }
 
 object Post {
   def apply(node: Node): Try[Post] = Try {
     val path = (node \ "path").text.trim
+    // The title as it was written has no language of its own (the post has one); a translation has
+    val (translations, titles) = (node \ "title").partition(_.attribute("lang").nonEmpty)
 
     Post(
       date = Parsing.dateFromString((node \ "date").text).get,
-      title = HtmlContent.textWithNonBreakingSpaces((node \ "title").text.trim),
+      title = HtmlContent.textWithNonBreakingSpaces(titles.text.trim),
       path = path,
       language = Option((node \ "language").text.trim).filter(_.nonEmpty).getOrElse("fr"),
+      translation = translations.headOption.flatMap { title =>
+        Language.fromCode((title \ "@lang").text).map { language =>
+          Version(
+            HtmlContent.textWithNonBreakingSpaces(title.text.trim),
+            Some(language),
+            automatic = (title \ "@translation").text == "auto"
+          )
+        }
+      },
       labels = (node \ "label").map(_.text.trim).filter(_.nonEmpty),
       cover = Option((node \ "image").text.trim).filter(_.nonEmpty),
       originalUrl = Option((node \ "original").text.trim).filter(_.nonEmpty),
@@ -84,7 +130,8 @@ case class Posts(override val listItems: Seq[Post]) extends Cacheable {
   def postFromPath(path: String): Option[Post] = listItems.find(_.path == path)
 
   // The texts of the posts are fetched and cached along with the index
-  override def subFetchables: Seq[FileSource] = listItems.map(_.fileSource)
+  override def subFetchables: Seq[FileSource] =
+    listItems.flatMap(post => post.fileSource +: post.translationSource.toSeq)
 }
 
 object Posts extends Fetchable {

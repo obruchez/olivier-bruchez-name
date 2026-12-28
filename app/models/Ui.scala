@@ -15,10 +15,8 @@ object Ui {
     val text = messagesApi(key, arguments.map(_.toString)*)(using Lang(language.locale))
 
     // In French, the space before a colon, a question mark... never ends a line
-    if (language == Language.French) FrenchSpace.replaceAllIn(text, "\u00a0$1") else text
+    if (language == Language.French) HtmlContent.frenchSpaces(text, "\u00a0") else text
   }
-
-  private val FrenchSpace = " ([:;!?»])".r
 
   /** The text under `key`.one or `key`.other, according to the count (which is its argument {0}).
     * In French, zero is singular.
@@ -30,6 +28,13 @@ object Ui {
 
   def has(key: String)(implicit language: Language): Boolean =
     messagesApi.isDefinedAt(key)(using Lang(language.locale))
+
+  /** Whether the texts of a page (the keys that start with `page`.) are a machine translation in
+    * this language. The file of that language says so with a line "`page`.translation = auto",
+    * which Olivier removes once he has read the texts and made them his own.
+    */
+  def automatic(page: String)(implicit language: Language): Boolean =
+    has(page + ".translation")
 }
 
 /** A name shown to the visitor: either a key of the interface texts, or a text that is the same in

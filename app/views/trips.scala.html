@@ -5,7 +5,7 @@
 
 @item(trip: Trip) = {
   @entry(Sitemap.trips, trip, comments = trip.comments) {
-    @trip.place
+    @Vocabulary.words(Vocabulary.Place, trip.place)
   } {
     <p>@trip.from.intervalString(trip.to)</p>
     @pictures(trip.pictures, trip.place)

@@ -1,0 +1,8 @@
+@(page: Page, automatic: Boolean)(implicit language: Language)
+
+@* Said at the top of a page that is, in whole or in part, a machine translation: where it comes from,
+   and where the original is *@
+@if(automatic) {
+  <p class="auto-note"><span class="auto-translation">@Html(autoMark().body.trim)</span> @Ui("translation.page." + language.other.code) <a href="@language.other.url(page.path)" hreflang="@language.other.code">@Ui("translation.original")</a></p>
+}
+

@@ -20,6 +20,9 @@ case class Hike(
 ) extends ListItem(date, HtmlContent.fromNonHtmlString(s"$place"), itemSlug, itemUrl) {
   type T = Hike
 
+  override def representation(implicit language: Language): HtmlContent =
+    HtmlContent.fromNonHtmlString(Vocabulary.words(Vocabulary.Place, place))
+
   override def withNext(next: Boolean): Hike = copy(next = next)
   override def withSlug(slug: Option[String]): Hike = copy(itemSlug = slug)
   override def withUrl(url: Option[String]): Hike = copy(itemUrl = url)

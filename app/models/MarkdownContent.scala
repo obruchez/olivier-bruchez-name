@@ -34,7 +34,15 @@ case class MarkdownContent(lines: Seq[String]) extends FileContent(FileType.Mark
     HtmlContent(html).withNonBreakingSpaces
   }
 
-  def toIntroductionAndMainContent: Try[(Localized[Introduction], HtmlContent)] = Try {
+  /** The text before the first section is the introduction. It can be written in both languages:
+    * first as the page is written, then, after a line `<!-- lang="fr" -->`, in the other language.
+    *
+    * @param written
+    *   the language the page is written in, when it is known
+    */
+  def toIntroductionAndMainContent(
+      written: Option[Language] = None
+  ): Try[(Localized[Introduction], HtmlContent)] = Try {
     val withoutHeadingTitle = this.withoutHeadingTitle
 
     val indexOfContent = withoutHeadingTitle.lines.indexWhere(_.startsWith("## "))
@@ -49,21 +57,32 @@ case class MarkdownContent(lines: Seq[String]) extends FileContent(FileType.Mark
         (withoutHeadingTitle.lines, Seq())
       }
 
-    val introductionHtmlOption =
-      Some(introductionLines).filter(_.nonEmpty).map(MarkdownContent(_).toHtmlContent.get)
+    // The introduction as it is written, then one for each line that names another language
+    val (firstLines, otherLines) = introductionLines.span(MarkdownContent.languageOf(_).isEmpty)
+
+    val versions = otherLines.foldLeft(Vector(written -> Vector[String]())) { (versions, line) =>
+      MarkdownContent.languageOf(line) match {
+        case Some(language) => versions :+ (Some(language) -> Vector())
+        case None           => versions.init :+ (versions.last._1 -> (versions.last._2 :+ line))
+      }
+    }
+
+    val introductions = ((written -> firstLines) +: versions.tail).collect {
+      case (language, lines) if lines.exists(_.trim.nonEmpty) =>
+        Version(
+          Introduction(
+            shortVersion = HtmlContent.fromNonHtmlString(""),
+            fullVersion = MarkdownContent(lines).toHtmlContent.get
+          ),
+          language
+        )
+    }
+
     val contentHtml =
       MarkdownContent(mainContentLines).toHtmlContent.get
         .withCssClassAddedToHeadings(heading = "h2", cssClass = MarkdownContent.HeadlineClass)
 
-    (
-      Localized(introductionHtmlOption.toSeq.map { html =>
-        Version(
-          Introduction(shortVersion = HtmlContent.fromNonHtmlString(""), fullVersion = html),
-          language = None
-        )
-      }),
-      contentHtml
-    )
+    (Localized(introductions), contentHtml)
   }
 }
 
@@ -84,6 +103,14 @@ object MarkdownContent {
   private val renderer = HtmlRenderer.builder().extensions(extensions).build()
 
   val HeadingCharacter = '#'
+
+  // <!-- lang="fr" -->: what follows is in French
+  private val LanguageLine = """\s*<!--\s*lang="(\w+)"\s*-->\s*""".r
+
+  private def languageOf(line: String): Option[Language] = line match {
+    case LanguageLine(code) => Language.values.find(_.code == code)
+    case _                  => None
+  }
 
   val HeadlineClass = "headline"
 }
