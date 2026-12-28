@@ -1445,6 +1445,23 @@ a.rating-note:hover {
   color: var(--muted);
 }
 
+/* A mark before each item: one that takes two lines is still seen as one */
+.profile-lists li {
+  position: relative;
+  padding-left: 0.9em;
+}
+
+.profile-lists li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.8em;
+  width: 0.3em;
+  height: 1px;
+  background: var(--muted);
+  opacity: 0.6;
+}
+
 .profile-lists li a {
   color: var(--muted);
   text-decoration: none;
