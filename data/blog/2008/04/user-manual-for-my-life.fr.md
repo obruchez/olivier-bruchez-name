@@ -1,4 +1,4 @@
-<!-- translation="auto" of="b4c7f288e664" -->
+<!-- translation="auto" of="729cbce3471d" -->
 Aujourd'hui, j'ai lu [un billet de Dustin Wax intitulé "I Need a User Manual for My Life!"](https://web.archive.org/web/20080411054606/http://www.lifehack.org:80/articles/productivity/i-need-a-user-manual-for-my-life.html) :
 
 > "Je faisais quelque chose de routinier il y a quelques jours (payer en ligne des factures de début de mois) et je me suis retrouvé bloqué. Impossible de me rappeler le nom d’une des personnes à qui j’envoie des paiements. Toutes les informations sont enregistrées dans les paramètres de mon compte bancaire, mais je dois saisir le nom du destinataire, exactement comme il apparaît dans mes données, pour faire apparaître tout le reste. C’est là que j’ai compris : j’ai besoin d’un mode d’emploi pour ma vie !"<translated/>

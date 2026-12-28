@@ -1,4 +1,4 @@
-<!-- translation="auto" of="e83d5aa220b5" -->
+<!-- translation="auto" of="80bc701cc108" -->
 At first, I thought I would write an article specifically about motorcycle noise. We live in the countryside, but near a road with quite a lot of traffic. Including quite a lot of motorcycles, precisely, especially when the weather is nice. That article would have been an attempt at psychological analysis, trying to demonstrate that the owners of motorcycles, vehicles that are on average particularly noisy, are primitive and selfish people. A rant, in short.
 
 On reflection, I would like to write a more positive article and, above all, to place this issue in a slightly more general context. But not too general: I know that there are a great many sources of noise (planes, trains, neighbors, construction sites, industry, etc.), but it is road noise that I would like to talk about.

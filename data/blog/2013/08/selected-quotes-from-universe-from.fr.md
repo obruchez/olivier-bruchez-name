@@ -1,4 +1,4 @@
-<!-- translation="auto" of="1a03928aca10" -->
+<!-- translation="auto" of="a395b5af9a72" -->
 Un livre dense sur la cosmologie moderne. Une défense passionnée de la science contre les idées simplistes de la théologie/religion. Un court résumé de quelques-unes des choses les plus importantes que nous avons apprises sur l'univers au cours du dernier siècle. [*A Universe from Nothing*](https://en.wikipedia.org/wiki/A_Universe_from_Nothing) est tout cela et plus encore. J'ai lu quelque part (sur Amazon ?) une critique qui disait en gros que la postface de Richard Dawkins était inutile, mais en fait je l'ai aimée. C'était un résumé bienvenu, car ce livre aborde beaucoup de concepts difficiles. Recommandé.
 
 Voici mes surlignages Kindle (bruts) :

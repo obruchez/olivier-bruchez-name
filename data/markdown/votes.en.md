@@ -3,7 +3,7 @@
 
 In Switzerland, we don't joke about direct democracy. :) Here I try to document and justify the positions I take on the federal votes, which take place up to four times a year.
 
-<!-- translation="auto" of="9db78bf7f6a5" -->
+<!-- translation="auto" of="4cc8c00f17f9" -->
 ## [Federal vote of November 29, 2026](https://www.admin.ch/en/popular-vote-on-29-november-2026)
 
 ### Do you accept the Federal decree of June 19, 2026 on additional funding for OASI pensions by increasing the VAT rate?
@@ -28,7 +28,7 @@ No. Result: yes (54.30%).
 
 - A "small no". I am in favor of helping Ukraine, but this revision only helps it indirectly and loosens export controls for all countries.
 
-<!-- translation="auto" of="c7a11e381e43" -->
+<!-- translation="auto" of="f423096d3ad5" -->
 ## [Federal vote of September 27, 2026](https://www.admin.ch/en/popular-vote-on-27-september-2026)
 
 ### Do you accept the popular initiative "Safeguard Swiss neutrality (Neutrality Initiative)"?
@@ -39,14 +39,14 @@ No. Result: no (70.16%).
 
 Yes. Result: no (72.53%).
 
-<!-- translation="auto" of="84187864f93c" -->
+<!-- translation="auto" of="1e21c757be4c" -->
 ## [Cantonal vote (Vaud) of September 27, 2026](https://www.vd.ch/actualites/actualite/news/26643-resultats-finaux-de-la-votation-cantonale-du-27-septembre)
 
 ### Do you accept the popular initiative "Tax cuts for all – Giving purchasing power back to the middle class"?
 
 No. Result: yes (53.14%).
 
-<!-- translation="auto" of="b21d36f85126" -->
+<!-- translation="auto" of="3aef72e2476d" -->
 ## [Federal vote of June 14, 2026](https://www.admin.ch/en/popular-vote-of-14-june-2026)
 
 ### Do you accept the popular initiative "No to a Switzerland with 10 million! (Sustainability Initiative)"?
@@ -57,7 +57,7 @@ No. Result: no (54.79%).
 
 No. Result: yes (52.46%).
 
-<!-- translation="auto" of="b3e12b2bb9dc" -->
+<!-- translation="auto" of="31e0cdf3176a" -->
 ## [Federal vote of March 8, 2026](https://www.admin.ch/en/popular-vote-on-8-march-2026)
 
 ### Do you accept the popular initiative "Yes to an independent and free Swiss currency with coins or banknotes (Cash is freedom)"?
@@ -76,7 +76,7 @@ Yes. Result: no (70.71%).
 
 Yes. Result: yes (54.26%).
 
-<!-- translation="auto" of="e465ee9b8fec" -->
+<!-- translation="auto" of="637de1526316" -->
 ## [Federal vote of November 30, 2025](https://www.admin.ch/en/popular-vote-on-30-november-2025)
 
 ### Federal Popular Initiative "For a civically engaged Switzerland (Civic Duty Initiative)"
@@ -111,7 +111,7 @@ Yes. Result: yes (50.39%).
 
 Yes. Result: no (69.8%).
 
-<!-- translation="auto" of="7a1e7485e871" -->
+<!-- translation="auto" of="7bdb15aa8d45" -->
 ## [Federal vote of November 24, 2024](https://www.admin.ch/en/popular-vote-on-24-november-2024)
 
 ### Do you accept the Federal Decree of September 29, 2023 on the 2023 expansion programme for the national highways?
@@ -130,7 +130,7 @@ No. Result: no (53.8%).
 
 No. Result: yes (53.3%).
 
-<!-- translation="auto" of="bd6a8da33989" -->
+<!-- translation="auto" of="b705942616f9" -->
 ## [Federal vote of September 22, 2024](https://www.admin.ch/en/popular-vote-on-22-september-2024)
 
 ### Popular initiative "For the future of our nature and our landscape"
@@ -141,7 +141,7 @@ Yes. Result: no (63.03%).
 
 No. Result: no (67.12%).
 
-<!-- translation="auto" of="2758f355fbfb" -->
+<!-- translation="auto" of="5bb1b3371d12" -->
 ## [Federal vote of June 9, 2024](https://www.admin.ch/en/popular-vote-on-9-june-2024)
 
 ### Popular initiative "Keep health insurance premiums to no more than 10% of income (Premium Relief Initiative)"
@@ -160,7 +160,7 @@ No. Result: no (73.73%).
 
 Yes. Result: yes (68.72%).
 
-<!-- translation="auto" of="ee36b1001278" -->
+<!-- translation="auto" of="457f490c8899" -->
 ## [Federal vote of March 3, 2024](https://www.admin.ch/en/popular-vote-on-3-march-2024)
 
 ### Do you accept the popular initiative "Living better in retirement (Initiative for a 13th OASI pension payment)"?
@@ -171,7 +171,7 @@ Yes. Result: yes (58.24%).
 
 No. Result: no (74.72%).
 
-<!-- translation="auto" of="15f1fa12c92e" -->
+<!-- translation="auto" of="e7b572330f42" -->
 ## [Federal vote of June 18, 2023](https://www.admin.ch/en/popular-vote-on-18-june-2023)
 
 ### Do you accept the federal decree of December 16, 2022 on a special taxation of large corporate groups (Implementation of the OECD/G20 project on the taxation of large corporate groups)?
@@ -186,7 +186,7 @@ Yes. Result: yes (59.1%)
 
 Yes. Result: yes (61.9%)
 
-<!-- translation="auto" of="152d8d33f0fe" -->
+<!-- translation="auto" of="a73e7eef348f" -->
 ## [Federal vote of September 25, 2022](https://www.admin.ch/en/popular-vote-on-25-september-2022)
 
 ### Do you accept the popular initiative "No to factory farming in Switzerland (Factory Farming Initiative)"?
@@ -211,7 +211,7 @@ No. Result: yes (50.5%)
 
 No. Result: no (52.0%)
 
-<!-- translation="auto" of="0444548df6a3" -->
+<!-- translation="auto" of="19f13d984935" -->
 ## [Federal vote of May 15, 2022](https://www.admin.ch/en/popular-vote-on-15-mai-2022)
 
 ### Do you accept the amendment of October 1, 2021 to the Federal Act on Film Production and Film Culture (Film Act, FiA)?
@@ -235,7 +235,7 @@ Yes. Result: yes (71.5%)
 - Here I vote yes on the principle that it is better to take part in a system that one wants to improve than to risk excluding oneself from it.
 - I don't know if an exclusion from Schengen is plausible, but I don't think that right now it is a good time for Switzerland to go against the EU once again.
 
-<!-- translation="auto" of="36a1ab6e33a8" -->
+<!-- translation="auto" of="6512e236c3eb" -->
 ## [Federal vote of February 13, 2022](https://www.admin.ch/en/popular-vote-on-13-february-2022)
 
 ### Do you accept the initiative "Yes to the ban on animal and human experiments – Yes to research that brings safety and progress"?
@@ -254,7 +254,7 @@ Yes. Result: no (62.6%)
 
 Yes. Result: no (54.6%)
 
-<!-- translation="auto" of="23fb0e6a4977" -->
+<!-- translation="auto" of="d1601f6cb815" -->
 ## [Federal vote of November 28, 2021](https://www.admin.ch/en/popular-vote-on-28-november-2021)
 
 ### Do you accept the popular initiative "Nursing initiative"?
@@ -272,7 +272,7 @@ Yes. Result: no (68.07%)
 
 Yes. Result: yes (62.01%)
 
-<!-- translation="auto" of="1821afda1225" -->
+<!-- translation="auto" of="0a2c48d315a4" -->
 ## [Federal vote of September 26, 2021](https://www.admin.ch/en/popular-vote-on-26-september-2021)
 
 ### Do you accept the popular initiative "Reduce tax on salaries, tax capital fairly"?
@@ -283,7 +283,7 @@ Yes. Result: no (64.9%)
 
 Yes. Result: yes (64.1%)
 
-<!-- translation="auto" of="716ecab600fd" -->
+<!-- translation="auto" of="69a90ef47d33" -->
 ## [Federal vote of June 13, 2021](https://www.admin.ch/en/popular-vote-on-13-june-2021)
 
 ### Do you accept the popular initiative "For clean drinking water and healthy food – No subsidies for using pesticides and prophylactic antibiotics"?
@@ -318,7 +318,7 @@ No. Result: yes (56.6%)
 - I am not against increased surveillance of the population, if it proves necessary.
 - The argument that makes me lean (very slightly and without conviction) toward the "no" side is the ambiguous definition of the concept of terrorism. Yet in general I am not a fan of arguments of the type "This opens the door to...".
 
-<!-- translation="auto" of="9f70351ea54e" -->
+<!-- translation="auto" of="fbd3803299af" -->
 ## [Federal vote of March 7, 2021](https://www.admin.ch/en/popular-vote-on-7-march-2021)
 
 ### Do you accept the popular initiative "Yes to a ban on full facial coverings"?
@@ -343,7 +343,7 @@ No. Result: yes (51.6%)
 
 - The argument that hits home, for me, is the fact that the local certification authorities (i.e. in Indonesia) are largely dysfunctional. What would be accepted as "proof" of the sustainable nature of the imported palm oil would then in reality be no proof at all.
 
-<!-- translation="auto" of="b78bd21cf17f" -->
+<!-- translation="auto" of="0af9bdaea75a" -->
 ## [Federal vote of November 29, 2020](https://www.admin.ch/en/popular-vote-on-29-november-2020)
 
 ### Do you accept the popular initiative "For responsible businesses – protecting human rights and the environment"?
@@ -354,7 +354,7 @@ Yes. Result: yes (50.7%)
 
 Yes. Result: no (57.4%)
 
-<!-- translation="auto" of="6442051952c8" -->
+<!-- translation="auto" of="ea6a9a011555" -->
 ## [Federal vote of September 27, 2020](https://www.admin.ch/en/popular-vote-on-the-27-september-2020)
 
 ### Do you accept the popular initiative "For moderate immigration (Limitation Initiative)"?
@@ -388,7 +388,7 @@ Yes. Result: no (57.1%)
 
 Yes. Result: yes (63.1%)
 
-<!-- translation="auto" of="ba7a7942e088" -->
+<!-- translation="auto" of="f365966de28a" -->
 ## [Federal vote of May 19, 2019](https://www.admin.ch/en/popular-vote-on-19-may-2019)
 
 ### Do you accept the Federal Act of September 28, 2018 on Tax Reform and OASI Funding (TRAF)?
@@ -401,14 +401,14 @@ No. Result: yes (66.4%)
 
 Yes. Result: yes (63.7%).
 
-<!-- translation="auto" of="1430ec1a964f" -->
+<!-- translation="auto" of="a100d45178a5" -->
 ## [Federal vote of February 10, 2019](https://www.admin.ch/en/urban-sprawl-initiative)
 
 ### Do you accept the popular initiative "Stop urban sprawl - for sustainable urban development (urban sprawl initiative)"?
 
 No. Result: no (63.7%).
 
-<!-- translation="auto" of="48229102d056" -->
+<!-- translation="auto" of="6d4cf71b575c" -->
 ## [Federal vote of November 25, 2018](https://www.admin.ch/en/popular-vote-on-25-november-2018)
 
 ### Do you accept the popular initiative "For the dignity of farm animals" (Horned Cow Initiative)?
@@ -434,7 +434,7 @@ Yes. Result: yes (64.7%).
 - However, this is about the legal framework for a few hundred cases per year.
 - The limits set by the law seem reasonable to me.
 
-<!-- translation="auto" of="77772d9f6f20" -->
+<!-- translation="auto" of="8112bb962b7c" -->
 ## [Federal vote of September 23, 2018](https://www.admin.ch/en/popular-vote-on-23-september-2018)
 
 ### Do you accept the federal decree of March 13, 2018 on cycle paths, footpaths and hiking trails?
@@ -458,7 +458,7 @@ No. Result: no (68.4%).
 - An initiative with good and bad points. Applying Swiss laws to imported products is, again, a good thing (see previous initiative), but banning GMOs goes too far. The anti-GMO and anti-vaccine movements have similarities that I will not develop here.
 - The decrease in the number of jobs in agriculture is a strange argument. This number has kept decreasing in all countries, for centuries, thanks to automation. It is not the number of jobs that must be increased, but the quality of the products (environmental, ethical, taste quality, etc.).
 
-<!-- translation="auto" of="9ab3b726d033" -->
+<!-- translation="auto" of="61edb9ca4a9e" -->
 ## [Federal vote of June 10, 2018](https://www.admin.ch/en/popular-vote-of-10-june-2018)
 
 ### Do you accept the popular initiative "For crisis-safe money: Money creation by the National Bank only! (Sovereign Money Initiative)"?
@@ -469,7 +469,7 @@ Yes. Result: no (75.7%).
 
 No. Result: yes (72.9%).
 
-<!-- translation="auto" of="8fff15921de3" -->
+<!-- translation="auto" of="8fa025eb02d8" -->
 ## [Federal vote of March 4, 2018](https://www.admin.ch/en/popular-vote-on-4-march-2018)
 
 ### Do you accept the Federal Decree of June 16, 2017 on the 2021 New Financial Regime?
@@ -486,7 +486,7 @@ No. Result: no (71.6%).
 - The fee will go down anyway from 2019.
 - The fee also makes it possible to fund the archiving of decades of radio and television programs, which are part of Swiss heritage.
 
-<!-- translation="auto" of="32b05c541158" -->
+<!-- translation="auto" of="438404a940ae" -->
 ## [Federal vote of September 24, 2017](https://www.admin.ch/en/popular-vote-on-24-september-2017)
 
 ### Do you accept the Federal Decree of March 14, 2017 on Food Security?
@@ -518,7 +518,7 @@ Yes. Result: no (52.7%).
 - For me, this reform is a first step. It is not enough. More ambitious, more lasting solutions will have to be found in the next few years. But the most urgent things also have to be dealt with first.
 - So it is a small yes from me.
 
-<!-- translation="auto" of="87c442253842" -->
+<!-- translation="auto" of="36f7858eb813" -->
 ## [Federal vote of May 21, 2017](https://www.admin.ch/en/energy-act)
 
 ### Do you accept the Energy Act (EnA) of September 30, 2016?
@@ -532,7 +532,7 @@ Yes. Result: yes (58.2%).
 - We must also bet on technological advances in the field of batteries, for example. It is a bet, sure, but the pressure is such that it would be surprising if important progress were not made in the next 10-15 years.
 - The proposed law has weaknesses, such as the excessive contribution asked of households and SMEs, as noted by the Fédération Romande des Consommateurs (No. 98 of its magazine), but it still recommends accepting the law. I align with its opinion.
 
-<!-- translation="auto" of="0006f17f5e01" -->
+<!-- translation="auto" of="4f5c843a81ef" -->
 ## [Federal vote of February 12, 2017](https://www.admin.ch/en/popular-vote-of-12-february-2017)
 
 ### Do you accept the Federal Decree of September 30, 2016 on the Simplified Naturalisation of Third-Generation Immigrants?
@@ -576,7 +576,7 @@ No. Result: no (59.1%).
 - If it is accepted, there will be about 2.7 billion in tax losses.
 - A study mentions 7 billion in losses if it is rejected.
 
-<!-- translation="auto" of="ac77e56c405d" -->
+<!-- translation="auto" of="d775f1d99390" -->
 ## [Federal vote of November 27, 2016](https://www.admin.ch/en/nuclear-withdrawal)
 
 ### Do you accept the popular initiative "For an orderly withdrawal from the nuclear energy programme (Nuclear Withdrawal Initiative)"?
@@ -587,7 +587,7 @@ Yes. Result: no (54.2%).
 - I still find it important to send a strong signal to other countries (role model). Switzerland can afford it, financially.
 - So it is a small yes from me for this initiative.
 
-<!-- translation="auto" of="4418c80ded70" -->
+<!-- translation="auto" of="973c1f3d7ae8" -->
 ## [Federal vote of September 25, 2016](https://www.admin.ch/en/popular-vote-on-25-september-2016)
 
 ### Do you accept the popular initiative "For a sustainable and resource-efficient economy (Green Economy)"?
@@ -623,7 +623,7 @@ Yes. Result: yes (65.5%).
 - One argument "against" this act claims that it is harder to find useful information in a large mass of data, but I think this argument is unfounded/outdated (cf. progress in machine learning).
 - Another argument "against" mentions that collaboration with foreign countries endangers Swiss neutrality. I have trouble seeing how that is the case. It seems logical and rational to me to collaborate with foreign countries when it comes to intelligence.
 
-<!-- translation="auto" of="6d778239a69b" -->
+<!-- translation="auto" of="f8a529e0e0a1" -->
 ## [Federal vote of June 5, 2016](https://www.admin.ch/en/pro-public-service-popular-initiative)
 
 ### Do you accept the "Pro public service" popular initiative?
@@ -664,7 +664,7 @@ Yes. Result: yes (66.8%).
 - The amendment to the law seems reasonable and rational (lower costs, etc.).
 - The argument of the referendum committee about the increase in appeals contradicts the conclusions of the test phase.
 
-<!-- translation="auto" of="6ba716191d0b" -->
+<!-- translation="auto" of="21bd43472e79" -->
 ## [Federal vote of February 28, 2016](https://www.admin.ch/ch/f/pore/va/20160228/index.html)
 
 ### Do you accept the popular initiative "For the couple and the family – No to the penalisation of marriage"?
@@ -702,7 +702,7 @@ No. Result: yes (57%).
 - At the moment, it seems healthier to bet on [rail traffic](https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel) than on road traffic.
 - The cost of 3 billion Swiss francs seems huge and part of this amount could be [saved by choosing alternative solutions](http://www.2tunnel-non.ch/fr/arguments/absurde.html).
 
-<!-- translation="auto" of="7af4b6f5d8fd" -->
+<!-- translation="auto" of="b4f2aed35084" -->
 ## [Federal vote of June 14, 2015](https://www.admin.ch/fr/votation-populaire-du-14-juin-2015)
 
 ### Do you accept the federal decree of December 12, 2014 concerning the amendment of the constitutional article on reproductive medicine and genetic engineering in the human field?
@@ -747,7 +747,7 @@ Yes. Result: yes (50.1%).
 - Any simplification seems welcome to me.
 - I can sympathize with the people who currently pay no license fee, but we are talking about a public service here and the proposed exceptions seem reasonable to me.
 
-<!-- translation="auto" of="b1c43d5607a1" -->
+<!-- translation="auto" of="2914e03f14ed" -->
 ## [Federal vote of March 8, 2015](https://www.bk.admin.ch/ch/f/pore/va/20150308/index.html)
 
 ### Do you accept the popular initiative "Helping families! For tax-free child allowances and vocational training allowances"?
@@ -758,7 +758,7 @@ No. Result: no (75.4%).
 
 No. Result: no (92%).
 
-<!-- translation="auto" of="fbe070621d7c" -->
+<!-- translation="auto" of="7edf0694dfed" -->
 ## [Federal vote of November 30, 2014](https://www.bk.admin.ch/ch/f/pore/va/20141130/index.html)
 
 ### Do you accept the popular initiative "Stop tax privileges for millionaires (abolition of lump-sum taxation)"?
@@ -821,7 +821,7 @@ Yes. Result: no (61.8%).
 - ["Les assureurs battent toujours campagne aux frais des assurés"](http://www.frc.ch/articles/les-assureurs-battent-toujours-campagne-aux-frais-des-assures/).
 - The high costs of health care are far from being exclusively linked to the compulsory insurance system: poor average lifestyle of the population, lack of prevention, [abuses of the pharmaceutical industry](https://en.wikipedia.org/wiki/Bad_Pharma), high costs of the studies needed to validate new treatments, etc. Simplifying the basic insurance system would make it possible to focus on issues with a higher priority than risk optimization and marketing.
 
-<!-- translation="auto" of="6ea17884e4a6" -->
+<!-- translation="auto" of="59863828a8c0" -->
 ## [Federal vote of May 18, 2014](https://www.bk.admin.ch/ch/f/pore/va/20140518/index.html)
 
 ### Do you accept the federal decree of September 19, 2013 on basic medical care? (Direct counter-proposal to the popular initiative "Yes to family medicine", which was withdrawn).
@@ -877,7 +877,7 @@ No. Result: no (69.8%).
 
 No. Result: yes (50.3%).
 
-<!-- translation="auto" of="e6f1dd23b16d" -->
+<!-- translation="auto" of="01942697414d" -->
 ## [Federal vote of November 24, 2013](https://www.bk.admin.ch/ch/f/pore/va/20131124/index.html)
 
 ### Do you accept the popular initiative "1:12 – For fair wages"?
@@ -929,7 +929,7 @@ Yes. Result: no (60.5%).
 - An increase from 40 CHF to 100 CHF is large, but the new price seems very reasonable compared to the total costs of a vehicle, as well as compared to the prices in neighboring countries.
 - The only argument against that seemed more or less valid to me is the one according to which the flat-rate model of the vignette is bad, that an additional tax on gasoline, for example, already in place for other reasons, would be fairer, as would removing the distinction between national and cantonal roads. Refusing the increase of the vignette price to 100 CHF would therefore force other solutions to be found, which would perhaps lead to these alternative paths. However, all this seems very hypothetical and very risky to me.
 
-<!-- translation="auto" of="12de3013aa23" -->
+<!-- translation="auto" of="ca5f0c9ef32c" -->
 ## [Federal vote of September 22, 2013](https://www.bk.admin.ch/ch/f/pore/va/20130922/index.html)
 
 ### Do you accept the popular initiative "Yes to the abolition of compulsory military service"?

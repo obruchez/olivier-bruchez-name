@@ -1,4 +1,4 @@
-<!-- translation="auto" of="739a4465470b" -->
+<!-- translation="auto" of="44453c02bb99" -->
 It’s very strange, the feeling you get when you learn, a long time afterwards, about the death of someone you knew but had lost touch with. It has happened to me twice recently. And I don’t remember it ever happening to me before.
 
 Today, I learned about the death of a former neighbor, whom we had known between 2014 and 2018, until she moved away. We regularly spent hours talking with her husband and her. I had last seen her in early 2023. I learned completely by chance that she had died more than seven months ago.

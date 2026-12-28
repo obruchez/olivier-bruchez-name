@@ -12,7 +12,7 @@
         <summary lang="fr">Apprendre</summary>
         <summary lang="en" translation="auto" of="28abc275074d">Learn</summary>
         <details lang="fr">Être curieux. Comprendre le monde qui m’entoure. Savoir ce que je crois et pourquoi je le crois. Savoir me remettre en question. Apprendre de mes erreurs. Apprendre de nouvelles choses régulièrement, si possible tous les jours. Acquérir des connaissances de base dans le plus de domaines possibles. Acquérir des connaissances beaucoup plus approfondies dans quelques domaines spécifiques qui me tiennent à coeur. Développer ma culture (art, cinéma, littérature, musique, etc.).</details>
-        <details lang="en" translation="auto" of="ea83c08ade8e">Be curious. Understand the world around me. Know what I believe and why I believe it. Be able to question myself. Learn from my mistakes. Learn new things regularly, every day if possible. Acquire basic knowledge in as many fields as possible. Acquire much deeper knowledge in a few specific fields that matter to me. Develop my culture (art, cinema, literature, music, etc.).</details>
+        <details lang="en" translation="auto" of="c7f845108ca8">Be curious. Understand the world around me. Know what I believe and why I believe it. Be able to question myself. Learn from my mistakes. Learn new things regularly, every day if possible. Acquire basic knowledge in as many fields as possible. Acquire much deeper knowledge in a few specific fields that matter to me. Develop my culture (art, cinema, literature, music, etc.).</details>
     </lifeprinciple>
     <lifeprinciple slug="communiquer">
         <summary lang="fr">Communiquer</summary>
@@ -30,7 +30,7 @@
         <summary lang="fr">Contact social</summary>
         <summary lang="en" translation="auto" of="e26d3f54d2e0">Social contact</summary>
         <details lang="fr">Chercher le contact avec les autres. Eviter de me reposer sur d’autres personnes pour entamer ou entretenir une discussion. Développer ma capacité à discuter en toutes circonstances, y compris avec des personnes que je ne connais pas ou connais peu.</details>
-        <details lang="en" translation="auto" of="136cc5acf5e3">Seek contact with others. Avoid relying on other people to start or keep up a conversation. Develop my ability to talk in all circumstances, including with people I do not know or hardly know.</details>
+        <details lang="en" translation="auto" of="e463556da9f1">Seek contact with others. Avoid relying on other people to start or keep up a conversation. Develop my ability to talk in all circumstances, including with people I do not know or hardly know.</details>
     </lifeprinciple>
     <lifeprinciple slug="contribuer">
         <summary lang="fr">Contribuer</summary>
@@ -90,6 +90,6 @@
         <summary lang="fr">Simplifier</summary>
         <summary lang="en" translation="auto" of="3548b167a4f7">Simplify</summary>
         <details lang="fr">Avoir moins de possessions, moins d'activités superflues, moins d'informations superflues ("information" overload). Aller à l’essentiel. Privilégier la qualité (le temps étant précieux). Devenir moins dépendant de l'argent. Passer moins de temps sur les réseaux sociaux.</details>
-        <details lang="en" translation="auto" of="55520f1971e4">Have fewer possessions, fewer unnecessary activities, less unnecessary information ("information" overload). Go for what is essential. Favor quality (time being precious). Become less dependent on money. Spend less time on social networks.</details>
+        <details lang="en" translation="auto" of="cd5eb1a0758b">Have fewer possessions, fewer unnecessary activities, less unnecessary information ("information" overload). Go for what is essential. Favor quality (time being precious). Become less dependent on money. Spend less time on social networks.</details>
     </lifeprinciple>
 </lifeprinciples>

@@ -1,4 +1,4 @@
-<!-- translation="auto" of="4e4d1a9b42d6" -->
+<!-- translation="auto" of="fab6648a87be" -->
 As I had already done for [2012](/blog/2013/01/2012-en-chiffres) and [2011](https://twitter.com/search?q=obruchez%20%23In2011&src=typd), here is a small "geek" review of my activities in 2013.
 
 So, in 2013, I:

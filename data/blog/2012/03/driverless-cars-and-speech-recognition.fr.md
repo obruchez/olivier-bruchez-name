@@ -1,4 +1,4 @@
-<!-- translation="auto" of="ba3b86211b55" -->
+<!-- translation="auto" of="3a142041349b" -->
 Tout a commencé par un [tweet que j'ai envoyé le 9 février 2012](https://twitter.com/#!/obruchez/status/167626751722266624) à propos d'un article mis en avant sur Wired, ["Let the Robot Drive: The Autonomous Car of the Future Is Here"](https://web.archive.org/web/20120125003821/http://www.wired.com:80/magazine/2012/01/ff_autonomouscars/all/1) :
 
 > *"Si vous n'êtes toujours pas convaincus que les voitures sans conducteur sont presque là : [http://ping.fm/PAnrz](https://web.archive.org/web/20120125003821/http://www.wired.com:80/magazine/2012/01/ff_autonomouscars/all/1) ("Le fait que vous conduisiez encore est un bug")"*<translated/>

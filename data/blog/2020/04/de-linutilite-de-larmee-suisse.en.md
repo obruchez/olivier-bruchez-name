@@ -1,4 +1,4 @@
-<!-- translation="auto" of="5f112f1e8b53" -->
+<!-- translation="auto" of="6082d15a5e5a" -->
 I have the feeling that I'm going to state the obvious for many people, but maybe not for a majority of the Swiss, although I would be interested in having the nuanced opinion of the Swiss population on the question, but I have never yet seen a popular initiative or a poll asking the question other than in a simplistic way.
 
 This morning, I heard a journalist from the RTS say on the radio that the current situation highlighted the usefulness of the Swiss army. If I played devil's advocate, I could understand this point of view and even defend it, up to a certain point.

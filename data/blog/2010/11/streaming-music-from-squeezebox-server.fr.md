@@ -1,4 +1,4 @@
-<!-- translation="auto" of="15bb40a0f887" -->
+<!-- translation="auto" of="4386923a53c7" -->
 [Il y a quelques années](/blog/2007/12/apple-iphone-ipod-touch-as-slimserver), j’ai remarqué qu’il n’était pas possible de diffuser de la musique en streaming depuis Squeezebox Server (auparavant appelé SlimServer, puis SqueezeCenter) vers un iPod Touch. Heureusement, les choses ont changé : des [bugs](http://bugs.slimdevices.com/show_bug.cgi?id=6266) ont été corrigés et iOS 4 prend maintenant en charge le [multitâche](http://en.wikipedia.org/wiki/IOS_%28Apple%29#Multitasking) (depuis juin 2010). Il y a quelques semaines, j’ai réinstallé Squeezebox Server sur mon serveur Ubuntu et j’ai réalisé qu’il était enfin possible d’utiliser mon iPhone pour écouter la musique de mon serveur. Voici comment je fais actuellement :
 
 1. Lancez Safari sur votre iPhone

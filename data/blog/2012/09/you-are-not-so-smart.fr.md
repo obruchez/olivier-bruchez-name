@@ -1,4 +1,4 @@
-<!-- translation="auto" of="554c32a23000" -->
+<!-- translation="auto" of="b80f3f32f993" -->
 Je viens de finir de lire [*You are not so smart*](http://www.amazon.com/You-Are-Not-So-Smart/dp/1592406599/), de David McRaney. Comme [*Bad Science*](http://en.wikipedia.org/wiki/Bad_Science_(book)), de [Ben Goldacre](http://en.wikipedia.org/wiki/Ben_Goldacre), c'est un livre à lire absolument. En gros, l'idée du livre est que nous nous faisons tous des illusions sur nous-mêmes. Il énumère et explique quarante-huit idées reçues (biais cognitifs, phénomènes psychologiques, etc.) ou, pour le dire autrement, des "mensonges que nous nous racontons tous les jours"<translated/>.
 
 Ce qui suit est un résumé du livre, avec l'introduction de chaque chapitre (parties "idée reçue" et "vérité" : notez que ce sont de vrais extraits du livre, pas quelque chose que j'ai écrit moi-même), des liens vers Wikipedia et, quand il y en a, vers [youarenotsosmart.com](http://youarenotsosmart.com/).

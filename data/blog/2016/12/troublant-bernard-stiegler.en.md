@@ -1,4 +1,4 @@
-<!-- translation="auto" of="93a3a5d51a87" -->
+<!-- translation="auto" of="a7fc2bbcdef0" -->
 In November, I read a short book by Bernard Stiegler, [*L'emploi est mort, vive le travail !*](https://books.google.ch/books?id=izV9CAAAQBAJ&redir_esc=y). I had been advised to take a look at this thinker, given my almost obsessive interest in artificial intelligence, the automation of work, the technological singularity, driverless cars, etc. I knew nothing about him. I chose this book only because it is short (120 pages).
 
 I find myself a bit "frustrated" at the end of this reading. Stiegler has a language that does not really match my sensibility. I like philosophers who use simple words and make efforts to make their ideas as understandable as possible. But that is my problem. It has nothing to do with the substance of what he says.

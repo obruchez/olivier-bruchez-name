@@ -1,4 +1,4 @@
-<!-- translation="auto" of="576e6ef914a8" -->
+<!-- translation="auto" of="b0ddfa75a640" -->
 I recently came across an article titled ["Do-Gooder Derogation: Disparaging Morally Motivated Minorities to Defuse Anticipated Reproach"](http://scholar.harvard.edu/files/juliaminson/files/do-gooder_derogation.pdf), dating from 2011. I don't know if it is a good article. I am not used to reading this kind of publication, especially in the field of psychology.
 
 Here are a few excerpts anyway:

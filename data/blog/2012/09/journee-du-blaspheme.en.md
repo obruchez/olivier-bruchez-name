@@ -1,4 +1,4 @@
-<!-- translation="auto" of="8c05826f3203" -->
+<!-- translation="auto" of="376eb22b8a05" -->
 Today, September 30, is [Blasphemy Day](http://en.wikipedia.org/wiki/Blasphemy_Day). It is first of all an opportunity to recall that in 2012, religion, just like politics, should not be able to escape criticism, that, as [Richard Dawkins](http://fr.wikipedia.org/wiki/Pour_en_finir_avec_Dieu) explains well, no belief, whatever it is, deserves respect *a priori* and that, consequently, no law should explicitly protect religions from criticism.
 
 I also take this opportunity to share a recent discovery, namely that, to my great surprise, Switzerland has a [blasphemy law](http://en.wikipedia.org/wiki/Blasphemy_law), [article 261 of the Swiss criminal code](http://www.admin.ch/ch/f/rs/311_0/a261.html):

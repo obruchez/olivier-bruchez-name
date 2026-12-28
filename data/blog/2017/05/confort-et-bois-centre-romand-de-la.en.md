@@ -1,4 +1,4 @@
-<!-- translation="auto" of="ee497bb61b6e" -->
+<!-- translation="auto" of="90ab0dc389fd" -->
 ## Summary
 
 We bought a sofa for our new apartment at Habitat-Jardin in Lausanne in 2014. As the photos below show, the sofa that was delivered does not match what we saw at Habitat-Jardin. The slightly less polite way to say it is that we were sold junk, at a very high price. The store refuses to take responsibility and to repair the sofa properly (the padding has been changed twice, but the result is still unacceptable).

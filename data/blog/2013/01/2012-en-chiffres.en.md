@@ -1,4 +1,4 @@
-<!-- translation="auto" of="d3f46a6b9da9" -->
+<!-- translation="auto" of="d0ab1837b3a3" -->
 Here are a few personal numbers about the year 2012. It is not a complete overview of what I did or lived in 2012, but more an excuse to touch on a certain number of subjects in a succinct way, without developing them too much.
 
 In 2012, I bought 10 albums (2 of them in FLAC format)

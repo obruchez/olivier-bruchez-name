@@ -1,4 +1,4 @@
-<!-- translation="auto" of="41b3e4cc6e0e" -->
+<!-- translation="auto" of="d820435c5804" -->
 A colleague sent me this week a link to the TED talk by Andras Forgacs, ["Leather and meat without killing animals"](http://www.ted.com/talks/andras_forgacs_leather_and_meat_without_killing_animals.html) (nine minutes, recommended!):
 
 > *"By 2050, it will take 100 billion land animals to provide the world's population with meat, dairy, eggs and leather goods. Maintaining this herd will take a huge, potentially unsustainable toll on the planet. What if there were a different way? In this eye-opening talk, tissue engineering advocate Andras Forgacs argues that biofabricating meat and leather is a civilized way to move past killing animals for hamburgers and handbags."*

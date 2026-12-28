@@ -1,4 +1,4 @@
-<!-- translation="auto" of="222f196c3c0e" -->
+<!-- translation="auto" of="14fb138576f1" -->
 For the previous years, see here: [2015](/blog/2016/01/2015-en-chiffres), [2014](/blog/2015/01/2014-en-chiffres), [2013](/blog/2014/01/2013-en-chiffres), [2012](/blog/2013/01/2012-en-chiffres) and [2011](https://twitter.com/search?q=obruchez%20%23In2011&src=typd).
 
 In 2016, I bought **6 albums (+1)**

@@ -1,4 +1,4 @@
-<!-- translation="auto" of="5c118c0bd161" -->
+<!-- translation="auto" of="8d8d966e1a06" -->
 Ma configuration était la suivante : quatre disques de 500 Go connectés à une carte mère [Gigabyte GA-8I955X Royal](http://www.pcstats.com/artvnl.cfm?articleID=1834) de 2005 et configurés en grappe RAID 5, pour un total de 1397 Go d'espace utilisable. Sur cette carte mère, la fonctionnalité RAID 5 était fournie par un chipset Intel 955X Express ("[Intel Matrix Storage Technology](https://web.archive.org/web/20100527031840/http://www.intel.com/design/chipsets/matrixstorage_sb.htm)").
 
 Après quelques années, la carte mère a commencé à montrer des problèmes (mon PC redémarrait de façon aléatoire, par exemple). Au début, ça n'arrivait qu'une fois toutes les quelques semaines. Mes données n'ont jamais été corrompues et la grappe RAID 5 était toujours reconstruite quand c'était nécessaire. Au bout d'un moment, cependant, démarrer mon PC est devenu de plus en plus difficile (il fallait plusieurs redémarrages à chaque fois), jusqu'à ce que je ne puisse plus le démarrer du tout.

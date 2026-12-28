@@ -1,4 +1,4 @@
-<!-- translation="auto" of="af3a357ba49f" -->
+<!-- translation="auto" of="0b72e7b8ede2" -->
 The last time I did this very geeky exercise was for the year [2018](/blog/2019/01/2018-en-chiffres), the year my son was born. 7 years later, my son has grown. And I am still just as geeky.
 
 In 2025, I bought 9 albums (of music) (-1)

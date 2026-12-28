@@ -1,4 +1,4 @@
-<!-- translation="auto" of="b81cc2dd2f75" -->
+<!-- translation="auto" of="127956b82d0b" -->
 It is hard, when facing certain events, such as the violent protests and the murders triggered by the release of [*Innocence of Muslims*](http://en.wikipedia.org/wiki/Innocence_of_Muslims), not to feel completely powerless. I am aware that this is the reaction of an extremist, manipulated minority, but it is an opportunity for the so-called moderate religious people, including in Western countries, to [bring the question of anti-blasphemy legislation back on the table](http://en.wikipedia.org/wiki/Defamation_of_religion_and_the_United_Nations), in particular, and to promote a certain limitation of freedom of expression, more generally. Extremism or moderation, one thing is certain: this is not the world in which I want to see my children grow up.
 
 I am convinced that humanity will progress, will move towards more peace, more happiness for the greatest number, by striving to appeal to reason, science, art and philosophy, not by tolerating superstitions in all their forms (religions included) and the weakening of freedoms that were painfully acquired over the centuries.

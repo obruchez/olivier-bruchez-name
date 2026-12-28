@@ -1,4 +1,4 @@
-<!-- translation="auto" of="2514dd2f26f5" -->
+<!-- translation="auto" of="51eeb91dd16b" -->
 This is a mistake I regularly witness. When I say that I am a vegetarian, in a restaurant or at a party, people regularly ask me if I eat fish. Recently, I even witnessed a discussion, on the train, in which someone claimed that vegetarians could eat fish and that it was vegans who did not eat any. True story.
 
 In reality, there are not dozens of definitions of this term: a vegetarian is a person who practices vegetarianism, that is, a diet that excludes the consumption of animal flesh (see for example [Wiktionnaire](http://fr.wiktionary.org/wiki/v%C3%A9g%C3%A9tarisme) or [Wikipedia](http://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tarien)). “Animal flesh” therefore means red meat, poultry, game, fish, crustaceans, seafood, etc. A vegetarian can perfectly well eat eggs or drink milk.

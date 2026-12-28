@@ -1,4 +1,4 @@
-<!-- translation="auto" of="290028f334e9" -->
+<!-- translation="auto" of="4402c81200e6" -->
 Two and a half years ago, [I had already written about the time I spend listening to podcasts](/blog/2017/09/les-podcasts-et-la-crise-de-la). Time: it has been a very recurring theme in my life these last few years. I don't want to repeat myself (too much), but I would like to take stock of this subject.
 
 Few things have actually changed regarding the podcasts I listen to. **I allow myself to skip episodes a bit more often.** If the topic seems really uninteresting, it's easy. Sometimes it's more difficult. It's a bit like giving up on a book that is more disappointing than expected: you always wonder if there is a hope that it becomes more interesting later...

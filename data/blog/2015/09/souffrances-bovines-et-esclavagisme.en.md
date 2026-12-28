@@ -1,4 +1,4 @@
-<!-- translation="auto" of="9ccb2b322749" -->
+<!-- translation="auto" of="d7b2760a0570" -->
 This post is a reaction to a recent episode of a semi-private podcast, whose topic is the consumption of meat and the ethical questions that this consumption implies. The two authors of this podcast are not vegetarians (yet).
 
 The starting point of the discussion is that it is immoral to eat meat, mainly because of the animal suffering that the production of meat causes. This could have been the conclusion of the episode, but I find it encouraging that it is, on the contrary, only an introduction and that most of the discussion revolves around the implications of this observation.

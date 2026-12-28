@@ -1,4 +1,4 @@
-<!-- translation="auto" of="dc840b35ddbc" -->
+<!-- translation="auto" of="be4b7f920ef6" -->
 That is in any case the message that SUISA (the Swiss society for the rights of authors of musical works) gives, probably in spite of itself, with its new tax on digital music players introduced in Switzerland on September 1, 2007. In the end, for a user who only listens to "legal" music, that is, music that is free or that he has already paid for, what does this tax mean? In my opinion, it is one of the main questions raised by the new fee. A question to which I still haven't found an answer. A satisfactory one, at least.
 
 The problem with this kind of tax, basically, is that they are generally flat-rate. For the radio and television license fee, for example, it doesn't matter whether you watch television less than one hour a month or more than one hour a day. The price is the same. Fine. I can understand this kind of practical simplification.

@@ -1,4 +1,4 @@
-<!-- translation="auto" of="d11bf6f850aa" -->
+<!-- translation="auto" of="299c422d2e97" -->
 I have been writing a diary, in one form or another, for 27 years now. Two years ago, I started rereading, every day, what I wrote in it ten and twenty years ago. It is an exercise that is now part of my daily ritual. What I read is sometimes funny (some absurd dreams that I describe in detail, for example). Often, it is the routine of daily life that stands out. And other times, I catch myself realizing that I have totally forgotten some entire episodes of my life.
 
 I have always had a certain interest in the past. In *my* past, in fact. I have phases of strong nostalgia. Not too often, but it still happens to me from time to time and I tend to think that this attraction to things that happened a long time ago is not always healthy. I tell myself for example that the time I spend thinking about myself is time I do not devote to others. Nor to more creative/constructive activities.

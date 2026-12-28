@@ -1,4 +1,4 @@
-<!-- translation="auto" of="df1c544511d2" -->
+<!-- translation="auto" of="b7ced70d42d7" -->
 Voici mes notes sur le livre ["A Guide to the Good Life: The Ancient Art of Stoic Joy"](https://books.google.com/books?id=yQ59JV_9AfIC).
 
 ## Points principaux

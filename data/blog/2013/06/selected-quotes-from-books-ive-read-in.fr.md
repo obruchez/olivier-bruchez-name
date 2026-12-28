@@ -1,4 +1,4 @@
-<!-- translation="auto" of="1cea68e3ef58" -->
+<!-- translation="auto" of="aa4cad28b9f4" -->
 ## God's Debris (Scott Adams)
 
 ![](/blog/images/2013/06/selected-quotes-from-books-ive-read-in-1.jpg#right)

@@ -1,4 +1,4 @@
-<!-- translation="auto" of="302b7301a6f5" -->
+<!-- translation="auto" of="9d4b193e538f" -->
 I have always tried to integrate physical exercise into my daily life, with more or less success.
 
 15-20 years ago, I tried to go to the gym regularly. I could afford it: being single, I could leave work in the evening and spend several hours training. Once I was in a relationship, it became a bit harder for me to keep up this pace.

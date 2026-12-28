@@ -1,4 +1,4 @@
-<!-- translation="auto" of="0772920d2b30" -->
+<!-- translation="auto" of="aa6b0b59c39e" -->
 I regularly get to meet people who defend one pseudoscientific position or another. Most of the time, it is about [homeopathy](https://fr.wikipedia.org/wiki/Hom%C3%A9opathie) or [alternative medicine](https://fr.wikipedia.org/wiki/M%C3%A9decine_non_conventionnelle), but more rarely I come across someone who gives some credit to [astrology](https://fr.wikipedia.org/wiki/Astrologie), or even to [intelligent design](https://fr.wikipedia.org/wiki/Dessein_intelligent).
 
 Three years ago, I came across, for the first and only time, a person claiming to be [electro-hypersensitive](https://fr.wikipedia.org/wiki/Sensibilit%C3%A9_%C3%A9lectromagn%C3%A9tique), that is, suffering from symptoms supposedly caused by certain electromagnetic fields or waves, including low-intensity ones (see also [the English article on Wikipedia](http://en.wikipedia.org/wiki/Electromagnetic_hypersensitivity)). It was a subject I did not know, but my default position was (maybe a bit too quickly) skepticism, namely:

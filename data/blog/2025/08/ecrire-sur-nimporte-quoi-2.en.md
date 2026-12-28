@@ -1,4 +1,4 @@
-<!-- translation="auto" of="15254e8d097f" -->
+<!-- translation="auto" of="98699980daf8" -->
 [Last December](/blog/2024/12/ecrire-sur-nimporte-quoi), I tried a form of free writing, to see if it would create some inertia, a momentum, a desire. That was 8 months ago. In 2025, I wrote [one post on my blog, about the IMDb top 250](/blog/2025/02/top-imdb-2-ans-plus-tard). So we can more or less say that it didn't work...
 
 [Stéphanie motivates me to get back to it](http://disq.us/p/33sghp2), so I'm getting back to it.

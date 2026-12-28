@@ -1,4 +1,4 @@
-<!-- translation="auto" of="f3a6bb8aecb6" -->
+<!-- translation="auto" of="cb8341b1c57b" -->
 It has become a rule with almost no exception: I only read and, above all, only buy electronic books, for five years now.
 
 This probably explains why I did not read any book by Milan Kundera between 2005 and 2015. Yet he is an author I liked a lot during my adolescence, whom I would like to reread and whose works I don't know yet I would also like to discover.

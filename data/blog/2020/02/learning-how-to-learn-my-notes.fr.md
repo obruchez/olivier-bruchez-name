@@ -1,4 +1,4 @@
-<!-- translation="auto" of="efec47e5c5a8" -->
+<!-- translation="auto" of="946e9e0dde4a" -->
 Voici mes notes pour le [cours Coursera "Learning How to Learn"](https://www.coursera.org/learn/learning-how-to-learn) :
 
 - pomodoro : pour contrer la procrastination, faire quelque chose, au moins pendant un certain temps, l’inconfort disparaîtra ensuite ; puis se récompenser

@@ -1,4 +1,4 @@
-<!-- translation="auto" of="09c2f03fe1f4" -->
+<!-- translation="auto" of="2d2030d8c30a" -->
 I was thinking recently, while looking at the list of the books I read in 2019, that I don't read a lot of fiction. It is something I would like to do more, though, but, naturally, I tend to read essays or popular science books.
 
 I am gradually realizing that this tendency is due to the idea, maybe unconscious, that nonfiction hides a promise, the promise of allowing the reader to learn something, to discover new ideas and, in the end, to become a slightly better person. It is particularly obvious with self-help books, but it seems to me that this promise is almost always there, implicitly, whether it is a book about psychology, a book about philosophy or a biography. Or even a cookbook.

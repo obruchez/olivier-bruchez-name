@@ -1,4 +1,4 @@
-<!-- translation="auto" of="c80b0f86e307" -->
+<!-- translation="auto" of="7c9e822066eb" -->
 I have suffered from anxiety for decades. Over time, I have learned to live with it (meditation, sport, sleep management, psychotherapy, etc.). This year, however, my usual tools were not enough. Between the war in Ukraine, the energy crisis, the climate crisis and the usual negative news, at one point I felt a bit overwhelmed.
 
 In August, during a discussion with one of my colleagues, I realized the absurdity of the situation: every day, I was reading anxiety-inducing articles about situations that I could not influence in any way. Something clicked. In the presence of my colleague, I unsubscribed from all the news sources I was following (mainly via Feedly, an RSS feed aggregator). As I am not subscribed to any newspaper, I do not watch television (and, therefore, the TV news) and I almost never use social networks anymore, I found myself, from one minute to the next, virtually cut off from the news.
