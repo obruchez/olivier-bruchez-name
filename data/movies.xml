@@ -4,6 +4,24 @@
   <introduction lang="fr" translation="auto" of="3b47d71f6aaf">La liste des films que j'ai vus.</introduction>
   <!-- Add rating to IMDb -->
   <movie>
+    <date>2026-12-26</date>
+    <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
+    <with>dad</with>
+    <with>mum</with>
+    <director>Gérard Oury</director>
+    <title>La grande vadrouille</title>
+    <url>https://www.imdb.com/title/tt0060474/</url>
+    <genre>Adventure</genre>
+    <genre>Comedy</genre>
+    <genre>War</genre>
+    <rating>4.5</rating>
+    <comments lang="fr">Un classique français que je n'avais pourtant encore jamais vu en entier. Il me rappelle vaguement <i>La vie est belle</i>, dans un autre style. Vu avec mon fils de 8 ans et demi, ainsi que mes parents.</comments>
+    <comments lang="en" translation="auto" of="86d0549d2586">A French classic that I had never seen in full until now. It vaguely reminds me of <i>La vie est belle</i>, in a different style. Watched with my 8-and-a-half-year-old son and my parents.</comments>
+    <image>La grande vadrouille.jpg</image>
+  </movie>
+  <movie>
     <date>2026-12-23</date>
     <theater home="true"/>
     <with>alone</with>
