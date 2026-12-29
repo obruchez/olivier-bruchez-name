@@ -47,6 +47,9 @@ object YearlyReview {
   private val AnimationGenre = "Animation"
   // A length, not a genre
   private val IgnoredGenres = Set("Short")
+  // "tt0211915" in the address of a movie at IMDb
+  private val ImdbId = """imdb\.com/title/(tt\d+)""".r
+  private val LastParenthesis = """\(([^()]*)\)\s*$""".r
 
   def currentYear: Int = (new LocalDate).getYear
 
@@ -74,7 +77,7 @@ object YearlyReview {
         itemsOfYear(items, _).size,
         firstYear = items.filterNot(_.next).flatMap(_.date.year).minOption
       ),
-      notes = notes(ofYear, withCompany),
+      notes = notes(ofYear, items, withCompany),
       bests = bests(ofYear)
     )
   }
@@ -159,10 +162,11 @@ object YearlyReview {
       case _            => org.jsoup.Jsoup.parse(item.shortRepresentation.htmlString).text()
     }
 
-  private def notes(ofYear: Seq[ListItem], withCompany: Boolean)(implicit
+  private def notes(ofYear: Seq[ListItem], items: Seq[ListItem], withCompany: Boolean)(implicit
       language: Language
   ): Seq[String] = {
     val movies = ofYear.collect { case movie: Movie => movie }
+    val allMovies = items.collect { case movie: Movie if !movie.next => movie }
     val concerts = ofYear.collect { case concert: Concert => concert }
     val plays = ofYear.collect { case play: Play => play }
     val trips = ofYear.collect { case trip: Trip => trip }
@@ -172,6 +176,7 @@ object YearlyReview {
       Option(movies).filter(_.nonEmpty).flatMap(movieDirectors),
       Option(movies).filter(_.nonEmpty).flatMap(movieGenres),
       Option(movies).filter(_.nonEmpty).flatMap(moviesOfTop250),
+      Option(movies).filter(_.nonEmpty).flatMap(moviesSeenBefore(_, allMovies)),
       Option(movies).filter(_ => withCompany).flatMap(movieCompany),
       Option(concerts).filter(_.nonEmpty).map(concertPlaces),
       Option(plays).filter(_.nonEmpty).flatMap(musicals),
@@ -235,6 +240,36 @@ object YearlyReview {
     Option(movies.count(_.top250.nonEmpty))
       .filter(_ > 0)
       .map(Ui("review.movies.top250", _))
+
+  // "9 seen before": the movies that are already in the list at an earlier date, found by their
+  // IMDb address. A movie seen before the list started, or not written down, is not counted.
+  private def moviesSeenBefore(movies: Seq[Movie], allMovies: Seq[Movie])(implicit
+      language: Language
+  ): Option[String] = {
+    def id(movie: Movie): Option[String] =
+      movie.url.flatMap(url => ImdbId.findFirstMatchIn(url.toString)).map(_.group(1))
+
+    // "Première Partie" in "Nos Meilleures Années (Première Partie)"
+    def part(movie: Movie): Option[String] =
+      LastParenthesis.findFirstMatchIn(movie.title).map(_.group(1).toLowerCase)
+
+    // Two parts of one movie, seen on two days, are one viewing
+    def otherPart(one: Movie, other: Movie): Boolean =
+      part(one).exists(mine => part(other).exists(_ != mine))
+
+    // The list is most recent first: what comes after a movie was seen before it
+    val seenBefore = allMovies.tails.count {
+      case movie +: older if movies.exists(_ eq movie) =>
+        id(movie).exists { mine =>
+          older.exists(other =>
+            id(other).contains(mine) && other.date != movie.date && !otherPart(movie, other)
+          )
+        }
+      case _ => false
+    }
+
+    Option(seenBefore).filter(_ > 0).map(Ui.count("review.movies.seenbefore", _))
+  }
 
   // "39 alone, 14 with wife and son, 7 with wife": said only on request, and for a year with tags
   private def movieCompany(movies: Seq[Movie])(implicit language: Language): Option[String] = {
