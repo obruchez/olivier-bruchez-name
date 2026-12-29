@@ -98,7 +98,7 @@
     <with>son</with>
     <director>Gary Trousdale &amp; Kirk Wise</director>
     <title>Beauty and the Beast</title>
-    <title language="fr">La Belle et la Bête</title>
+    <title language="fr">La belle et la bête</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0101414/</url>
     <genre>Animation</genre>
@@ -175,7 +175,7 @@
     <with>son</with>
     <director>Jared Bush &amp; Byron Howard</director>
     <title>Encanto</title>
-    <title language="fr">Encanto : La Fantastique Famille Madrigal</title>
+    <title language="fr">Encanto : La fantastique famille Madrigal</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt2953050/</url>
     <genre>Animation</genre>
@@ -277,7 +277,7 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Alain Resnais</director>
-    <title>L'Année dernière à Marienbad</title>
+    <title>L'année dernière à Marienbad</title>
     <url>https://www.imdb.com/title/tt0054632/</url>
     <genre>Drama</genre>
     <genre>Mystery</genre>
@@ -285,7 +285,7 @@
     <rating>4.5</rating>
     <comments lang="fr">J'ai trouvé cinématographiquement très beau, mais je n'ai pas pu entrer dans le film. Je l'ai trouvé opaque. Je savais pourtant à quoi m'attendre.</comments>
     <comments lang="en" translation="auto" of="46ac8339f909">I found it cinematographically very beautiful, but I could not get into the movie. I found it opaque. And yet I knew what to expect.</comments>
-    <image>L'Année dernière à Marienbad.jpg</image>
+    <image>L'année dernière à Marienbad.jpg</image>
   </movie>
   <movie>
     <date>2026-10-15</date>
@@ -467,7 +467,7 @@
     <theater home="true"/>
     <with>wife</with>
     <director>Cédric Klapisch</director>
-    <title>La Venue de l'avenir</title>
+    <title>La venue de l'avenir</title>
     <url>https://www.imdb.com/title/tt31411349/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
@@ -475,7 +475,7 @@
     <rating>4.5</rating>
     <comments lang="fr">Une idée sympathique et un film somme toute assez léger et divertissant.</comments>
     <comments lang="en" translation="auto" of="a16b52e1d883">A nice idea and, all in all, a rather light and entertaining movie.</comments>
-    <image>La Venue de l'avenir.jpg</image>
+    <image>La venue de l'avenir.jpg</image>
   </movie>
   <movie>
     <date>2026-08-20</date>
@@ -545,7 +545,7 @@
     <with>wife</with>
     <with>son</with>
     <director>Christian Desmares &amp; Franck Ekinci</director>
-    <title>Avril et le Monde truqué</title>
+    <title>Avril et le monde truqué</title>
     <url>https://www.imdb.com/title/tt3422078/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
@@ -553,7 +553,7 @@
     <rating>5.0</rating>
     <comments lang="fr">Vu en 2015 au cinéma. Vu cette fois-ci avec notre fils de 8 ans. Je n'avais encore jamais fait le lien entre Tardi et les illustrations de la saga Malaussène.</comments>
     <comments lang="en" translation="auto" of="8ee7bbdf2d4e">Seen in 2015 at the movie theater. Seen this time with our 8-year-old son. I had never made the connection between Tardi and the illustrations of the Malaussène saga before.</comments>
-    <image>Avril et le Monde truqué.jpg</image>
+    <image>Avril et le monde truqué.jpg</image>
   </movie>
   <movie>
     <date>2026-08-06</date>
@@ -608,8 +608,8 @@
     <with>son</with>
     <with>friends</with>
     <director>Isao Takahata</director>
-    <title>Pompoko</title>
-    <title language="ja">Heisei tanuki gassen ponpoko</title>
+    <title>Heisei tanuki gassen ponpoko</title>
+    <title language="fr">Pompoko</title>
     <title language="en">Pom Poko</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0110008/</url>
@@ -619,7 +619,7 @@
     <rating>4.75</rating>
     <comments lang="en">What a strange film! Some scenes have a psychedelic aesthetic. Some elements are very funny and offbeat, like the use of the tanuki's "balls" as rugs or weapons. We watched this film with three children. At times, I felt the themes it dealt with were perhaps a bit too complex for their ages (7, 8 and 9).</comments>
     <comments lang="fr" translation="auto" of="b4149be56a82">Quel film étrange ! Certaines scènes ont une esthétique psychédélique. Certains éléments sont très drôles et décalés, comme l'utilisation des "boules" des tanukis comme tapis ou comme armes. Nous avons regardé ce film avec trois enfants. Par moments, j'ai trouvé que les thèmes abordés étaient peut-être un peu trop complexes pour leur âge (7, 8 et 9 ans).</comments>
-    <image>Pompoko.jpg</image>
+    <image>Heisei tanuki gassen ponpoko.jpg</image>
   </movie>
   <movie>
     <date>2026-07-24</date>
@@ -695,7 +695,7 @@
     <with>son</with>
     <director>Chris Columbus</director>
     <title>Harry Potter and the Chamber of Secrets</title>
-    <title language="fr">Harry Potter et la Chambre des secrets</title>
+    <title language="fr">Harry Potter et la chambre des secrets</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0295297/</url>
     <genre>Adventure</genre>
@@ -972,8 +972,8 @@
     <with>wife</with>
     <with>son</with>
     <director>Pete Docter &amp; Bob Peterson</director>
-    <title>Là-haut</title>
-    <title language="en">Up</title>
+    <title>Up</title>
+    <title language="fr">Là-haut</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt1049413/</url>
     <genre>Adventure</genre>
@@ -983,7 +983,7 @@
     <rating>5.25</rating>
     <comments lang="fr">Vu pour la première fois depuis sa sortie au cinéma en 2009. Mon fils a adoré. Et moi aussi. C'est un film d'animation touchant et intelligent.</comments>
     <comments lang="en" translation="auto" of="31459899ed05">Seen for the first time since its theatrical release in 2009. My son loved it. And so did I. It's a touching and smart animated movie.</comments>
-    <image>Là-haut.jpg</image>
+    <image>Up.jpg</image>
   </movie>
   <movie>
     <date>2025-12-06</date>
@@ -1357,7 +1357,7 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Benedek Fliegauf</director>
-    <title>Clone</title>
+    <title>Womb</title>
     <url>https://www.imdb.com/title/tt1216520/</url>
     <genre>Drama</genre>
     <genre>Romance</genre>
@@ -1365,7 +1365,7 @@
     <rating>3.75</rating>
     <comments lang="en">I have nothing against slow movies, but there is such a thing as extending or diluting an idea too much. The first part of the movie, when the main characters were children, was nice. The cinematography is also pleasing. But I can't convince myself that the main idea behind the movie makes any sense.</comments>
     <comments lang="fr" translation="auto" of="5b32a750b17c">Je n'ai rien contre les films lents, mais on peut aussi trop étirer ou trop diluer une idée. La première partie du film, quand les personnages principaux étaient enfants, était bien. La photographie est aussi agréable. Mais je n'arrive pas à me convaincre que l'idée principale du film a le moindre sens.</comments>
-    <image>Clone.jpg</image>
+    <image>Womb.jpg</image>
   </movie>
   <movie>
     <date>2025-08-17</date>
@@ -1552,7 +1552,7 @@
     <with>son</with>
     <director>Tim Burton</director>
     <title>Charlie and the Chocolate Factory</title>
-    <title language="fr">Charlie et la Chocolaterie</title>
+    <title language="fr">Charlie et la chocolaterie</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0367594/</url>
     <genre>Adventure</genre>
@@ -1668,7 +1668,7 @@
     <with>son</with>
     <director>Hayao Miyazaki</director>
     <title>Tenkû no shiro Rapyuta</title>
-    <title language="fr">Le Château dans le ciel</title>
+    <title language="fr">Le château dans le ciel</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0092067/</url>
     <genre>Adventure</genre>
@@ -1875,7 +1875,7 @@
     <with>son</with>
     <director>Chris Wedge &amp; Carlos Saldanha</director>
     <title>Ice Age</title>
-    <title language="fr">L'Âge de glace</title>
+    <title language="fr">L'âge de glace</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0268380/</url>
     <genre>Adventure</genre>
@@ -2133,7 +2133,7 @@
     <with>son</with>
     <director>Wolfgang Petersen</director>
     <title>The NeverEnding Story</title>
-    <title language="fr">L'Histoire sans fin</title>
+    <title language="fr">L'histoire sans fin</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0088323/</url>
     <genre>Adventure</genre>
@@ -2192,7 +2192,7 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Robert Bresson</director>
-    <title>Un condamné à mort s'est échappé</title>
+    <title>Un condamné à mort s'est échappé ou Le vent souffle où il veut</title>
     <url>https://www.imdb.com/title/tt0049902/</url>
     <genre>Drama</genre>
     <genre>Thriller</genre>
@@ -2201,7 +2201,7 @@
     <rating>5.25</rating>
     <comments lang="fr"><i>Un condamné à mort s'est échappé ou Le vent souffle où il veut</i>. Un film étonnament simple et pourtant captivant, quasiment entièrement narré en voix off.</comments>
     <comments lang="en" translation="auto" of="89378a3a0237"><i>Un condamné à mort s'est échappé ou Le vent souffle où il veut</i>. A surprisingly simple and yet captivating movie, almost entirely narrated in voice-over.</comments>
-    <image>Un condamné à mort s'est échappé.jpg</image>
+    <image>Un condamné à mort s'est échappé ou Le vent souffle où il veut.jpg</image>
   </movie>
   <movie>
     <date>2024-10-26</date>
@@ -2210,7 +2210,7 @@
     <with>son</with>
     <director>Chris Sanders</director>
     <title>The Wild Robot</title>
-    <title language="fr">Le Robot sauvage</title>
+    <title language="fr">Le robot sauvage</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt29623480/</url>
     <genre>Adventure</genre>
@@ -2336,8 +2336,8 @@
     <with>wife</with>
     <with>son</with>
     <director>Hayao Miyazaki</director>
-    <title>Mon voisin Totoro</title>
-    <title language="ja">Tonari no Totoro</title>
+    <title>Tonari no Totoro</title>
+    <title language="fr">Mon voisin Totoro</title>
     <title language="en">My Neighbor Totoro</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0096283/</url>
@@ -2348,7 +2348,7 @@
     <rating>5.0</rating>
     <comments lang="en">My son insisted to watch <i>My Neighbor Totoro</i> again, so I watched it with him, this time. This was the first time I saw it in 14 years. I think I liked it slighty more that the first time.</comments>
     <comments lang="fr" translation="auto" of="c5150499d6f7">Mon fils a insisté pour revoir <i>My Neighbor Totoro</i>, alors je l'ai regardé avec lui, cette fois. C'était la première fois que je le voyais en 14 ans. Je crois que je l'ai un peu plus aimé que la première fois.</comments>
-    <image>Mon voisin Totoro.jpg</image>
+    <image>Tonari no Totoro.jpg</image>
   </movie>
   <movie>
     <date>2024-04-25</date>
@@ -2506,7 +2506,7 @@
     <with>son</with>
     <director>Pete Docter &amp; Ronaldo Del Carmen</director>
     <title>Inside Out</title>
-    <title language="fr">Vice Versa</title>
+    <title language="fr">Vice-versa</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt2096673/</url>
     <genre>Adventure</genre>
@@ -3030,7 +3030,7 @@
     <with>son</with>
     <director>Max Lang &amp; Daniel Snaddon</director>
     <title>The Snail and the Whale</title>
-    <title language="fr">La Baleine et l'Escargote</title>
+    <title language="fr">La baleine et l'escargote</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt9303756/</url>
     <genre>Adventure</genre>
@@ -3555,7 +3555,7 @@
     <rating>4.0</rating>
     <comments lang="fr">La Petite Lanterne : séance émotions</comments>
     <comments lang="en" translation="auto" of="9b5d229af106">La Petite Lanterne: emotions screening</comments>
-    <image>Elephant (1989).jpg</image>
+    <image>Elephant (Julia Ocker).jpg</image>
   </movie>
   <movie>
     <date>2022-11-05</date>
@@ -3611,7 +3611,7 @@
     <with>son</with>
     <director>Marek Beneš</director>
     <title>Pat a Mat: Kopají bazén</title>
-    <title language="fr">Pat et Mat: la piscine</title>
+    <title language="fr">Pat et Mat : La piscine</title>
     <url>https://www.imdb.com/title/tt0849593/</url>
     <genre>Animation</genre>
     <genre>Comedy</genre>
@@ -3628,7 +3628,7 @@
     <with>son</with>
     <director>Johannes Weiland &amp; Uwe Heidschötter</director>
     <title>Der Kleine und das Biest</title>
-    <title language="fr">Le Petit Garçon et le monstre</title>
+    <title language="fr">Le petit garçon et le monstre</title>
     <url>https://www.imdb.com/title/tt2072079/</url>
     <genre>Animation</genre>
     <genre>Short</genre>
@@ -4182,14 +4182,15 @@
     <theater>Galeries, Lausanne</theater>
     <with>son</with>
     <director>Katerina Vykhodseva</director>
-    <title>Pirouette et le sapin de Noël</title>
+    <title>Hopscotch and the Christmas Tree</title>
+    <title language="fr">Pirouette et le sapin de Noël</title>
     <url>https://www.imdb.com/title/tt9379380/</url>
     <genre>Animation</genre>
     <genre>Short</genre>
     <rating>4.0</rating>
     <comments lang="en">Our second time at the movie theater with our son. Preceded by 6 other short movies: <i>Lapin des neiges</i> (Lee Ruby &amp; Yi Hyeon-Jin), <i>Conte d'une nuit</i> (Maria Stepanova),  <i>La Moufle</i> (Roman Katchano), <a href="https://www.imdb.com/title/tt5425274/"><i>Lièvres des neiges</i></a> (Yelizaveta &amp; Polina Manokhina), <a href="https://www.imdb.com/title/tt12709252/"><i>Rita et Crocodile: La luge</i></a> (Siri Melchior), and <a href="https://www.imdb.com/title/tt4190354/"><i>Rita et Crocodile: Au ski</i></a> (Siri Melchior).</comments>
     <comments lang="fr" translation="auto" of="a0d22a6c8fb6">Notre deuxième fois au cinéma avec notre fils. Précédé de 6 autres courts-métrages : <i>Lapin des neiges</i> (Lee Ruby &amp; Yi Hyeon-Jin), <i>Conte d'une nuit</i> (Maria Stepanova),  <i>La Moufle</i> (Roman Katchano), <a href="https://www.imdb.com/title/tt5425274/"><i>Lièvres des neiges</i></a> (Yelizaveta &amp; Polina Manokhina), <a href="https://www.imdb.com/title/tt12709252/"><i>Rita et Crocodile: La luge</i></a> (Siri Melchior) et <a href="https://www.imdb.com/title/tt4190354/"><i>Rita et Crocodile: Au ski</i></a> (Siri Melchior).</comments>
-    <image>Pirouette et le sapin de Noël.jpg</image>
+    <image>Hopscotch and the Christmas Tree.jpg</image>
   </movie>
   <movie>
     <date>2022-01-05</date>
@@ -5264,14 +5265,14 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Marcel Carné</director>
-    <title>Les Enfants du paradis</title>
+    <title>Les enfants du paradis</title>
     <url>https://www.imdb.com/title/tt0037674/</url>
     <genre>Drama</genre>
     <genre>Romance</genre>
     <rating>5.0</rating>
     <comments lang="fr">"C'est vieux comme le monde, ça, la nouveauté." Un film qui pourrait me réconcilier avec le cinéma français. En tout cas celui d'une certaine époque. Un scénario de Jacques Prévert et des acteurs "d'un autre temps", mais vraiment remarquables : ce film est vraiment très différent de tout ce que j'ai pu voir récemment.</comments>
     <comments lang="en" translation="auto" of="df355806195c">"C'est vieux comme le monde, ça, la nouveauté." A movie that could reconcile me with French cinema. At least the one of a certain era. A screenplay by Jacques Prévert and actors "from another time", but really remarkable: this movie is really very different from everything I have seen recently.</comments>
-    <image>Les Enfants du paradis.jpg</image>
+    <image>Les enfants du paradis.jpg</image>
   </movie>
   <movie>
     <date>2020-04-09</date>
@@ -6870,7 +6871,7 @@
     <date>2017-12-21</date>
     <theater home="true"/>
     <director>James Cameron</director>
-    <title>Terminator 2</title>
+    <title>Terminator 2: Judgment Day</title>
     <url>https://www.imdb.com/title/tt0103064/</url>
     <genre>Action</genre>
     <genre>Adventure</genre>
@@ -6879,7 +6880,7 @@
     <rating>4.5</rating>
     <comments lang="en">Clearly a better movie than <i>The Terminator</i>, but it still has a linear story and shallow characters. The special effects are better, this time, but, once again, it's a movie about a robot from the future trying to kill a boy. With car/truck chases. And people getting killed, but less of them, I guess. Oh, and there's a second robot. It's nice, this time. But pretty stupid, with no sense of humor or morality. It learns something at the end of the movie, though. I'm not sure what. That life can have... value? There's an interesting question being raised at some point: can you be guilty of something that you haven't done yet? There's also a romantic side to this movie: humans can get attached to robots, robots can <em>almost</em> feel emotions, and it's not necessarily the best robot (from a technological point of view) that wins at the end (i.e. you can still succeed with flaws).</comments>
     <comments lang="fr" translation="auto" of="7b8a2e5d433c">Clairement un meilleur film que <i>The Terminator</i>, mais il a toujours une histoire linéaire et des personnages superficiels. Les effets spéciaux sont meilleurs, cette fois, mais, encore une fois, c'est un film sur un robot venu du futur qui essaie de tuer un garçon. Avec des poursuites en voiture/camion. Et des gens qui se font tuer, mais moins, j'imagine. Ah, et il y a un deuxième robot. Il est gentil, cette fois. Mais assez stupide, sans sens de l'humour ni de la morale. Il apprend quand même quelque chose à la fin du film. Je ne sais pas trop quoi. Que la vie peut avoir... de la valeur ? Une question intéressante est soulevée à un moment : peut-on être coupable de quelque chose qu'on n'a pas encore fait ? Il y a aussi un côté romantique dans ce film : les humains peuvent s'attacher aux robots, les robots peuvent <em>presque</em> ressentir des émotions, et ce n'est pas forcément le meilleur robot (d'un point de vue technologique) qui gagne à la fin (c'est-à-dire qu'on peut quand même réussir avec des défauts).</comments>
-    <image>Terminator 2.jpg</image>
+    <image>Terminator 2 - Judgment Day.jpg</image>
   </movie>
   <movie>
     <date>2017-12-12</date>
@@ -7699,7 +7700,7 @@
     <date>2016-01-10</date>
     <theater>Pathé Flon, Lausanne</theater>
     <director>J.J. Abrams</director>
-    <title>Star Wars: The Force Awakens</title>
+    <title>Star Wars: Episode VII - The Force Awakens</title>
     <url>https://www.imdb.com/title/tt2488496/</url>
     <genre>Action</genre>
     <genre>Adventure</genre>
@@ -7708,7 +7709,7 @@
     <rating>5.0</rating>
     <comments lang="en">3D version.</comments>
     <comments lang="fr" translation="auto" of="f9a308365870">Version 3D.</comments>
-    <image>Star Wars - The Force Awakens.jpg</image>
+    <image>Star Wars - Episode VII - The Force Awakens.jpg</image>
   </movie> 
   <movie>
     <date>2016-01-09</date>
@@ -7724,7 +7725,7 @@
   <movie>
     <date>2015-11-22</date>
     <theater home="true"/>
-    <director>Irvin Kershner</director>
+    <director>Richard Marquand</director>
     <title>Star Wars: Episode VI - Return of the Jedi</title>
     <url>https://www.imdb.com/title/tt0086190/</url>
     <genre>Action</genre>
@@ -7740,13 +7741,13 @@
     <date>2015-11-14</date>
     <theater>Galeries, Lausanne</theater>
     <director>Christian Desmares &amp; Franck Ekinci</director>
-    <title>Avril et le Monde truqué</title>
+    <title>Avril et le monde truqué</title>
     <url>https://www.imdb.com/title/tt3422078/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Comedy</genre>
     <rating>5.0</rating>
-    <image>Avril et le Monde truqué.jpg</image>
+    <image>Avril et le monde truqué.jpg</image>
   </movie>
   <movie>
     <date>2015-11-14</date>
@@ -8034,7 +8035,7 @@
     <theater home="true"/>
     <director>Oliver Hirschbiegel</director>
     <title>Der Untergang</title>
-    <title language="fr">La Chute</title>
+    <title language="fr">La chute</title>
     <url>https://www.imdb.com/title/tt0363163/</url>
     <genre>Biography</genre>
     <genre>Drama</genre>
@@ -8057,15 +8058,15 @@
     <date>2015-04-04</date>
     <theater>Cinétoile Malley Lumières, Lausanne-Prilly</theater>
     <director>Mark Burton &amp; Richard Starzak</director>
-    <title>Shaun le mouton</title>
-    <title language="en">Shaun the Sheep Movie</title>
+    <title>Shaun the Sheep Movie</title>
+    <title language="fr">Shaun le mouton</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt2872750/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Comedy</genre>
     <rating>4.5</rating>
-    <image>Shaun le mouton.jpg</image>
+    <image>Shaun the Sheep Movie.jpg</image>
   </movie>
   <movie>
     <date>2015-04-03</date>
@@ -8243,21 +8244,21 @@
     <date>2014-12-13</date>
     <theater>Corso, Martigny</theater>
     <director>Francis Lawrence</director>
-    <title>Hunger Games: La révolte - 1ère partie</title>
-    <title language="en">The Hunger Games: Mockingjay - Part 1</title>
+    <title>The Hunger Games: Mockingjay - Part 1</title>
+    <title language="fr">Hunger Games : La révolte - 1ère partie</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt1951265/</url>
     <genre>Action</genre>
     <genre>Adventure</genre>
     <genre>Sci-Fi</genre>
     <rating>4.5</rating>
-    <image>Hunger Games - La révolte - 1ère partie.jpg</image>
+    <image>The Hunger Games - Mockingjay - Part 1.jpg</image>
   </movie>
   <movie>
     <date>2014-11-29</date>
     <theater>Corso, Martigny</theater>
     <director>Louis Clichy &amp; Alexandre Astier</director>
-    <title>Astérix : Le Domaine des dieux</title>
+    <title>Astérix: Le Domaine des dieux</title>
     <url>https://www.imdb.com/title/tt3759416/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
@@ -8709,15 +8710,15 @@
     <date>2014-01-18</date>
     <theater>Casino, Martigny</theater>
     <director>Ben Stiller</director>
-    <title>La vie rêvée de Walter Mitty</title>
-    <title language="en">The Secret Life of Walter Mitty</title>
+    <title>The Secret Life of Walter Mitty</title>
+    <title language="fr">La vie rêvée de Walter Mitty</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0359950/</url>
     <genre>Adventure</genre>
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <rating>4.5</rating>
-    <image>La vie rêvée de Walter Mitty.jpg</image>
+    <image>The Secret Life of Walter Mitty.jpg</image>
   </movie>
   <movie>
     <date>2014-01-12</date>
@@ -9137,15 +9138,15 @@
     <date>2012-06-09</date>
     <theater>Liberty, Papeete</theater>
     <director>Eric Darnell, Tom McGrath &amp; Conrad Vernon</director>
-    <title>Madagascar 3: Bons baisers d'Europe</title>
-    <title language="en">Madagascar 3: Europe's Most Wanted</title>
+    <title>Madagascar 3: Europe's Most Wanted</title>
+    <title language="fr">Madagascar 3 : Bons baisers d'Europe</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt1277953/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Comedy</genre>
     <rating>4.75</rating>
-    <image>Madagascar 3 - Bons baisers d'Europe.jpg</image>
+    <image>Madagascar 3 - Europe's Most Wanted.jpg</image>
   </movie>
   <movie>
     <date>2012-05-19</date>
@@ -9658,15 +9659,15 @@
     <date>2010-12-27</date>
     <theater>Les Cèdres, Sion</theater>
     <director>David Yates</director>
-    <title>Harry Potter et les reliques de la mort - 1ère partie</title>
-    <title language="en">Harry Potter and the Deathly Hallows: Part 1</title>
+    <title>Harry Potter and the Deathly Hallows: Part 1</title>
+    <title language="fr">Harry Potter et les reliques de la mort - 1ère partie</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0926084/</url>
     <genre>Adventure</genre>
     <genre>Family</genre>
     <genre>Fantasy</genre>
     <rating>4.75</rating>
-    <image>Harry Potter et les reliques de la mort - 1ère partie.jpg</image>
+    <image>Harry Potter and the Deathly Hallows - Part 1.jpg</image>
   </movie>
   <movie>
     <date>2010-12-10</date>
@@ -9814,13 +9815,12 @@
     <date>2010-07-01</date>
     <theater>Cinémathèque, Lausanne</theater>
     <director>Agnès Varda</director>
-    <title>Huey</title>
-    <title language="fr">Black Panthers</title>
+    <title>Black Panthers</title>
     <url>https://www.imdb.com/title/tt0209942/</url>
     <genre>Documentary</genre>
     <genre>Short</genre>
     <rating>4.5</rating>
-    <image>Huey.jpg</image>
+    <image>Black Panthers.jpg</image>
   </movie>
   <movie>
     <date>2010-07-01</date>
@@ -9873,8 +9873,8 @@
     <date>2010-04-15</date>
     <theater home="true"/>
     <director>Hayao Miyazaki</director>
-    <title>Nausicaä de la vallée du vent</title>
-    <title language="ja">Kaze no tani no Naushika</title>
+    <title>Kaze no tani no Naushika</title>
+    <title language="fr">Nausicaä de la vallée du vent</title>
     <title language="en">Nausicaä of the Valley of the Wind</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0087544/</url>
@@ -9882,14 +9882,14 @@
     <genre>Animation</genre>
     <genre>Sci-Fi</genre>
     <rating>4.5</rating>
-    <image>Nausicaä de la vallée du vent.jpg</image>
+    <image>Kaze no tani no Naushika.jpg</image>
   </movie>
   <movie>
     <date>2010-04-08</date>
     <theater home="true"/>
     <director>Hayao Miyazaki</director>
-    <title>Mon voisin Totoro</title>
-    <title language="ja">Tonari no Totoro</title>
+    <title>Tonari no Totoro</title>
+    <title language="fr">Mon voisin Totoro</title>
     <title language="en">My Neighbor Totoro</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0096283/</url>
@@ -9898,18 +9898,18 @@
     <genre>Family</genre>
     <top250 url="https://web.archive.org/web/20100408214058/http://www.imdb.com/chart/top">242</top250>
     <rating>4.75</rating>
-    <image>Mon voisin Totoro.jpg</image>
+    <image>Tonari no Totoro.jpg</image>
   </movie>
   <movie>
     <date>2010-04-07</date>
     <theater>Cinémathèque, Lausanne</theater>
     <director>Tim Burton</director>
-    <title>Beetle Juice</title>
+    <title>Beetlejuice</title>
     <url>https://www.imdb.com/title/tt0094721/</url>
     <genre>Comedy</genre>
     <genre>Fantasy</genre>
     <rating>4.75</rating>
-    <image>Beetle Juice.jpg</image>
+    <image>Beetlejuice.jpg</image>
   </movie>
   <movie>
     <date>2010-04-01</date>
@@ -9964,15 +9964,15 @@
     <date>2010-02-20</date>
     <theater>Cinétoile Malley Lumières, Lausanne-Prilly</theater>
     <director>Ron Clements &amp; John Musker</director>
-    <title>La Princesse et la Grenouille</title>
-    <title language="en">The Princess and the Frog</title>
+    <title>The Princess and the Frog</title>
+    <title language="fr">La princesse et la grenouille</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0780521/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Comedy</genre>
     <rating>4.5</rating>
-    <image>La Princesse et la Grenouille.jpg</image>
+    <image>The Princess and the Frog.jpg</image>
   </movie>
   <movie>
     <date>2010-02-16</date>
@@ -10039,13 +10039,13 @@
     <date>2010-01-12</date>
     <theater>Galeries, Lausanne</theater>
     <director>Michael Haneke</director>
-    <title>Das weisse Band - Eine deutsche Kindergeschichte</title>
+    <title>Das weiße Band - Eine deutsche Kindergeschichte</title>
     <url>https://www.imdb.com/title/tt1149362/</url>
     <genre>Drama</genre>
     <genre>Mystery</genre>
     <genre>Thriller</genre>
     <rating>5.0</rating>
-     <image>Das weisse Band - Eine deutsche Kindergeschichte.jpg</image>
+     <image>Das weiße Band - Eine deutsche Kindergeschichte.jpg</image>
   </movie>
   <movie>
     <date>2009-12-28</date>
@@ -10064,15 +10064,15 @@
     <date>2009-12-27</date>
     <theater>Corso, Martigny</theater>
     <director>Nancy Meyers</director>
-    <title>Pas si simple</title>
-    <title language="en">It's Complicated</title>
+    <title>It's Complicated</title>
+    <title language="fr">Pas si simple</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt1230414/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Romance</genre>
     <rating>3.5</rating>
-    <image>Pas si simple.jpg</image>
+    <image>It's Complicated.jpg</image>
   </movie>
   <movie>
     <date>2009-12-18</date>
@@ -10148,14 +10148,14 @@
     <date>2009-09-03</date>
     <theater>Pathé Flon, Lausanne</theater>
     <director>Robert Luketic</director>
-    <title>L'abominable vérité</title>
-    <title language="en">The Ugly Truth</title>
+    <title>The Ugly Truth</title>
+    <title language="fr">L'abominable vérité</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt1142988/</url>
     <genre>Comedy</genre>
     <genre>Romance</genre>
     <rating>3.0</rating>
-    <image>L'abominable vérité.jpg</image>
+    <image>The Ugly Truth.jpg</image>
   </movie>
   <movie>
     <date>2009-09-02</date>
@@ -10171,15 +10171,15 @@
     <date>2009-08-27</date>
     <theater>Cinétoile Malley Lumières, Lausanne-Prilly</theater>
     <director>David Yates</director>
-    <title>Harry Potter et le Prince de sang mêlé</title>
-    <title language="en">Harry Potter and the Half-Blood Prince</title>
+    <title>Harry Potter and the Half-Blood Prince</title>
+    <title language="fr">Harry Potter et le prince de sang mêlé</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0417741/</url>
     <genre>Adventure</genre>
     <genre>Family</genre>
     <genre>Fantasy</genre>
     <rating>4.25</rating>
-    <image>Harry Potter et le Prince de sang mêlé.jpg</image>
+    <image>Harry Potter and the Half-Blood Prince.jpg</image>
   </movie>
   <movie>
     <date>2009-08-24</date>
@@ -10196,8 +10196,8 @@
     <date>2009-08-22</date>
     <theater>Casino, Martigny</theater>
     <director>Pete Docter &amp; Bob Peterson</director>
-    <title>Là-haut</title>
-    <title language="en">Up</title>
+    <title>Up</title>
+    <title language="fr">Là-haut</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt1049413/</url>
     <genre>Adventure</genre>
@@ -10205,21 +10205,21 @@
     <genre>Comedy</genre>
     <top250 url="https://web.archive.org/web/20090802091005/http://www.imdb.com/chart/top">25</top250>
     <rating>5.25</rating>
-    <image>Là-haut.jpg</image>
+    <image>Up.jpg</image>
   </movie>
   <movie>
     <date>2009-08-22</date>
     <theater>Casino, Martigny</theater>
     <director>Peter Sohn</director>
-    <title>Passages nuageux</title>
-    <title language="en">Partly Cloudy</title>
+    <title>Partly Cloudy</title>
+    <title language="fr">Passages nuageux</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt1425244/</url>
     <genre>Animation</genre>
     <genre>Comedy</genre>
     <genre>Family</genre>
     <rating>4.5</rating>
-    <image>Passages nuageux.jpg</image>
+    <image>Partly Cloudy.jpg</image>
   </movie>
   <movie>
     <date>2009-07-26</date>
@@ -10265,7 +10265,7 @@
     <theater home="true"/>
     <director>Alfred Hitchcock</director>
     <title>The Birds</title>
-    <title language="fr">Les Oiseaux</title>
+    <title language="fr">Les oiseaux</title>
     <url>https://www.imdb.com/title/tt0056869/</url>
     <genre>Drama</genre>
     <genre>Horror</genre>
@@ -10278,7 +10278,7 @@
     <theater home="true"/>
     <director>Roman Polanski</director>
     <title>Dance of the Vampires</title>
-    <title language="fr">Le Bal des vampires</title>
+    <title language="fr">Le bal des vampires</title>
     <url>https://www.imdb.com/title/tt0061655/</url>
     <genre>Comedy</genre>
     <genre>Fantasy</genre>
@@ -10364,13 +10364,13 @@
     <date>2009-05-18</date>
     <theater>City Club, Pully</theater>
     <director>Agnès Varda</director>
-    <title>Les Plages d'Agnès</title>
+    <title>Les plages d'Agnès</title>
     <title language="en">The Beaches of Agnès</title>
     <url>https://www.imdb.com/title/tt1129435/</url>
     <genre>Biography</genre>
     <genre>Documentary</genre>
     <rating>5.25</rating>
-    <image>Les Plages d'Agnès.jpg</image>
+    <image>Les plages d'Agnès.jpg</image>
   </movie>
   <movie>
     <date>2009-05-06</date>
@@ -10399,7 +10399,7 @@
     <theater home="true"/>
     <director>Daniel Myrick &amp; Eduardo Sánchez</director>
     <title>The Blair Witch Project</title>
-    <title language="fr">Le Projet Blair Witch</title>
+    <title language="fr">Le projet Blair Witch</title>
     <url>https://www.imdb.com/title/tt0185937/</url>
     <genre>Horror</genre>
     <genre>Mystery</genre>
@@ -10423,7 +10423,7 @@
     <theater home="true"/>
     <director>Oliver Hirschbiegel</director>
     <title>Das Experiment</title>
-    <title language="fr">L'Expérience</title>
+    <title language="fr">L'expérience</title>
     <url>https://www.imdb.com/title/tt0250258/</url>
     <genre>Drama</genre>
     <genre>Thriller</genre>
@@ -10472,7 +10472,7 @@
     <theater>Galeries, Lausanne</theater>
     <director>Gianni Di Gregorio</director>
     <title>Pranzo di ferragosto</title>
-    <title language="fr">Le Déjeuner du 15 août</title>
+    <title language="fr">Le déjeuner du 15 août</title>
     <url>https://www.imdb.com/title/tt1277728/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
@@ -10517,7 +10517,7 @@
     <theater>Metropolis, Cologne</theater>
     <director>Stephen Daldry</director>
     <title>The Reader</title>
-    <title language="fr">Le Liseur</title>
+    <title language="fr">Le liseur</title>
     <url>https://www.imdb.com/title/tt0976051/</url>
     <genre>Drama</genre>
     <genre>Mystery</genre>
@@ -10555,7 +10555,7 @@
     <theater>Galeries, Lausanne</theater>
     <director>David Fincher</director>
     <title>The Curious Case of Benjamin Button</title>
-    <title language="fr">L'Étrange Histoire de Benjamin Button</title>
+    <title language="fr">L'étrange histoire de Benjamin Button</title>
     <url>https://www.imdb.com/title/tt0421715/</url>
     <genre>Drama</genre>
     <genre>Fantasy</genre>
@@ -10613,7 +10613,7 @@
     <theater>Pathé Flon, Lausanne</theater>
     <director>Sam Mendes</director>
     <title>Revolutionary Road</title>
-    <title language="fr">Les Noces rebelles</title>
+    <title language="fr">Les noces rebelles</title>
     <url>https://www.imdb.com/title/tt0959337/</url>
     <genre>Drama</genre>
     <genre>Romance</genre>
@@ -10702,13 +10702,13 @@
     <date>2008-10-23</date>
     <theater home="true"/>
     <director>Terry Gilliam</director>
-    <title>The Miracle of Flight</title>
+    <title>Miracle of Flight</title>
     <url>https://www.imdb.com/title/tt0344070/</url>
     <genre>Animation</genre>
     <genre>Comedy</genre>
     <genre>Short</genre>
     <rating>4.75</rating>
-    <image>The Miracle of Flight.jpg</image>
+    <image>Miracle of Flight.jpg</image>
   </movie>
   <movie>
     <date>2008-10-23</date>
@@ -10768,7 +10768,7 @@
     <theater>Flight 283, British Airways</theater>
     <director>Steven Spielberg</director>
     <title>Indiana Jones and the Kingdom of the Crystal Skull</title>
-    <title language="fr">Indiana Jones et le Royaume du crâne de cristal</title>
+    <title language="fr">Indiana Jones et le royaume du crâne de cristal</title>
     <url>https://www.imdb.com/title/tt0367882/</url>
     <genre>Action</genre>
     <genre>Adventure</genre>
@@ -10859,7 +10859,7 @@
     <date>2008-09-05</date>
     <theater>Parc Mon Repos, Lausanne</theater>
     <director>Yves Londono</director>
-    <title>Le Baiser de Judas</title>
+    <title>Le baiser de Judas</title>
     <comments lang="fr">13 Toiles Sous Les Etoiles</comments>
     <comments lang="en" translation="auto" of="e13c628c116e">13 Toiles Sous Les Etoiles</comments>
   </movie>
@@ -10928,7 +10928,7 @@
     <theater>Galeries, Lausanne</theater>
     <director>Christopher Nolan</director>
     <title>The Dark Knight</title>
-    <title language="fr">The Dark Knight : Le Chevalier noir</title>
+    <title language="fr">The Dark Knight : Le chevalier noir</title>
     <url>https://www.imdb.com/title/tt0468569/</url>
     <genre>Action</genre>
     <genre>Crime</genre>
@@ -10978,7 +10978,7 @@
     <theater home="true"/>
     <director>Peter Jackson</director>
     <title>The Lord of the Rings: The Return of the King</title>
-    <title language="fr">Le Seigneur des anneaux : Le Retour du roi</title>
+    <title language="fr">Le seigneur des anneaux : Le retour du roi</title>
     <url>https://www.imdb.com/title/tt0167260/</url>
     <genre>Adventure</genre>
     <genre>Drama</genre>
@@ -10992,7 +10992,7 @@
     <theater home="true"/>
     <director>Peter Jackson</director>
     <title>The Lord of the Rings: The Two Towers</title>
-    <title language="fr">Le Seigneur des anneaux : Les Deux Tours</title>
+    <title language="fr">Le seigneur des anneaux : Les deux tours</title>
     <url>https://www.imdb.com/title/tt0167261/</url>
     <genre>Adventure</genre>
     <genre>Drama</genre>
@@ -11090,7 +11090,7 @@
     <theater home="true"/>
     <director>Tim Burton</director>
     <title>Sleepy Hollow</title>
-    <title language="fr">Sleepy Hollow : La Légende du cavalier sans tête</title>
+    <title language="fr">Sleepy Hollow : La légende du cavalier sans tête</title>
     <url>https://www.imdb.com/title/tt0162661/</url>
     <genre>Fantasy</genre>
     <genre>Horror</genre>
@@ -11103,7 +11103,7 @@
     <theater home="true"/>
     <director>Oliver Hirschbiegel</director>
     <title>Der Untergang</title>
-    <title language="fr">La Chute</title>
+    <title language="fr">La chute</title>
     <url>https://www.imdb.com/title/tt0363163/</url>
     <genre>Biography</genre>
     <genre>Drama</genre>
@@ -11130,7 +11130,7 @@
     <theater home="true"/>
     <director>Tim Burton</director>
     <title>Sweeney Todd: The Demon Barber of Fleet Street</title>
-    <title language="fr">Sweeney Todd : Le Diabolique Barbier de Fleet Street</title>
+    <title language="fr">Sweeney Todd : Le diabolique barbier de Fleet Street</title>
     <url>https://www.imdb.com/title/tt0408236/</url>
     <genre>Drama</genre>
     <genre>Horror</genre>
@@ -11143,7 +11143,7 @@
     <theater home="true"/>
     <director>Peter Weir</director>
     <title>Dead Poets Society</title>
-    <title language="fr">Le Cercle des poètes disparus</title>
+    <title language="fr">Le cercle des poètes disparus</title>
     <url>https://www.imdb.com/title/tt0097165/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
@@ -11270,7 +11270,7 @@
     <theater>Galeries, Lausanne</theater>
     <director>Marc Forster</director>
     <title>The Kite Runner</title>
-    <title language="fr">Les Cerfs-volants de Kaboul</title>
+    <title language="fr">Les cerfs-volants de Kaboul</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0419887/</url>
     <genre>Drama</genre>
@@ -11321,7 +11321,7 @@
     <theater home="true"/>
     <director>Peter Jackson</director>
     <title>The Lord of the Rings: The Fellowship of the Ring</title>
-    <title language="fr">Le Seigneur des anneaux : La Communauté de l'anneau</title>
+    <title language="fr">Le seigneur des anneaux : La communauté de l'anneau</title>
     <url>https://www.imdb.com/title/tt0120737/</url>
     <genre>Adventure</genre>
     <genre>Drama</genre>
@@ -11563,7 +11563,7 @@
     <date>2007-11-16</date>
     <theater>Galeries, Lausanne</theater>
     <director>Cécile Vernant</director>
-    <title>Le Dîner</title>
+    <title>Le dîner</title>
     <rating>4.75</rating>
     <comments lang="fr">Dixième Nuit du Court.</comments>
     <comments lang="en" translation="auto" of="da7179042048">Tenth Nuit du Court.</comments>
@@ -11571,7 +11571,7 @@
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Short</genre>
-    <image>Le Dîner.jpg</image>
+    <image>Le dîner.jpg</image>
   </movie>
   <movie>
     <date>2007-11-16</date>
@@ -11592,7 +11592,7 @@
     <theater>Galeries, Lausanne</theater>
     <director>Woody Allen</director>
     <title>Cassandra's Dream</title>
-    <title language="fr">Le Rêve de Cassandre</title>
+    <title language="fr">Le rêve de Cassandre</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0795493/</url>
     <genre>Crime</genre>
@@ -11652,7 +11652,7 @@
     <theater>Galeries, Lausanne</theater>
     <director>David Silverman</director>
     <title>The Simpsons Movie</title>
-    <title language="fr">Les Simpson : Le Film</title>
+    <title language="fr">Les Simpson : Le film</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0462538/</url>
     <genre>Adventure</genre>
@@ -11665,19 +11665,19 @@
     <date>2007-07-24</date>
     <theater>Bellevaux, Lausanne</theater>
     <director>Julian Schnabel</director>
-    <title>Le Scaphandre et le Papillon</title>
+    <title>Le scaphandre et le papillon</title>
     <rating>5.25</rating>
     <url>https://www.imdb.com/title/tt0401383/</url>
     <genre>Biography</genre>
     <genre>Drama</genre>
-    <image>Le Scaphandre et le Papillon.jpg</image>
+    <image>Le scaphandre et le papillon.jpg</image>
   </movie>
   <movie>
     <date>2007-07-17</date>
     <theater>Cinétoile Malley Lumières, Lausanne-Prilly</theater>
     <director>David Yates</director>
     <title>Harry Potter and the Order of the Phoenix</title>
-    <title language="fr">Harry Potter et l'Ordre du phénix</title>
+    <title language="fr">Harry Potter et l'ordre du phénix</title>
     <rating>4.75</rating>
     <url>https://www.imdb.com/title/tt0373889/</url>
     <genre>Adventure</genre>
@@ -11727,20 +11727,20 @@
     <date>2007-05-22</date>
     <theater>Atlantic, Lausanne</theater>
     <director>Cédric Klapisch</director>
-    <title>L'Auberge espagnole</title>
+    <title>L'auberge espagnole</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0283900/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Romance</genre>
-    <image>L'Auberge espagnole.jpg</image>
+    <image>L'auberge espagnole.jpg</image>
   </movie>
   <movie>
     <date>2007-05-18</date>
-    <theater>City-Club, Pully</theater>
+    <theater>City Club, Pully</theater>
     <director>Florian Henckel von Donnersmarck</director>
     <title>Das Leben der Anderen</title>
-    <title language="fr">La Vie des autres</title>
+    <title language="fr">La vie des autres</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0405094/</url>
     <genre>Drama</genre>
@@ -11797,7 +11797,7 @@
   <movie>
     <date>2007-03-24</date>
     <theater>Corso, Martigny</theater>
-    <director>Alejandro González Inárritu</director>
+    <director>Alejandro González Iñárritu</director>
     <title>Babel</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0449467/</url>
@@ -11809,7 +11809,7 @@
     <theater>Galeries, Lausanne</theater>
     <director>Marc Lawrence</director>
     <title>Music and Lyrics</title>
-    <title language="fr">Le Come-Back</title>
+    <title language="fr">Le come-back</title>
     <rating>4.25</rating>
     <url>https://www.imdb.com/title/tt0758766/</url>
     <genre>Comedy</genre>
@@ -11857,7 +11857,7 @@
     <theater>Flonplex, Lausanne</theater>
     <director>Marc Forster</director>
     <title>Stranger Than Fiction</title>
-    <title language="fr">L'Incroyable Destin de Harold Crick</title>
+    <title language="fr">L'incroyable destin de Harold Crick</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0420223/</url>
     <genre>Comedy</genre>
@@ -12236,7 +12236,7 @@
     <theater>Casino, Martigny</theater>
     <director>Gore Verbinski</director>
     <title>Pirates of the Caribbean: Dead Man's Chest</title>
-    <title language="fr">Pirates des Caraïbes : Le Secret du coffre maudit</title>
+    <title language="fr">Pirates des Caraïbes : Le secret du coffre maudit</title>
     <version>fr</version>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0383574/</url>
@@ -12325,7 +12325,7 @@
     <theater home="true"/>
     <director>Hideo Nakata</director>
     <title>The Ring Two</title>
-    <title language="fr">Le Cercle 2</title>
+    <title language="fr">Le cercle 2</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0377109/</url>
     <genre>Horror</genre>
@@ -12372,7 +12372,7 @@
     <theater>Galeries, Lausanne</theater>
     <director>Spike Lee</director>
     <title>Inside Man</title>
-    <title language="fr">L'Homme de l'intérieur</title>
+    <title language="fr">L'homme de l'intérieur</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0454848/</url>
     <genre>Crime</genre>
@@ -12384,28 +12384,28 @@
     <date>2006-04-18</date>
     <theater>Casino, Martigny</theater>
     <director>Carlos Saldanha</director>
-    <title>Ice Age 2: The Meltdown</title>
-    <title language="fr">L'Âge de glace 2</title>
+    <title>Ice Age: The Meltdown</title>
+    <title language="fr">L'âge de glace 2</title>
     <version>fr</version>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0438097/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Comedy</genre>
-    <image>Ice Age 2 - The Meltdown.jpg</image>
+    <image>Ice Age - The Meltdown.jpg</image>
   </movie>
   <movie>
     <date>2006-04-07</date>
     <theater>Atlantic, Lausanne</theater>
     <director>Carlos Saldanha</director>
-    <title>Ice Age 2: The Meltdown</title>
-    <title language="fr">L'Âge de glace 2</title>
+    <title>Ice Age: The Meltdown</title>
+    <title language="fr">L'âge de glace 2</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0438097/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Comedy</genre>
-    <image>Ice Age 2 - The Meltdown.jpg</image>
+    <image>Ice Age - The Meltdown.jpg</image>
   </movie>
   <movie>
     <date>2006-03-31</date>
@@ -12487,7 +12487,7 @@
     <theater>Galeries, Lausanne</theater>
     <director>Andrew Niccol</director>
     <title>Lord of War</title>
-    <title language="fr">Le Seigneur de la guerre</title>
+    <title language="fr">Le seigneur de la guerre</title>
     <version>fr</version>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0399295/</url>
@@ -12513,7 +12513,7 @@
     <theater>Galeries, Lausanne</theater>
     <director>Ang Lee</director>
     <title>Brokeback Mountain</title>
-    <title language="fr">Le Secret de Brokeback Mountain</title>
+    <title language="fr">Le secret de Brokeback Mountain</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0388795/</url>
     <genre>Drama</genre>
@@ -12536,11 +12536,11 @@
     <date>2006-02-01</date>
     <theater>Galeries, Lausanne</theater>
     <director>Jacqueline Veuve</director>
-    <title>La Petite Dame du Capitole</title>
+    <title>La petite dame du Capitole</title>
     <url>https://www.imdb.com/title/tt13409448/</url>
     <genre>Documentary</genre>
     <rating>5.0</rating>
-    <image>La Petite Dame du Capitole.jpg</image>
+    <image>La petite dame du Capitole.jpg</image>
   </movie>
   <movie>
     <date>2006-02-01</date>
@@ -12570,7 +12570,7 @@
     <theater>Flonplex, Lausanne</theater>
     <director>Joe Wright</director>
     <title>Pride &amp; Prejudice</title>
-    <title language="fr">Orgueil et Préjugés</title>
+    <title language="fr">Orgueil et préjugés</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0414387/</url>
     <genre>Drama</genre>
@@ -12582,7 +12582,7 @@
     <theater>Zinéma, Lausanne</theater>
     <director>Tsai Ming-liang</director>
     <title>Tian bian yi duo yun</title>
-    <title language="fr">La Saveur de la pastèque</title>
+    <title language="fr">La saveur de la pastèque</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0445760/</url>
     <genre>Comedy</genre>
@@ -12595,7 +12595,7 @@
     <theater>Galeries, Lausanne</theater>
     <director>Roberto Benigni</director>
     <title>La tigre e la neve</title>
-    <title language="fr">Le Tigre et la Neige</title>
+    <title language="fr">Le tigre et la neige</title>
     <version>fr</version>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0419198/</url>
@@ -12620,31 +12620,31 @@
     <date>2005-12-14</date>
     <theater>Galeries, Lausanne</theater>
     <director>Tommy Lee Jones</director>
-    <title>Three Burials</title>
+    <title>The Three Burials of Melquiades Estrada</title>
     <title language="fr">Trois enterrements</title>
     <rating>5.5</rating>
     <url>https://www.imdb.com/title/tt0419294/</url>
     <genre>Adventure</genre>
     <genre>Crime</genre>
     <genre>Drama</genre>
-    <image>Three Burials.jpg</image>
+    <image>The Three Burials of Melquiades Estrada.jpg</image>
   </movie>
   <movie>
     <date>2005-12-02</date>
     <theater>Flonplex, Lausanne</theater>
     <director>Valérie Lemercier</director>
-    <title>Palais Royal !</title>
+    <title>Palais royal !</title>
     <rating>4.0</rating>
     <url>https://www.imdb.com/title/tt0424338/</url>
     <genre>Comedy</genre>
-    <image>Palais Royal !.jpg</image>
+    <image>Palais royal !.jpg</image>
   </movie>
   <movie>
     <date>2005-11-29</date>
     <theater>Flonplex, Lausanne</theater>
     <director>Mike Newell</director>
     <title>Harry Potter and the Goblet of Fire</title>
-    <title language="fr">Harry Potter et la Coupe de feu</title>
+    <title language="fr">Harry Potter et la coupe de feu</title>
     <version>fr</version>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0330373/</url>
@@ -12874,12 +12874,12 @@
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
     <director>Rolf Brönnimann</director>
-    <title>Hangover</title>
+    <title>Hang Over</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0832886/</url>
     <genre>Animation</genre>
     <genre>Short</genre>
-    <image>Hangover.jpg</image>
+    <image>Hang Over.jpg</image>
   </movie>
   <movie>
     <date>2005-11-18</date>
@@ -12970,23 +12970,23 @@
     <date>2005-10-12</date>
     <theater>Cine Qua Non, Lausanne</theater>
     <director>Steve Box &amp; Nick Park</director>
-    <title>Wallace &amp; Gromit: The Curse of the Wereabbit</title>
-    <title language="fr">Wallace et Gromit : Le Mystère du lapin-garou</title>
+    <title>Wallace &amp; Gromit: The Curse of the Were-Rabbit</title>
+    <title language="fr">Wallace et Gromit : Le mystère du lapin-garou</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0312004/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Comedy</genre>
-    <image>Wallace &amp; Gromit - The Curse of the Wereabbit.jpg</image>
+    <image>Wallace &amp; Gromit - The Curse of the Were-Rabbit.jpg</image>
   </movie>
   <movie>
     <date>2005-10-10</date>
     <theater home="true"/>
     <director>Patrice Leconte</director>
-    <title>Les Bronzés font du ski</title>
+    <title>Les bronzés font du ski</title>
     <url>https://www.imdb.com/title/tt0078907/</url>
     <genre>Comedy</genre>
-    <image>Les Bronzés font du ski.jpg</image>
+    <image>Les bronzés font du ski.jpg</image>
   </movie>
   <movie>
     <date>2005-10-06</date>
@@ -13014,7 +13014,7 @@
     <theater>Cine Qua Non, Lausanne</theater>
     <director>Garth Jennings</director>
     <title>The Hitchhiker's Guide to the Galaxy</title>
-    <title language="fr">Le Guide du voyageur galactique</title>
+    <title language="fr">Le guide du voyageur galactique</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0371724/</url>
     <genre>Adventure</genre>
@@ -13076,7 +13076,7 @@
     <theater>Capitole, Sion</theater>
     <director>Tim Burton</director>
     <title>Charlie and the Chocolate Factory</title>
-    <title language="fr">Charlie et la Chocolaterie</title>
+    <title language="fr">Charlie et la chocolaterie</title>
     <version>fr</version>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0367594/</url>
@@ -13121,7 +13121,7 @@
     <theater>Galeries, Lausanne</theater>
     <director>Steven Spielberg</director>
     <title>War of the Worlds</title>
-    <title language="fr">La Guerre des mondes</title>
+    <title language="fr">La guerre des mondes</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0407304/</url>
     <genre>Action</genre>
@@ -13363,7 +13363,7 @@
     <theater>Sion</theater>
     <director>Hayao Miyazaki</director>
     <title>Howl's Moving Castle</title>
-    <title language="fr">Le Château ambulant</title>
+    <title language="fr">Le château ambulant</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0347149/</url>
     <genre>Adventure</genre>
@@ -13376,13 +13376,13 @@
     <date>2005-01-13</date>
     <theater home="true"/>
     <director>Cédric Klapisch</director>
-    <title>L'Auberge espagnole</title>
+    <title>L'auberge espagnole</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0283900/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Romance</genre>
-    <image>L'Auberge espagnole.jpg</image>
+    <image>L'auberge espagnole.jpg</image>
   </movie>
   <movie>
     <date>2005-01-06</date>
@@ -13515,7 +13515,7 @@
     <date>2004-12-13</date>
     <director>Roman Polanski</director>
     <title>The Tenant</title>
-    <title language="fr">Le Locataire</title>
+    <title language="fr">Le locataire</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0074811/</url>
     <genre>Drama</genre>
@@ -13557,7 +13557,7 @@
     <date>2004-12-04</date>
     <director>Beeban Kidron</director>
     <title>Bridget Jones: The Edge of Reason</title>
-    <title language="fr">Bridget Jones : L'Âge de raison</title>
+    <title language="fr">Bridget Jones : L'âge de raison</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0317198/</url>
     <genre>Comedy</genre>
@@ -13669,7 +13669,7 @@
     <date>2004-09-18</date>
     <director>Steven Spielberg</director>
     <title>The Terminal</title>
-    <title language="fr">Le Terminal</title>
+    <title language="fr">Le terminal</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0362227/</url>
     <genre>Comedy</genre>
@@ -13732,11 +13732,11 @@
   <movie>
     <date>2004-09-02</date>
     <director>Raymond Depardon</director>
-    <title>10e chambre, instants d'audience</title>
+    <title>10e chambre - Instants d'audience</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0395421/</url>
     <genre>Documentary</genre>
-    <image>10e chambre, instants d'audience.jpg</image>
+    <image>10e chambre - Instants d'audience.jpg</image>
   </movie>
   <movie>
     <date>2004-08-31</date>
@@ -13866,7 +13866,7 @@
     <theater>Montréal-Paris flight</theater>
     <director>Peter Webber</director>
     <title>Girl with a Pearl Earring</title>
-    <title language="fr">La Jeune Fille à la perle</title>
+    <title language="fr">La jeune fille à la perle</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0335119/</url>
     <genre>Biography</genre>
@@ -13921,7 +13921,7 @@
     <date>2004-06-20</date>
     <director>Roland Emmerich</director>
     <title>The Day After Tomorrow</title>
-    <title language="fr">Le Jour d'après</title>
+    <title language="fr">Le jour d'après</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0319262/</url>
     <genre>Action</genre>
@@ -13979,7 +13979,7 @@
     <date>2004-06-05</date>
     <director>Alfonso Cuarón</director>
     <title>Harry Potter and the Prisoner of Azkaban</title>
-    <title language="fr">Harry Potter et le Prisonnier d'Azkaban</title>
+    <title language="fr">Harry Potter et le prisonnier d'Azkaban</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0304141/</url>
     <genre>Adventure</genre>
@@ -14107,12 +14107,12 @@
   <movie>
     <date>2004-04-08</date>
     <director>Christophe Barratier</director>
-    <title>Les Choristes</title>
+    <title>Les choristes</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0372824/</url>
     <genre>Drama</genre>
     <genre>Music</genre>
-    <image>Les Choristes.jpg</image>
+    <image>Les choristes.jpg</image>
   </movie>
   <movie>
     <date>2004-04-06</date>
@@ -14268,7 +14268,7 @@
     <date>2003-12-27</date>
     <director>Peter Jackson</director>
     <title>The Lord of the Rings: The Return of the King</title>
-    <title language="fr">Le Seigneur des anneaux : Le Retour du roi</title>
+    <title language="fr">Le seigneur des anneaux : Le retour du roi</title>
     <url>https://www.imdb.com/title/tt0167260/</url>
     <genre>Adventure</genre>
     <genre>Drama</genre>
@@ -14478,7 +14478,7 @@
     <date>2003-08-22</date>
     <director>Jonathan Mostow</director>
     <title>Terminator 3: Rise of the Machines</title>
-    <title language="fr">Terminator 3 : Le Soulèvement des machines</title>
+    <title language="fr">Terminator 3 : Le soulèvement des machines</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0181852/</url>
     <genre>Action</genre>
@@ -14489,7 +14489,7 @@
     <date>2003-08-18</date>
     <director>Gore Verbinski</director>
     <title>Pirates of the Caribbean: The Curse of the Black Pearl</title>
-    <title language="fr">Pirates des Caraïbes : La Malédiction du Black Pearl</title>
+    <title language="fr">Pirates des Caraïbes : La malédiction du Black Pearl</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0325980/</url>
     <genre>Action</genre>
@@ -14732,7 +14732,7 @@
     <theater home="true"/>
     <director>Daniel Myrick &amp; Eduardo Sánchez</director>
     <title>The Blair Witch Project</title>
-    <title language="fr">Le Projet Blair Witch</title>
+    <title language="fr">Le projet Blair Witch</title>
     <url>https://www.imdb.com/title/tt0185937/</url>
     <genre>Horror</genre>
     <genre>Mystery</genre>
@@ -14751,7 +14751,7 @@
     <date>2003-01-16</date>
     <director>Rob Bowman</director>
     <title>Reign of Fire</title>
-    <title language="fr">Le Règne du feu</title>
+    <title language="fr">Le règne du feu</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0253556/</url>
     <genre>Action</genre>
@@ -14783,7 +14783,7 @@
     <date>2002-12-17</date>
     <director>Peter Jackson</director>
     <title>The Lord of the Rings: The Two Towers</title>
-    <title language="fr">Le Seigneur des anneaux : Les Deux Tours</title>
+    <title language="fr">Le seigneur des anneaux : Les deux tours</title>
     <url>https://www.imdb.com/title/tt0167261/</url>
     <genre>Adventure</genre>
     <genre>Drama</genre>
@@ -14795,7 +14795,7 @@
     <date>2002-12-17</date>
     <director>Peter Jackson</director>
     <title>The Lord of the Rings: The Fellowship of the Ring</title>
-    <title language="fr">Le Seigneur des anneaux : La Communauté de l'anneau</title>
+    <title language="fr">Le seigneur des anneaux : La communauté de l'anneau</title>
     <url>https://www.imdb.com/title/tt0120737/</url>
     <genre>Adventure</genre>
     <genre>Drama</genre>
@@ -14818,7 +14818,7 @@
     <date>2002-12-13</date>
     <director>Chris Columbus</director>
     <title>Harry Potter and the Chamber of Secrets</title>
-    <title language="fr">Harry Potter et la Chambre des secrets</title>
+    <title language="fr">Harry Potter et la chambre des secrets</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0295297/</url>
     <genre>Adventure</genre>
@@ -14842,7 +14842,7 @@
     <date>2002-11-27</date>
     <director>Aki Kaurismäki</director>
     <title>Mies vailla menneisyyttä</title>
-    <title language="fr">L'Homme sans passé</title>
+    <title language="fr">L'homme sans passé</title>
     <url>https://www.imdb.com/title/tt0311519/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
@@ -14909,7 +14909,7 @@
     <date>2002-10-10</date>
     <director>Doug Liman</director>
     <title>The Bourne Identity</title>
-    <title language="fr">La Mémoire dans la peau</title>
+    <title language="fr">La mémoire dans la peau</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0258463/</url>
     <genre>Action</genre>
@@ -14984,13 +14984,13 @@
   <movie>
     <date>2002-07-03</date>
     <director>Cédric Klapisch</director>
-    <title>L'Auberge espagnole</title>
+    <title>L'auberge espagnole</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0283900/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Romance</genre>
-    <image>L'Auberge espagnole.jpg</image>
+    <image>L'auberge espagnole.jpg</image>
   </movie>
   <movie>
     <date>2002-06-26</date>
@@ -15044,7 +15044,7 @@
     <date>2002-05-22</date>
     <director>George Lucas</director>
     <title>Star Wars: Episode II - Attack of the Clones</title>
-    <title language="fr">Star Wars, épisode II : L'Attaque des clones</title>
+    <title language="fr">Star Wars, épisode II : L'attaque des clones</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0121765/</url>
     <genre>Action</genre>
@@ -15056,7 +15056,7 @@
     <date>2002-05-07</date>
     <director>Hayao Miyazaki</director>
     <title>Spirited Away</title>
-    <title language="fr">Le Voyage de Chihiro</title>
+    <title language="fr">Le voyage de Chihiro</title>
     <url>https://www.imdb.com/title/tt0245429/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
@@ -15078,7 +15078,7 @@
     <date>2002-04-25</date>
     <director>Hayao Miyazaki</director>
     <title>Spirited Away</title>
-    <title language="fr">Le Voyage de Chihiro</title>
+    <title language="fr">Le voyage de Chihiro</title>
     <url>https://www.imdb.com/title/tt0245429/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
@@ -15111,19 +15111,19 @@
     <date>2002-04-04</date>
     <director>Chris Wedge &amp; Carlos Saldanha</director>
     <title>Ice Age</title>
-    <title language="fr">L'Âge de glace</title>
+    <title language="fr">L'âge de glace</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0268380/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Comedy</genre>
-    <image>L'Âge de glace.jpg</image>
+    <image>L'âge de glace.jpg</image>
   </movie>
   <movie>
     <date>2002-03-30</date>
     <director>Simon Wells</director>
     <title>The Time Machine</title>
-    <title language="fr">La Machine à explorer le temps</title>
+    <title language="fr">La machine à explorer le temps</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0268695/</url>
     <genre>Action</genre>
@@ -15155,7 +15155,7 @@
     <date>2002-02-22</date>
     <director>Peter Jackson</director>
     <title>The Lord of the Rings: The Fellowship of the Ring</title>
-    <title language="fr">Le Seigneur des anneaux : La Communauté de l'anneau</title>
+    <title language="fr">Le seigneur des anneaux : La communauté de l'anneau</title>
     <url>https://www.imdb.com/title/tt0120737/</url>
     <genre>Adventure</genre>
     <genre>Drama</genre>
@@ -15219,7 +15219,7 @@
     <date>2001-12-19</date>
     <director>Peter Jackson</director>
     <title>The Lord of the Rings: The Fellowship of the Ring</title>
-    <title language="fr">Le Seigneur des anneaux : La Communauté de l'anneau</title>
+    <title language="fr">Le seigneur des anneaux : La communauté de l'anneau</title>
     <url>https://www.imdb.com/title/tt0120737/</url>
     <genre>Adventure</genre>
     <genre>Drama</genre>
@@ -15285,19 +15285,19 @@
   <movie>
     <date>2001-11-06</date>
     <director>Philippe Harel</director>
-    <title>Le Vélo de Ghislain Lambert</title>
+    <title>Le vélo de Ghislain Lambert</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0252665/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Sport</genre>
-    <image>Le Vélo de Ghislain Lambert.jpg</image>
+    <image>Le vélo de Ghislain Lambert.jpg</image>
   </movie>
   <movie>
     <date>2001-10-25</date>
     <director>Sharon Maguire</director>
     <title>Bridget Jones's Diary</title>
-    <title language="fr">Le Journal de Bridget Jones</title>
+    <title language="fr">Le journal de Bridget Jones</title>
     <url>https://www.imdb.com/title/tt0243155/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
@@ -15370,7 +15370,7 @@
     <theater home="true"/>
     <director>Roman Polanski</director>
     <title>Dance of the Vampires</title>
-    <title language="fr">Le Bal des vampires</title>
+    <title language="fr">Le bal des vampires</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0061655/</url>
     <genre>Comedy</genre>
@@ -15406,7 +15406,7 @@
     <date>2001-08-11</date>
     <director>Hironobu Sakaguchi &amp; Motonori Sakakibara</director>
     <title>Final Fantasy: The Spirits Within</title>
-    <title language="fr">Final Fantasy : Les Créatures de l'esprit</title>
+    <title language="fr">Final Fantasy : Les créatures de l'esprit</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0173840/</url>
     <genre>Action</genre>
@@ -15606,7 +15606,7 @@
     <date>2001-03-19</date>
     <director>William Friedkin</director>
     <title>The Exorcist</title>
-    <title language="fr">L'Exorciste (version intégrale)</title>
+    <title language="fr">L'exorciste (version intégrale)</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0070047/</url>
     <genre>Horror</genre>
@@ -15635,13 +15635,13 @@
   <movie>
     <date>2001-02-06</date>
     <director>Christophe Gans</director>
-    <title>Le Pacte des loups</title>
+    <title>Le pacte des loups</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0237534/</url>
     <genre>Action</genre>
     <genre>Adventure</genre>
     <genre>Drama</genre>
-    <image>Le Pacte des loups.jpg</image>
+    <image>Le pacte des loups.jpg</image>
   </movie>
   <movie>
     <date>2001-02-04</date>
@@ -15787,7 +15787,7 @@
     <date>2000-10-26</date>
     <director>Ang Lee</director>
     <title>Wo hu cang long</title>
-    <title language="fr">Tigre et Dragon</title>
+    <title language="fr">Tigre et dragon</title>
     <url>https://www.imdb.com/title/tt0190332/</url>
     <genre>Action</genre>
     <genre>Adventure</genre>
@@ -15808,13 +15808,13 @@
   <movie>
     <date>2000-10-20</date>
     <director>Mathieu Kassovitz</director>
-    <title>Les Rivières pourpres</title>
+    <title>Les rivières pourpres</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0228786/</url>
     <genre>Crime</genre>
     <genre>Mystery</genre>
     <genre>Thriller</genre>
-    <image>Les Rivières pourpres.jpg</image>
+    <image>Les rivières pourpres.jpg</image>
   </movie>
   <movie>
     <date>2000-10-19</date>
@@ -16086,7 +16086,7 @@
     <date>2000-01-17</date>
     <director>M. Night Shyamalan</director>
     <title>The Sixth Sense</title>
-    <title language="fr">Le Sixième Sens</title>
+    <title language="fr">Le sixième sens</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0167404/</url>
     <genre>Drama</genre>
@@ -16225,7 +16225,7 @@
     <date>1999-08-31</date>
     <director>George Lucas</director>
     <title>Star Wars: Episode I - The Phantom Menace</title>
-    <title language="fr">Star Wars, épisode I : La Menace fantôme</title>
+    <title language="fr">Star Wars, épisode I : La menace fantôme</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0120915/</url>
     <genre>Action</genre>
@@ -16388,7 +16388,7 @@
     <date>1999-03-18</date>
     <director>Griffin Dunne</director>
     <title>Practical Magic</title>
-    <title language="fr">Les Ensorceleuses</title>
+    <title language="fr">Les ensorceleuses</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0120791/</url>
     <genre>Comedy</genre>
@@ -16497,7 +16497,7 @@
     <date>1998-12-17</date>
     <director>Brenda Chapman, Steve Hickner &amp; Simon Wells</director>
     <title>The Prince of Egypt</title>
-    <title language="fr">Le Prince d'Égypte</title>
+    <title language="fr">Le prince d'Égypte</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0120794/</url>
     <genre>Adventure</genre>
@@ -16575,7 +16575,7 @@
     <date>1998-10-21</date>
     <director>Martin Campbell</director>
     <title>The Mask of Zorro</title>
-    <title language="fr">Le Masque de Zorro</title>
+    <title language="fr">Le masque de Zorro</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0120746/</url>
     <genre>Action</genre>
@@ -16671,11 +16671,11 @@
   <movie>
     <date>1998-05-13</date>
     <director>Francis Veber</director>
-    <title>Le Dîner de cons</title>
+    <title>Le dîner de cons</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0119038/</url>
     <genre>Comedy</genre>
-    <image>Le Dîner de cons.jpg</image>
+    <image>Le dîner de cons.jpg</image>
   </movie>
   <movie>
     <date>1998-05-04</date>
@@ -16782,7 +16782,7 @@
     <date>1997-11-06</date>
     <director>Steven Spielberg</director>
     <title>The Lost World: Jurassic Park</title>
-    <title language="fr">Le Monde perdu : Jurassic Park</title>
+    <title language="fr">Le monde perdu : Jurassic Park</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0119567/</url>
     <genre>Action</genre>
@@ -16838,7 +16838,7 @@
     <date>1997-05-16</date>
     <director>Richard Marquand</director>
     <title>Star Wars: Episode VI - Return of the Jedi</title>
-    <title language="fr">Star Wars, épisode VI : Le Retour du Jedi</title>
+    <title language="fr">Star Wars, épisode VI : Le retour du Jedi</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0086190/</url>
     <genre>Action</genre>
@@ -16850,25 +16850,25 @@
     <date>1997-05-02</date>
     <director>Irvin Kershner</director>
     <title>Star Wars: Episode V - The Empire Strikes Back</title>
-    <title language="fr">Star Wars, épisode V : L'Empire contre-attaque</title>
+    <title language="fr">Star Wars, épisode V : L'empire contre-attaque</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0080684/</url>
     <genre>Adventure</genre>
     <genre>Fantasy</genre>
     <genre>Sci-Fi</genre>
-    <image>Star Wars, épisode V - L'Empire contre-attaque.jpg</image>
+    <image>Star Wars, épisode V - L'empire contre-attaque.jpg</image>
   </movie>
   <movie>
     <date>1997-03-21</date>
     <director>George Lucas</director>
-    <title>Star Wars</title>
-    <title language="fr">La Guerre des étoiles</title>
+    <title>Star Wars: Episode IV - A New Hope</title>
+    <title language="fr">La guerre des étoiles</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0076759/</url>
     <genre>Action</genre>
     <genre>Adventure</genre>
     <genre>Fantasy</genre>
-    <image>Star Wars.jpg</image>
+    <image>La guerre des étoiles.jpg</image>
   </movie>
   <movie>
     <date>1997-02-01</date>
@@ -16979,7 +16979,7 @@
     <theater home="true"/>
     <director>George Pal</director>
     <title>The Time Machine</title>
-    <title language="fr">La Machine à explorer le temps</title>
+    <title language="fr">La machine à explorer le temps</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0054387/</url>
     <genre>Adventure</genre>
@@ -16994,7 +16994,7 @@
     <theater home="true"/>
     <director>Peter Hyams</director>
     <title>2010: The Year We Make Contact</title>
-    <title language="fr">2010 : L'Année du premier contact</title>
+    <title language="fr">2010 : L'année du premier contact</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0086837/</url>
     <genre>Adventure</genre>
@@ -17009,7 +17009,7 @@
     <theater home="true"/>
     <director>Stanley Kubrick</director>
     <title>2001: A Space Odyssey</title>
-    <title language="fr">2001 : L'Odyssée de l'espace</title>
+    <title language="fr">2001 : L'odyssée de l'espace</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0062622/</url>
     <genre>Adventure</genre>
@@ -17022,21 +17022,21 @@
     <date>1988-??-??</date>
     <theater>Martigny</theater>
     <director>Jean-Jacques Annaud</director>
-    <title>L'Ours</title>
+    <title>L'ours</title>
     <url>https://www.imdb.com/title/tt0095800/</url>
     <genre>Adventure</genre>
     <genre>Drama</genre>
     <genre>Family</genre>
     <comments lang="en">Probably seen in late 1988 or early 1989.</comments>
     <comments lang="fr" translation="auto" of="460acfcbe478">Probablement vu fin 1988 ou début 1989.</comments>
-    <image>L'Ours.jpg</image>
+    <image>L'ours.jpg</image>
   </movie>
   <movie>
     <date>1988-??-??</date>
     <theater>Martigny</theater>
     <director>Robert Zemeckis</director>
     <title>Who Framed Roger Rabbit</title>
-    <title language="fr">Qui veut la peau de Roger Rabbit?</title>
+    <title language="fr">Qui veut la peau de Roger Rabbit ?</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0096438/</url>
     <genre>Adventure</genre>
