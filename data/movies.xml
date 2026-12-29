@@ -3183,6 +3183,10 @@
     <with>son</with>
     <director>Sami Guellaï &amp; Mohamed Fadera</director>
     <title>Tulkou</title>
+    <url>https://www.imdb.com/title/tt3278462/</url>
+    <genre>Animation</genre>
+    <genre>Fantasy</genre>
+    <genre>Short</genre>
     <rating>4.75</rating>
     <comments lang="fr">La Petite Lanterne : séance planète</comments>
     <comments lang="en" translation="auto" of="263542f7456f">La Petite Lanterne: planet session</comments>
@@ -9381,6 +9385,10 @@
     <theater>Galeries, Lausanne</theater>
     <director>Patrick Jean</director>
     <title>Pixels</title>
+    <url>https://www.imdb.com/title/tt1635656/</url>
+    <genre>Action</genre>
+    <genre>Animation</genre>
+    <genre>Fantasy</genre>
     <rating>3.5</rating>
     <image>Pixels.jpg</image>
   </movie>
@@ -11353,6 +11361,9 @@
     <theater>Galeries, Lausanne</theater>
     <director>Kevin Mascart, Nicolas Buono, Maxime Pradel &amp; Marwane Belkas</director>
     <title>Killcow</title>
+    <url>https://www.imdb.com/title/tt39948188/</url>
+    <genre>Animation</genre>
+    <genre>Short</genre>
     <rating>4.5</rating>
     <comments lang="fr">Dixième Nuit du Court.</comments>
     <comments lang="en" translation="auto" of="da7179042048">Tenth Nuit du Court.</comments>
@@ -11716,7 +11727,7 @@
     <date>2007-05-22</date>
     <theater>Atlantic, Lausanne</theater>
     <director>Cédric Klapisch</director>
-    <title>L'Auberge Espagnole</title>
+    <title>L'Auberge espagnole</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0283900/</url>
     <genre>Comedy</genre>
@@ -11938,6 +11949,8 @@
     <theater>Galeries, Lausanne</theater>
     <director>Oliver Schneckenbühl</director>
     <title>Insertion</title>
+    <url>https://www.imdb.com/title/tt26996815/</url>
+    <genre>Short</genre>
     <rating>4.5</rating>
     <comments lang="fr">Neuvième Nuit du Court.</comments>
     <comments lang="en" translation="auto" of="d528cb739730">Ninth Nuit du Court.</comments>
@@ -12337,6 +12350,7 @@
   <movie>
     <date>2006-05-22</date>
     <theater>Atlantic, Lausanne</theater>
+    <director>Ron Howard</director>
     <title>The Da Vinci Code</title>
     <title language="fr">Da Vinci Code</title>
     <rating>3.5</rating>
@@ -12356,6 +12370,7 @@
   <movie>
     <date>2006-04-28</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Spike Lee</director>
     <title>Inside Man</title>
     <title language="fr">L'Homme De L'Interieur</title>
     <rating>5.0</rating>
@@ -12368,6 +12383,7 @@
   <movie>
     <date>2006-04-18</date>
     <theater>Casino, Martigny</theater>
+    <director>Carlos Saldanha</director>
     <title>Ice Age 2: The Meltdown</title>
     <title language="fr">L'Age De Glace 2</title>
     <version>fr</version>
@@ -12381,6 +12397,7 @@
   <movie>
     <date>2006-04-07</date>
     <theater>Atlantic, Lausanne</theater>
+    <director>Carlos Saldanha</director>
     <title>Ice Age 2: The Meltdown</title>
     <title language="fr">L'Age De Glace 2</title>
     <rating>5.0</rating>
@@ -12393,6 +12410,7 @@
   <movie>
     <date>2006-03-31</date>
     <theater>Atlantic, Lausanne</theater>
+    <director>Rob Marshall</director>
     <title>Memoirs of a Geisha</title>
     <title language="fr">Mémoires D'Une Geisha</title>
     <version>fr</version>
@@ -12405,6 +12423,7 @@
   <movie>
     <date>2006-03-25</date>
     <theater>Casino, Martigny</theater>
+    <director>Ben Younger</director>
     <title>Prime</title>
     <title language="fr">Petites Confidences (À Ma Psy)</title>
     <rating>4.0</rating>
@@ -12417,6 +12436,7 @@
   <movie>
     <date>2006-03-23</date>
     <theater>Galeries, Lausanne</theater>
+    <director>George Clooney</director>
     <title>Good Night, and Good Luck.</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0433383/</url>
@@ -12428,6 +12448,7 @@
   <movie>
     <date>2006-03-17</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Bennett Miller</director>
     <title>Capote</title>
     <title language="fr">Truman Capote</title>
     <rating>5.0</rating>
@@ -12440,6 +12461,7 @@
   <movie>
     <date>2006-03-04</date>
     <theater>Corso, Martigny</theater>
+    <director>Dean Parisot</director>
     <title>Fun with Dick and Jane</title>
     <title language="fr">Braqueurs Amateurs</title>
     <version>fr</version>
@@ -12452,6 +12474,7 @@
   <movie>
     <date>2006-02-23</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Stephen Gaghan</director>
     <title>Syriana</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0365737/</url>
@@ -12462,6 +12485,7 @@
   <movie>
     <date>2006-02-17</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Andrew Niccol</director>
     <title>Lord of War</title>
     <title language="fr">Le Seigneur De La Guerre</title>
     <version>fr</version>
@@ -12474,6 +12498,7 @@
   <movie>
     <date>2006-02-15</date>
     <theater>Cine Qua Non, Lausanne</theater>
+    <director>Terrence Malick</director>
     <title>The New World</title>
     <title language="fr">Le Nouveau Monde</title>
     <rating>5.0</rating>
@@ -12486,6 +12511,7 @@
   <movie>
     <date>2006-02-08</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Ang Lee</director>
     <title>Brokeback Mountain</title>
     <title language="fr">Le Secret De Brokeback Mountain</title>
     <rating>5.0</rating>
@@ -12497,6 +12523,7 @@
   <movie>
     <date>2006-02-03</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Fernando Meirelles</director>
     <title>The Constant Gardener</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0387131/</url>
@@ -12508,7 +12535,10 @@
   <movie>
     <date>2006-02-01</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Jacqueline Veuve</director>
     <title>La petite dame Du Capitole</title>
+    <url>https://www.imdb.com/title/tt13409448/</url>
+    <genre>Documentary</genre>
     <rating>5.0</rating>
     <image>La petite dame Du Capitole.jpg</image>
   </movie>
@@ -12528,6 +12558,7 @@
   <movie>
     <date>2006-01-27</date>
     <theater>Cine Qua Non, Lausanne</theater>
+    <director>Christoph Schaub</director>
     <title>Jeune homme</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0466227/</url>
@@ -12537,6 +12568,7 @@
   <movie>
     <date>2006-01-18</date>
     <theater>Flonplex, Lausanne</theater>
+    <director>Joe Wright</director>
     <title>Pride &amp; Prejudice</title>
     <title language="fr">Orgueil et Préjugés</title>
     <rating>5.0</rating>
@@ -12548,6 +12580,7 @@
   <movie>
     <date>2006-01-13</date>
     <theater>Zinéma, Lausanne</theater>
+    <director>Tsai Ming-liang</director>
     <title>Tian bian yi duo yun</title>
     <title language="fr">La Saveur de la pastèque</title>
     <rating>4.5</rating>
@@ -12560,6 +12593,7 @@
   <movie>
     <date>2006-01-02</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Roberto Benigni</director>
     <title>La tigre e la neve</title>
     <title language="fr">Le Tigre et la Neige</title>
     <version>fr</version>
@@ -12573,6 +12607,7 @@
   <movie>
     <date>2005-12-14</date>
     <theater home="true"/>
+    <director>Howard Zieff</director>
     <title>My Girl</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0102492/</url>
@@ -12584,6 +12619,7 @@
   <movie>
     <date>2005-12-14</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Tommy Lee Jones</director>
     <title>Three Burials</title>
     <title language="fr">Trois Enterrements</title>
     <rating>5.5</rating>
@@ -12596,6 +12632,7 @@
   <movie>
     <date>2005-12-02</date>
     <theater>Flonplex, Lausanne</theater>
+    <director>Valérie Lemercier</director>
     <title>Palais Royal !</title>
     <rating>4.0</rating>
     <url>https://www.imdb.com/title/tt0424338/</url>
@@ -12605,6 +12642,7 @@
   <movie>
     <date>2005-11-29</date>
     <theater>Flonplex, Lausanne</theater>
+    <director>Mike Newell</director>
     <title>Harry Potter and the Goblet of Fire</title>
     <title language="fr">Harry Potter et la Coupe de feu</title>
     <version>fr</version>
@@ -12630,6 +12668,7 @@
   <movie>
     <date>2005-11-24</date>
     <theater>Galeries, Lausanne</theater>
+    <director>David Cronenberg</director>
     <title>A History of Violence</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0399146/</url>
@@ -12641,6 +12680,7 @@
   <movie>
     <date>2005-11-19</date>
     <theater>Corso, Lausanne</theater>
+    <director>Curtis Hanson</director>
     <title>In Her Shoes</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0388125/</url>
@@ -12652,6 +12692,7 @@
   <movie>
     <date>2005-11-19</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Lewis Martin Soucy</director>
     <title>Handicap</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0419793/</url>
@@ -12671,6 +12712,7 @@
   <movie>
     <date>2005-11-19</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Federica Pontremoli</director>
     <title>Naufraghi</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0438925/</url>
@@ -12680,6 +12722,7 @@
   <movie>
     <date>2005-11-19</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Hattie Dalton</director>
     <title>The Banker</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0442932/</url>
@@ -12690,6 +12733,7 @@
   <movie>
     <date>2005-11-19</date>
     <theater>Galeries, Lausanne</theater>
+    <director>T. Arthur Cottam</director>
     <title>Pornographic Apathetic</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0422978/</url>
@@ -12700,6 +12744,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Maka Sidibe</director>
     <title>Aligato</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0412311/</url>
@@ -12710,6 +12755,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Álex Montoya &amp; Raúl Navarro</director>
     <title>Hotel y domicilio</title>
     <title language="fr">Hôtel et résidence</title>
     <rating>4.5</rating>
@@ -12719,6 +12765,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Morten Skallerud</director>
     <title>A Year Along the Abandoned Road</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0103301/</url>
@@ -12729,6 +12776,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Nicolas Provost</director>
     <title>Oh Dear...</title>
     <rating>4.0</rating>
     <url>https://www.imdb.com/title/tt0436650/</url>
@@ -12746,6 +12794,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Jonas Geirnaert</director>
     <title>Flatlife</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0408786/</url>
@@ -12757,6 +12806,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Eun-jung Ryou</director>
     <title>Smoke-Flavored Life</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt1002991/</url>
@@ -12778,6 +12828,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Carsten Strauch</director>
     <title>Futter</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0116380/</url>
@@ -12788,6 +12839,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Manuel Calvo</director>
     <title>Ana y Manuel</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0409692/</url>
@@ -12798,6 +12850,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Sandrine Auvertin &amp; Philippe Tailliez</director>
     <title>Pigly</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0820134/</url>
@@ -12808,6 +12861,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Niko Meulemans</director>
     <title>Chickendales</title>
     <rating>4.0</rating>
     <url>https://www.imdb.com/title/tt0366301/</url>
@@ -12819,6 +12873,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Rolf Brönnimann</director>
     <title>Hangover</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0832886/</url>
@@ -12829,6 +12884,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Olivier Magis</director>
     <title>Le secret des dieux</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0486471/</url>
@@ -12839,6 +12895,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Jeff Fowler</director>
     <title>Gopher Broke</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0438064/</url>
@@ -12850,6 +12907,7 @@
   <movie>
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Melina Sydney Padua</director>
     <title>Agricultural Report</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0441593/</url>
@@ -12861,6 +12919,7 @@
   <movie>
     <date>2005-11-12</date>
     <theater>Casino, Lausanne</theater>
+    <director>Judd Apatow</director>
     <title>The 40 Year-Old Virgin</title>
     <title language="fr">40 Ans, Toujours Puceau</title>
     <version>fr</version>
@@ -12886,6 +12945,7 @@
   <movie>
     <date>2005-11-03</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Woody Allen</director>
     <title>Match Point</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0416320/</url>
@@ -12897,6 +12957,7 @@
   <movie>
     <date>2005-10-27</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Jim Jarmusch</director>
     <title>Broken Flowers</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0412019/</url>
@@ -12908,6 +12969,7 @@
   <movie>
     <date>2005-10-12</date>
     <theater>Cine Qua Non, Lausanne</theater>
+    <director>Steve Box &amp; Nick Park</director>
     <title>Wallace &amp; Gromit: The Curse of the Wereabbit</title>
     <title language="fr">Wallace Et Gromit Le Mystère Du Lapin-Garou</title>
     <rating>4.5</rating>
@@ -12938,6 +13000,7 @@
   <movie>
     <date>2005-10-05</date>
     <theater>Europlex Flon, Lausanne</theater>
+    <director>Shane Black</director>
     <title>Kiss Kiss Bang Bang</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0373469/</url>
@@ -12949,6 +13012,7 @@
   <movie>
     <date>2005-08-23</date>
     <theater>Cine Qua Non, Lausanne</theater>
+    <director>Garth Jennings</director>
     <title>The Hitchhiker's Guide To The Galaxy</title>
     <title language="fr">Le Guide Du Voyageur Galactique</title>
     <rating>4.5</rating>
@@ -12961,6 +13025,7 @@
   <movie>
     <date>2005-08-17</date>
     <theater>Orange Cinema, Lausanne</theater>
+    <director>Jean-Pierre Dardenne &amp; Luc Dardenne</director>
     <title>L'enfant</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0456396/</url>
@@ -12972,6 +13037,7 @@
   <movie>
     <date>2005-08-04</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Cédric Klapisch</director>
     <title>Les poupées russes</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0409184/</url>
@@ -12985,6 +13051,7 @@
     <theater>Casino, Martigny</theater>
     <director>Frank Miller, Quentin Tarantino &amp; Robert Rodriguez</director>
     <title>Sin City</title>
+    <version>fr</version>
     <url>https://www.imdb.com/title/tt0401792/</url>
     <genre>Crime</genre>
     <genre>Thriller</genre>
@@ -13032,6 +13099,7 @@
   <movie>
     <date>2005-07-07</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Gregg Araki</director>
     <title>Mysterious Skin</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0370986/</url>
@@ -13041,6 +13109,7 @@
   <movie>
     <date>2005-07-07</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Antony Cordier</director>
     <title>Douches Froides</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0422133/</url>
@@ -13050,6 +13119,7 @@
   <movie>
     <date>2005-07-06</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Steven Spielberg</director>
     <title>War of the Worlds</title>
     <title language="fr">La Guerre Des Mondes</title>
     <rating>5.0</rating>
@@ -13062,6 +13132,7 @@
   <movie>
     <date>2005-07-06</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Paweł Pawlikowski</director>
     <title>My Summer of Love</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0382189/</url>
@@ -13072,6 +13143,7 @@
   <movie>
     <date>2005-06-30</date>
     <theater>Pathé Flon, Lausanne</theater>
+    <director>Cédric Klapisch</director>
     <title>Les poupées russes</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0409184/</url>
@@ -13083,6 +13155,7 @@
   <movie>
     <date>2005-06-25</date>
     <theater>Casino, Martigny</theater>
+    <director>Christopher Nolan</director>
     <title>Batman Begins</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0372784/</url>
@@ -13104,17 +13177,6 @@
     <image>Full Metal Jacket.jpg</image>
   </movie>
   <movie>
-    <date>2005-06-11</date>
-    <theater>Casino, Martigny</theater>
-    <title>Sun City</title>
-    <version>fr</version>
-    <url>https://www.imdb.com/title/tt0401792/</url>
-    <genre>Crime</genre>
-    <genre>Thriller</genre>
-    <top250 url="https://web.archive.org/web/20050601032748/http://www.imdb.com:80/chart/top">123</top250>
-    <image>Sun City.jpg</image>
-  </movie>
-  <movie>
     <date>2005-06-05</date>
     <theater home="true"/>
     <director>Mary Lambert</director>
@@ -13130,6 +13192,7 @@
   <movie>
     <date>2005-06-01</date>
     <theater>Atlantic, Lausanne</theater>
+    <director>George Lucas</director>
     <title>Star Wars: Episode III - Revenge of the Sith</title>
     <url>https://www.imdb.com/title/tt0121766/</url>
     <genre>Action</genre>
@@ -13141,6 +13204,7 @@
   <movie>
     <date>2005-05-07</date>
     <theater>Casino, Martigny</theater>
+    <director>James Huth</director>
     <title>Brice de Nice</title>
     <url>https://www.imdb.com/title/tt0412535/</url>
     <genre>Comedy</genre>
@@ -13149,6 +13213,7 @@
   <movie>
     <date>2005-04-21</date>
     <theater>City Club, Pully</theater>
+    <director>Hubert Sauper</director>
     <title>Darwin's Nightmare</title>
     <url>https://www.imdb.com/title/tt0424024/</url>
     <genre>Documentary</genre>
@@ -13157,6 +13222,7 @@
   <movie>
     <date>2005-04-09</date>
     <theater>Corso, Martigny</theater>
+    <director>Vincent De Brus</director>
     <title>L'antidote</title>
     <url>https://www.imdb.com/title/tt0412422/</url>
     <genre>Comedy</genre>
@@ -13165,6 +13231,7 @@
   <movie>
     <date>2005-03-31</date>
     <theater>Lausanne</theater>
+    <director>Clint Eastwood</director>
     <title>Million Dollar Baby</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0405159/</url>
@@ -13176,6 +13243,7 @@
   <movie>
     <date>2005-03-25</date>
     <theater>Pathé Flon, Lausanne</theater>
+    <director>Andy Tennant</director>
     <title>Hitch</title>
     <version>fr</version>
     <rating>4.0</rating>
@@ -13197,6 +13265,7 @@
   <movie>
     <date>2005-03-19</date>
     <theater>Casino, Martigny</theater>
+    <director>Chris Wedge &amp; Carlos Saldanha</director>
     <title>Robots</title>
     <version>fr</version>
     <rating>4.5</rating>
@@ -13209,6 +13278,7 @@
   <movie>
     <date>2005-03-03</date>
     <theater>Atlantic, Lausanne</theater>
+    <director>Taylor Hackford</director>
     <title>Ray</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0350258/</url>
@@ -13220,6 +13290,7 @@
   <movie>
     <date>2005-02-24</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Marc Forster</director>
     <title>Finding Neverland</title>
     <rating>4.0</rating>
     <url>https://www.imdb.com/title/tt0308644/</url>
@@ -13232,6 +13303,7 @@
   <movie>
     <date>2005-02-19</date>
     <theater>Martigny</theater>
+    <director>Jay Roach</director>
     <title>Meet the Fockers</title>
     <title language="fr">Mon beau-père, mes parents et moi</title>
     <version>fr</version>
@@ -13244,6 +13316,7 @@
   <movie>
     <date>2005-02-16</date>
     <theater>Galeries, Lausanne</theater>
+    <director>Alejandro Amenábar</director>
     <title>Mar adentro</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0369702/</url>
@@ -13254,6 +13327,7 @@
   <movie>
     <date>2005-02-12</date>
     <theater>Cinéma de Verbier, Verbier</theater>
+    <director>Aleksandr Rogozhkin</director>
     <title>Kukushka</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0308476/</url>
@@ -13265,6 +13339,7 @@
   <movie>
     <date>2005-02-02</date>
     <theater>Cine Qua Non, Lausanne</theater>
+    <director>Mike Nichols</director>
     <title>Closer</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0376541/</url>
@@ -13275,6 +13350,7 @@
   <movie>
     <date>2005-01-19</date>
     <theater>Richemont, Lausanne</theater>
+    <director>Joshua Marston</director>
     <title>Maria Full of Grace</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0390221/</url>
@@ -13299,7 +13375,8 @@
   <movie>
     <date>2005-01-13</date>
     <theater home="true"/>
-    <title>L'auberge espagnole</title>
+    <director>Cédric Klapisch</director>
+    <title>L'Auberge espagnole</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt0283900/</url>
     <genre>Comedy</genre>
@@ -13309,6 +13386,7 @@
   </movie>
   <movie>
     <date>2005-01-06</date>
+    <director>Jon Turteltaub</director>
     <title>National Treasure</title>
     <version>fr</version>
     <rating>4.0</rating>
@@ -13322,6 +13400,7 @@
   </movie>
   <movie>
     <date>2005-01-05</date>
+    <director>Alexandra Leclère</director>
     <title>Les soeurs fâchées</title>
     <rating>3.5</rating>
     <comments lang="fr">Ce film manque de relief. J'ai eu l'impression de revoir la même scène tout au long du film, comme si les personnages joués par Isabelle Huppert et Catherine Frot n'évoluaient pas et se disaient toujours la même chose. Pour une comédie, ça n'est pas très drôle et ça manque de dynamisme.</comments>
@@ -13345,6 +13424,7 @@
   </movie>
   <movie>
     <date>2004-12-29</date>
+    <director>Walter Salles</director>
     <title>Diarios de motocicleta</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0318462/</url>
@@ -13365,6 +13445,7 @@
   </movie>
   <movie>
     <date>2004-12-26</date>
+    <director>Robert Zemeckis</director>
     <title>The Polar Express</title>
     <title language="fr">Le Pôle express</title>
     <version>fr</version>
@@ -13439,7 +13520,6 @@
     <url>https://www.imdb.com/title/tt0074811/</url>
     <genre>Drama</genre>
     <genre>Thriller</genre>
-    <image></image>
     <image>The Tenant.jpg</image>
   </movie>
   <movie>
@@ -13454,6 +13534,7 @@
   </movie>
   <movie>
     <date>2004-12-09</date>
+    <director>Juan Pablo Rebella &amp; Pablo Stoll</director>
     <title>Whisky</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0331370/</url>
@@ -13474,6 +13555,7 @@
   </movie>
   <movie>
     <date>2004-12-04</date>
+    <director>Beeban Kidron</director>
     <title>Bridget Jones: The Edge of Reason</title>
     <title language="fr">Bridget Jones : L'Âge de raison</title>
     <version>fr</version>
@@ -13485,6 +13567,7 @@
   </movie>
   <movie>
     <date>2004-12-02</date>
+    <director>Tristan Aurouet &amp; Gilles Lellouche</director>
     <title>Narco</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0381442/</url>
@@ -13494,6 +13577,7 @@
   <movie>
     <date>2004-11-25</date>
     <theater>CE 1, EPFL</theater>
+    <director>Satsuo Yamamoto</director>
     <title>Shinobi no mono</title>
     <title language="fr">Le secret du ninja</title>
     <url>https://www.imdb.com/title/tt0164882/</url>
@@ -13504,6 +13588,7 @@
   <movie>
     <date>2004-11-24</date>
     <theater>CE 1, EPFL</theater>
+    <director>Shinobu Yaguchi</director>
     <title>Waterboys</title>
     <url>https://www.imdb.com/title/tt0299213/</url>
     <genre>Comedy</genre>
@@ -13512,6 +13597,7 @@
   </movie>
   <movie>
     <date>2004-11-23</date>
+    <director>Wong Kar-Wai</director>
     <title>2046</title>
     <url>https://www.imdb.com/title/tt0212712/</url>
     <genre>Drama</genre>
@@ -13521,6 +13607,7 @@
   </movie>
   <movie>
     <date>2004-11-18</date>
+    <director>Agnès Jaoui</director>
     <title>Comme une image</title>
     <url>https://www.imdb.com/title/tt0374583/</url>
     <genre>Comedy</genre>
@@ -13530,6 +13617,7 @@
   </movie>
   <movie>
     <date>2004-11-03</date>
+    <director>Jean-Pierre Jeunet</director>
     <title>Un long dimanche de fiançailles</title>
     <url>https://www.imdb.com/title/tt0344510/</url>
     <genre>Drama</genre>
@@ -13560,6 +13648,7 @@
   </movie>
   <movie>
     <date>2004-10-06</date>
+    <director>Philippe de Broca</director>
     <title>Vipère au poing</title>
     <url>https://www.imdb.com/title/tt0380798/</url>
     <genre>Drama</genre>
@@ -13567,25 +13656,44 @@
   </movie>
   <movie>
     <date>2004-09-30</date>
+    <director>Michael Mann</director>
     <title>Collateral</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0369339/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
     <image>Collateral.jpg</image>
   </movie>
   <movie>
     <date>2004-09-18</date>
+    <director>Steven Spielberg</director>
     <title>Le Terminal</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0362227/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Le Terminal.jpg</image>
   </movie>
   <movie>
     <date>2004-09-17</date>
+    <director>Satoshi Kon &amp; Shōgo Furuya</director>
     <title>Tokyo Godfathers</title>
+    <url>https://www.imdb.com/title/tt0388473/</url>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
+    <genre>Comedy</genre>
     <image>Tokyo Godfathers.jpg</image>
   </movie>
   <movie>
     <date>2004-09-14</date>
+    <director>Laurent Tirard</director>
     <title>Mensonges Et Trahisons Et Plus Si Affinités...</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0383025/</url>
+    <genre>Comedy</genre>
+    <genre>Romance</genre>
     <image>Mensonges Et Trahisons Et Plus Si Affinités.jpg</image>
   </movie>
   <movie>
@@ -13601,47 +13709,82 @@
   </movie>
   <movie>
     <date>2004-09-09</date>
+    <director>Mamoru Oshii</director>
     <title>Ghost In The Shell</title>
+    <url>https://www.imdb.com/title/tt0113568/</url>
+    <genre>Action</genre>
+    <genre>Animation</genre>
+    <genre>Crime</genre>
     <image>Ghost In The Shell.jpg</image>
   </movie>
   <movie>
     <date>2004-09-07</date>
+    <director>M. Night Shyamalan</director>
     <title>The Village</title>
+    <url>https://www.imdb.com/title/tt0368447/</url>
+    <genre>Drama</genre>
+    <genre>Mystery</genre>
+    <genre>Thriller</genre>
     <image>The Village.jpg</image>
   </movie>
   <movie>
     <date>2004-09-02</date>
+    <director>Raymond Depardon</director>
     <title>Dixième Chambre, Instants D'Audience</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0395421/</url>
+    <genre>Documentary</genre>
     <image>Dixième Chambre, Instants D'Audience.jpg</image>
   </movie>
   <movie>
     <date>2004-08-31</date>
+    <director>Yvan Attal</director>
     <title>Ils Se Marièrent Et Eurent Beaucoup D'Enfants</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0381270/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Music</genre>
     <image>Ils Se Marièrent Et Eurent Beaucoup D'Enfants.jpg</image>
   </movie>
   <movie>
     <date>2004-08-25</date>
+    <director>Mark Waters</director>
     <title>Lolita Malgré Moi</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0377092/</url>
+    <genre>Comedy</genre>
     <image>Lolita Malgré Moi.jpg</image>
   </movie>
   <movie>
     <date>2004-08-20</date>
+    <director>Wayne Kramer</director>
     <title>The Cooler</title>
+    <url>https://www.imdb.com/title/tt0318374/</url>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>The Cooler.jpg</image>
   </movie>
   <movie>
     <date>2004-08-18</date>
+    <director>Chris Kentis</director>
     <title>Open Water</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0374102/</url>
+    <genre>Adventure</genre>
+    <genre>Drama</genre>
+    <genre>Horror</genre>
     <image>Open Water.jpg</image>
   </movie>
   <movie>
     <date>2004-08-13</date>
+    <director>Gary Winick</director>
     <title>30 Ans Sinon Rien</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0337563/</url>
+    <genre>Comedy</genre>
+    <genre>Fantasy</genre>
+    <genre>Romance</genre>
     <image>30 Ans Sinon Rien.jpg</image>
   </movie>
   <movie>
@@ -13660,7 +13803,7 @@
     <date>2004-08-08</date>
     <theater home="true"/>
     <director>Aaron Blaise &amp; Robert Walker</director>
-	<title>Brother Bear</title>
+    <title>Brother Bear</title>
     <title language="fr">Frère des ours</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0328880/</url>
@@ -13671,14 +13814,25 @@
   </movie>
   <movie>
     <date>2004-08-05</date>
+    <director>Sam Raimi</director>
     <title>Spider-Man 2</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0316654/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Sci-Fi</genre>
+    <top250 url="https://web.archive.org/web/20040804021020/http://imdb.com:80/chart/top">243</top250>
     <image>Spider-Man 2.jpg</image>
   </movie>
   <movie>
     <date>2004-08-04</date>
+    <director>Alex Proyas</director>
     <title>I, Robot</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0343818/</url>
+    <genre>Action</genre>
+    <genre>Mystery</genre>
+    <genre>Sci-Fi</genre>
     <image>I, Robot.jpg</image>
   </movie>
   <movie>
@@ -13730,24 +13884,43 @@
   <movie>
     <date>2004-07-17</date>
     <theater>Rimouski, QC, Canada</theater>
+    <director>Mark Rosman</director>
     <title>Une Aventure De Cendrillon</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0356470/</url>
+    <genre>Comedy</genre>
+    <genre>Family</genre>
+    <genre>Romance</genre>
+    <image>Une Aventure De Cendrillon.jpg</image>
   </movie>
   <movie>
     <date>2004-07-13</date>
     <theater>Boston, MA, USA</theater>
+    <director>Andrew Adamson, Kelly Asbury &amp; Conrad Vernon</director>
     <title>Shrek 2</title>
+    <url>https://www.imdb.com/title/tt0298148/</url>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
+    <genre>Comedy</genre>
     <image>Shrek 2.jpg</image>
   </movie>
   <movie>
     <date>2004-06-24</date>
+    <director>Morgan Spurlock</director>
     <title>Super Size Me</title>
+    <url>https://www.imdb.com/title/tt0390521/</url>
+    <genre>Documentary</genre>
     <image>Super Size Me.jpg</image>
   </movie>
   <movie>
     <date>2004-06-20</date>
+    <director>Roland Emmerich</director>
     <title>Le Jour D'Après</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0319262/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Sci-Fi</genre>
     <image>Le Jour D'Après.jpg</image>
   </movie>
   <movie>
@@ -13787,30 +13960,54 @@
   </movie>
   <movie>
     <date>2004-06-08</date>
+    <director>Emir Kusturica</director>
     <title>La Vie Est Un Miracle</title>
+    <url>https://www.imdb.com/title/tt0322420/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Music</genre>
     <image>La Vie Est Un Miracle.jpg</image>
   </movie>
   <movie>
     <date>2004-06-05</date>
+    <director>Alfonso Cuarón</director>
     <title>Harry Potter Et Le Prisonnier D'Azkaban</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0304141/</url>
+    <genre>Adventure</genre>
+    <genre>Family</genre>
+    <genre>Fantasy</genre>
     <image>Harry Potter Et Le Prisonnier D'Azkaban.jpg</image>
   </movie>
   <movie>
     <date>2004-06-02</date>
+    <director>Kim Ki-duk</director>
     <title>Printemps, Eté, Automne, Hiver... Et Printemps</title>
+    <url>https://www.imdb.com/title/tt0374546/</url>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Printemps, Eté, Automne, Hiver... Et Printemps.jpg</image>
   </movie>
   <movie>
     <date>2004-05-22</date>
+    <director>Quentin Tarantino</director>
     <title>Kill Bill, Vol. 2</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0378194/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Thriller</genre>
+    <top250 url="https://web.archive.org/web/20040606043027/http://www.imdb.com:80/chart/top">125</top250>
     <image>Kill Bill, Vol. 2.jpg</image>
   </movie>
   <movie>
     <date>2004-05-02</date>
+    <director>Mike Eschmann</director>
     <title>A Vos Marques, Prêts, Charlie!</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0353161/</url>
+    <genre>Comedy</genre>
+    <genre>Romance</genre>
     <image>A Vos Marques, Prêts, Charlie!.jpg</image>
   </movie>
   <movie>
@@ -13826,7 +14023,12 @@
   </movie>
   <movie>
     <date>2004-04-24</date>
+    <director>Patty Jenkins</director>
     <title>Monster</title>
+    <url>https://www.imdb.com/title/tt0340855/</url>
+    <genre>Biography</genre>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
     <image>Monster.jpg</image>
   </movie>
   <movie>
@@ -13862,8 +14064,12 @@
   </movie>
   <movie>
     <date>2004-04-18</date>
+    <director>Todd Phillips</director>
     <title>Starsky Et Hutch</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0335438/</url>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
     <image>Starsky Et Hutch.jpg</image>
   </movie>
   <movie>
@@ -13878,14 +14084,23 @@
   </movie>
   <movie>
     <date>2004-04-09</date>
+    <director>Joe Johnston</director>
     <title>Hidalgo</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0317648/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Biography</genre>
     <image>Hidalgo.jpg</image>
   </movie>
   <movie>
     <date>2004-04-08</date>
+    <director>Christophe Barratier</director>
     <title>Les Choristes</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0372824/</url>
+    <genre>Drama</genre>
+    <genre>Music</genre>
     <image>Les Choristes.jpg</image>
   </movie>
   <movie>
@@ -13909,8 +14124,13 @@
   </movie>
   <movie>
     <date>2004-03-31</date>
+    <director>Enki Bilal</director>
     <title>Immortel</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0314063/</url>
+    <genre>Drama</genre>
+    <genre>Sci-Fi</genre>
+    <genre>Thriller</genre>
     <image>Immortel.jpg</image>
   </movie>
   <movie>
@@ -13953,25 +14173,44 @@
   <movie>
     <date>2004-03-06</date>
     <theater>Casino, Martigny</theater>
+    <director>John Hamburg</director>
     <title>Polly Et Moi</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0343135/</url>
+    <genre>Comedy</genre>
+    <genre>Romance</genre>
     <image>Polly Et Moi.jpg</image>
   </movie>
   <movie>
     <date>2004-02-21</date>
+    <director>Anthony Minghella</director>
     <title>Retour À Cold Mountain</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0159365/</url>
+    <genre>Adventure</genre>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Retour À Cold Mountain.jpg</image>
   </movie>
   <movie>
     <date>2004-02-18</date>
+    <director>Alejandro G. Iñárritu</director>
     <title>21 Grams</title>
+    <url>https://www.imdb.com/title/tt0315733/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Thriller</genre>
     <image>21 Grams.jpg</image>
   </movie>
   <movie>
     <date>2004-02-14</date>
+    <director>Nancy Meyers</director>
     <title>Tout Peut Arriver</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0337741/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Tout Peut Arriver.jpg</image>
   </movie>
   <movie>
@@ -13994,13 +14233,20 @@
   </movie>
   <movie>
     <date>2004-01-08</date>
+    <director>Bobby Farrelly &amp; Peter Farrelly</director>
     <title>Deux En Un</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0338466/</url>
+    <genre>Comedy</genre>
     <image>Deux En Un.jpg</image>
   </movie>
   <movie>
     <date>2004-01-02</date>
+    <director>Nigel Cole</director>
     <title>Calendar Girls</title>
+    <url>https://www.imdb.com/title/tt0337909/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
     <image>Calendar Girls.jpg</image>
   </movie>
   <movie>
@@ -14029,19 +14275,33 @@
   </movie>
   <movie>
     <date>2003-12-21</date>
+    <director>Joe Dante</director>
     <title>Les Looney Tunes Passent À L'Action</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0318155/</url>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
+    <genre>Comedy</genre>
     <image>Les Looney Tunes Passent À L'Action.jpg</image>
   </movie>
   <movie>
     <date>2003-12-14</date>
+    <director>Mark Waters</director>
     <title>Dans La Peau De Ma Mère</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0322330/</url>
+    <genre>Comedy</genre>
+    <genre>Family</genre>
+    <genre>Fantasy</genre>
     <image>Dans La Peau De Ma Mère.jpg</image>
   </movie>
   <movie>
     <date>2003-12-11</date>
+    <director>Marco Tullio Giordana</director>
     <title>Nos Meilleures Années (Deuxième Partie)</title>
+    <url>https://www.imdb.com/title/tt0346336/</url>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Nos Meilleures Années (Deuxième Partie).jpg</image>
   </movie>
   <movie>
@@ -14056,24 +14316,43 @@
   </movie>
   <movie>
     <date>2003-12-06</date>
+    <director>Richard Curtis</director>
     <title>Love Actually</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0314331/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Love Actually.jpg</image>
   </movie>
   <movie>
     <date>2003-12-03</date>
+    <director>Marco Tullio Giordana</director>
     <title>Nos Meilleures Années (Première Partie)</title>
+    <url>https://www.imdb.com/title/tt0346336/</url>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Nos Meilleures Années (Première Partie).jpg</image>
   </movie>
   <movie>
     <date>2003-11-26</date>
+    <director>Quentin Tarantino</director>
     <title>Kill Bill, Vol. 1</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0266697/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Thriller</genre>
     <image>Kill Bill, Vol. 1.jpg</image>
   </movie>
   <movie>
     <date>2003-11-20</date>
+    <director>Andrew Stanton &amp; Lee Unkrich</director>
     <title>Finding Nemo</title>
+    <url>https://www.imdb.com/title/tt0266543/</url>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
+    <genre>Comedy</genre>
     <image>Finding Nemo.jpg</image>
   </movie>
   <movie>
@@ -14090,39 +14369,71 @@
   </movie>
   <movie>
     <date>2003-11-15</date>
+    <director>Clint Eastwood</director>
     <title>Mystic River</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0327056/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Mystery</genre>
     <image>Mystic River.jpg</image>
   </movie>
   <movie>
     <date>2003-11-12</date>
+    <director>Takeshi Kitano</director>
     <title>Zatoichi</title>
+    <url>https://www.imdb.com/title/tt0363226/</url>
+    <genre>Action</genre>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
     <image>Zatoichi.jpg</image>
   </movie>
   <movie>
     <date>2003-11-06</date>
+    <director>Lana Wachowski &amp; Lilly Wachowski</director>
     <title>Matrix Revolutions</title>
+    <url>https://www.imdb.com/title/tt0242653/</url>
+    <genre>Action</genre>
+    <genre>Sci-Fi</genre>
     <image>Matrix Revolutions.jpg</image>
   </movie>
   <movie>
     <date>2003-11-02</date>
+    <director>Stephen Frears</director>
     <title>Dirty Pretty Things</title>
+    <url>https://www.imdb.com/title/tt0301199/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Thriller</genre>
     <image>Dirty Pretty Things.jpg</image>
   </movie>
   <movie>
     <date>2003-10-29</date>
+    <director>Gus Van Sant</director>
     <title>Elephant</title>
+    <url>https://www.imdb.com/title/tt0363589/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Thriller</genre>
     <image>Elephant 2003.jpg</image>
   </movie>
   <movie>
     <date>2003-10-25</date>
+    <director>Francis Veber</director>
     <title>Tais-Toi !</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0310203/</url>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
     <image>Tais-Toi !.jpg</image>
   </movie>
   <movie>
     <date>2003-10-02</date>
+    <director>James Mangold</director>
     <title>Identity</title>
+    <url>https://www.imdb.com/title/tt0309698/</url>
+    <genre>Mystery</genre>
+    <genre>Thriller</genre>
     <image>Identity.jpg</image>
   </movie>
   <movie>
@@ -14137,25 +14448,43 @@
   </movie>
   <movie>
     <date>2003-09-25</date>
+    <director>Yimou Zhang</director>
     <title>Hero</title>
+    <url>https://www.imdb.com/title/tt0299977/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Drama</genre>
     <image>Hero.jpg</image>
   </movie>
   <movie>
     <date>2003-08-22</date>
+    <director>Jonathan Mostow</director>
     <title>Terminator 3</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0181852/</url>
+    <genre>Action</genre>
+    <genre>Sci-Fi</genre>
     <image>Terminator 3.jpg</image>
   </movie>
   <movie>
     <date>2003-08-18</date>
+    <director>Gore Verbinski</director>
     <title>Pirates Des Caraïbes</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0325980/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Fantasy</genre>
     <image>Pirates Des Caraïbes.jpg</image>
   </movie>
   <movie>
     <date>2003-08-12</date>
+    <director>Joel Schumacher</director>
     <title>Phone Booth</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0183649/</url>
+    <genre>Crime</genre>
+    <genre>Thriller</genre>
     <image>Phone Booth.jpg</image>
   </movie>
   <movie>
@@ -14183,18 +14512,32 @@
   </movie>
   <movie>
     <date>2003-05-20</date>
+    <director>Lana Wachowski &amp; Lilly Wachowski</director>
     <title>Matrix Reloaded</title>
+    <url>https://www.imdb.com/title/tt0234215/</url>
+    <genre>Action</genre>
+    <genre>Sci-Fi</genre>
     <image>Matrix Reloaded.jpg</image>
   </movie>
   <movie>
     <date>2003-05-08</date>
+    <director>Peter Howitt</director>
     <title>Johnny English</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0274166/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Comedy</genre>
     <image>Johnny English.jpg</image>
   </movie>
   <movie>
     <date>2003-04-30</date>
+    <director>Phillip Noyce</director>
     <title>Rabbit-Proof Fence</title>
+    <url>https://www.imdb.com/title/tt0252444/</url>
+    <genre>Adventure</genre>
+    <genre>Biography</genre>
+    <genre>Drama</genre>
     <image>Rabbit-Proof Fence.jpg</image>
   </movie>
   <movie>
@@ -14221,7 +14564,11 @@
   </movie>
   <movie>
     <date>2003-04-10</date>
+    <director>Alexander Payne</director>
     <title>About Schmidt</title>
+    <url>https://www.imdb.com/title/tt0257360/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
     <image>About Schmidt.jpg</image>
   </movie>
   <movie>
@@ -14258,7 +14605,11 @@
   </movie>
   <movie>
     <date>2003-03-20</date>
+    <director>Curtis Hanson</director>
     <title>8 Mile</title>
+    <url>https://www.imdb.com/title/tt0298203/</url>
+    <genre>Drama</genre>
+    <genre>Music</genre>
     <image>8 Mile.jpg</image>
   </movie>
   <movie>
@@ -14274,7 +14625,12 @@
   </movie>
   <movie>
     <date>2003-03-13</date>
+    <director>Rob Marshall</director>
     <title>Chicago</title>
+    <url>https://www.imdb.com/title/tt0299658/</url>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
+    <genre>Musical</genre>
     <image>Chicago.jpg</image>
   </movie>
   <movie>
@@ -14320,7 +14676,11 @@
   </movie>
   <movie>
     <date>2003-02-24</date>
+    <director>Chris Eyre</director>
     <title>Smoke Signals</title>
+    <url>https://www.imdb.com/title/tt0120321/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
     <image>Smoke Signals.jpg</image>
   </movie>
   <movie>
@@ -14336,8 +14696,13 @@
   </movie>
   <movie>
     <date>2003-02-13</date>
+    <director>Steven Spielberg</director>
     <title>Attrape-Moi Si Tu Peux</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0264464/</url>
+    <genre>Biography</genre>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
     <image>Attrape-Moi Si Tu Peux.jpg</image>
   </movie>
   <movie>
@@ -14353,13 +14718,22 @@
   </movie>
   <movie>
     <date>2003-01-30</date>
+    <director>Martin Scorsese</director>
     <title>Gangs Of New York</title>
+    <url>https://www.imdb.com/title/tt0217505/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
     <image>Gangs Of New York.jpg</image>
   </movie>
   <movie>
     <date>2003-01-16</date>
+    <director>Rob Bowman</director>
     <title>Le Règne Du Feu</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0253556/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Fantasy</genre>
     <image>Le Règne Du Feu.jpg</image>
   </movie>
   <movie>
@@ -14431,13 +14805,23 @@
   </movie>
   <movie>
     <date>2002-12-11</date>
+    <director>Lee Tamahori</director>
     <title>Meurs Un Autre Jour</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0246460/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Thriller</genre>
     <image>Meurs Un Autre Jour.jpg</image>
   </movie>
   <movie>
     <date>2002-11-27</date>
+    <director>Aki Kaurismäki</director>
     <title>L'Homme Sans Passé</title>
+    <url>https://www.imdb.com/title/tt0311519/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>The Man Without a Past.jpg</image>
   </movie>
   <movie>
@@ -14446,19 +14830,34 @@
   </movie>
   <movie>
     <date>2002-11-15</date>
+    <director>Brett Ratner</director>
     <title>Dragon Rouge</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0289765/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Thriller</genre>
     <image>Dragon Rouge.jpg</image>
   </movie>
   <movie>
     <date>2002-11-13</date>
+    <director>Michael Moore</director>
     <title>Bowling For Columbine</title>
+    <url>https://www.imdb.com/title/tt0310793/</url>
+    <genre>Crime</genre>
+    <genre>Documentary</genre>
+    <genre>Drama</genre>
     <image>Bowling For Columbine.jpg</image>
   </movie>
   <movie>
     <date>2002-11-06</date>
+    <director>Rob Cohen</director>
     <title>XXX - Triple X</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0295701/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Drama</genre>
     <image>XXX - Triple X.jpg</image>
   </movie>
   <movie>
@@ -14476,30 +14875,54 @@
   </movie>
   <movie>
     <date>2002-10-10</date>
+    <director>Doug Liman</director>
     <title>La Mémoire Dans La Peau</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0258463/</url>
+    <genre>Action</genre>
+    <genre>Mystery</genre>
+    <genre>Thriller</genre>
     <image>La Mémoire Dans La Peau.jpg</image>
   </movie>
   <movie>
     <date>2002-10-02</date>
+    <director>Steven Spielberg</director>
     <title>Minority Report</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0181689/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Mystery</genre>
     <image>Minority Report.jpg</image>
   </movie>
   <movie>
     <date>2002-09-18</date>
+    <director>M. Night Shyamalan</director>
     <title>Signs</title>
+    <url>https://www.imdb.com/title/tt0286106/</url>
+    <genre>Drama</genre>
+    <genre>Mystery</genre>
+    <genre>Sci-Fi</genre>
     <image>Signs.jpg</image>
   </movie>
   <movie>
     <date>2002-08-21</date>
+    <director>Christopher Nolan</director>
     <title>Insomnia</title>
+    <url>https://www.imdb.com/title/tt0278504/</url>
+    <genre>Drama</genre>
+    <genre>Mystery</genre>
+    <genre>Thriller</genre>
     <image>Insomnia.jpg</image>
   </movie>
   <movie>
     <date>2002-08-14</date>
+    <director>Michael Lehmann</director>
     <title>40 Jours Et 40 Nuits</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0243736/</url>
+    <genre>Comedy</genre>
+    <genre>Romance</genre>
     <image>40 Jours Et 40 Nuits.jpg</image>
   </movie>
   <movie>
@@ -14516,33 +14939,60 @@
   </movie>
   <movie>
     <date>2002-07-10</date>
+    <director>Barry Sonnenfeld</director>
     <title>Men In Black 2</title>
+    <url>https://www.imdb.com/title/tt0120912/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Comedy</genre>
     <image>Men In Black 2.jpg</image>
   </movie>
   <movie>
     <date>2002-07-03</date>
-    <title>L'Auberge Espagnole</title>
+    <director>Cédric Klapisch</director>
+    <title>L'Auberge espagnole</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0283900/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>L'auberge espagnole.jpg</image>
   </movie>
   <movie>
     <date>2002-06-26</date>
+    <director>Xiaoshuai Wang</director>
     <title>Beijing Bicycle</title>
+    <url>https://www.imdb.com/title/tt0276501/</url>
+    <genre>Drama</genre>
     <image>Beijing Bicycle.jpg</image>
   </movie>
   <movie>
     <date>2002-06-19</date>
+    <director>Guillermo del Toro</director>
     <title>Blade 2</title>
+    <url>https://www.imdb.com/title/tt0187738/</url>
+    <genre>Action</genre>
+    <genre>Horror</genre>
+    <genre>Sci-Fi</genre>
     <image>Blade 2.jpg</image>
   </movie>
   <movie>
     <date>2002-06-12</date>
+    <director>Terry Zwigoff</director>
     <title>Ghost World</title>
+    <url>https://www.imdb.com/title/tt0162346/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
     <image>Ghost World.jpg</image>
   </movie>
   <movie>
     <date>2002-06-05</date>
+    <director>Sam Raimi</director>
     <title>Spider-Man</title>
+    <url>https://www.imdb.com/title/tt0145487/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Sci-Fi</genre>
     <image>Spider-Man.jpg</image>
   </movie>
   <movie>
@@ -14558,8 +15008,13 @@
   </movie>
   <movie>
     <date>2002-05-22</date>
+    <director>George Lucas</director>
     <title>Star Wars : Episode II - L'Attaque Des Clones</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0121765/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Fantasy</genre>
     <image>Star Wars - Episode II - L'Attaque Des Clones.jpg</image>
   </movie>
   <movie>
@@ -14575,8 +15030,13 @@
   </movie>
   <movie>
     <date>2002-05-01</date>
+    <director>David Fincher</director>
     <title>Panic Room</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0258000/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Thriller</genre>
     <image>Panic Room.jpg</image>
   </movie>
   <movie>
@@ -14592,37 +15052,65 @@
   </movie>
   <movie>
     <date>2002-04-17</date>
+    <director>James Mangold</director>
     <title>Kate Et Leopold</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0035423/</url>
+    <genre>Comedy</genre>
+    <genre>Fantasy</genre>
+    <genre>Romance</genre>
     <image>Kate Et Leopold.jpg</image>
   </movie>
   <movie>
     <date>2002-04-10</date>
+    <director>Pete Docter, David Silverman &amp; Lee Unkrich</director>
     <title>Monsters &amp; Co.</title>
+    <url>https://www.imdb.com/title/tt0198781/</url>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
+    <genre>Comedy</genre>
     <image>Monsters &amp; Co.jpg</image>
   </movie>
   <movie>
     <date>2002-04-04</date>
+    <director>Chris Wedge &amp; Carlos Saldanha</director>
     <title>L'Age De Glace</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0268380/</url>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
+    <genre>Comedy</genre>
     <image>L'Age De Glace.jpg</image>
   </movie>
   <movie>
     <date>2002-03-30</date>
+    <director>Simon Wells</director>
     <title>La Machine A Explorer Le Temps</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0268695/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Sci-Fi</genre>
     <image>La Machine A Explorer Le Temps.jpg</image>
   </movie>
   <movie>
     <date>2002-03-06</date>
+    <director>François Ozon</director>
     <title>Huit Femmes</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0283832/</url>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
+    <genre>Musical</genre>
     <image>Huit Femmes.jpg</image>
   </movie>
   <movie>
     <date>2002-03-05</date>
+    <director>Étienne Chatiliez</director>
     <title>Tanguy</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0274155/</url>
+    <genre>Comedy</genre>
     <image>Tanguy.jpg</image>
   </movie>
   <movie>
@@ -14650,19 +15138,33 @@
   </movie>
   <movie>
     <date>2002-02-06</date>
+    <director>Steven Soderbergh</director>
     <title>Ocean's Eleven</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0240772/</url>
+    <genre>Crime</genre>
+    <genre>Thriller</genre>
     <image>Ocean's Eleven.jpg</image>
   </movie>
   <movie>
     <date>2002-01-23</date>
+    <director>Todd Solondz</director>
     <title>Storytelling</title>
+    <url>https://www.imdb.com/title/tt0250081/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Storytelling.jpg</image>
   </movie>
   <movie>
     <date>2002-01-16</date>
+    <director>Tony Scott</director>
     <title>Spy Game</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0266987/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Thriller</genre>
     <image>Spy Game.jpg</image>
   </movie>
   <movie>
@@ -14709,8 +15211,13 @@
   </movie>
   <movie>
     <date>2001-12-05</date>
+    <director>Sean Penn</director>
     <title>The Pledge</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0237572/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Mystery</genre>
     <image>The Pledge.jpg</image>
   </movie>
   <movie>
@@ -14739,19 +15246,34 @@
   </movie>
   <movie>
     <date>2001-11-06</date>
+    <director>Philippe Harel</director>
     <title>Le Vélo De Ghislain Lambert</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0252665/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Sport</genre>
     <image>Le Vélo De Ghislain Lambert.jpg</image>
   </movie>
   <movie>
     <date>2001-10-25</date>
+    <director>Sharon Maguire</director>
     <title>Le Journal De Bridget Jones</title>
+    <url>https://www.imdb.com/title/tt0243155/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Le Journal De Bridget Jones.jpg</image>
   </movie>
   <movie>
     <date>2001-10-23</date>
+    <director>Baz Luhrmann</director>
     <title>Le Moulin Rouge</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0203009/</url>
+    <genre>Drama</genre>
+    <genre>Musical</genre>
+    <genre>Romance</genre>
     <image>Le Moulin Rouge.jpg</image>
   </movie>
   <movie>
@@ -14843,31 +15365,56 @@
   </movie>
   <movie>
     <date>2001-08-11</date>
+    <director>Hironobu Sakaguchi &amp; Motonori Sakakibara</director>
     <title>Final Fantasy</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0173840/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
     <image>Final Fantasy.jpg</image>
   </movie>
   <movie>
     <date>2001-07-18</date>
+    <director>Andrew Adamson &amp; Vicky Jenson</director>
     <title>Shrek</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0126029/</url>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
+    <genre>Comedy</genre>
     <image>Shrek.jpg</image>
   </movie>
   <movie>
     <date>2001-06-27</date>
+    <director>Pierre-Paul Renders</director>
     <title>Thomas Est Amoureux</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0262826/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Thomas est amoureux.jpg</image>
   </movie>
   <movie>
     <date>2001-06-25</date>
+    <director>Nick Hamm</director>
     <title>The Hole</title>
+    <url>https://www.imdb.com/title/tt0242527/</url>
+    <genre>Drama</genre>
+    <genre>Mystery</genre>
+    <genre>Thriller</genre>
     <image>The Hole.jpg</image>
   </movie>
   <movie>
     <date>2001-06-05</date>
+    <director>Michael Bay</director>
     <title>Pearl Harbor</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0213149/</url>
+    <genre>Action</genre>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Pearl Harbor.jpg</image>
   </movie>
   <movie>
@@ -14882,7 +15429,11 @@
   </movie>
   <movie>
     <date>2001-05-22</date>
+    <director>John Boorman</director>
     <title>The Tailor Of Panama</title>
+    <url>https://www.imdb.com/title/tt0236784/</url>
+    <genre>Drama</genre>
+    <genre>Thriller</genre>
     <image>The Tailor Of Panama.jpg</image>
   </movie>
   <movie>
@@ -14898,9 +15449,13 @@
     <image>Songs from the Second Floor.jpg</image>
   </movie>
   <movie>
-    <date>2001-05-08></date>
+    <date>2001-05-08</date>
+    <director>Jean-Pierre Jeunet</director>
     <title>Le Fabuleux Destin D'Amélie Poulain</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0211915/</url>
+    <genre>Comedy</genre>
+    <genre>Romance</genre>
     <image>Le fabuleux destin d'Amélie Poulain.jpg</image>
   </movie>
   <movie>
@@ -14915,32 +15470,57 @@
   </movie>
   <movie>
     <date>2001-04-24</date>
+    <director>John Herzfeld</director>
     <title>15 Minutes</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0179626/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
     <image>15 Minutes.jpg</image>
   </movie>
   <movie>
     <date>2001-04-11</date>
+    <director>Julien Seri &amp; Ariel Zeitoun</director>
     <title>Yamakasi</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0267129/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
     <image>Yamakasi.jpg</image>
   </movie>
   <movie>
     <date>2001-04-10</date>
+    <director>Mark Dindal</director>
     <title>Kuzco L'Empereur Mégalo</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120917/</url>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
+    <genre>Comedy</genre>
     <image>Kuzco L'Empereur Mégalo.jpg</image>
   </movie>
   <movie>
     <date>2001-04-03</date>
+    <director>Donald Petrie</director>
     <title>Miss Détective</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0212346/</url>
+    <genre>Action</genre>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
     <image>Miss Détective.jpg</image>
   </movie>
   <movie>
     <date>2001-03-27</date>
+    <director>Ridley Scott</director>
     <title>Hannibal</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0212985/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Thriller</genre>
     <image>Hannibal.jpg</image>
   </movie>
   <movie>
@@ -14957,8 +15537,13 @@
   </movie>
   <movie>
     <date>2001-03-20</date>
+    <director>Martin Campbell</director>
     <title>Vertical Limit</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0190865/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Drama</genre>
     <image>Vertical Limit.jpg</image>
   </movie>
   <movie>
@@ -14975,13 +15560,21 @@
   </movie>
   <movie>
     <date>2001-03-19</date>
+    <director>Nancy Meyers</director>
     <title>Ce Que Veulent Les Femmes</title>
+    <url>https://www.imdb.com/title/tt0207201/</url>
+    <genre>Comedy</genre>
+    <genre>Fantasy</genre>
+    <genre>Romance</genre>
     <image>Ce Que Veulent Les Femmes.jpg</image>
   </movie>
   <movie>
     <date>2001-03-19</date>
+    <director>William Friedkin</director>
     <title>L'Exorciste (Version Intégrale)</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0070047/</url>
+    <genre>Horror</genre>
     <image>L'Exorciste (Version Intégrale).jpg</image>
   </movie>
   <movie>
@@ -14997,13 +15590,21 @@
   </movie>
   <movie>
     <date>2001-03-12</date>
+    <director>Mimi Leder</director>
     <title>Un Monde Meilleur</title>
+    <url>https://www.imdb.com/title/tt0223897/</url>
+    <genre>Drama</genre>
     <image>Un Monde Meilleur.jpg</image>
   </movie>
   <movie>
     <date>2001-02-06</date>
+    <director>Christophe Gans</director>
     <title>Le Pacte Des Loups</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0237534/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Drama</genre>
     <image>Le Pacte Des Loups.jpg</image>
   </movie>
   <movie>
@@ -15019,24 +15620,41 @@
   </movie>
   <movie>
     <date>2001-01-30</date>
+    <director>Robert Zemeckis</director>
     <title>Seul Au Monde</title>
+    <url>https://www.imdb.com/title/tt0162222/</url>
+    <genre>Adventure</genre>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Seul Au Monde.jpg</image>
   </movie>
   <movie>
     <date>2001-01-23</date>
+    <director>Stephen Daldry</director>
     <title>Billy Elliot</title>
+    <url>https://www.imdb.com/title/tt0249462/</url>
+    <genre>Drama</genre>
+    <genre>Music</genre>
     <image>Billy Elliot.jpg</image>
   </movie>
   <movie>
     <date>2001-01-16</date>
+    <director>Woody Allen</director>
     <title>Escrocs Mais Pas Trop</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0196216/</url>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
     <image>Escrocs Mais Pas Trop.jpg</image>
   </movie>
   <movie>
     <date>2001-01-09</date>
+    <director>Jay Roach</director>
     <title>Mon Beau-Père Et Moi</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0212338/</url>
+    <genre>Comedy</genre>
+    <genre>Romance</genre>
     <image>Mon Beau-Père Et Moi.jpg</image>
   </movie>
     <movie>
@@ -15056,8 +15674,13 @@
   </movie>
   <movie>
     <date>2000-12-13</date>
+    <director>Peter Lord &amp; Nick Park</director>
     <title>Chicken Run</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120630/</url>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
+    <genre>Comedy</genre>
     <image>Chicken Run.jpg</image>
   </movie>
   <movie>
@@ -15071,13 +15694,22 @@
   </movie>
   <movie>
     <date>2000-11-29</date>
+    <director>James Gray</director>
     <title>The Yards</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0138946/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>The Yards.jpg</image>
   </movie>
   <movie>
     <date>2000-11-21</date>
+    <director>Guy Ritchie</director>
     <title>Snatch</title>
+    <url>https://www.imdb.com/title/tt0208092/</url>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
     <image>Snatch.jpg</image>
   </movie>
   <movie>
@@ -15095,30 +15727,53 @@
   </movie>
   <movie>
     <date>2000-11-09</date>
+    <director>Lars von Trier</director>
     <title>Dancer In The Dark</title>
+    <url>https://www.imdb.com/title/tt0168629/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Musical</genre>
     <image>Dancer in the Dark.jpg</image>
   </movie>
   <movie>
     <date>2000-11-01</date>
+    <director>Keenen Ivory Wayans</director>
     <title>Scary Movie</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0175142/</url>
+    <genre>Comedy</genre>
     <image>Scary Movie.jpg</image>
   </movie>
   <movie>
     <date>2000-10-26</date>
+    <director>Ang Lee</director>
     <title>Tigres Et Dragons</title>
+    <url>https://www.imdb.com/title/tt0190332/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Drama</genre>
     <image>Tigres Et Dragons.jpg</image>
   </movie>
   <movie>
     <date>2000-10-24</date>
+    <director>Tarsem Singh</director>
     <title>The Cell</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0209958/</url>
+    <genre>Crime</genre>
+    <genre>Horror</genre>
+    <genre>Sci-Fi</genre>
     <image>The Cell.jpg</image>
   </movie>
   <movie>
     <date>2000-10-20</date>
+    <director>Mathieu Kassovitz</director>
     <title>Les Rivières Pourpres</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0228786/</url>
+    <genre>Crime</genre>
+    <genre>Mystery</genre>
+    <genre>Thriller</genre>
     <image>Les Rivières Pourpres.jpg</image>
   </movie>
   <movie>
@@ -15205,7 +15860,11 @@
   </movie>
   <movie>
     <date>2000-06-15</date>
+    <director>Lana Wachowski &amp; Lilly Wachowski</director>
     <title>Matrix</title>
+    <url>https://www.imdb.com/title/tt0133093/</url>
+    <genre>Action</genre>
+    <genre>Sci-Fi</genre>
     <image>Matrix.jpg</image>
   </movie>
   <movie>
@@ -15222,19 +15881,33 @@
   </movie>
   <movie>
     <date>2000-05-16</date>
+    <director>David Koepp</director>
     <title>Hypnose</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0164181/</url>
+    <genre>Horror</genre>
+    <genre>Mystery</genre>
+    <genre>Thriller</genre>
     <image>Hypnose.jpg</image>
   </movie>
   <movie>
     <date>2000-05-10</date>
+    <director>Brian De Palma</director>
     <title>Mission To Mars</title>
+    <url>https://www.imdb.com/title/tt0183523/</url>
+    <genre>Adventure</genre>
+    <genre>Sci-Fi</genre>
+    <genre>Thriller</genre>
     <image>Mission To Mars.jpg</image>
   </movie>
   <movie>
     <date>2000-05-03</date>
+    <director>Jonathan Lynn</director>
     <title>Mon Voisin Le Tueur</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0190138/</url>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
     <image>Mon Voisin Le Tueur.jpg</image>
   </movie>
   <movie>
@@ -15250,8 +15923,12 @@
   </movie>
   <movie>
     <date>2000-04-27</date>
+    <director>Wes Craven</director>
     <title>Scream 3</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0134084/</url>
+    <genre>Horror</genre>
+    <genre>Mystery</genre>
     <image>Scream 3.jpg</image>
   </movie>
   <movie>
@@ -15269,19 +15946,33 @@
   </movie>
   <movie>
     <date>2000-04-12</date>
+    <director>Gérard Krawczyk</director>
     <title>Taxi 2</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0183869/</url>
+    <genre>Action</genre>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
     <image>Taxi 2.jpg</image>
   </movie>
   <movie>
     <date>2000-04-05</date>
+    <director>Hayao Miyazaki</director>
     <title>Princesse Mononoké</title>
+    <url>https://www.imdb.com/title/tt0119698/</url>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
+    <genre>Fantasy</genre>
     <image>Princess Mononoke.jpg</image>
   </movie>
   <movie>
     <date>2000-03-29</date>
+    <director>James Mangold</director>
     <title>Une Vie Volée</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0172493/</url>
+    <genre>Biography</genre>
+    <genre>Drama</genre>
     <image>Une Vie Volée.jpg</image>
   </movie>
   <movie>
@@ -15326,13 +16017,23 @@
   </movie>
   <movie>
     <date>2000-01-27</date>
+    <director>Phillip Noyce</director>
     <title>Bone Collector</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0145681/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Mystery</genre>
     <image>Bone Collector.jpg</image>
   </movie>
   <movie>
     <date>2000-01-19</date>
+    <director>Trey Parker</director>
     <title>South Park</title>
+    <url>https://www.imdb.com/title/tt0158983/</url>
+    <genre>Animation</genre>
+    <genre>Comedy</genre>
+    <genre>Fantasy</genre>
     <image>South Park.jpg</image>
   </movie>
   <movie>
@@ -15349,8 +16050,13 @@
   </movie>
   <movie>
     <date>1999-12-21</date>
+    <director>Chris Buck &amp; Kevin Lima</director>
     <title>Tarzan</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120855/</url>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
+    <genre>Comedy</genre>
     <image>Tarzan.jpg</image>
   </movie>
   <movie>
@@ -15368,14 +16074,24 @@
   </movie>
   <movie>
     <date>1999-12-01</date>
+    <director>Michael Apted</director>
     <title>Le Monde Ne Suffit Pas</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0143145/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Thriller</genre>
     <image>Le Monde Ne Suffit Pas.jpg</image>
   </movie>
   <movie>
     <date>1999-11-23</date>
+    <director>David Fincher</director>
     <title>Fight Club</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0137523/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Thriller</genre>
     <image>Fight Club.jpg</image>
   </movie>
   <movie>
@@ -15391,19 +16107,34 @@
   </movie>
   <movie>
     <date>1999-11-09</date>
+    <director>Jan de Bont</director>
     <title>Hantise</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0171363/</url>
+    <genre>Fantasy</genre>
+    <genre>Horror</genre>
+    <genre>Mystery</genre>
+    <image>Hantise.jpg</image>
   </movie>
   <movie>
     <date>1999-11-02</date>
+    <director>Luc Besson</director>
     <title>Jeanne d'Arc</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0151137/</url>
+    <genre>Adventure</genre>
+    <genre>Biography</genre>
+    <genre>Drama</genre>
     <image>Jeanne d'Arc.jpg</image>
   </movie>
   <movie>
     <date>1999-10-26</date>
+    <director>Benoît Mariage</director>
     <title>Les Convoyeurs Attendent</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0201538/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
     <image>Les Convoyeurs Attendent.jpg</image>
   </movie>
   <movie>
@@ -15427,7 +16158,6 @@
     <url>https://www.imdb.com/title/tt0116996/</url>
     <genre>Comedy</genre>
     <genre>Sci-Fi</genre>
-    <image></image>
     <image>Mars Attacks!.jpg</image>
   </movie>
   <movie>
@@ -15444,8 +16174,13 @@
   </movie>
   <movie>
     <date>1999-08-31</date>
+    <director>George Lucas</director>
     <title>Star Wars : Episode I - La Menace Fantôme</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120915/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Fantasy</genre>
     <image>Star Wars - Episode I - La Menace Fantôme.jpg</image>
   </movie>
   <movie>
@@ -15477,101 +16212,182 @@
   </movie>
   <movie>
     <date>1999-07-07</date>
+    <director>Lana Wachowski &amp; Lilly Wachowski</director>
     <title>Matrix</title>
+    <url>https://www.imdb.com/title/tt0133093/</url>
+    <genre>Action</genre>
+    <genre>Sci-Fi</genre>
     <image>Matrix.jpg</image>
   </movie>
   <movie>
     <date>1999-06-03</date>
+    <director>Robert Rodriguez</director>
     <title>The Faculty</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0133751/</url>
+    <genre>Horror</genre>
+    <genre>Mystery</genre>
+    <genre>Sci-Fi</genre>
     <image>The Faculty.jpg</image>
   </movie>
   <movie>
     <date>1999-05-31</date>
+    <director>Tom Tykwer</director>
     <title>Cours, Lola, Cours</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0130827/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Thriller</genre>
     <image>Cours, Lola, Cours.jpg</image>
   </movie>
   <movie>
     <date>1999-05-26</date>
+    <director>Tom Tykwer</director>
     <title>Cours, Lola, Cours</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0130827/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Thriller</genre>
     <image>Cours, Lola, Cours.jpg</image>
   </movie>
   <movie>
     <date>1999-05-18</date>
+    <director>Jon Amiel</director>
     <title>Entrapment</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0137494/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Romance</genre>
     <image>Entrapment.jpg</image>
   </movie>
   <movie>
     <date>1999-04-27</date>
+    <director>Clint Eastwood</director>
     <title>Jugé Coupable</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0139668/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Mystery</genre>
     <image>Jugé Coupable.jpg</image>
   </movie>
   <movie>
     <date>1999-04-22</date>
+    <director>Mark Pellington</director>
     <title>Arlington Road</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0137363/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
     <image>Arlington Road.jpg</image>
   </movie>
   <movie>
     <date>1999-04-15</date>
+    <director>David Cronenberg</director>
     <title>Existenz</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120907/</url>
+    <genre>Horror</genre>
+    <genre>Mystery</genre>
+    <genre>Sci-Fi</genre>
     <image>Existenz.jpg</image>
   </movie>
   <movie>
     <date>1999-04-10</date>
+    <director>Brian Helgeland</director>
     <title>Payback</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120784/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
     <image>Payback.jpg</image>
   </movie>
   <movie>
     <date>1999-03-31</date>
+    <director>Sam Raimi</director>
     <title>Un Plan Simple</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120324/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Thriller</genre>
     <image>Un Plan Simple.jpg</image>
   </movie>
   <movie>
     <date>1999-03-24</date>
+    <director>Peter Berg</director>
     <title>Very Bad Things</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0124198/</url>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
+    <genre>Thriller</genre>
     <image>Very Bad Things.jpg</image>
   </movie>
   <movie>
     <date>1999-03-18</date>
+    <director>Griffin Dunne</director>
     <title>Les Ensorceleuses</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120791/</url>
+    <genre>Comedy</genre>
+    <genre>Fantasy</genre>
+    <genre>Romance</genre>
     <image>Les Ensorceleuses.jpg</image>
   </movie>
   <movie>
     <date>1999-03-11</date>
+    <director>Joel Schumacher</director>
     <title>8MM</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0134273/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Mystery</genre>
     <image>8MM.jpg</image>
   </movie>
   <movie>
     <date>1999-03-10</date>
+    <director>Woody Allen</director>
     <title>Celebrity</title>
+    <url>https://www.imdb.com/title/tt0120533/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
     <image>Celebrity.jpg</image>
   </movie>
   <movie>
     <date>1999-03-08</date>
+    <director>Stephen Norrington</director>
     <title>Blade</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120611/</url>
+    <genre>Action</genre>
+    <genre>Horror</genre>
+    <genre>Sci-Fi</genre>
     <image>Blade.jpg</image>
   </movie>
   <movie>
     <date>1999-02-03</date>
+    <director>Thomas Vinterberg</director>
     <title>Festen - Fête De Famille</title>
+    <url>https://www.imdb.com/title/tt0154420/</url>
+    <genre>Drama</genre>
     <image>Festen - Fête De Famille.jpg</image>
   </movie>
   <movie>
     <date>1999-01-28</date>
+    <director>Nora Ephron</director>
     <title>Vous Avez Un Message</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0128853/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Vous Avez Un Message.jpg</image>
   </movie>
   <movie>
@@ -15587,8 +16403,13 @@
   </movie>
   <movie>
     <date>1999-01-11</date>
+    <director>Martin Brest</director>
     <title>Meet Joe Black</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0119643/</url>
+    <genre>Drama</genre>
+    <genre>Fantasy</genre>
+    <genre>Romance</genre>
     <image>Meet Joe Black.jpg</image>
   </movie>
   <movie>
@@ -15605,38 +16426,66 @@
   </movie>
   <movie>
     <date>1999-01-04</date>
+    <director>Steve Miner</director>
     <title>Halloween 20 Ans Après</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120694/</url>
+    <genre>Horror</genre>
+    <genre>Thriller</genre>
     <image>Halloween 20 Ans Après.jpg</image>
   </movie>
   <movie>
     <date>1998-12-17</date>
+    <director>Brenda Chapman, Steve Hickner &amp; Simon Wells</director>
     <title>Le Prince D'Egypte</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120794/</url>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
+    <genre>Drama</genre>
     <image>Le Prince D'Egypte.jpg</image>
   </movie>
   <movie>
     <date>1998-12-14</date>
+    <director>Bobby Farrelly &amp; Peter Farrelly</director>
     <title>Mary à Tout Prix</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0129387/</url>
+    <genre>Comedy</genre>
+    <genre>Romance</genre>
     <image>Mary à Tout Prix.jpg</image>
   </movie>
   <movie>
     <date>1998-12-03</date>
+    <director>Tony Bancroft &amp; Barry Cook</director>
     <title>Mulan</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120762/</url>
+    <genre>Adventure</genre>
+    <genre>Animation</genre>
+    <genre>Comedy</genre>
     <image>Mulan.jpg</image>
   </movie>
   <movie>
     <date>1998-11-30</date>
+    <director>John Frankenheimer</director>
     <title>Ronin</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0122690/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Thriller</genre>
     <image>Ronin.jpg</image>
   </movie>
   <movie>
     <date>1998-11-26</date>
+    <director>Brian De Palma</director>
     <title>Snake Eyes</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120832/</url>
+    <genre>Crime</genre>
+    <genre>Mystery</genre>
+    <genre>Thriller</genre>
     <image>Snake Eyes.jpg</image>
   </movie>
   <movie>
@@ -15651,20 +16500,35 @@
   </movie>
   <movie>
     <date>1998-10-27</date>
+    <director>Andrew Davis</director>
     <title>Meurtre Parfait</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120787/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Thriller</genre>
     <image>Meurtre Parfait.jpg</image>
   </movie>
   <movie>
     <date>1998-10-21</date>
+    <director>Martin Campbell</director>
     <title>Zorro</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120746/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Comedy</genre>
     <image>Zorro.jpg</image>
   </movie>
   <movie>
     <date>1998-10-15</date>
+    <director>Rob Bowman</director>
     <title>X-Files</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120902/</url>
+    <genre>Adventure</genre>
+    <genre>Drama</genre>
+    <genre>Mystery</genre>
     <image>X-Files.jpg</image>
   </movie>
   <movie>
@@ -15681,25 +16545,44 @@
   </movie>
   <movie>
     <date>1998-08-26</date>
-    <title>Armaggedon</title>
+    <director>Michael Bay</director>
+    <title>Armageddon</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120591/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Sci-Fi</genre>
+    <image>Armageddon.jpg</image>
   </movie>
   <movie>
     <date>1998-07-18</date>
+    <director>Wes Craven</director>
     <title>Scream 2</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120082/</url>
+    <genre>Horror</genre>
+    <genre>Mystery</genre>
     <image>Scream 2.jpg</image>
   </movie>
   <movie>
     <date>1998-06-09</date>
+    <director>Martin Scorsese</director>
     <title>Kundun</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0119485/</url>
+    <genre>Biography</genre>
+    <genre>Drama</genre>
+    <genre>History</genre>
     <image>Kundun.jpg</image>
   </movie>
   <movie>
     <date>1998-06-04</date>
+    <director>Mike Nichols</director>
     <title>Primary Colors</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0119942/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
     <image>Primary Colors.jpg</image>
   </movie>
   <movie>
@@ -15713,38 +16596,63 @@
   </movie>
   <movie>
     <date>1998-05-14</date>
+    <director>James Huth</director>
     <title>Serial Lover</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0155157/</url>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
     <image>Serial Lover.jpg</image>
   </movie>
   <movie>
     <date>1998-05-13</date>
+    <director>Francis Veber</director>
     <title>Dîner De Cons</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0119038/</url>
+    <genre>Comedy</genre>
     <image>Dîner De Cons.jpg</image>
   </movie>
   <movie>
     <date>1998-05-04</date>
-    <title>U.S. Marshsals</title>
+    <director>Stuart Baird</director>
+    <title>U.S. Marshals</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120873/</url>
+    <genre>Action</genre>
+    <genre>Crime</genre>
+    <genre>Thriller</genre>
     <image>U.S. Marshsals.jpg</image>
   </movie>
   <movie>
     <date>1998-04-01</date>
+    <director>Jim Gillespie</director>
     <title>I Know What You Did Last Summer</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0119345/</url>
+    <genre>Horror</genre>
+    <genre>Mystery</genre>
     <image>I Know What You Did Last Summer.jpg</image>
   </movie>
   <movie>
     <date>1998-03-17</date>
+    <director>Gus Van Sant</director>
     <title>Will Hunting</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0119217/</url>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Will Hunting.jpg</image>
   </movie>
   <movie>
     <date>1998-03-12</date>
+    <director>James Mangold</director>
     <title>Copland</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0118887/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Thriller</genre>
     <image>Copland.jpg</image>
   </movie>
   <movie>
@@ -15761,8 +16669,12 @@
   </movie>
   <movie>
     <date>1998-01-13</date>
+    <director>James Cameron</director>
     <title>Titanic</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120338/</url>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
     <image>Titanic.jpg</image>
   </movie>
   <movie>
@@ -15778,26 +16690,45 @@
   </movie>
   <movie>
     <date>1997-12-02</date>
+    <director>Jean-Jacques Annaud</director>
     <title>Sept Ans Au Tibet</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120102/</url>
+    <genre>Adventure</genre>
+    <genre>Biography</genre>
+    <genre>Drama</genre>
     <image>Sept Ans Au Tibet.jpg</image>
   </movie>
   <movie>
     <date>1997-11-12</date>
+    <director>Jean-Pierre Jeunet</director>
     <title>Alien, La Résurrection</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0118583/</url>
+    <genre>Action</genre>
+    <genre>Horror</genre>
+    <genre>Sci-Fi</genre>
     <image>Alien, La Résurrection.jpg</image>
   </movie>
   <movie>
     <date>1997-11-06</date>
+    <director>Steven Spielberg</director>
     <title>Lost World</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0119567/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Sci-Fi</genre>
     <image>Lost World.jpg</image>
   </movie>
   <movie>
     <date>1997-10-29</date>
+    <director>Wes Craven</director>
     <title>Scream</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0117571/</url>
+    <genre>Horror</genre>
+    <genre>Mystery</genre>
     <image>Scream.jpg</image>
   </movie>
   <movie>
@@ -15813,32 +16744,57 @@
   </movie>
   <movie>
     <date>1997-08-19</date>
+    <director>Roland Emmerich</director>
     <title>Independence Day</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0116629/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Sci-Fi</genre>
     <image>Independence Day.jpg</image>
   </movie>
   <movie>
     <date>1997-07-26</date>
+    <director>Jan de Bont</director>
     <title>Speed 2</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0120179/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Crime</genre>
     <image>Speed 2.jpg</image>
   </movie>
   <movie>
     <date>1997-05-16</date>
+    <director>Richard Marquand</director>
     <title>Star Wars : Episode VI - Le Retour Du Jedi</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0086190/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Fantasy</genre>
     <image>Star Wars - Episode VI - Return of the Jedi.jpg</image>
   </movie>
   <movie>
     <date>1997-05-02</date>
+    <director>Irvin Kershner</director>
     <title>Star Wars : Episode V - L'Empire Contre-Attaque</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0080684/</url>
+    <genre>Adventure</genre>
+    <genre>Fantasy</genre>
+    <genre>Sci-Fi</genre>
     <image>Star Wars - Episode V - L'Empire Contre-Attaque.jpg</image>
   </movie>
   <movie>
     <date>1997-03-21</date>
+    <director>George Lucas</director>
     <title>La Guerre Des Etoiles</title>
     <version>fr</version>
+    <url>https://www.imdb.com/title/tt0076759/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Fantasy</genre>
     <image>La Guerre Des Etoiles.jpg</image>
   </movie>
   <movie>
