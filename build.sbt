@@ -1,6 +1,6 @@
 name := "olivier-bruchez-name"
 
-version := "2.0.28"
+version := "2.0.29"
 
 lazy val root = (project in file(".")).enablePlugins(PlayScala)
 
