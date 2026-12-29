@@ -15487,17 +15487,8 @@
   </movie>
   <movie>
     <date>2001-05-08</date>
-    <director>Jean-Pierre Jeunet</director>
-    <title>Le Fabuleux Destin D'Amélie Poulain</title>
-    <version>fr</version>
-    <url>https://www.imdb.com/title/tt0211915/</url>
-    <genre>Comedy</genre>
-    <genre>Romance</genre>
-    <image>Le fabuleux destin d'Amélie Poulain.jpg</image>
-  </movie>
-  <movie>
-    <date>2001-05-08</date>
     <theater>Athénée, Lausanne</theater>
+    <with>friends</with>
     <director>Jean-Pierre Jeunet</director>
     <title>Le fabuleux destin d'Amélie Poulain</title>
     <url>https://www.imdb.com/title/tt0211915/</url>
