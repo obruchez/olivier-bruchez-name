@@ -31,7 +31,9 @@
         @if(left.isEmpty) {
           @Ui("stats.top250.left.none")
         } else {
-          @Ui.count("stats.top250.left", left.size, left.map(movie => s"${movie.title} (${movie.rank})").mkString(", "))
+          @* Each movie that is left leads to its page at IMDb *@
+          @Ui.count("stats.top250.left", left.size)
+          @Html(left.map(movie => s"""<a href="https://www.imdb.com/title/${movie.id}/">${play.twirl.api.HtmlFormat.escape(movie.title)}</a> (${movie.rank})""").mkString(", ")).
         }
       </p>
     </figure>
