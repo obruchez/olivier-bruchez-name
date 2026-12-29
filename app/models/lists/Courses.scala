@@ -45,7 +45,8 @@ case class Course(
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
-    override val image: Option[String] = None
+    override val image: Option[String] = None,
+    override val images: Seq[ItemImage] = Seq()
 ) extends ListItem(date, HtmlContent.fromNonHtmlString(s"$name"), itemSlug, itemUrl) {
   type T = Course
 
@@ -104,7 +105,10 @@ object Courses extends Fetchable {
     val coursesNode = (rootNode \\ "courses").head
     val introduction = Parsing.introductionsFromNode(coursesNode).get
     val coursesSeq = (coursesNode \\ "course").map(node =>
-      Course(node).get.copy(image = Parsing.imageFromNode(node, "courses"))
+      Course(node).get.copy(
+        image = Parsing.imageFromNode(node, "courses"),
+        images = Parsing.imagesFromNode(node, "courses")
+      )
     )
 
     Courses(introduction, coursesSeq.withSlugs.withNextFlags)

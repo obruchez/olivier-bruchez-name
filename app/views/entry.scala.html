@@ -44,14 +44,10 @@
   </div>
   @item.image match {
     case Some(image) => {
-      @item.imageUrl match {
-        case Some(url) => {
-          <a class="entry-cover-link" href="@url" title="@Ui("entry.album")"><img class="entry-cover" src="@routes.CoversController.cover(image)" alt="@Ui("entry.photo", util.Strings.plainText(title.body))" loading="lazy" decoding="async"></a>
-        }
-        case None => {
-          <img class="entry-cover" src="@routes.CoversController.cover(image)" alt="" loading="lazy" decoding="async">
-        }
-      }
+      @* The cover opens the viewer, which shows it as large as the screen, with the other images
+         of the item when it has some. The photo of a trip or a hike comes from an album: the
+         viewer gives the link to it. Without the script, the link leads to the image. *@
+      <a class="entry-cover-link viewer-link" href="@routes.CoversController.picture(image)" data-viewer="@ItemImage.gallery(item.images)" data-viewer-title="@util.Strings.plainText(title.body)" @if(item.imageUrl.nonEmpty) { data-viewer-source="@Ui("viewer.album")" } aria-label="@Ui("viewer.open", util.Strings.plainText(title.body))"><img class="entry-cover" src="@routes.CoversController.cover(image)" alt="" loading="lazy" decoding="async">@if(item.images.size > 1) {<span class="entry-cover-count" aria-hidden="true" data-label="@Ui("viewer.images", item.images.size)"></span>}</a>
     }
     case None => {
       @* Only shown in lists that have covers: the pictogram of the list stands in for the missing one *@

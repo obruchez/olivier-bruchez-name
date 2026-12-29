@@ -29,6 +29,9 @@ abstract class ListItem(
   /** Page the cover links to, e.g. the photo in its Flickr album. */
   def imageUrl: Option[String] = None
 
+  /** Every image of the item, the cover first: what the viewer shows. */
+  def images: Seq[ItemImage] = image.map(ItemImage(_, source = imageUrl)).toSeq
+
   def withNext(next: Boolean): T
   def withSlug(slug: Option[String]): T
   def withUrl(url: Option[String]): T

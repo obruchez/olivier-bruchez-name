@@ -22,7 +22,8 @@ case class ComedyShow(
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
-    override val image: Option[String] = None
+    override val image: Option[String] = None,
+    override val images: Seq[ItemImage] = Seq()
 ) extends ListItem(
       date,
       HtmlContent.fromNonHtmlString(
@@ -83,7 +84,10 @@ object ComedyShows extends Fetchable {
     val comedyShowsNode = (rootNode \\ "comedyshows").head
     val introduction = Parsing.introductionsFromNode(comedyShowsNode).get
     val comedyShowsSeq = (comedyShowsNode \ "comedyshow").map(node =>
-      ComedyShow(node).get.copy(image = Parsing.imageFromNode(node, "comedyshows"))
+      ComedyShow(node).get.copy(
+        image = Parsing.imageFromNode(node, "comedyshows"),
+        images = Parsing.imagesFromNode(node, "comedyshows")
+      )
     )
 
     ComedyShows(introduction, comedyShowsSeq.withSlugs.withNextFlags)

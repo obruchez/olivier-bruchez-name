@@ -51,7 +51,8 @@ case class Book(
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
-    override val image: Option[String] = None
+    override val image: Option[String] = None,
+    override val images: Seq[ItemImage] = Seq()
 ) extends ListItem(date, HtmlContent.fromNonHtmlString(s"$author - $title"), itemSlug, itemUrl) {
   type T = Book
 
@@ -113,7 +114,10 @@ object Books extends Fetchable {
     val booksNode = (rootNode \\ "books").head
     val introduction = Parsing.introductionsFromNode(booksNode).get
     val booksSeq = (booksNode \\ "book").map(node =>
-      Book(node).get.copy(image = Parsing.imageFromNode(node, "books"))
+      Book(node).get.copy(
+        image = Parsing.imageFromNode(node, "books"),
+        images = Parsing.imagesFromNode(node, "books")
+      )
     )
 
     Books(introduction, booksSeq.withSlugs.withNextFlags)

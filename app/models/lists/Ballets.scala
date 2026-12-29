@@ -31,7 +31,8 @@ case class Ballet(
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
-    override val image: Option[String] = None
+    override val image: Option[String] = None,
+    override val images: Seq[ItemImage] = Seq()
 ) extends ListItem(
       date,
       HtmlContent.fromNonHtmlString(s"${Ballet.summary(company, pieces)} - $location"),
@@ -94,7 +95,10 @@ object Ballets extends Fetchable {
     val balletsNode = (rootNode \\ "ballets").head
     val introduction = Parsing.introductionsFromNode(balletsNode).get
     val balletsSeq = (balletsNode \ "ballet").map(node =>
-      Ballet(node).get.copy(image = Parsing.imageFromNode(node, "ballets"))
+      Ballet(node).get.copy(
+        image = Parsing.imageFromNode(node, "ballets"),
+        images = Parsing.imagesFromNode(node, "ballets")
+      )
     )
 
     Ballets(introduction, balletsSeq.withSlugs.withNextFlags)

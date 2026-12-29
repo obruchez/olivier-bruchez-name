@@ -52,7 +52,7 @@
     <script defer src="@util.Asset.url("js/analytics.js")" data-measurement-id="@id"></script>
   }
 </head>
-<body>
+<body data-viewer-close="@Ui("viewer.close")" data-viewer-previous="@Ui("viewer.previous")" data-viewer-next="@Ui("viewer.next")" data-viewer-label="@Ui("viewer.label")" data-viewer-credit="@Ui("viewer.credit", "%s")" data-viewer-source="@Ui("viewer.source")">
   <a class="visually-hidden-focusable skip-link" href="#content">@Ui("main.skip")</a>
 
   <header class="topbar d-lg-none">

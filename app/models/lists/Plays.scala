@@ -24,7 +24,8 @@ case class Play(
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
-    override val image: Option[String] = None
+    override val image: Option[String] = None,
+    override val images: Seq[ItemImage] = Seq()
 ) extends ListItem(date, HtmlContent.fromNonHtmlString(s"$name - $location"), itemSlug, itemUrl) {
   type T = Play
 
@@ -77,7 +78,10 @@ object Plays extends Fetchable {
     val playsNode = (rootNode \\ "plays").head
     val introduction = Parsing.introductionsFromNode(playsNode).get
     val playsSeq = (playsNode \\ "play").map(node =>
-      Play(node).get.copy(image = Parsing.imageFromNode(node, "plays"))
+      Play(node).get.copy(
+        image = Parsing.imageFromNode(node, "plays"),
+        images = Parsing.imagesFromNode(node, "plays")
+      )
     )
 
     Plays(introduction, playsSeq.withSlugs.withNextFlags)

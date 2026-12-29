@@ -39,7 +39,8 @@ case class Movie(
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
-    override val image: Option[String] = None
+    override val image: Option[String] = None,
+    override val images: Seq[ItemImage] = Seq()
 ) extends ListItem(
       date,
       HtmlContent.fromNonHtmlString(Seq(director, title).filter(_.nonEmpty).mkString(" - ")),
@@ -113,7 +114,10 @@ object Movies extends Fetchable {
     val moviesNode = (rootNode \\ "movies").head
     val introduction = Parsing.introductionsFromNode(moviesNode).get
     val moviesSeq = (moviesNode \\ "movie").map(node =>
-      Movie(node).get.copy(image = Parsing.imageFromNode(node, "movies"))
+      Movie(node).get.copy(
+        image = Parsing.imageFromNode(node, "movies"),
+        images = Parsing.imagesFromNode(node, "movies")
+      )
     )
 
     Movies(introduction, moviesSeq.withSlugs.withNextFlags)

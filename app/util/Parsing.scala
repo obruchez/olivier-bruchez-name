@@ -110,6 +110,24 @@ object Parsing {
       .map(file => java.text.Normalizer.normalize(file, java.text.Normalizer.Form.NFC))
       .map(file => s"$directory/$file")
 
+  /** Every image of the item, the cover first. */
+  def imagesFromNode(node: Node, directory: String): Seq[ItemImage] =
+    (node \ "image").flatMap { image =>
+      def attribute(name: String): Option[String] = Some((image \@ name).trim).filter(_.nonEmpty)
+
+      Some(image.text.trim)
+        .filter(_.nonEmpty)
+        .map(file => java.text.Normalizer.normalize(file, java.text.Normalizer.Form.NFC))
+        .map { file =>
+          ItemImage(
+            s"$directory/$file",
+            credit = attribute("credit"),
+            source = attribute("url")
+              .filter(url => url.startsWith("https://") || url.startsWith("http://"))
+          )
+        }
+    }
+
   /** Where the image comes from (e.g. the photo in its Flickr album), if stated. */
   def imageUrlFromNode(node: Node): Option[String] =
     (node \ "image").headOption

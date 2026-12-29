@@ -37,7 +37,8 @@ case class Opera(
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
-    override val image: Option[String] = None
+    override val image: Option[String] = None,
+    override val images: Seq[ItemImage] = Seq()
 ) extends ListItem(date, HtmlContent.fromNonHtmlString(s"$name - $location"), itemSlug, itemUrl) {
   type T = Opera
 
@@ -87,7 +88,10 @@ object Operas extends Fetchable {
     val operasNode = (rootNode \\ "operas").head
     val introduction = Parsing.introductionsFromNode(operasNode).get
     val operasSeq = (operasNode \ "opera").map(node =>
-      Opera(node).get.copy(image = Parsing.imageFromNode(node, "operas"))
+      Opera(node).get.copy(
+        image = Parsing.imageFromNode(node, "operas"),
+        images = Parsing.imagesFromNode(node, "operas")
+      )
     )
 
     Operas(introduction, operasSeq.withSlugs.withNextFlags)

@@ -382,7 +382,9 @@
       placeholder.setAttribute("aria-hidden", "true");
       placeholder.innerHTML =
         '<svg class="list-icon" viewBox="0 0 24 24"><use href="#list-icon"/></svg>';
-      image.replaceWith(placeholder);
+      // With the link that opens it in the viewer, when it has one
+      var link = image.parentNode;
+      (link && link.matches && link.matches("a.viewer-link") ? link : image).replaceWith(placeholder);
     }
 
     document.addEventListener(
@@ -482,6 +484,276 @@
     }
   }
 
+  // ---------- Image viewer ----------
+
+  // A click on a cover of a list, or on an image of a blog post, shows the image as large as the
+  // screen, above the page, with a cross to close it. An item that has several images, or a post,
+  // makes a series: arrows (and the arrow keys, and a swipe) go from one image to the next, and a
+  // strip of small images under the caption leads to each one.
+  // Without this script the links lead to the images themselves.
+  function setUpViewer() {
+    var labels = document.body.dataset;
+    if (!labels.viewerClose) return;
+
+    var IMAGE_ADDRESS = /\.(jpe?g|png|gif|webp)([?#].*)?$/i;
+    var overlay, picture, caption, counter, previous, next, close, strip;
+    var items = [];
+    var index = 0;
+    var opener = null;
+    var touchStart = null;
+
+    function icon(path) {
+      return '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="' + path + '"/></svg>';
+    }
+
+    function button(className, label, path) {
+      var element = document.createElement("button");
+      element.type = "button";
+      element.className = className;
+      element.setAttribute("aria-label", label);
+      element.innerHTML = icon(path);
+      return element;
+    }
+
+    function build() {
+      overlay = document.createElement("div");
+      overlay.className = "viewer";
+      overlay.setAttribute("role", "dialog");
+      overlay.setAttribute("aria-modal", "true");
+      overlay.setAttribute("aria-label", labels.viewerLabel);
+      overlay.hidden = true;
+
+      var bar = document.createElement("div");
+      bar.className = "viewer-bar";
+      counter = document.createElement("span");
+      counter.className = "viewer-counter";
+      counter.setAttribute("aria-live", "polite");
+      close = button("viewer-close", labels.viewerClose, "M3 3l10 10M13 3L3 13");
+      bar.appendChild(counter);
+      bar.appendChild(close);
+
+      var stage = document.createElement("div");
+      stage.className = "viewer-stage";
+      previous = button("viewer-previous", labels.viewerPrevious, "M10 2L4 8l6 6");
+      next = button("viewer-next", labels.viewerNext, "M6 2l6 6-6 6");
+      picture = document.createElement("img");
+      picture.className = "viewer-image";
+      picture.alt = "";
+      stage.appendChild(previous);
+      stage.appendChild(picture);
+      stage.appendChild(next);
+
+      caption = document.createElement("p");
+      caption.className = "viewer-caption";
+      strip = document.createElement("div");
+      strip.className = "viewer-strip";
+
+      overlay.appendChild(bar);
+      overlay.appendChild(stage);
+      overlay.appendChild(caption);
+      overlay.appendChild(strip);
+      document.body.appendChild(overlay);
+
+      close.addEventListener("click", shut);
+      previous.addEventListener("click", function () {
+        show(index - 1);
+      });
+      next.addEventListener("click", function () {
+        show(index + 1);
+      });
+      picture.addEventListener("click", function () {
+        if (items.length > 1) show(index + 1);
+      });
+      // A click beside the image closes the viewer
+      overlay.addEventListener("click", function (event) {
+        if (event.target === overlay || event.target === stage || event.target === bar) shut();
+      });
+      overlay.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") shut();
+        else if (event.key === "ArrowLeft") show(index - 1);
+        else if (event.key === "ArrowRight") show(index + 1);
+        else if (event.key === "Tab") keepFocus(event);
+        else return;
+        if (event.key !== "Tab") event.preventDefault();
+      });
+      overlay.addEventListener(
+        "touchstart",
+        function (event) {
+          touchStart = event.touches.length === 1 ? event.touches[0].clientX : null;
+        },
+        { passive: true }
+      );
+      overlay.addEventListener("touchend", function (event) {
+        if (touchStart === null) return;
+        var moved = event.changedTouches[0].clientX - touchStart;
+        touchStart = null;
+        if (Math.abs(moved) > 50) show(index + (moved < 0 ? 1 : -1));
+      });
+    }
+
+    // The Tab key stays within the viewer
+    function keepFocus(event) {
+      var stops = Array.prototype.filter.call(overlay.querySelectorAll("button, a[href]"), function (element) {
+        return !element.hidden && element.offsetParent !== null;
+      });
+      if (!stops.length) return;
+      var first = stops[0];
+      var last = stops[stops.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        last.focus();
+        event.preventDefault();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        first.focus();
+        event.preventDefault();
+      }
+    }
+
+    function show(position) {
+      if (!items.length) return;
+      index = (position + items.length) % items.length;
+      var item = items[index];
+      var several = items.length > 1;
+
+      picture.classList.add("viewer-loading");
+      picture.onload = function () {
+        picture.classList.remove("viewer-loading");
+      };
+      picture.src = item.src;
+      picture.alt = item.title || "";
+
+      counter.textContent = several ? index + 1 + " / " + items.length : "";
+      previous.hidden = next.hidden = !several;
+
+      caption.textContent = "";
+      var parts = [];
+      if (item.title) parts.push(document.createTextNode(item.title));
+      if (item.credit) parts.push(document.createTextNode(labels.viewerCredit.replace("%s", item.credit)));
+      if (item.source) {
+        var link = document.createElement("a");
+        link.href = item.source;
+        link.rel = "noopener";
+        link.textContent = item.sourceLabel || labels.viewerSource;
+        parts.push(link);
+      }
+      parts.forEach(function (part, position) {
+        if (position) caption.appendChild(document.createTextNode(" \u00b7 "));
+        caption.appendChild(part);
+      });
+
+      Array.prototype.forEach.call(strip.children, function (thumbnail, position) {
+        if (position === index) {
+          thumbnail.setAttribute("aria-current", "true");
+          if (thumbnail.scrollIntoView) thumbnail.scrollIntoView({ block: "nearest", inline: "center" });
+        } else thumbnail.removeAttribute("aria-current");
+      });
+
+      // The images next to this one are fetched ahead
+      if (several) {
+        [index + 1, index - 1].forEach(function (other) {
+          new Image().src = items[(other + items.length) % items.length].src;
+        });
+      }
+    }
+
+    function open(list, start, from) {
+      if (!overlay) build();
+      items = list;
+      opener = from;
+
+      strip.textContent = "";
+      strip.hidden = items.length < 2;
+      if (items.length > 1) {
+        items.forEach(function (item, position) {
+          var thumbnail = document.createElement("button");
+          thumbnail.type = "button";
+          thumbnail.className = "viewer-thumbnail";
+          thumbnail.setAttribute("aria-label", position + 1 + " / " + items.length);
+          var small = document.createElement("img");
+          small.src = item.thumbnail || item.src;
+          small.alt = "";
+          small.loading = "lazy";
+          thumbnail.appendChild(small);
+          thumbnail.addEventListener("click", function () {
+            show(position);
+          });
+          strip.appendChild(thumbnail);
+        });
+      }
+
+      overlay.hidden = false;
+      document.documentElement.classList.add("viewer-open");
+      show(start);
+      close.focus();
+    }
+
+    function shut() {
+      overlay.hidden = true;
+      document.documentElement.classList.remove("viewer-open");
+      picture.removeAttribute("src");
+      if (opener && opener.focus) opener.focus();
+      opener = null;
+    }
+
+    // The images of a blog post, in the order of the text: those that link to themselves, and those
+    // that link to nothing
+    function postImages(prose) {
+      return Array.prototype.filter.call(prose.querySelectorAll("img"), function (image) {
+        var link = image.closest("a");
+        return !link || IMAGE_ADDRESS.test(link.getAttribute("href") || "");
+      });
+    }
+
+    function address(image) {
+      var link = image.closest("a");
+      return (link ? link.href : image.currentSrc || image.src).replace(/#(left|right)$/, "");
+    }
+
+    document.addEventListener("click", function (event) {
+      if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      var target = event.target;
+      if (!target.closest) return;
+
+      var cover = target.closest("a.viewer-link");
+      if (cover) {
+        var list;
+        try {
+          list = JSON.parse(cover.dataset.viewer || "[]");
+        } catch (error) {
+          list = [];
+        }
+        if (!list.length) list = [{ src: cover.href }];
+        list.forEach(function (item) {
+          item.title = cover.dataset.viewerTitle || "";
+          item.sourceLabel = cover.dataset.viewerSource || "";
+          item.thumbnail = item.src.replace("/pictures/", "/covers/");
+        });
+        event.preventDefault();
+        open(list, 0, cover);
+        return;
+      }
+
+      var image = target.closest(".prose img");
+      var prose = image && image.closest(".prose");
+      if (!image || !prose || postImages(prose).indexOf(image) < 0) return;
+      var images = postImages(prose);
+      event.preventDefault();
+      open(
+        images.map(function (one) {
+          return { src: address(one), title: one.alt || "" };
+        }),
+        images.indexOf(image),
+        image.closest("a") || image
+      );
+    });
+
+    // The images of a post that link to nothing can be opened too: they say so
+    document.querySelectorAll(".post .prose").forEach(function (prose) {
+      postImages(prose).forEach(function (image) {
+        image.classList.add("viewer-image-link");
+      });
+    });
+  }
+
   // ---------- Language ----------
 
   // The link to the other language leads to the same place in the page (#2026, ?label=music)
@@ -496,6 +768,7 @@
   document.addEventListener("DOMContentLoaded", function () {
     setUpLanguageSwitch();
     replaceBrokenCovers();
+    setUpViewer();
     setUpComments();
     setUpPlaylists();
     setUpListFilter();

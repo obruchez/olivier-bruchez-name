@@ -21,7 +21,8 @@ case class Podcast(
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
-    override val image: Option[String] = None
+    override val image: Option[String] = None,
+    override val images: Seq[ItemImage] = Seq()
 ) extends ListItem(
       date,
       HtmlContent.fromNonHtmlString(s"$name - $episodeName"),
@@ -76,7 +77,10 @@ object Podcasts extends Fetchable {
     val podcastsNode = (rootNode \\ "podcasts").head
     val introduction = Parsing.introductionsFromNode(podcastsNode).get
     val podcastsSeq = (podcastsNode \\ "podcast").map(node =>
-      Podcast(node).get.copy(image = Parsing.imageFromNode(node, "podcasts"))
+      Podcast(node).get.copy(
+        image = Parsing.imageFromNode(node, "podcasts"),
+        images = Parsing.imagesFromNode(node, "podcasts")
+      )
     )
 
     Podcasts(introduction, podcastsSeq.withSlugs.withNextFlags)

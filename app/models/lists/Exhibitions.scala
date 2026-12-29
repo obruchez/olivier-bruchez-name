@@ -18,7 +18,8 @@ case class Exhibition(
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
-    override val image: Option[String] = None
+    override val image: Option[String] = None,
+    override val images: Seq[ItemImage] = Seq()
 ) extends ListItem(date, HtmlContent.fromNonHtmlString(s"$name - $museum"), itemSlug, itemUrl) {
   type T = Exhibition
 
@@ -66,7 +67,10 @@ object Exhibitions extends Fetchable {
     val exhibitionsNode = (rootNode \\ "exhibitions").head
     val introduction = Parsing.introductionsFromNode(exhibitionsNode).get
     val exhibitionsSeq = (exhibitionsNode \\ "exhibition").map(node =>
-      Exhibition(node).get.copy(image = Parsing.imageFromNode(node, "exhibitions"))
+      Exhibition(node).get.copy(
+        image = Parsing.imageFromNode(node, "exhibitions"),
+        images = Parsing.imagesFromNode(node, "exhibitions")
+      )
     )
 
     Exhibitions(introduction, exhibitionsSeq.withSlugs.withNextFlags)

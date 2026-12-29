@@ -19,7 +19,8 @@ case class Show(
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
-    override val image: Option[String] = None
+    override val image: Option[String] = None,
+    override val images: Seq[ItemImage] = Seq()
 ) extends ListItem(
       date,
       HtmlContent.fromNonHtmlString(
@@ -84,7 +85,10 @@ object Shows extends Fetchable {
     val showsNode = (rootNode \\ "shows").head
     val introduction = Parsing.introductionsFromNode(showsNode).get
     val showsSeq = (showsNode \\ "show").map(node =>
-      Show(node).get.copy(image = Parsing.imageFromNode(node, "shows"))
+      Show(node).get.copy(
+        image = Parsing.imageFromNode(node, "shows"),
+        images = Parsing.imagesFromNode(node, "shows")
+      )
     )
 
     Shows(introduction, showsSeq.withSlugs.withNextFlags)

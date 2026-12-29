@@ -18,6 +18,7 @@ case class Trip(
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
     override val image: Option[String] = None,
+    override val images: Seq[ItemImage] = Seq(),
     override val imageUrl: Option[String] = None
 ) extends ListItem(
       date = from,
@@ -80,6 +81,7 @@ object Trips extends Fetchable {
     val tripsSeq = (tripsNode \\ "trip").map(node =>
       Trip(node).get.copy(
         image = Parsing.imageFromNode(node, "trips"),
+        images = Parsing.imagesFromNode(node, "trips"),
         imageUrl = Parsing.imageUrlFromNode(node)
       )
     )

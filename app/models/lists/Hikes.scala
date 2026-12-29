@@ -16,6 +16,7 @@ case class Hike(
     override val itemUrl: Option[String] = None,
     override val next: Boolean = false,
     override val image: Option[String] = None,
+    override val images: Seq[ItemImage] = Seq(),
     override val imageUrl: Option[String] = None
 ) extends ListItem(date, HtmlContent.fromNonHtmlString(s"$place"), itemSlug, itemUrl) {
   type T = Hike
@@ -63,6 +64,7 @@ object Hikes extends Fetchable {
     val hikesSeq = (hikesNode \\ "hike").map(node =>
       Hike(node).get.copy(
         image = Parsing.imageFromNode(node, "hikes"),
+        images = Parsing.imagesFromNode(node, "hikes"),
         imageUrl = Parsing.imageUrlFromNode(node)
       )
     )
