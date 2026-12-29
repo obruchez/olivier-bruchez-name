@@ -47,8 +47,6 @@ object YearlyReview {
   private val AnimationGenre = "Animation"
   // A length, not a genre
   private val IgnoredGenres = Set("Short")
-  // "tt0211915" in the address of a movie at IMDb
-  private val ImdbId = """imdb\.com/title/(tt\d+)""".r
   private val LastParenthesis = """\(([^()]*)\)\s*$""".r
 
   def currentYear: Int = (new LocalDate).getYear
@@ -246,9 +244,6 @@ object YearlyReview {
   private def moviesSeenBefore(movies: Seq[Movie], allMovies: Seq[Movie])(implicit
       language: Language
   ): Option[String] = {
-    def id(movie: Movie): Option[String] =
-      movie.url.flatMap(url => ImdbId.findFirstMatchIn(url.toString)).map(_.group(1))
-
     // "Première Partie" in "Nos Meilleures Années (Première Partie)"
     def part(movie: Movie): Option[String] =
       LastParenthesis.findFirstMatchIn(movie.title).map(_.group(1).toLowerCase)
@@ -260,9 +255,9 @@ object YearlyReview {
     // The list is most recent first: what comes after a movie was seen before it
     val seenBefore = allMovies.tails.count {
       case movie +: older if movies.exists(_ eq movie) =>
-        id(movie).exists { mine =>
+        movie.imdbId.exists { mine =>
           older.exists(other =>
-            id(other).contains(mine) && other.date != movie.date && !otherPart(movie, other)
+            other.imdbId.contains(mine) && other.date != movie.date && !otherPart(movie, other)
           )
         }
       case _ => false

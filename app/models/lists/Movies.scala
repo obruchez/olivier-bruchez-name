@@ -53,12 +53,18 @@ case class Movie(
     */
   def onPlane: Boolean = theater.left.exists(_.toLowerCase.contains("flight"))
 
+  /** "tt0211915", from the address of the movie at IMDb. */
+  def imdbId: Option[String] =
+    url.flatMap(url => Movie.ImdbId.findFirstMatchIn(url.toString)).map(_.group(1))
+
   override def withNext(next: Boolean): Movie = copy(next = next)
   override def withSlug(slug: Option[String]): Movie = copy(itemSlug = slug)
   override def withUrl(url: Option[String]): Movie = copy(itemUrl = url)
 }
 
 object Movie {
+  private val ImdbId = """imdb\.com/title/(tt\d+)""".r
+
   def apply(rootNode: Node): Try[Movie] = Try {
     val theaterNode = rootNode \\ "theater"
 

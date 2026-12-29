@@ -1,7 +1,8 @@
 @import models.Cacheable
 @import util.Date._
 
-@(page: Page, cacheable: Cacheable, entries: Seq[(ListItem, Html)])(implicit language: Language)
+@* totalNote: something more about the whole list, shown after the number of entries *@
+@(page: Page, cacheable: Cacheable, entries: Seq[(ListItem, Html)], totalNote: Html = Html(""))(implicit language: Language)
 
 @group(title: String, slug: String, items: Seq[(ListItem, Html)], showCount: Boolean) = {
   @if(items.nonEmpty) {
@@ -26,7 +27,7 @@
         @if(entries.exists(_._2.body.contains("auto-translation"))) {
           <p class="auto-note">@Html(Ui("translation.note", autoMark().body.trim))</p>
         }
-        <p class="list-total"><span data-total>@pastItems.size</span> @Ui.count("list.entries", pastItems.size)@byYear.flatMap(_._1).lastOption.map { firstYear => @Ui("list.since") <span data-since>@firstYear</span>}.</p>
+        <p class="list-total"><span data-total>@pastItems.size</span> @Ui.count("list.entries", pastItems.size)@byYear.flatMap(_._1).lastOption.map { firstYear => @Ui("list.since") <span data-since>@firstYear</span>}.@totalNote</p>
       </div>
 
       <div class="list-tools">

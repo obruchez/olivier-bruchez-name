@@ -1,0 +1,39 @@
+@import models.lists.Movies
+@import util.Date._
+
+@(top250: CurrentTop250, movies: Movies)(implicit language: Language)
+
+@* How much of the IMDb top 250 as it is now I have seen: the number, a bar by part of the list, then
+   the movies that are left *@
+@if(top250.movies.nonEmpty) {
+  @defining((top250.movies.size, top250.notSeen(movies))) { case (total, left) =>
+    <figure class="stat" id="imdb-top-250">
+      <figcaption><a href="#imdb-top-250">@Ui("stats.top250")</a></figcaption>
+      <p class="stat-figure"><strong>@{total - left.size}</strong> <span>@Ui.count("stats.top250.seen", total - left.size, total, math.round(100.0 * (total - left.size) / total))</span></p>
+      <ol class="ranking ranking-fractions">
+        @top250.bands(movies).map { band =>
+          <li>
+            <span class="ranking-label">@Ui("stats.top250.band", band.from, band.to)</span>
+            <span class="ranking-bar"><span style="width: @{100.0 * band.seen / band.size}%"></span></span>
+            <span class="ranking-value">@band.seen/@band.size</span>
+          </li>
+        }
+      </ol>
+      <p class="stat-note">
+        @top250.date.map { date =>
+          @defining(Ui("stats.top250.date", date.intervalString(date))) { text =>
+            @top250.url match {
+              case Some(url) => { <a href="@url">@text</a>. }
+              case None => { @text. }
+            }
+          }
+        }
+        @if(left.isEmpty) {
+          @Ui("stats.top250.left.none")
+        } else {
+          @Ui.count("stats.top250.left", left.size, left.map(movie => s"${movie.title} (${movie.rank})").mkString(", "))
+        }
+      </p>
+    </figure>
+  }
+}

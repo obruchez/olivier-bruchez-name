@@ -191,7 +191,10 @@ class Application @Inject() (implicit
   }
 
   def movies = Action.async { implicit request =>
-    Cache.get(Movies).map(movies => Ok(views.html.movies(movies)))
+    for {
+      movies <- Cache.get(Movies)
+      top250 <- Cache.get(CurrentTop250)
+    } yield Ok(views.html.movies(movies, top250))
   }
 
   def operas = Action.async { implicit request =>
@@ -225,6 +228,7 @@ class Application @Inject() (implicit
       operas <- Cache.get(Operas)
       plays <- Cache.get(Plays)
       podcasts <- Cache.get(Podcasts)
+      top250 <- Cache.get(CurrentTop250)
       statistics = Statistics(
         ballets,
         books,
@@ -234,7 +238,8 @@ class Application @Inject() (implicit
         movies,
         operas,
         plays,
-        podcasts
+        podcasts,
+        top250
       )
     } yield Ok(views.html.statistics(statistics))
   }

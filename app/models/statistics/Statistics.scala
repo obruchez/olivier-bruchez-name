@@ -1,6 +1,6 @@
 package models.statistics
 
-import models.ListItem
+import models.{CurrentTop250, ListItem}
 import models.lists._
 import org.joda.time.{DateTimeFieldType, Partial}
 import util.Date._
@@ -23,7 +23,8 @@ case class Statistics(
     movies: Movies,
     operas: Operas,
     plays: Plays,
-    podcasts: Podcasts
+    podcasts: Podcasts,
+    top250: CurrentTop250
 ) {
   def mostSeenBalletCompanies: Seq[(Int, String)] = {
     val companies = ballets.listItems.flatMap(_.company)

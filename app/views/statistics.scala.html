@@ -108,6 +108,7 @@
 
   @section("movies", Sitemap.movies.title) {
     <div class="stat-grid">
+      @top250(statistics.top250, statistics.movies)
       @rank(statistics.mostSeenMovies, "stats.rank.movies", 2)
       @rank(statistics.mostSeenMovieDirectors, "stats.rank.moviedirectors", 4)
       @ratingsDistribution(statistics.movieRatingsDistribution, Sitemap.movies)

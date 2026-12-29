@@ -1,6 +1,6 @@
 @import models.lists.{Movie, Movies}
 
-@(movies: Movies)(implicit language: Language)
+@(movies: Movies, currentTop250: CurrentTop250)(implicit language: Language)
 
 @* The name of a language, in the language of the page: "French", "français" *@
 @languageName(locale: java.util.Locale) = @{ locale.getDisplayName(language.locale) }
@@ -38,4 +38,13 @@
   }
 }
 
-@list(Sitemap.movies, movies, movies.listItems.map(movie => movie -> item(movie)))
+@* How many movies of the IMDb top 250 as it is now are in the list; the statistics say which ones are not *@
+@top250Seen = {
+  @if(currentTop250.movies.nonEmpty) {
+    @defining(currentTop250.seen(movies)) { seen =>
+      &ensp;<a class="total-pill" href="@Sitemap.statistics.url#imdb-top-250" title="@Ui("movies.top250.current.hint", seen, currentTop250.movies.size)">@Ui("movies.top250.current") · <b>@seen</b> / @currentTop250.movies.size</a>
+    }
+  }
+}
+
+@list(Sitemap.movies, movies, movies.listItems.map(movie => movie -> item(movie)), top250Seen)

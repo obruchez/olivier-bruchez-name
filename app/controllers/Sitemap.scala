@@ -170,9 +170,9 @@ object Sitemap {
       page.path.startsWith(section.path + "/") ||
       section.children.exists(inSection(_, page))
 
-  // The numbers of the yearly reviews belong to no page of their own
+  // The numbers of the yearly reviews and the current IMDb top 250 belong to no page of their own
   def fetchables: Seq[Fetchable] =
-    (allPages.flatMap(_.fetchables) :+ Years :+ Vocabulary).distinct
+    (allPages.flatMap(_.fetchables) :+ Years :+ Vocabulary :+ CurrentTop250).distinct
 
   def allPages: Seq[Page] = {
     def currentAndChildren(page: Page): Seq[Page] =

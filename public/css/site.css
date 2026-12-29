@@ -482,6 +482,28 @@ blockquote {
   color: var(--muted);
 }
 
+/* One more number about the whole list, after the number of entries: "IMDb top 250 · 240 / 250" */
+.total-pill {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.total-pill b {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.total-pill:hover {
+  border-color: var(--accent);
+  color: var(--muted);
+}
+
 .site-footer {
   display: flex;
   flex-wrap: wrap;
@@ -2014,6 +2036,30 @@ a.rating-note:hover {
   text-align: right;
   font-variant-numeric: tabular-nums;
   color: var(--muted);
+}
+
+/* Values like "39/40" need more room than a count, and their labels less */
+.ranking-fractions li {
+  grid-template-columns: minmax(0, 32%) minmax(0, 1fr) 3.2rem;
+}
+
+/* The one number a tile is about, with what it counts next to it */
+.stat-figure {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin: 0 0 0.6rem;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.stat-figure strong {
+  font-family: var(--serif);
+  font-size: 2.4rem;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--accent);
 }
 
 .stat-data {
