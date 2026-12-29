@@ -14135,7 +14135,7 @@
   <movie>
     <date>2004-03-31</date>
     <director>Enki Bilal</director>
-    <title>Immortel</title>
+    <title>Immortel (ad vitam)</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0314063/</url>
     <genre>Drama</genre>
@@ -14314,7 +14314,7 @@
   <movie>
     <date>2003-12-11</date>
     <director>Marco Tullio Giordana</director>
-    <title>Nos Meilleures Années (Deuxième Partie)</title>
+    <title>Nos meilleures années (deuxième partie)</title>
     <url>https://www.imdb.com/title/tt0346336/</url>
     <genre>Drama</genre>
     <genre>Romance</genre>
@@ -14344,7 +14344,7 @@
   <movie>
     <date>2003-12-03</date>
     <director>Marco Tullio Giordana</director>
-    <title>Nos Meilleures Années (Première Partie)</title>
+    <title>Nos meilleures années (première partie)</title>
     <url>https://www.imdb.com/title/tt0346336/</url>
     <genre>Drama</genre>
     <genre>Romance</genre>
@@ -14476,7 +14476,8 @@
   <movie>
     <date>2003-08-22</date>
     <director>Jonathan Mostow</director>
-    <title>Terminator 3</title>
+    <title>Terminator 3: Rise of the Machines</title>
+    <title language="fr">Terminator 3 : Le Soulèvement des machines</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0181852/</url>
     <genre>Action</genre>
@@ -14882,7 +14883,7 @@
   <movie>
     <date>2002-11-06</date>
     <director>Rob Cohen</director>
-    <title>XXX - Triple X</title>
+    <title>xXx</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0295701/</url>
     <genre>Action</genre>
@@ -14972,7 +14973,7 @@
   <movie>
     <date>2002-07-10</date>
     <director>Barry Sonnenfeld</director>
-    <title>Men In Black 2</title>
+    <title>Men in Black II</title>
     <url>https://www.imdb.com/title/tt0120912/</url>
     <genre>Action</genre>
     <genre>Adventure</genre>
@@ -15001,7 +15002,7 @@
   <movie>
     <date>2002-06-19</date>
     <director>Guillermo del Toro</director>
-    <title>Blade 2</title>
+    <title>Blade II</title>
     <url>https://www.imdb.com/title/tt0187738/</url>
     <genre>Action</genre>
     <genre>Horror</genre>
@@ -15098,7 +15099,7 @@
   <movie>
     <date>2002-04-10</date>
     <director>Pete Docter, David Silverman &amp; Lee Unkrich</director>
-    <title>Monsters &amp; Co.</title>
+    <title>Monsters, Inc.</title>
     <url>https://www.imdb.com/title/tt0198781/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
@@ -15305,7 +15306,7 @@
   <movie>
     <date>2001-10-23</date>
     <director>Baz Luhrmann</director>
-    <title>Le Moulin Rouge</title>
+    <title>Moulin Rouge!</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0203009/</url>
     <genre>Drama</genre>
@@ -15403,7 +15404,8 @@
   <movie>
     <date>2001-08-11</date>
     <director>Hironobu Sakaguchi &amp; Motonori Sakakibara</director>
-    <title>Final Fantasy</title>
+    <title>Final Fantasy: The Spirits Within</title>
+    <title language="fr">Final Fantasy : Les Créatures de l'esprit</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0173840/</url>
     <genre>Action</genre>
@@ -15817,7 +15819,7 @@
     <date>2000-10-19</date>
     <theater home="true"/>
     <director>Larry Shaw</director>
-    <title>Victim of the Haunt</title>
+    <title>The Uninvited</title>
     <url>https://www.imdb.com/title/tt0141937/</url>
     <genre>Drama</genre>
     <genre>Horror</genre>
@@ -16072,7 +16074,7 @@
   <movie>
     <date>2000-01-19</date>
     <director>Trey Parker</director>
-    <title>South Park</title>
+    <title>South Park: Bigger, Longer &amp; Uncut</title>
     <url>https://www.imdb.com/title/tt0158983/</url>
     <genre>Animation</genre>
     <genre>Comedy</genre>
@@ -16571,7 +16573,8 @@
   <movie>
     <date>1998-10-21</date>
     <director>Martin Campbell</director>
-    <title>Zorro</title>
+    <title>The Mask of Zorro</title>
+    <title language="fr">Le Masque de Zorro</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0120746/</url>
     <genre>Action</genre>
@@ -16582,7 +16585,8 @@
   <movie>
     <date>1998-10-15</date>
     <director>Rob Bowman</director>
-    <title>X-Files</title>
+    <title>The X Files</title>
+    <title language="fr">The X-Files, le film</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0120902/</url>
     <genre>Adventure</genre>
@@ -16776,7 +16780,8 @@
   <movie>
     <date>1997-11-06</date>
     <director>Steven Spielberg</director>
-    <title>Lost World</title>
+    <title>The Lost World: Jurassic Park</title>
+    <title language="fr">Le Monde perdu : Jurassic Park</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0119567/</url>
     <genre>Action</genre>
@@ -16819,7 +16824,8 @@
   <movie>
     <date>1997-07-26</date>
     <director>Jan de Bont</director>
-    <title>Speed 2</title>
+    <title>Speed 2: Cruise Control</title>
+    <title language="fr">Speed 2 : Cap sur le danger</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0120179/</url>
     <genre>Action</genre>
