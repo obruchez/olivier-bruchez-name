@@ -141,14 +141,14 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Ryûsuke Hamaguchi</director>
-    <title>Drive My Car</title>
-    <title language="ja">Doraibu mai kâ</title>
+    <title>Doraibu mai kâ</title>
+    <title language="en">Drive My Car</title>
     <url>https://www.imdb.com/title/tt14039582/</url>
     <genre>Drama</genre>
     <rating>5.0</rating>
     <comments lang="en">A very contemplative film. I'd planned to watch it during my stay at the chalet in October, but I didn't have time, since I had to come back down early because of the snow. This mix of theater, road trip, family drama and different languages is both disorienting and very rich.</comments>
     <comments lang="fr" translation="auto" of="82ce6fcc2571">Un film très contemplatif. J'avais prévu de le regarder pendant mon séjour au chalet en octobre, mais je n'ai pas eu le temps, car j'ai dû redescendre plus tôt à cause de la neige. Ce mélange de théâtre, de road trip, de drame familial et de langues différentes est à la fois déroutant et très riche.</comments>
-    <image>Drive My Car.jpg</image>
+    <image>Doraibu mai kâ.jpg</image>
   </movie>
   <movie>
     <date>2026-11-13</date>
@@ -205,29 +205,29 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Alain Resnais</director>
-    <title>Hiroshima, mon amour</title>
+    <title>Hiroshima mon amour</title>
     <url>https://www.imdb.com/title/tt0052893/</url>
     <genre>Drama</genre>
     <genre>Romance</genre>
     <rating>4.5</rating>
     <comments lang="fr">Mon second film de Resnais en quelques jours. Toujours aussi peu facile à regarder (surtout le premier quart d'heure, avec ses images très dures, car réelles), mais tout de même plus lisible. Raconter, c'est commencer à oublier. Deux lieux. Deux drames. Très différents, normalement incomparables.</comments>
     <comments lang="en" translation="auto" of="1d6071a17098">My second Resnais movie in a few days. Still not easy to watch (especially the first fifteen minutes, with very hard images, because they are real), but easier to follow all the same. To tell is to begin to forget. Two places. Two tragedies. Very different, normally impossible to compare.</comments>
-    <image>Hiroshima, mon amour.jpg</image>
+    <image>Hiroshima mon amour.jpg</image>
   </movie>
   <movie>
     <date>2026-10-20</date>
     <theater home="true"/>
     <with>alone</with>
     <director>Apichatpong Weerasethakul</director>
-    <title>Uncle Boonmee Who Can Recall His Past Lives</title>
-    <title language="th">Loong Boonmee Raleuk Chaat</title>
+    <title>Loong Boonmee raleuk chat</title>
+    <title language="en">Uncle Boonmee Who Can Recall His Past Lives</title>
     <url>https://www.imdb.com/title/tt1588895/</url>
     <genre>Drama</genre>
     <genre>Fantasy</genre>
     <rating>4.25</rating>
     <comments lang="en">A very contemplative movie. Some beautiful shots. I didn't really connect with the themes of ghosts, lost loved ones coming back, and reincarnation.</comments>
     <comments lang="fr" translation="auto" of="e0f4fae46a97">Un film très contemplatif. Quelques beaux plans. Je n'ai pas vraiment accroché aux thèmes des fantômes, des proches disparus qui reviennent et de la réincarnation.</comments>
-    <image>Uncle Boonmee Who Can Recall His Past Lives.jpg</image>
+    <image>Loong Boonmee raleuk chat.jpg</image>
   </movie>
   <movie>
     <date>2026-10-19</date>
@@ -1252,8 +1252,8 @@
     <with>wife</with>
     <with>son</with>
     <director>Luc Besson</director>
-    <title>Arthur and the Invisibles</title>
-    <title language="fr">Arthur et les Minimoys</title>
+    <title>Arthur et les Minimoys</title>
+    <title language="en">Arthur and the Invisibles</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0344854/</url>
     <genre>Adventure</genre>
@@ -1262,7 +1262,7 @@
     <rating>3.5</rating>
     <comments lang="fr">Regardé avec mon fils de 7 ans, qui a demandé à voir ce film à cause de la très bonne attraction Arthur à Europa-Park. Le film, quant à lui, n'est pas très bon.</comments>
     <comments lang="en" translation="auto" of="1ea8a7d0130a">Watched with my 7-year-old son, who asked to see this movie because of the very good Arthur ride at Europa-Park. The movie itself is not very good.</comments>
-    <image>Arthur and the Invisibles.jpg</image>
+    <image>Arthur et les Minimoys.jpg</image>
   </movie>
   <movie>
     <date>2025-09-30</date>
@@ -2116,7 +2116,8 @@
     <with>son</with>
     <with>friends</with>
     <director>Gints Zilbalodis</director>
-    <title>Flow</title>
+    <title>Straume</title>
+    <title language="en">Flow</title>
     <url>https://www.imdb.com/title/tt4772188/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
@@ -2124,7 +2125,7 @@
     <rating>5.0</rating>
     <comments lang="en">We saw this film with our 6-year-old son, along with friends and their children. This was a very contemplative experience (no dialogue). This confirms yet again that I like post-apocalyptic movies (<i>28 Days Later</i>, <i>The Road</i>, <i>A Quiet Place</i>, the Times Square sequence in <i>Vanilla Sky</i>, etc.). There were several moments left open for interpretation, like the "rapture" scene or the ending with the whale (including the post-credits scene). Both of those moments have an obvious sad interpretation. Other moments were more heart-warming or even funny.</comments>
     <comments lang="fr" translation="auto" of="26d653f9f47d">Nous avons vu ce film avec notre fils de 6 ans, ainsi qu'avec des amis et leurs enfants. C'était une expérience très contemplative (pas de dialogues). Cela confirme une fois de plus que j'aime les films post-apocalyptiques (<i>28 Days Later</i>, <i>The Road</i>, <i>A Quiet Place</i>, la séquence de Times Square dans <i>Vanilla Sky</i>, etc.). Il y avait plusieurs moments ouverts à l'interprétation, comme la scène du "ravissement" ou la fin avec la baleine (y compris la scène post-générique). Ces deux moments ont une interprétation triste évidente. D'autres moments étaient plus réconfortants ou même drôles.</comments>
-    <image>Flow.jpg</image>
+    <image>Straume.jpg</image>
   </movie>
   <movie>
     <date>2024-12-29</date>
@@ -2132,7 +2133,7 @@
     <with>wife</with>
     <with>son</with>
     <director>Wolfgang Petersen</director>
-    <title>The NeverEnding Story</title>
+    <title>The Neverending Story</title>
     <title language="fr">L'histoire sans fin</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0088323/</url>
@@ -2142,7 +2143,7 @@
     <rating>3.5</rating>
     <comments lang="fr">Vu avec notre fils de 6 ans. Il a aimé, mais ça n'est vraiment pas bon. Ça a mal vieilli et, à la base, ça ne volait déjà pas très haut. On peut pardonner la qualité des effets spéciaux, bien entendu, mais ça manque d'humour, de "magie" et les enfants ne jouent pas très bien.</comments>
     <comments lang="en" translation="auto" of="bacbfebc743b">Watched with our 6-year-old son. He liked it, but it's really not good. It has aged badly and it wasn't very good to begin with. The quality of the special effects can be forgiven, of course, but it lacks humor and "magic", and the children don't act very well.</comments>
-    <image>The NeverEnding Story.jpg</image>
+    <image>The Neverending Story.jpg</image>
   </movie>
   <movie>
     <date>2024-12-27</date>
@@ -2665,7 +2666,8 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Takashi Yamazaki</director>
-    <title>Godzilla Minus One</title>
+    <title>Gojira Mainasu Wan</title>
+    <title language="en">Godzilla Minus One</title>
     <url>https://www.imdb.com/title/tt23289160/</url>
     <genre>Action</genre>
     <genre>Adventure</genre>
@@ -2674,7 +2676,7 @@
     <rating>4.75</rating>
     <comments lang="en">Surprisingly deeper and way more moving than expected.</comments>
     <comments lang="fr" translation="auto" of="0683fd960dc7">Étonnamment plus profond et bien plus émouvant que prévu.</comments>
-    <image>Godzilla Minus One.jpg</image>
+    <image>Gojira Mainasu Wan.jpg</image>
   </movie>
   <movie>
     <date>2023-12-22</date>
@@ -3048,7 +3050,6 @@
     <with>son</with>
     <director>Aliona Baranova</director>
     <title>Lístek</title>
-    <title language="en">Lístek</title>
     <url>https://www.imdb.com/title/tt13418640/</url>
     <genre>Animation</genre>
     <genre>Short</genre>
@@ -3198,7 +3199,8 @@
     <with>wife</with>
     <with>son</with>
     <director>Natalia Chernysheva</director>
-    <title>Snežinka</title>
+    <title>Snowflake</title>
+    <title language="ru">Snežinka</title>
     <url>https://www.imdb.com/title/tt3327954/</url>
     <genre>Animation</genre>
     <genre>Fantasy</genre>
@@ -3206,7 +3208,7 @@
     <rating>4.5</rating>
     <comments lang="fr">La Petite Lanterne : séance planète</comments>
     <comments lang="en" translation="auto" of="263542f7456f">La Petite Lanterne: planet session</comments>
-    <image>Snežinka.jpg</image>
+    <image>Snowflake.jpg</image>
   </movie>
   <movie>
     <date>2023-03-18</date>
@@ -3399,14 +3401,15 @@
     <with>wife</with>
     <with>son</with>
     <director>Auguste Lumière &amp; Louis Lumière</director>
-    <title>Les Acrobates</title>
+    <title>Les Krémos : Sauts perilleux</title>
+    <title language="fr">Les acrobates</title>
     <url>https://www.imdb.com/title/tt1188711/</url>
     <genre>Documentary</genre>
     <genre>Short</genre>
     <rating>4.0</rating>
     <comments lang="fr">La Petite Lanterne : séance histoire</comments>
     <comments lang="en" translation="auto" of="d46c6bc8f17f">La Petite Lanterne: story session</comments>
-    <image>Les Acrobates.jpg</image>
+    <image>Les Krémos - Sauts perilleux.jpg</image>
   </movie>
   <movie>
     <date>2023-01-12</date>
@@ -3686,14 +3689,15 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Percy Adlon</director>
-    <title>Bagdad Café</title>
+    <title>Out of Rosenheim</title>
+    <title language="fr">Bagdad Café</title>
     <url>https://www.imdb.com/title/tt0095801/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <rating>4.5</rating>
     <comments lang="en">I first saw this movie around 1995. The only thing I remembered was the song "Calling You". I'm a Prince fan, so I know it's sung by Jevetta Steele, who worked with Prince between 1989 and 1994 (often as part of The Steeles). The movie itself kind of disappointed me. I liked the overall tone and cinematography, but the comedic/light elements were a bit off-putting.</comments>
     <comments lang="fr" translation="auto" of="dd414e3f03e3">J'ai vu ce film pour la première fois vers 1995. La seule chose dont je me souvenais, c'était la chanson "Calling You". Je suis fan de Prince, donc je sais qu'elle est chantée par Jevetta Steele, qui a travaillé avec Prince entre 1989 et 1994 (souvent au sein de The Steeles). Le film lui-même m'a un peu déçu. J'ai aimé le ton général et la photographie, mais les éléments comiques/légers m'ont un peu rebuté.</comments>
-    <image>Bagdad Café.jpg</image>
+    <image>Out of Rosenheim.jpg</image>
   </movie>
   <movie>
     <date>2022-10-15</date>
@@ -3948,8 +3952,8 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Satoshi Kon</director>
-    <title>Millennium Actress</title>
-    <title language="ja">Sennen joyû</title>
+    <title>Sennen joyû</title>
+    <title language="en">Millennium Actress</title>
     <url>https://www.imdb.com/title/tt0291350/</url>
     <genre>Animation</genre>
     <genre>Drama</genre>
@@ -3957,7 +3961,7 @@
     <rating>4.75</rating>
     <comments lang="en">A movie I watched thanks to the Very Bad Wizards podcast. I was familiar with <i>Paprika</i>, which I haven't watched yet, but had never heard of <i>Millennium Actress</i>. I liked the dream-like quality of most of the movie, as well as the existentialist themes (i.e. the almost too simplistic "it's not the destination, it's the journey" message).</comments>
     <comments lang="fr" translation="auto" of="26a020eabd3b">Un film que j'ai regardé grâce au podcast Very Bad Wizards. Je connaissais <i>Paprika</i>, que je n'ai pas encore regardé, mais je n'avais jamais entendu parler de <i>Millennium Actress</i>. J'ai aimé le côté onirique de la plus grande partie du film, ainsi que les thèmes existentialistes (c'est-à-dire le message presque trop simpliste "ce n'est pas la destination qui compte, c'est le voyage").</comments>
-    <image>Millennium Actress.jpg</image>
+    <image>Sennen joyû.jpg</image>
   </movie>
   <movie>
     <date>2022-04-21</date>
@@ -4392,14 +4396,14 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Agnès Varda &amp; JR</director>
-    <title>Visages, villages</title>
+    <title>Visages villages</title>
     <url>https://www.imdb.com/title/tt5598102/</url>
     <genre>Adventure</genre>
     <genre>Documentary</genre>
     <rating>4.5</rating>
     <comments lang="fr">"- Est-ce qu'il y a un but ou c'est, heu... - Le but, c'est le pouvoir de l'imagination." Un film plein de poésie, qui questionne le rôle de l'art, en particulier dans le "grand public".</comments>
     <comments lang="en" translation="auto" of="bc44825fbb40">"- Est-ce qu'il y a un but ou c'est, heu... - Le but, c'est le pouvoir de l'imagination." A movie full of poetry, which questions the role of art, in particular among the "general public".</comments>
-    <image>Visages, villages.jpg</image>
+    <image>Visages villages.jpg</image>
   </movie>
   <movie>
     <date>2021-10-19</date>
@@ -4524,7 +4528,8 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Akira Kurosawa</director>
-    <title>Yojimbo</title>
+    <title>Yôjinbô</title>
+    <title language="en">Yojimbo</title>
     <url>https://www.imdb.com/title/tt0055630/</url>
     <genre>Action</genre>
     <genre>Drama</genre>
@@ -4533,7 +4538,7 @@
     <rating>4.75</rating>
     <comments lang="en">My sixth Kurosawa movie. Simple, fun, at times comical.</comments>
     <comments lang="fr" translation="auto" of="e7244e30b990">Mon sixième film de Kurosawa. Simple, amusant, parfois comique.</comments>
-    <image>Yojimbo.jpg</image>
+    <image>Yôjinbô.jpg</image>
   </movie>
   <movie>
     <date>2021-06-08</date>
@@ -4722,7 +4727,8 @@
     <theater home="true"/>
     <with>wife</with>
     <director>Kar-Wai Wong</director>
-    <title>In the Mood for Love</title>
+    <title>Fa yeung nin wah</title>
+    <title language="en">In the Mood for Love</title>
     <url>https://www.imdb.com/title/tt0118694/</url>
     <genre>Drama</genre>
     <genre>Romance</genre>
@@ -4730,7 +4736,7 @@
     <rating>5.0</rating>
     <comments lang="en">I was a bit tired when watching this film, but, still, I was really impressed by the cinematography. It's really a visually beautiful movie. A lot of scenes are like paintings. I should watch it again someday.</comments>
     <comments lang="fr" translation="auto" of="6e66d357d362">J'étais un peu fatigué en regardant ce film, mais j'ai quand même été vraiment impressionné par la photographie. C'est vraiment un film visuellement magnifique. Beaucoup de scènes sont comme des tableaux. Je devrais le revoir un jour.</comments>
-    <image>In the Mood for Love.jpg</image>
+    <image>Fa yeung nin wah.jpg</image>
   </movie>
   <movie>
     <date>2021-04-02</date>
@@ -5174,7 +5180,7 @@
     <theater home="true"/>
     <with>wife</with>
     <director>Vince Gilligan</director>
-    <title>El Camino: A Breaking Bad Movie</title>
+    <title>El Camino</title>
     <url>https://www.imdb.com/title/tt9243946/</url>
     <genre>Crime</genre>
     <genre>Drama</genre>
@@ -5182,7 +5188,7 @@
     <rating>4.0</rating>
     <comments lang="en">It wasn't a bad movie, but I don't see the point of it either. It was like seing two weaker episodes of the show.</comments>
     <comments lang="fr" translation="auto" of="db9d611f0d57">Ce n'était pas un mauvais film, mais je n'en vois pas non plus l'intérêt. C'était comme voir deux épisodes plus faibles de la série.</comments>
-    <image>El Camino - A Breaking Bad Movie.jpg</image>
+    <image>El Camino.jpg</image>
   </movie>
   <movie>
     <date>2020-06-27</date>
@@ -5234,23 +5240,23 @@
     <theater home="true"/>
     <with>wife</with>
     <director>Naoko Yamada</director>
-    <title>A Silent Voice</title>
-    <title language="ja">Koe no katachi</title>
+    <title>Koe no katachi</title>
+    <title language="en">A Silent Voice</title>
     <url>https://www.imdb.com/title/tt5323662/</url>
     <genre>Animation</genre>
     <genre>Drama</genre>
     <rating>4.75</rating>
     <comments lang="en">I expected a teenage romance movie. We got a movie about bullying, depression, and suicide, among other themes. Pretty good.</comments>
     <comments lang="fr" translation="auto" of="a7aebc8974eb">Je m'attendais à un film de romance adolescente. Nous avons eu un film sur le harcèlement, la dépression et le suicide, entre autres thèmes. Plutôt bon.</comments>
-    <image>A Silent Voice.jpg</image>
+    <image>Koe no katachi.jpg</image>
   </movie>
   <movie>
     <date>2020-05-19</date>
     <theater home="true"/>
     <with>alone</with>
     <director>Ingmar Bergman</director>
-    <title>Wild Strawberries</title>
-    <title language="sv">Smultronstället</title>
+    <title>Smultronstället</title>
+    <title language="en">Wild Strawberries</title>
     <url>https://www.imdb.com/title/tt0050986/</url>
     <genre>Drama</genre>
     <genre>Romance</genre>
@@ -5258,7 +5264,7 @@
     <rating>5.0</rating>
     <comments lang="en">I really like movies with dream sequences. This is probably a more relatable movie than <i>The Seventh Seal</i>, but so far I think I can say I'm a fan of Bergman.</comments>
     <comments lang="fr" translation="auto" of="1557793ed306">J'aime beaucoup les films avec des séquences de rêve. C'est probablement un film dans lequel on se reconnaît plus facilement que dans <i>The Seventh Seal</i>, mais pour l'instant je crois pouvoir dire que je suis fan de Bergman.</comments>
-    <image>Wild Strawberries.jpg</image>
+    <image>Smultronstället.jpg</image>
   </movie>
   <movie>
     <date>2020-04-29</date>
@@ -5322,8 +5328,8 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Ingmar Bergman</director>
-    <title>The Seventh Seal</title>
-    <title language="sv">Det sjunde inseglet</title>
+    <title>Det sjunde inseglet</title>
+    <title language="en">The Seventh Seal</title>
     <url>https://www.imdb.com/title/tt0050976/</url>
     <genre>Drama</genre>
     <genre>Fantasy</genre>
@@ -5331,22 +5337,22 @@
     <rating>5.0</rating>
     <comments lang="en">My first Ingmar Bergman movie. A true classic. I sadly learned that Max von Sydow died a few weeks ago at the age of 90. He was a fantastic actor, obviously.</comments>
     <comments lang="fr" translation="auto" of="eb941595c14a">Mon premier film d'Ingmar Bergman. Un vrai classique. J'ai appris avec tristesse que Max von Sydow est mort il y a quelques semaines à l'âge de 90 ans. C'était un acteur fantastique, évidemment.</comments>
-    <image>The Seventh Seal.jpg</image>
+    <image>Det sjunde inseglet.jpg</image>
   </movie>
   <movie>
     <date>2020-03-17</date>
     <theater home="true"/>
     <with>alone</with>
     <director>Yasujirô Ozu</director>
-    <title>Tokyo Story</title>
-    <title language="ja">Tôkyô monogatari</title>
+    <title>Tôkyô monogatari</title>
+    <title language="en">Tokyo Story</title>
     <url>https://www.imdb.com/title/tt0046438/</url>
     <genre>Drama</genre>
     <top250 url="https://web.archive.org/web/20200401104336/https://www.imdb.com/chart/top">179</top250>
     <rating>4.75</rating>
     <comments lang="en">Appreciate your parents while they are still alive, etc. A simple and moving story.</comments>
     <comments lang="fr" translation="auto" of="3fa06c3a06f5">Profitez de vos parents tant qu'ils sont encore en vie, etc. Une histoire simple et émouvante.</comments>
-    <image>Tokyo Story.jpg</image>
+    <image>Tôkyô monogatari.jpg</image>
   </movie>
   <movie>
     <date>2020-03-15</date>
@@ -5414,7 +5420,7 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Akira Kurosawa</director>
-    <title>Rashomon</title>
+    <title>Rashômon</title>
     <title language="ja">Rashômon</title>
     <url>https://www.imdb.com/title/tt0042876/</url>
     <genre>Crime</genre>
@@ -5424,7 +5430,7 @@
     <rating>4.75</rating>
     <comments lang="en">A film about truth, honor, the nature of human psychology, morality, and probably a lot of other things I've missed.</comments>
     <comments lang="fr" translation="auto" of="687d500fabf1">Un film sur la vérité, l'honneur, la nature de la psychologie humaine, la morale, et probablement beaucoup d'autres choses qui m'ont échappé.</comments>
-    <image>Rashomon.jpg</image>
+    <image>Rashômon.jpg</image>
   </movie>
   <movie>
     <date>2020-02-08</date>
@@ -5536,29 +5542,30 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Nadine Labaki</director>
-    <title>Capernaum</title>
+    <title>Capharnaüm</title>
+    <title language="en">Capernaum</title>
     <url>https://www.imdb.com/title/tt8267604/</url>
     <genre>Drama</genre>
     <top250 url="https://web.archive.org/web/20200101054123/https://www.imdb.com/chart/top/">110</top250>
     <rating>4.75</rating>
     <comments lang="en">I cried while watching this heartbreaking movie. I think I'll need to watch something a little more upbeat next...</comments>
     <comments lang="fr" translation="auto" of="3424b73e8bd1">J'ai pleuré en regardant ce film déchirant. Je pense que je vais devoir regarder quelque chose d'un peu plus joyeux ensuite...</comments>
-    <image>Capernaum.jpg</image>
+    <image>Capharnaüm.jpg</image>
   </movie>
   <movie>
     <date>2019-12-11</date>
     <theater home="true"/>
     <with>alone</with>
     <director>Asghar Farhadi</director>
-    <title>A Separation</title>
-    <title language="fa">Jodaeiye Nader az Simin</title>
+    <title>Jodaeiye Nader az Simin</title>
+    <title language="en">A Separation</title>
     <url>https://www.imdb.com/title/tt1832382/</url>
     <genre>Drama</genre>
     <top250 url="https://web.archive.org/web/20191201024339/https://www.imdb.com/chart/top/">111</top250>
     <rating>5.0</rating>
     <comments lang="en">Probably my first Iranian movie. It's about family, truth, justice, and, yes, ultimately, separation. An intense and excellent movie.</comments>
     <comments lang="fr" translation="auto" of="2be14474b562">Probablement mon premier film iranien. Il parle de famille, de vérité, de justice et, oui, au final, de séparation. Un film intense et excellent.</comments>
-    <image>A Separation.jpg</image>
+    <image>Jodaeiye Nader az Simin.jpg</image>
   </movie>
   <movie>
     <date>2019-11-27</date>
@@ -5593,8 +5600,8 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Sergio Leone</director>
-    <title>For a Few Dollars More</title>
-    <title language="it">Per qualche dollaro in più</title>
+    <title>Per qualche dollaro in più</title>
+    <title language="en">For a Few Dollars More</title>
     <url>https://www.imdb.com/title/tt0059578/</url>
     <genre>Drama</genre>
     <genre>Western</genre>
@@ -5602,7 +5609,7 @@
     <rating>4.75</rating>
     <comments lang="en">Not as good as <i>The Good, the Bad and the Ugly</i>, but still very enjoyable. Clint Eastwood and Lee Van Cleef are such charismatic actors, just looking at them, not saying a word, is an experience in itself.</comments>
     <comments lang="fr" translation="auto" of="1f21b87b9418">Pas aussi bon que <i>The Good, the Bad and the Ugly</i>, mais quand même très agréable. Clint Eastwood et Lee Van Cleef sont des acteurs tellement charismatiques que le simple fait de les regarder, sans qu'ils disent un mot, est une expérience en soi.</comments>
-    <image>For a Few Dollars More.jpg</image>
+    <image>Per qualche dollaro in più.jpg</image>
   </movie>
   <movie>
     <date>2019-11-08</date>
@@ -5668,8 +5675,8 @@
     <theater home="true"/>
     <with>wife</with>
     <director>Roberto Benigni</director>
-    <title>Life Is Beautiful</title>
-    <title language="it">La vita è bella</title>
+    <title>La vita è bella</title>
+    <title language="en">Life Is Beautiful</title>
     <url>https://www.imdb.com/title/tt0118799/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
@@ -5678,15 +5685,15 @@
     <rating>4.5</rating>
     <comments lang="en">This is a really weird movie. It has comedic elements, obviously. And it is about the holocaust. Does it work? I'm not sure. As usual, I'm not a fan of children actors, so it didn't help either.</comments>
     <comments lang="fr" translation="auto" of="58da3d2ecb68">C'est un film vraiment bizarre. Il a des éléments comiques, évidemment. Et il parle de l'holocauste. Est-ce que ça fonctionne ? Je ne suis pas sûr. Comme d'habitude, je ne suis pas fan des enfants acteurs, donc ça n'a pas aidé non plus.</comments>
-    <image>Life Is Beautiful.jpg</image>
+    <image>La vita è bella.jpg</image>
   </movie>
   <movie>
     <date>2019-10-09</date>
     <theater home="true"/>
     <with>alone</with>
     <director>Bong Joon Ho</director>
-    <title>Parasite</title>
-    <title language="ko">Gisaengchung</title>
+    <title>Gisaengchung</title>
+    <title language="en">Parasite</title>
     <url>https://www.imdb.com/title/tt6751668/</url>
     <genre>Drama</genre>
     <genre>Thriller</genre>
@@ -5694,15 +5701,15 @@
     <rating>4.75</rating>
     <comments lang="en">A light comedy, suddenly becoming a dark tragicomedy. Kind of weird. It's also a critique of something, but I'm not sure what. The relationship between the rich and the poor, I guess.</comments>
     <comments lang="fr" translation="auto" of="ba1d733da029">Une comédie légère, qui devient soudain une tragicomédie sombre. Un peu bizarre. C'est aussi une critique de quelque chose, mais je ne sais pas trop de quoi. La relation entre les riches et les pauvres, je suppose.</comments>
-    <image>Parasite.jpg</image>
+    <image>Gisaengchung.jpg</image>
   </movie>
   <movie>
     <date>2019-10-02</date>
     <theater home="true"/>
     <with>alone</with>
     <director>Masaki Kobayashi</director>
-    <title>Harakiri</title>
-    <title language="ja">Seppuku</title>
+    <title>Seppuku</title>
+    <title language="en">Harakiri</title>
     <url>https://www.imdb.com/title/tt0056058/</url>
     <genre>Drama</genre>
     <genre>Mystery</genre>
@@ -5710,7 +5717,7 @@
     <rating>5.0</rating>
     <comments lang="en">To be honest, I was expecting to be bored by this movie (yet another black and white samurai movie...), but I was pleasantly surprised! The story is original (to me, at least) and told in a surprising and touching way.</comments>
     <comments lang="fr" translation="auto" of="9f3db9a8336a">Pour être honnête, je m'attendais à m'ennuyer devant ce film (encore un film de samouraïs en noir et blanc...), mais j'ai été agréablement surpris ! L'histoire est originale (pour moi, en tout cas) et racontée d'une manière surprenante et touchante.</comments>
-    <image>Harakiri.jpg</image>
+    <image>Seppuku.jpg</image>
   </movie>
   <movie>
     <date>2019-09-23</date>
@@ -5794,15 +5801,15 @@
     <theater home="true"/>
     <with>wife</with>
     <director>Thomas Vinterberg</director>
-    <title>The Hunt</title>
-    <title language="da">Jagten</title>
+    <title>Jagten</title>
+    <title language="en">The Hunt</title>
     <url>https://www.imdb.com/title/tt2106476/</url>
     <genre>Drama</genre>
     <top250 url="https://web.archive.org/web/20190801131023/https://www.imdb.com/chart/top">105</top250>
     <rating>4.75</rating>
     <comments lang="en">I had not been as outraged/stressed by a movie in a long time. In a way, Vinterberg is using some of the same methods von Trier used in <i>Dancer in the Dark</i> to manipulate the viewer. But it works. I'm not a fan of the hunting/hunters theme, though.</comments>
     <comments lang="fr" translation="auto" of="42b1fb448ad6">Cela faisait longtemps qu'un film ne m'avait pas autant indigné/stressé. D'une certaine manière, Vinterberg utilise certaines des méthodes que von Trier a utilisées dans <i>Dancer in the Dark</i> pour manipuler le spectateur. Mais ça marche. Je ne suis par contre pas fan du thème de la chasse et des chasseurs.</comments>
-    <image>The Hunt.jpg</image>
+    <image>Jagten.jpg</image>
   </movie>
   <movie>
     <date>2019-08-06</date>
@@ -5822,7 +5829,8 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Sergio Leone</director>
-    <title>Once Upon a Time in America</title>
+    <title>C'era una volta in America</title>
+    <title language="en">Once Upon a Time in America</title>
     <url>https://www.imdb.com/title/tt0087843/</url>
     <genre>Crime</genre>
     <genre>Drama</genre>
@@ -5830,7 +5838,7 @@
     <rating>5.0</rating>
     <comments lang="en">I first saw this movie in 1995. I remember being a bit put off by the sex and violence. 24 years later, it doesn't strike me as much. It's an ambitious movie, with a surprising ending.</comments>
     <comments lang="fr" translation="auto" of="74dec1b70864">J'ai vu ce film pour la première fois en 1995. Je me souviens d'avoir été un peu rebuté par le sexe et la violence. 24 ans plus tard, ça ne me frappe plus autant. C'est un film ambitieux, avec une fin surprenante.</comments>
-    <image>Once Upon a Time in America.jpg</image>
+    <image>C'era una volta in America.jpg</image>
   </movie>
   <movie>
     <date>2019-05-25</date>
@@ -5929,7 +5937,8 @@
     <theater home="true"/>
     <with>wife</with>
     <director>Aamir Khan &amp; Amole Gupte</director>
-    <title>Like Stars on Earth</title>
+    <title>Taare Zameen Par</title>
+    <title language="en">Like Stars on Earth</title>
     <url>https://www.imdb.com/title/tt0986264/</url>
     <genre>Drama</genre>
     <genre>Family</genre>
@@ -5937,7 +5946,7 @@
     <rating>3.25</rating>
     <comments lang="en">I watched this movie because it's currently #85 in IMDb's top 250, but that was really painful. The first half of the movie is long and really boring. We almost decided to stop watching it, but we wanted to wait at least until Aamir Khan made his first appearance. Everything's really formulaic and cheesy. It looks like a television film, in the negative sense of the word.</comments>
     <comments lang="fr" translation="auto" of="4e235e7060bf">J'ai regardé ce film parce qu'il est actuellement no 85 dans le top 250 d'IMDb, mais ça a été vraiment pénible. La première moitié du film est longue et vraiment ennuyeuse. On a failli décider d'arrêter de le regarder, mais on voulait attendre au moins jusqu'à la première apparition d'Aamir Khan. Tout est vraiment convenu et mièvre. On dirait un téléfilm, au sens négatif du terme.</comments>
-    <image>Like Stars on Earth.jpg</image>
+    <image>Taare Zameen Par.jpg</image>
   </movie>
   <movie>
     <date>2019-04-08</date>
@@ -5974,7 +5983,8 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Fritz Lang</director>
-    <title>M</title>
+    <title>M - Eine Stadt sucht einen Mörder</title>
+    <title language="en">M</title>
     <url>https://www.imdb.com/title/tt0022100/</url>
     <genre>Crime</genre>
     <genre>Mystery</genre>
@@ -5983,7 +5993,7 @@
     <rating>5.0</rating>
     <comments lang="en">I think I had already seen this movie in 1992-97, but I didn't remember much from it (apart from the whistling). I expected a "classic but boring" movie, but I was pleasantly surprised. The movie contains some very distinctive elements: the (unorthodox) camera angles and movements, the use of sounds and silence, even the aspect ratio (I guess). And Peter Lorre is brilliant in the final scene.</comments>
     <comments lang="fr" translation="auto" of="a0b7abc0f922">Je crois que j'avais déjà vu ce film en 1992-97, mais je ne m'en souvenais pas beaucoup (à part le sifflement). Je m'attendais à un film "classique mais ennuyeux", mais j'ai été agréablement surpris. Le film contient des éléments très distinctifs : les angles et mouvements de caméra (peu orthodoxes), l'utilisation des sons et du silence, même le format d'image (je suppose). Et Peter Lorre est brillant dans la scène finale.</comments>
-    <image>M.jpg</image>
+    <image>M - Eine Stadt sucht einen Mörder.jpg</image>
   </movie>
   <movie>
     <date>2019-03-27</date>
@@ -6068,7 +6078,8 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Chan-wook Park</director>
-    <title>Oldboy</title>
+    <title>Oldeuboi</title>
+    <title language="en">Oldboy</title>
     <url>https://www.imdb.com/title/tt0364569/</url>
     <genre>Action</genre>
     <genre>Drama</genre>
@@ -6077,7 +6088,7 @@
     <rating>4.5</rating>
     <comments lang="en">Not a bad movie, but a bit too violent for my taste. I could have done without the octopus scene (especially knowking how it was actually done...).</comments>
     <comments lang="fr" translation="auto" of="b19ed3652cb2">Pas un mauvais film, mais un peu trop violent à mon goût. J'aurais pu me passer de la scène du poulpe (surtout en sachant comment elle a réellement été tournée...).</comments>
-    <image>Oldboy.jpg</image>
+    <image>Oldeuboi.jpg</image>
   </movie>
   <movie>
     <date>2019-02-25</date>
@@ -6178,15 +6189,15 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Vittorio De Sica</director>
-    <title>Bicycle Thieves</title>
-    <title language="it">Ladri di biciclette</title>
+    <title>Ladri di biciclette</title>
+    <title language="en">Bicycle Thieves</title>
     <url>https://www.imdb.com/title/tt0040522/</url>
     <genre>Drama</genre>
     <top250 url="https://web.archive.org/web/20190201003529/https://www.imdb.com/chart/top">97</top250>
     <rating>4.75</rating>
     <comments lang="en">Definitely not a feel-good movie. As I said before, I'm not a fan of movies with child actors. This was the case here once again. I couldn't really relate with the main character either (not because he's poor/unemployed, but because of something else - I don't know why exactly). I can see why this movie is considered a classic, though.</comments>
     <comments lang="fr" translation="auto" of="1eee3d3a8c3a">Clairement pas un film qui met de bonne humeur. Comme je l'ai déjà dit, je ne suis pas fan des films avec des enfants acteurs. C'était encore le cas ici. Je n'ai pas vraiment réussi à m'identifier au personnage principal non plus (pas parce qu'il est pauvre/au chômage, mais pour une autre raison, je ne sais pas exactement laquelle). Je comprends quand même pourquoi ce film est considéré comme un classique.</comments>
-    <image>Bicycle Thieves.jpg</image>
+    <image>Ladri di biciclette.jpg</image>
   </movie>
   <movie>
     <date>2019-01-12</date>
@@ -6574,8 +6585,8 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Isao Takahata</director>
-    <title>Only Yesterday</title>
-    <title language="ja">Omohide poro poro</title>
+    <title>Omohide poro poro</title>
+    <title language="en">Only Yesterday</title>
     <url>https://www.imdb.com/title/tt0102587/</url>
     <genre>Animation</genre>
     <genre>Drama</genre>
@@ -6583,7 +6594,7 @@
     <rating>4.5</rating>
     <comments lang="en">We watched this mainly because Isao Takahata died two days before. I didn't enjoy it as much as <i>Grave of the Fireflies</i> and <i>The Tale of the Princess Kaguya</i>. It was definitely not bad, but a bit uneven. Probably a bit too romantic (<i>fleur bleue</i>), as well.</comments>
     <comments lang="fr" translation="auto" of="54fb8235f4e8">Nous l'avons regardé surtout parce qu'Isao Takahata est mort deux jours avant. Je ne l'ai pas autant aimé que <i>Grave of the Fireflies</i> et <i>The Tale of the Princess Kaguya</i>. Ce n'était vraiment pas mauvais, mais un peu inégal. Probablement un peu trop romantique (<i>fleur bleue</i>), aussi.</comments>
-    <image>Only Yesterday.jpg</image>
+    <image>Omohide poro poro.jpg</image>
   </movie>
   <movie>
     <date>2018-03-30</date>
@@ -6649,8 +6660,8 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Yoshifumi Kondô</director>
-    <title>Whisper of the Heart</title>
-    <title language="ja">Mimi wo sumaseba</title>
+    <title>Mimi o sumaseba</title>
+    <title language="en">Whisper of the Heart</title>
     <version>en</version>
     <url>https://www.imdb.com/title/tt0113824/</url>
     <genre>Animation</genre>
@@ -6659,15 +6670,15 @@
     <rating>4.75</rating>
     <comments lang="en">Ironically, I thought it was still a bit corny, even though cheesiness is criticized/ridiculed in the movie. At the end, it's still a romance movie about teenagers looking for what they want to do in their life. Overall a decent, feel-good animation movie. I mistakenly downloaded the English-dubbed version instead of the original version, but the dubbed version is pretty good.</comments>
     <comments lang="fr" translation="auto" of="1099707a1c70">Ironiquement, je l'ai quand même trouvé un peu cucul, alors que la mièvrerie est critiquée/ridiculisée dans le film. Au final, ça reste un film romantique sur des adolescents qui cherchent ce qu'ils veulent faire de leur vie. Dans l'ensemble, un film d'animation correct, qui fait du bien. J'ai téléchargé par erreur la version doublée en anglais au lieu de la version originale, mais la version doublée est plutôt bonne.</comments>
-    <image>Whisper of the Heart.jpg</image>
+    <image>Mimi o sumaseba.jpg</image>
   </movie>
   <movie>
     <date>2018-03-03</date>
     <theater home="true"/>
     <with>alone</with>
     <director>Isao Takahata</director>
-    <title>The Tale of the Princess Kaguya</title>
-    <title language="ja">Kaguyahime no monogatari</title>
+    <title>Kaguya-hime no monogatari</title>
+    <title language="en">The Tale of the Princess Kaguya</title>
     <url>https://www.imdb.com/title/tt2576852/</url>
     <genre>Animation</genre>
     <genre>Drama</genre>
@@ -6675,7 +6686,7 @@
     <rating>5.0</rating>
     <comments lang="en">Based on the 10th-century Japanese <a href="https://en.wikipedia.org/wiki/The_Tale_of_the_Bamboo_Cutter">Tale of the Bamboo Cutter</a>, this hand-drawn animation movie is really something else. Very elegant, mysterious, touching, almost Zen-like. Yes, maybe a bit too slow at times. It's a tale about the innocence and simplicity of childhood, what society and sometimes our families expect from us, and nostalgia for things we might have already forgotten. The ending is surprisingly almost science-fiction-esque, but more in a <i>2001: A Space Odyssey</i> way than a <i>Star Wars</i> way.</comments>
     <comments lang="fr" translation="auto" of="58b5cb3702b5">Basé sur le conte japonais du Xe siècle <a href="https://en.wikipedia.org/wiki/The_Tale_of_the_Bamboo_Cutter">Tale of the Bamboo Cutter</a>, ce film d'animation dessiné à la main est vraiment à part. Très élégant, mystérieux, touchant, presque zen. Oui, peut-être un peu trop lent par moments. C'est un conte sur l'innocence et la simplicité de l'enfance, sur ce que la société et parfois nos familles attendent de nous, et sur la nostalgie de choses que nous avons peut-être déjà oubliées. La fin est étonnamment presque de la science-fiction, mais plus à la manière de <i>2001: A Space Odyssey</i> qu'à celle de <i>Star Wars</i>.</comments>
-    <image>The Tale of the Princess Kaguya.jpg</image>
+    <image>Kaguya-hime no monogatari.jpg</image>
   </movie>
   <movie>
     <date>2018-03-02</date>
@@ -6775,8 +6786,8 @@
     <theater home="true"/>
     <with>alone</with>
     <director>Makoto Shinkai</director>
-    <title>Your Name</title>
-    <title language="ja">Kimi no na wa</title>
+    <title>Kimi no na wa.</title>
+    <title language="en">Your Name</title>
     <url>https://www.imdb.com/title/tt5311514/</url>
     <genre>Animation</genre>
     <genre>Drama</genre>
@@ -6785,7 +6796,7 @@
     <rating>4.5</rating>
     <comments lang="en">Not bad. It kind of reminds me of a Miyazaki movie. It has the same kind of nostalgic and poetic touch, but with more realistic aesthetics. I'm not a fan of the time travel, spiritual, and mystical aspects, precisely because all the rest was so realistic.</comments>
     <comments lang="fr" translation="auto" of="c0ac7d1b48ca">Pas mal. Ça me rappelle un peu un film de Miyazaki. On y retrouve le même genre de touche nostalgique et poétique, mais avec une esthétique plus réaliste. Je ne suis pas fan des aspects voyage dans le temps, spirituels et mystiques, précisément parce que tout le reste était si réaliste.</comments>
-    <image>Your Name.jpg</image>
+    <image>Kimi no na wa..jpg</image>
   </movie>
   <movie>
     <date>2018-02-10</date>
@@ -6840,7 +6851,7 @@
     <theater home="true"/>
     <with>wife</with>
     <director>Adam Elliot</director>
-    <title>Mary and Max</title>
+    <title>Mary and Max.</title>
     <url>https://www.imdb.com/title/tt0978762/</url>
     <genre>Animation</genre>
     <genre>Comedy</genre>
@@ -6849,7 +6860,7 @@
     <rating>5.0</rating>
     <comments lang="en">I was naively expecting a fun comedy and I got a dark movie about mental disorders, friendship, how hard it is to find friends in our societies, what it means to be different, etc. It's still an animation movie. It's still funny at times. But it's mainly serious stuff. It's... different. And it's good.</comments>
     <comments lang="fr" translation="auto" of="9839b8d6655a">Je m'attendais naïvement à une comédie amusante et j'ai eu un film sombre sur les troubles mentaux, l'amitié, la difficulté de se faire des amis dans nos sociétés, ce que ça veut dire d'être différent, etc. Ça reste un film d'animation. C'est quand même drôle par moments. Mais c'est surtout du sérieux. C'est... différent. Et c'est bien.</comments>
-    <image>Mary and Max.jpg</image>
+    <image>Mary and Max..jpg</image>
   </movie>
   <movie>
     <date>2017-12-29</date>
@@ -6942,7 +6953,8 @@
     <date>2017-11-20</date>
     <theater home="true"/>
     <director>Sergio Leone</director>
-    <title>Once Upon a Time in the West</title>
+    <title>C'era una volta il West</title>
+    <title language="en">Once Upon a Time in the West</title>
     <url>https://www.imdb.com/title/tt0064116/</url>
     <genre>Drama</genre>
     <genre>Western</genre>
@@ -6950,7 +6962,7 @@
     <rating>5.25</rating>
     <comments lang="en">Before seeing <i>The Good, the Bad and the Ugly</i> and <i>Once Upon a Time in the West</i>, I really thought I didn't like westerns. I've definitely changed my mind. This movie is really something! The music is haunting. The closeups are beautiful. I really liked the striking contrast between the slow, almost meditative scenes and the surprising leaps in the story. I also liked the almost constant presence of an element of mystery, coupled with a weird feeling that something was slightly off (the way the characters are talking or behaving, etc.).</comments>
     <comments lang="fr" translation="auto" of="435abab809f3">Avant de voir <i>The Good, the Bad and the Ugly</i> et <i>Once Upon a Time in the West</i>, je pensais vraiment que je n'aimais pas les westerns. J'ai clairement changé d'avis. Ce film, c'est vraiment quelque chose ! La musique est envoûtante. Les gros plans sont magnifiques. J'ai beaucoup aimé le contraste saisissant entre les scènes lentes, presque méditatives, et les sauts surprenants dans l'histoire. J'ai aussi aimé la présence presque constante d'une part de mystère, associée à une impression bizarre que quelque chose clochait légèrement (la façon dont les personnages parlent ou se comportent, etc.).</comments>
-    <image>Once Upon a Time in the West.jpg</image>
+    <image>C'era una volta il West.jpg</image>
   </movie>
   <movie>
     <date>2017-11-04</date>
@@ -7071,8 +7083,8 @@
     <date>2017-07-02</date>
     <theater home="true"/>
     <director>Akira Kurosawa</director>
-    <title>Seven Samurai</title>
-    <title language="ja">Shichinin no samurai</title>
+    <title>Shichinin no samurai</title>
+    <title language="en">Seven Samurai</title>
     <url>https://www.imdb.com/title/tt0047478/</url>
     <genre>Action</genre>
     <genre>Drama</genre>
@@ -7080,19 +7092,20 @@
     <rating>5.25</rating>
     <comments lang="en">It's always hard to judge older movies... I had kind of expected a very serious, 3-and-a-half-hour movie about samurais, with lots of fight scenes. I don't know why. I was pleasantly surprised to discover a movie with less violence than I had anticipated, likable characters, many humorous moments, as well as very serious themes (inequalities, social classes, injustice, duty, etc.).</comments>
     <comments lang="fr" translation="auto" of="ac9bb9d4d084">C'est toujours difficile de juger les vieux films... Je m'attendais plus ou moins à un film très sérieux de 3 heures et demie sur des samouraïs, avec beaucoup de scènes de combat. Je ne sais pas pourquoi. J'ai été agréablement surpris de découvrir un film avec moins de violence que prévu, des personnages attachants, beaucoup de moments drôles, ainsi que des thèmes très sérieux (inégalités, classes sociales, injustice, devoir, etc.).</comments>
-    <image>Seven Samurai.jpg</image>
+    <image>Shichinin no samurai.jpg</image>
   </movie>
   <movie>
     <date>2017-06-03</date>
     <theater>Galeries, Lausanne</theater>
     <director>Maysaloun Hamoud</director>
-    <title>In Between</title>
+    <title>Bar Bahar</title>
+    <title language="en">In Between</title>
     <url>https://www.imdb.com/title/tt5974388/</url>
     <genre>Drama</genre>
     <rating>4.75</rating>
     <comments lang="en">This was a theme I was <em>a priori</em> not very interested in, but the life and struggle of those Palestinian women in a somehwat segregated Tel Aviv, in a modern but still conservative society, was captivating. The movie was not as moving as it could have been. Some clichés could also have been avoided. But, overall, it was pretty good.</comments>
     <comments lang="fr" translation="auto" of="1fa849fc26e1">C'était un thème qui ne m'intéressait <em>a priori</em> pas beaucoup, mais la vie et le combat de ces femmes palestiniennes dans un Tel Aviv quelque peu ségrégué, dans une société moderne mais encore conservatrice, étaient captivants. Le film n'était pas aussi émouvant qu'il aurait pu l'être. Certains clichés auraient aussi pu être évités. Mais, dans l'ensemble, c'était plutôt bien.</comments>
-    <image>In Between.jpg</image>
+    <image>Bar Bahar.jpg</image>
   </movie>
   <movie>
     <date>2017-05-20</date>
@@ -7180,8 +7193,8 @@
     <date>2017-04-15</date>
     <theater>Ghibli Museum, Tokyo</theater>
     <director>Hayao Miyazaki</director>
-    <title>Monmon the Water Spider</title>
-    <title language="ja">Mizugumo Monmon</title>
+    <title>Mizugumo Monmon</title>
+    <title language="en">Monmon the Water Spider</title>
     <url>https://www.imdb.com/title/tt0768132/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
@@ -7189,7 +7202,7 @@
     <rating>4.25</rating>
     <comments lang="en">A short movie shown only at the Ghibli Museum in Tokyo. Not the greatest thing I've seen from Miyazaki, but not bad either.</comments>
     <comments lang="fr" translation="auto" of="4142b62c8715">Un court métrage projeté uniquement au Ghibli Museum à Tokyo. Pas ce que j'ai vu de mieux de Miyazaki, mais pas mauvais non plus.</comments>
-    <image>Monmon the Water Spider.jpg</image>
+    <image>Mizugumo Monmon.jpg</image>
   </movie>
   <movie>
     <date>2017-04-08</date>
@@ -7209,8 +7222,8 @@
     <date>2017-04-01</date>
     <theater home="true"/>
     <director>Hayao Miyazaki</director>
-    <title>Spirited Away</title>
-    <title language="ja">Sen to Chihiro no kamikakushi</title>
+    <title>Sen to Chihiro no kamikakushi</title>
+    <title language="en">Spirited Away</title>
     <url>https://www.imdb.com/title/tt0245429/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
@@ -7219,14 +7232,14 @@
     <rating>5.5</rating>
     <comments lang="en">This is the third time I see "Spirited Away" and the first time in 15 years. Time flies... I was convinced I had already seen it a third time about 5-10 years ago, but this is apparently not the case. Many scenes are still fresh in my mind, though. It's probably my favorite Miyazaki movie (but I really need to rewatch <a href="https://www.imdb.com/title/tt0119698/">"Princess Mononoke"</a>, <a href="https://www.imdb.com/title/tt0347149/">"Howl's Moving Castle"</a>, and <a href="https://www.imdb.com/title/tt0096283/">"My Neighbor Totoro"</a>). It's beautiful, sad, funny, and enchanting. There's not a single wasted moment. This is a brilliant movie.</comments>
     <comments lang="fr" translation="auto" of="b402ce5c9868">C'est la troisième fois que je vois "Spirited Away" et la première fois en 15 ans. Le temps passe vite... J'étais convaincu de l'avoir déjà vu une troisième fois il y a environ 5 à 10 ans, mais ce n'est apparemment pas le cas. Beaucoup de scènes sont pourtant encore fraîches dans ma mémoire. C'est probablement mon film préféré de Miyazaki (mais il faut vraiment que je revoie <a href="https://www.imdb.com/title/tt0119698/">"Princess Mononoke"</a>, <a href="https://www.imdb.com/title/tt0347149/">"Howl's Moving Castle"</a> et <a href="https://www.imdb.com/title/tt0096283/">"My Neighbor Totoro"</a>). C'est beau, triste, drôle et enchanteur. Il n'y a pas un seul moment de trop. C'est un film brillant.</comments>
-    <image>Spirited Away.jpg</image>
+    <image>Sen to Chihiro no kamikakushi.jpg</image>
   </movie>
   <movie>
     <date>2017-03-05</date>
     <theater home="true"/>
     <director>Fernando Meirelles &amp; Kátia Lund</director>
-    <title>City of God</title>
-    <title language="pt">Cidade de Deus</title>
+    <title>Cidade de Deus</title>
+    <title language="en">City of God</title>
     <url>https://www.imdb.com/title/tt0317248/</url>
     <genre>Crime</genre>
     <genre>Drama</genre>
@@ -7234,7 +7247,7 @@
     <rating>4.5</rating>
     <comments lang="en">At the moment I'm writing this, "City of God" is #21 in <a href="https://www.imdb.com/chart/top">IMDb's Top 250</a>. Clearly, I think this movie is overrated. I liked the rhythm. I liked the structure. I liked the cinematography. This is not a bad movie. But I didn't like the violence. I'm tired of violent movies. Yes, I get it: human beings can be violent and stupid. This is something I already knew. Ironically/paradoxically, I enjoy <a href="https://en.wikipedia.org/wiki/Game_of_Thrones">"Game of Thrones"</a>. Go figure.</comments>
     <comments lang="fr" translation="auto" of="ac45de5d8099">Au moment où j'écris ceci, "City of God" est 21e dans le <a href="https://www.imdb.com/chart/top">Top 250 d'IMDb</a>. Clairement, je pense que ce film est surévalué. J'ai aimé le rythme. J'ai aimé la structure. J'ai aimé la photographie. Ce n'est pas un mauvais film. Mais je n'ai pas aimé la violence. J'en ai assez des films violents. Oui, j'ai compris : les êtres humains peuvent être violents et stupides. C'est quelque chose que je savais déjà. Ironiquement/paradoxalement, j'apprécie <a href="https://en.wikipedia.org/wiki/Game_of_Thrones">"Game of Thrones"</a>. Allez comprendre.</comments>
-    <image>City of God.jpg</image>
+    <image>Cidade de Deus.jpg</image>
   </movie>
   <movie>
     <date>2017-03-04</date>
@@ -7311,8 +7324,8 @@
     <date>2017-02-04</date>
     <theater home="true"/>
     <director>Mamoru Hosoda</director>
-    <title>Wolf Children</title>
-    <title language="ja">Ookami kodomo no Ame to Yuki</title>
+    <title>Ôkami kodomo no Ame to Yuki</title>
+    <title language="en">Wolf Children</title>
     <url>https://www.imdb.com/title/tt2140203/</url>
     <genre>Animation</genre>
     <genre>Drama</genre>
@@ -7320,7 +7333,7 @@
     <rating>4.75</rating>
     <comments lang="en">A bit too cheesy to my taste (werewolves, really?), but also very well done and beautiful/poetic at times.</comments>
     <comments lang="fr" translation="auto" of="458917e7f1d3">Un peu trop kitsch à mon goût (des loups-garous, vraiment ?), mais aussi très bien fait et beau/poétique par moments.</comments>
-    <image>Wolf Children.jpg</image>
+    <image>Ôkami kodomo no Ame to Yuki.jpg</image>
   </movie>
   <movie>
     <date>2017-01-21</date>
@@ -7414,13 +7427,13 @@
     <date>2016-10-15</date>
     <theater home="true"/>
     <director>Francis Ford Coppola</director>
-    <title>The Godfather: Part II</title>
+    <title>The Godfather Part II</title>
     <url>https://www.imdb.com/title/tt0071562/</url>
     <genre>Crime</genre>
     <genre>Drama</genre>
     <top250 url="https://web.archive.org/web/20161001044821/http://www.imdb.com/chart/top">3</top250>
     <rating>4.75</rating>
-    <image>The Godfather - Part II.jpg</image>
+    <image>The Godfather Part II.jpg</image>
   </movie>
   <movie>
     <date>2016-10-09</date>
@@ -7544,14 +7557,15 @@
     <date>2016-06-11</date>
     <theater home="true"/>
     <director>Sergio Leone</director>
-    <title>The Good, the Bad and the Ugly</title>
+    <title>Il buono, il brutto, il cattivo</title>
+    <title language="en">The Good, the Bad and the Ugly</title>
     <url>https://www.imdb.com/title/tt0060196/</url>
     <genre>Adventure</genre>
     <genre>Drama</genre>
     <genre>Western</genre>
     <top250 url="https://web.archive.org/web/20160602031548/http://www.imdb.com/chart/top">9</top250>
     <rating>5.0</rating>
-    <image>The Good, the Bad and the Ugly.jpg</image>
+    <image>Il buono, il brutto, il cattivo.jpg</image>
   </movie>
   <movie>
     <date>2016-06-04</date>
@@ -7789,7 +7803,8 @@
     <date>2015-10-13</date>
     <theater>Forum Rolex, Learning Center, EPFL, Ecublens, Switzerland</theater>
     <director>Sergei M. Eisenstein</director>
-    <title>Battleship Potemkin</title>
+    <title>Bronenosets Potyomkin</title>
+    <title language="en">Battleship Potemkin</title>
     <url>https://www.imdb.com/title/tt0015648/</url>
     <genre>Drama</genre>
     <genre>History</genre>
@@ -7797,7 +7812,7 @@
     <rating>5.0</rating>
     <comments lang="fr">Live music by the Orchestre d'harmonie de l'Etat de Genève.</comments>
     <comments lang="en" translation="auto" of="756cf2b116c8">Musique jouée en direct par l'Orchestre d'harmonie de l'Etat de Genève.</comments>
-    <image>Battleship Potemkin.jpg</image>
+    <image>Bronenosets Potyomkin.jpg</image>
   </movie>
   <movie>
     <date>2015-09-12</date>
@@ -7958,13 +7973,14 @@
     <date>2015-05-31</date>
     <theater>Galeries, Lausanne</theater>
     <director>Tal Granit &amp; Sharon Maymon</director>
-    <title>The Farewell Party</title>
+    <title>Mita Tova</title>
+    <title language="en">The Farewell Party</title>
     <url>https://www.imdb.com/title/tt3163304/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Romance</genre>
     <rating>5.0</rating>
-    <image>The Farewell Party.jpg</image>
+    <image>Mita Tova.jpg</image>
   </movie>
   <movie>
     <date>2015-05-30</date>
@@ -8108,13 +8124,13 @@
     <date>2015-03-01</date>
     <theater>Galeries, Lausanne</theater>
     <director>Alejandro González Iñárritu</director>
-    <title>Birdman: Or (The Unexpected Virtue of Ignorance)</title>
+    <title>Birdman or (The Unexpected Virtue of Ignorance)</title>
     <url>https://www.imdb.com/title/tt2562232/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <top250 url="https://web.archive.org/web/20150301003501/http://www.imdb.com/chart/top">237</top250>
     <rating>5.25</rating>
-    <image>Birdman - Or (The Unexpected Virtue of Ignorance).jpg</image>
+    <image>Birdman or (The Unexpected Virtue of Ignorance).jpg</image>
   </movie>
   <movie>
     <date>2015-02-28</date>
@@ -8376,12 +8392,12 @@
     <date>2014-08-15</date>
     <theater>Galeries, Lausanne</theater>
     <director>Nuri Bilge Ceylan</director>
-    <title>Kis uykusu</title>
+    <title>Kis Uykusu</title>
     <title language="en">Winter Sleep</title>
     <url>https://www.imdb.com/title/tt2758880/</url>
     <genre>Drama</genre>
     <rating>5.0</rating>
-    <image>Kis uykusu.jpg</image>
+    <image>Kis Uykusu.jpg</image>
   </movie>
   <movie>
     <date>2014-08-12</date>
@@ -9293,13 +9309,13 @@
     <date>2011-10-15</date>
     <theater>Galeries, Lausanne</theater>
     <director>Glenn Ficarra &amp; John Requa</director>
-    <title>Crazy, Stupid, Love</title>
+    <title>Crazy, Stupid, Love.</title>
     <url>https://www.imdb.com/title/tt1570728/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Romance</genre>
     <rating>4.75</rating>
-    <image>Crazy, Stupid, Love.jpg</image>
+    <image>Crazy, Stupid, Love..jpg</image>
   </movie>
   <movie>
     <date>2011-11-13</date>
@@ -9978,14 +9994,14 @@
     <date>2010-02-16</date>
     <theater>Cinémathèque, Lausanne</theater>
     <director>Martin Scorsese</director>
-    <title>Goodfellas</title>
+    <title>GoodFellas</title>
     <url>https://www.imdb.com/title/tt0099685/</url>
     <genre>Biography</genre>
     <genre>Crime</genre>
     <genre>Drama</genre>
     <top250 url="https://web.archive.org/web/20100205013905/http://www.imdb.com/chart/top">14</top250>
     <rating>4.75</rating>
-    <image>Goodfellas.jpg</image>
+    <image>GoodFellas.jpg</image>
   </movie>
   <movie>
     <date>2010-02-11</date>
@@ -11041,7 +11057,7 @@
     <date>2008-06-09</date>
     <theater home="true"/>
     <director>Vivian Kubrick</director>
-    <title>Making "The Shining"</title>
+    <title>Making 'The Shining'</title>
     <url>https://www.imdb.com/title/tt0203667/</url>
     <genre>Documentary</genre>
     <rating>4.25</rating>
@@ -11213,12 +11229,12 @@
     <date>2008-04-05</date>
     <theater>Galeries, Lausanne</theater>
     <director>Rodrigo Plá</director>
-    <title>La zona</title>
+    <title>La Zona</title>
     <url>https://www.imdb.com/title/tt1039652/</url>
     <genre>Drama</genre>
     <genre>Thriller</genre>
     <rating>4.5</rating>
-    <image>La zona.jpg</image>
+    <image>La Zona.jpg</image>
   </movie>
   <movie>
     <date>2008-03-23</date>
@@ -11472,13 +11488,14 @@
     <date>2007-11-16</date>
     <theater>Galeries, Lausanne</theater>
     <director>Charlotte Blom</director>
-    <title>Kokos</title>
+    <title>Coco-Nuts</title>
+    <title language="no">Kokos</title>
     <rating>4.5</rating>
     <comments lang="fr">Dixième Nuit du Court.</comments>
     <comments lang="en" translation="auto" of="da7179042048">Tenth Nuit du Court.</comments>
     <url>https://www.imdb.com/title/tt2420750/</url>
     <genre>Short</genre>
-    <image>Kokos.jpg</image>
+    <image>Coco-Nuts.jpg</image>
   </movie>
   <movie>
     <date>2007-11-16</date>
@@ -12546,14 +12563,14 @@
     <date>2006-02-01</date>
     <theater>Galeries, Lausanne</theater>
     <director>Sébastien Schröder</director>
-    <title>Cinéma</title>
+    <title>Cinema</title>
     <rating>4.5</rating>
     <comments lang="fr">Court documentaire de 1972 passé avant "La Petite Dame Du Capitole".</comments>
     <comments lang="en" translation="auto" of="f07b9320cd1d">Short documentary from 1972 shown before "La Petite Dame Du Capitole".</comments>
     <url>https://www.imdb.com/title/tt9797916/</url>
     <genre>Documentary</genre>
     <genre>Short</genre>
-    <image>Cinéma.jpg</image>
+    <image>Cinema.jpg</image>
   </movie>
   <movie>
     <date>2006-01-27</date>
@@ -12766,12 +12783,13 @@
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
     <director>Morten Skallerud</director>
-    <title>A Year Along the Abandoned Road</title>
+    <title>Året gjennom Børfjord</title>
+    <title language="en">A Year Along the Abandoned Road</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0103301/</url>
     <genre>Documentary</genre>
     <genre>Short</genre>
-    <image>A Year Along the Abandoned Road.jpg</image>
+    <image>Året gjennom Børfjord.jpg</image>
   </movie>
   <movie>
     <date>2005-11-18</date>
@@ -12807,11 +12825,12 @@
     <date>2005-11-18</date>
     <theater>Galeries, Lausanne</theater>
     <director>Eun-jung Ryou</director>
-    <title>Smoke-Flavored Life</title>
+    <title>Heup-yeon mo-nyuh</title>
+    <title language="en">Smoke-Flavored Life</title>
     <rating>4.5</rating>
     <url>https://www.imdb.com/title/tt1002991/</url>
     <genre>Short</genre>
-    <image>Smoke-Flavored Life.jpg</image>
+    <image>Heup-yeon mo-nyuh.jpg</image>
   </movie>
   <movie>
     <date>2005-11-18</date>
@@ -12920,14 +12939,14 @@
     <date>2005-11-12</date>
     <theater>Casino, Lausanne</theater>
     <director>Judd Apatow</director>
-    <title>The 40 Year-Old Virgin</title>
+    <title>The 40 Year Old Virgin</title>
     <title language="fr">40 ans, toujours puceau</title>
     <version>fr</version>
     <rating>3.5</rating>
     <url>https://www.imdb.com/title/tt0405422/</url>
     <genre>Comedy</genre>
     <genre>Romance</genre>
-    <image>The 40 Year-Old Virgin.jpg</image>
+    <image>The 40 Year Old Virgin.jpg</image>
   </movie>
   <movie>
     <date>2005-11-04</date>
@@ -13245,6 +13264,7 @@
     <theater>Pathé Flon, Lausanne</theater>
     <director>Andy Tennant</director>
     <title>Hitch</title>
+    <title language="fr">Hitch, expert en séduction</title>
     <version>fr</version>
     <rating>4.0</rating>
     <url>https://www.imdb.com/title/tt0386588/</url>
@@ -13362,14 +13382,15 @@
     <date>2005-01-15</date>
     <theater>Sion</theater>
     <director>Hayao Miyazaki</director>
-    <title>Howl's Moving Castle</title>
+    <title>Hauru no ugoku shiro</title>
     <title language="fr">Le château ambulant</title>
+    <title language="en">Howl's Moving Castle</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0347149/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Family</genre>
-    <image>Howl's Moving Castle.jpg</image>
+    <image>Hauru no ugoku shiro.jpg</image>
     <rating>5.5</rating>
   </movie>
   <movie>
@@ -13388,6 +13409,7 @@
     <date>2005-01-06</date>
     <director>Jon Turteltaub</director>
     <title>National Treasure</title>
+    <title language="fr">Benjamin Gates et le trésor des Templiers</title>
     <version>fr</version>
     <rating>4.0</rating>
     <comments lang="fr">Les méchants sont très méchants, limite horripilants. Les gentils résolvent les énigmes avec une facilité déconcertante. Le tout sur un fond d'histoire américaine, un peu trop lourd à mon goût. C'est plein de rebondissements et, somme toute, assez divertissant, mais ça manque cruellement d'auto-dérision.</comments>
@@ -13514,13 +13536,13 @@
   <movie>
     <date>2004-12-13</date>
     <director>Roman Polanski</director>
-    <title>The Tenant</title>
-    <title language="fr">Le locataire</title>
+    <title>Le Locataire</title>
+    <title language="en">The Tenant</title>
     <rating>5.0</rating>
     <url>https://www.imdb.com/title/tt0074811/</url>
     <genre>Drama</genre>
     <genre>Thriller</genre>
-    <image>The Tenant.jpg</image>
+    <image>Le Locataire.jpg</image>
   </movie>
   <movie>
     <date>2004-12-11</date>
@@ -13589,11 +13611,12 @@
     <date>2004-11-24</date>
     <theater>CE 1, EPFL</theater>
     <director>Shinobu Yaguchi</director>
-    <title>Waterboys</title>
+    <title>Wôtâ bôizu</title>
+    <title language="en">Waterboys</title>
     <url>https://www.imdb.com/title/tt0299213/</url>
     <genre>Comedy</genre>
     <genre>Sport</genre>
-    <image>Waterboys.jpg</image>
+    <image>Wôtâ bôizu.jpg</image>
   </movie>
   <movie>
     <date>2004-11-23</date>
@@ -13658,6 +13681,7 @@
     <date>2004-09-30</date>
     <director>Michael Mann</director>
     <title>Collateral</title>
+    <title language="fr">Collatéral</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0369339/</url>
     <genre>Action</genre>
@@ -13680,12 +13704,13 @@
   <movie>
     <date>2004-09-17</date>
     <director>Satoshi Kon &amp; Shōgo Furuya</director>
-    <title>Tokyo Godfathers</title>
+    <title>Tôkyô goddofâzâzu</title>
+    <title language="en">Tokyo Godfathers</title>
     <url>https://www.imdb.com/title/tt0388473/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Comedy</genre>
-    <image>Tokyo Godfathers.jpg</image>
+    <image>Tôkyô goddofâzâzu.jpg</image>
   </movie>
   <movie>
     <date>2004-09-14</date>
@@ -13712,12 +13737,13 @@
   <movie>
     <date>2004-09-09</date>
     <director>Mamoru Oshii</director>
-    <title>Ghost in the Shell</title>
+    <title>Kôkaku kidôtai</title>
+    <title language="en">Ghost in the Shell</title>
     <url>https://www.imdb.com/title/tt0113568/</url>
     <genre>Action</genre>
     <genre>Animation</genre>
     <genre>Crime</genre>
-    <image>Ghost in the Shell.jpg</image>
+    <image>Kôkaku kidôtai.jpg</image>
   </movie>
   <movie>
     <date>2004-09-07</date>
@@ -13772,6 +13798,7 @@
     <date>2004-08-18</date>
     <director>Chris Kentis</director>
     <title>Open Water</title>
+    <title language="fr">Open Water : En eaux profondes</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0374102/</url>
     <genre>Adventure</genre>
@@ -14000,14 +14027,15 @@
   <movie>
     <date>2004-05-22</date>
     <director>Quentin Tarantino</director>
-    <title>Kill Bill, Vol. 2</title>
+    <title>Kill Bill: Vol. 2</title>
+    <title language="fr">Kill Bill : Volume 2</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0378194/</url>
     <genre>Action</genre>
     <genre>Crime</genre>
     <genre>Thriller</genre>
     <top250 url="https://web.archive.org/web/20040606043027/http://www.imdb.com:80/chart/top">125</top250>
-    <image>Kill Bill, Vol. 2.jpg</image>
+    <image>Kill Bill - Vol. 2.jpg</image>
   </movie>
   <movie>
     <date>2004-05-02</date>
@@ -14354,13 +14382,14 @@
   <movie>
     <date>2003-11-26</date>
     <director>Quentin Tarantino</director>
-    <title>Kill Bill, Vol. 1</title>
+    <title>Kill Bill: Vol. 1</title>
+    <title language="fr">Kill Bill : Volume 1</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0266697/</url>
     <genre>Action</genre>
     <genre>Crime</genre>
     <genre>Thriller</genre>
-    <image>Kill Bill, Vol. 1.jpg</image>
+    <image>Kill Bill - Vol. 1.jpg</image>
   </movie>
   <movie>
     <date>2003-11-20</date>
@@ -14398,12 +14427,12 @@
   <movie>
     <date>2003-11-12</date>
     <director>Takeshi Kitano</director>
-    <title>Zatoichi</title>
+    <title>Zatôichi</title>
     <url>https://www.imdb.com/title/tt0363226/</url>
     <genre>Action</genre>
     <genre>Comedy</genre>
     <genre>Crime</genre>
-    <image>Zatoichi.jpg</image>
+    <image>Zatôichi.jpg</image>
   </movie>
   <movie>
     <date>2003-11-06</date>
@@ -14467,12 +14496,13 @@
   <movie>
     <date>2003-09-25</date>
     <director>Yimou Zhang</director>
-    <title>Hero</title>
+    <title>Ying xiong</title>
+    <title language="en">Hero</title>
     <url>https://www.imdb.com/title/tt0299977/</url>
     <genre>Action</genre>
     <genre>Adventure</genre>
     <genre>Drama</genre>
-    <image>Hero.jpg</image>
+    <image>Ying xiong.jpg</image>
   </movie>
   <movie>
     <date>2003-08-22</date>
@@ -14501,6 +14531,7 @@
     <date>2003-08-12</date>
     <director>Joel Schumacher</director>
     <title>Phone Booth</title>
+    <title language="fr">Phone Game</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0183649/</url>
     <genre>Crime</genre>
@@ -14995,10 +15026,11 @@
   <movie>
     <date>2002-06-26</date>
     <director>Xiaoshuai Wang</director>
-    <title>Beijing Bicycle</title>
+    <title>Shiqi sui de dan che</title>
+    <title language="en">Beijing Bicycle</title>
     <url>https://www.imdb.com/title/tt0276501/</url>
     <genre>Drama</genre>
-    <image>Beijing Bicycle.jpg</image>
+    <image>Shiqi sui de dan che.jpg</image>
   </movie>
   <movie>
     <date>2002-06-19</date>
@@ -15055,13 +15087,14 @@
   <movie>
     <date>2002-05-07</date>
     <director>Hayao Miyazaki</director>
-    <title>Spirited Away</title>
+    <title>Sen to Chihiro no kamikakushi</title>
     <title language="fr">Le voyage de Chihiro</title>
+    <title language="en">Spirited Away</title>
     <url>https://www.imdb.com/title/tt0245429/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Family</genre>
-    <image>Spirited Away.jpg</image>
+    <image>Sen to Chihiro no kamikakushi.jpg</image>
   </movie>
   <movie>
     <date>2002-05-01</date>
@@ -15077,13 +15110,14 @@
   <movie>
     <date>2002-04-25</date>
     <director>Hayao Miyazaki</director>
-    <title>Spirited Away</title>
+    <title>Sen to Chihiro no kamikakushi</title>
     <title language="fr">Le voyage de Chihiro</title>
+    <title language="en">Spirited Away</title>
     <url>https://www.imdb.com/title/tt0245429/</url>
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Family</genre>
-    <image>Spirited Away.jpg</image>
+    <image>Sen to Chihiro no kamikakushi.jpg</image>
   </movie>
   <movie>
     <date>2002-04-17</date>
@@ -15198,6 +15232,7 @@
     <date>2002-01-16</date>
     <director>Tony Scott</director>
     <title>Spy Game</title>
+    <title language="fr">Spy Game : Jeu d'espions</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0266987/</url>
     <genre>Action</genre>
@@ -15513,13 +15548,13 @@
   <movie>
     <date>2001-04-11</date>
     <director>Julien Seri &amp; Ariel Zeitoun</director>
-    <title>Yamakasi</title>
+    <title>Yamakasi - Les samouraïs des temps modernes</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0267129/</url>
     <genre>Action</genre>
     <genre>Crime</genre>
     <genre>Drama</genre>
-    <image>Yamakasi.jpg</image>
+    <image>Yamakasi - Les samouraïs des temps modernes.jpg</image>
   </movie>
   <movie>
     <date>2001-04-10</date>
@@ -15561,6 +15596,7 @@
     <theater home="true"/>
     <director>Jonathan Demme</director>
     <title>The Silence of the Lambs</title>
+    <title language="fr">Le silence des agneaux</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0102926/</url>
     <genre>Crime</genre>
@@ -15584,6 +15620,7 @@
     <theater home="true"/>
     <director>John Irvin</director>
     <title>Next of Kin</title>
+    <title language="fr">Un flic à Chicago</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0097967/</url>
     <genre>Action</genre>
@@ -15701,6 +15738,7 @@
     <theater home="true"/>
     <director>Brad Silberling</director>
     <title>City of Angels</title>
+    <title language="fr">La cité des anges</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0120632/</url>
     <genre>Drama</genre>
@@ -15858,6 +15896,7 @@
     <theater home="true"/>
     <director>Michael Apted</director>
     <title>Extreme Measures</title>
+    <title language="fr">Mesure d'urgence</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0116259/</url>
     <genre>Crime</genre>
@@ -15978,14 +16017,14 @@
     <date>2000-04-17</date>
     <theater home="true"/>
     <director>Luc Besson</director>
-    <title>The Fifth Element</title>
-    <title language="fr">Le cinquième élément</title>
+    <title>Le cinquième élément</title>
+    <title language="en">The Fifth Element</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0119116/</url>
     <genre>Action</genre>
     <genre>Adventure</genre>
     <genre>Sci-Fi</genre>
-    <image>The Fifth Element.jpg</image>
+    <image>Le cinquième élément.jpg</image>
   </movie>
   <movie>
     <date>2000-04-12</date>
@@ -16213,13 +16252,12 @@
     <date>1999-09-14</date>
     <theater home="true"/>
     <director>Philippe Harel</director>
-    <title>Hikers</title>
-    <title language="fr">Les randonneurs</title>
+    <title>Les randonneurs</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0119981/</url>
     <genre>Comedy</genre>
     <genre>Romance</genre>
-    <image>Hikers.jpg</image>
+    <image>Les randonneurs.jpg</image>
   </movie>
   <movie>
     <date>1999-08-31</date>
@@ -16309,6 +16347,7 @@
     <date>1999-05-18</date>
     <director>Jon Amiel</director>
     <title>Entrapment</title>
+    <title language="fr">Haute voltige</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0137494/</url>
     <genre>Action</genre>
@@ -16451,18 +16490,20 @@
   <movie>
     <date>1999-01-14</date>
     <director>Roberto Benigni</director>
-    <title>Life Is Beautiful</title>
+    <title>La vita è bella</title>
     <title language="fr">La vie est belle</title>
+    <title language="en">Life Is Beautiful</title>
     <url>https://www.imdb.com/title/tt0118799/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Romance</genre>
-    <image>Life Is Beautiful.jpg</image>
+    <image>La vita è bella.jpg</image>
   </movie>
   <movie>
     <date>1999-01-11</date>
     <director>Martin Brest</director>
     <title>Meet Joe Black</title>
+    <title language="fr">Rencontre avec Joe Black</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0119643/</url>
     <genre>Drama</genre>
@@ -16692,6 +16733,7 @@
     <date>1998-04-01</date>
     <director>Jim Gillespie</director>
     <title>I Know What You Did Last Summer</title>
+    <title language="fr">Souviens-toi... l'été dernier</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0119345/</url>
     <genre>Horror</genre>
@@ -16815,6 +16857,7 @@
     <date>1997-08-19</date>
     <director>Roland Emmerich</director>
     <title>Independence Day</title>
+    <title language="fr">Independence Day : Le jour de la riposte</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0116629/</url>
     <genre>Action</genre>
@@ -16901,13 +16944,14 @@
     <date>1995-??-??</date>
     <theater>St-Maurice</theater>
     <director>Percy Adlon</director>
-    <title>Bagdad Café</title>
+    <title>Out of Rosenheim</title>
+    <title language="fr">Bagdad Café</title>
     <url>https://www.imdb.com/title/tt0095801/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <comments lang="en">Probably seen in 1995.</comments>
     <comments lang="fr" translation="auto" of="59346f8211c3">Probablement vu en 1995.</comments>
-    <image>Bagdad Café.jpg</image>
+    <image>Out of Rosenheim.jpg</image>
   </movie>
   <movie>
     <date>1994-??-??</date>
