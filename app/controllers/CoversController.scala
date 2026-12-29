@@ -19,6 +19,9 @@ class CoversController @Inject() (val controllerComponents: ControllerComponents
 
   def blogImage(encodedPath: String) = image(encodedPath, Thumbnails.BlogImages)
 
+  /** The same image as a cover, as large as a screen: what the viewer shows. */
+  def picture(encodedPath: String) = image(encodedPath, Thumbnails.Pictures)
+
   private def image(encodedPath: String, kind: Thumbnails.Kind) = Action.async {
     // The rest-of-path parameter comes as it is in the URL ("Le%20Horla.jpg")
     val path = java.net.URLDecoder.decode(encodedPath.replace("+", "%2B"), "UTF-8")
@@ -29,7 +32,7 @@ class CoversController @Inject() (val controllerComponents: ControllerComponents
     if (!kind.validPath.matches(path))
       Future.successful(NotFound)
     else
-      Thumbnails.cached(key) match {
+      Thumbnails.cached(key, kind) match {
         case Some(bytes) =>
           Future.successful(result(Some(bytes)))
         case None =>

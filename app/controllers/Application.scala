@@ -381,7 +381,7 @@ class Application @Inject() (implicit
 
   def robots = Action { (request: Request[AnyContent]) =>
     Ok(
-      s"User-agent: *\nAllow: /\nDisallow: /reload\n\nSitemap: ${absoluteUrl(request, "/sitemap.xml")}\n"
+      s"User-agent: *\nAllow: /\nDisallow: /reload\nDisallow: /pictures/\n\nSitemap: ${absoluteUrl(request, "/sitemap.xml")}\n"
     )
   }
 

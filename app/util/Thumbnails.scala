@@ -31,12 +31,20 @@ import scala.util.{Failure, Success, Try}
   */
 object Thumbnails extends Logging {
 
-  /** A family of images: where they are under the data directory, and how they are served. */
+  /** A family of images: where they are under the data directory, and how they are served.
+    *
+    * @param height
+    *   the image also fits in this height, when there is one
+    * @param inMemory
+    *   false for images too large to be all kept in memory: they are read from the disk each time
+    */
   case class Kind(
       directory: String,
       validPath: scala.util.matching.Regex,
       width: Int,
-      quality: Float
+      quality: Float,
+      height: Option[Int] = None,
+      inMemory: Boolean = true
   )
 
   // No "?", "#" or "%" in the file names: they would be read as a query or a fragment when the image
@@ -45,6 +53,10 @@ object Thumbnails extends Logging {
   // <list directory>/<file name>; displayed at about 70 CSS pixels wide: enough for dense screens
   val Covers: Kind =
     Kind("images", """[a-z]+/[^/\\?#%]+\.(?i:jpe?g|png|gif)""".r, width = 220, quality = 0.82f)
+
+  // The same images as the covers, as the viewer shows them: as large as a screen
+  val Pictures: Kind =
+    Covers.copy(width = 1600, height = Some(1600), quality = 0.85f, inMemory = false)
 
   // <year>/<month>/<file name>; at most as wide as the text column on a dense screen
   val BlogImages: Kind =
@@ -110,16 +122,20 @@ object Thumbnails extends Logging {
 
   def key(kind: Kind, path: String): String = s"${kind.directory}/$path"
 
+  // One original can have several thumbnails (its cover, its picture for the viewer)
+  private def id(key: String, kind: Kind): String = s"$key|${kind.width}"
+
   /** The thumbnail if it is in memory: does not block. */
-  def cached(key: String): Option[Array[Byte]] = Option(memory.get(key))
+  def cached(key: String, kind: Kind): Option[Array[Byte]] = Option(memory.get(id(key, kind)))
 
   /** The thumbnail, read from the disk or made from its original if need be: blocks. */
   def get(key: String, kind: Kind): Option[Array[Byte]] =
-    cached(key).orElse {
+    cached(key, kind).orElse {
       fromDisk(key, kind) match {
         case Some(bytes) =>
-          remember(key, bytes)
-          if (checked.add(key)) backgroundContext.execute(() => { update(key, kind); () })
+          remember(key, kind, bytes)
+          if (checked.add(id(key, kind)))
+            backgroundContext.execute(() => { update(key, kind); () })
           Some(bytes)
         case None =>
           update(key, kind)
@@ -128,18 +144,18 @@ object Thumbnails extends Logging {
 
   /** Gets these thumbnails ready in the background, and checks those that were already on disk. */
   def warmUp(keys: Seq[String], kind: Kind): Unit =
-    keys.distinct.filterNot(checked.contains).foreach { key =>
+    keys.distinct.filterNot(key => checked.contains(id(key, kind))).foreach { key =>
       backgroundContext.execute { () =>
-        if (checked.add(key)) {
-          fromDisk(key, kind).foreach(remember(key, _))
+        if (checked.add(id(key, kind))) {
+          fromDisk(key, kind).foreach(remember(key, kind, _))
           update(key, kind)
           ()
         }
       }
     }
 
-  private def remember(key: String, bytes: Array[Byte]): Unit =
-    if (memory.size < MaxThumbnails) memory.put(key, bytes)
+  private def remember(key: String, kind: Kind, bytes: Array[Byte]): Unit =
+    if (kind.inMemory && memory.size < MaxThumbnails) memory.put(id(key, kind), bytes)
 
   /** Makes the thumbnail again if there is none or if its original has changed.
     *
@@ -147,7 +163,7 @@ object Thumbnails extends Logging {
     *   the thumbnail, new or not; the previous one if the original cannot be read
     */
   private def update(key: String, kind: Kind): Option[Array[Byte]] = {
-    val current = cached(key).orElse(fromDisk(key, kind))
+    val current = cached(key, kind).orElse(fromDisk(key, kind))
     val currentVersion = current.flatMap(_ => versionOnDisk(key, kind))
 
     Try(fetch(key, currentVersion).map { case (original, version) =>
@@ -155,12 +171,12 @@ object Thumbnails extends Logging {
     }) match {
       case Success(Some((bytes, version))) =>
         toDisk(key, kind, bytes, version)
-        memory.remove(key)
-        remember(key, bytes)
-        checked.add(key)
+        memory.remove(id(key, kind))
+        remember(key, kind, bytes)
+        checked.add(id(key, kind))
         Some(bytes)
       case Success(None) =>
-        checked.add(key)
+        checked.add(id(key, kind))
         current
       case Failure(throwable) =>
         logger.warn(s"No thumbnail for $key: ${throwable.getMessage}")
@@ -212,9 +228,14 @@ object Thumbnails extends Logging {
   }
 
   private def resized(original: BufferedImage, kind: Kind): Array[Byte] = {
-    val width = math.min(kind.width, original.getWidth)
-    val height =
-      math.max(1, math.round(original.getHeight.toDouble * width / original.getWidth).toInt)
+    // Never larger than the original, and within the height of the kind when it has one
+    val scale = Seq(
+      1.0,
+      kind.width.toDouble / original.getWidth,
+      kind.height.fold(1.0)(_.toDouble / original.getHeight)
+    ).min
+    val width = math.max(1, math.round(original.getWidth * scale).toInt)
+    val height = math.max(1, math.round(original.getHeight * scale).toInt)
 
     // White background: JPEG has no transparency
     val thumbnail = new BufferedImage(width, height, BufferedImage.TYPE_INT_RGB)
@@ -248,7 +269,9 @@ object Thumbnails extends Logging {
   private def fileName(key: String, kind: Kind): String =
     MessageDigest
       .getInstance("SHA-1")
-      .digest(s"$key|${kind.width}|${kind.quality}".getBytes(UTF_8))
+      .digest(
+        (s"$key|${kind.width}|${kind.quality}" + kind.height.fold("")("|" + _)).getBytes(UTF_8)
+      )
       .map("%02x".format(_))
       .mkString
 
