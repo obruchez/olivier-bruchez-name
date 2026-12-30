@@ -452,6 +452,11 @@ class Application @Inject() (implicit
     Cache.get(Contacts).map(contacts => Ok(views.html.contacts(contacts)))
   }
 
+  // The page used to be /contacts
+  def movedContacts = Action { (request: Request[AnyContent]) =>
+    MovedPermanently(Language.of(request).url(routes.Application.contacts))
+  }
+
   // Forces a refresh of all the data; only enabled when reload.token is configured
   def reload(token: Option[String]) = Action {
     util.Configuration.string("reload.token").filter(_.nonEmpty) match {

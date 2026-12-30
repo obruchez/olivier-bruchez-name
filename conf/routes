@@ -76,7 +76,9 @@ GET        /blog/unsubscribe                 controllers.SubscriptionsController
 POST       /blog/unsubscribe                 controllers.SubscriptionsController.unsubscribe
 GET        /blog/*path                       controllers.BlogPostsController.blogPost(path)
 
-GET        /contacts                         controllers.Application.contacts
+GET        /contact                          controllers.Application.contacts
+# The page used to be /contacts
+GET        /contacts                         controllers.Application.movedContacts
 
 GET        /reload                           controllers.Application.reload(token: Option[String])
 
