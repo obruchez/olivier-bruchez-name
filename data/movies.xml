@@ -4,6 +4,23 @@
   <introduction lang="fr" translation="auto" of="3b47d71f6aaf">La liste des films que j'ai vus.</introduction>
   <!-- Add rating to IMDb -->
   <movie>
+    <date>2026-12-31</date>
+    <theater home="true"/>
+    <with>wife</with>
+    <with>son</with>
+    <director>Alfonso Cuarón</director>
+    <title>Harry Potter and the Prisoner of Azkaban</title>
+    <title language="fr">Harry Potter et le prisonnier d'Azkaban</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0304141/</url>
+    <genre>Adventure</genre>
+    <genre>Family</genre>
+    <genre>Fantasy</genre>
+    <rating></rating>
+    <comments lang="fr"></comments>
+    <image>Harry Potter and the Prisoner of Azkaban.jpg</image>
+  </movie>
+  <movie>
     <date>2026-12-26</date>
     <theater home="true"/>
     <with>wife</with>
