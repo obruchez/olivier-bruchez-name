@@ -52,6 +52,8 @@ page.trips = Trips
 page.bookstoread = Books to read
 page.moviestowatch = Movies to watch
 page.tripstotake = Trips to take
+page.numbers = In numbers
+page.todo = Still to do
 page.statistics = Statistics
 page.years = Yearly reviews
 page.seenontv = Seen on TV
@@ -87,8 +89,6 @@ group.media = Read, watched, listened to
 group.live = Seen live
 group.outdoors = Outdoors and travel
 group.other = Everything else
-group.todo = Still to do
-group.numbers = In numbers
 
 # What one item of a list is called
 item.articles = Article

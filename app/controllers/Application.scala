@@ -174,6 +174,16 @@ class Application @Inject() (implicit
     }
   }
 
+  def numbers = Action { (request: Request[AnyContent]) =>
+    Ok(views.html.menu(Sitemap.numbers, Map.empty)(using Language.of(request)))
+  }
+
+  def todo = Action.async { implicit request =>
+    Page.summariesFromPages(Sitemap.todo.children).map { summaries =>
+      Ok(views.html.menu(Sitemap.todo, summaries))
+    }
+  }
+
   // The lists used to live under "Lifelogging"
   def lifelogging = Action { (request: Request[AnyContent]) =>
     MovedPermanently(Language.of(request).url(routes.Application.lists))

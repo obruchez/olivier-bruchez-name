@@ -17,12 +17,6 @@ object Sitemap {
   val worldview = Page("page.worldview", Worldview, routes.Application.worldview)
   val greatStuff = Page("page.greatstuff", GreatStuff, routes.Application.greatStuff)
 
-  val about = Page(
-    "page.about",
-    routes.Application.about,
-    groupChildren = singlePageGroup(profile, lifePrinciples, worldview, greatStuff)
-  )
-
   val articles = Page("page.articles", Articles, routes.Application.articles)
   val ballets = Page("page.ballets", Ballets, routes.Application.ballets)
   val books = Page("page.books", Books, routes.Application.books)
@@ -47,6 +41,8 @@ object Sitemap {
   val statistics = Page("page.statistics", routes.Application.statistics)
   val years = Page("page.years", routes.YearsController.index)
 
+  val votes = Page("page.votes", Votes, routes.Application.votes)
+
   val lists = Page(
     "page.lists",
     routes.Application.lists,
@@ -60,13 +56,20 @@ object Sitemap {
         label = Some(Label.Key("group.live"))
       ),
       PageGroup(Seq(hikes, trips), label = Some(Label.Key("group.outdoors"))),
-      PageGroup(Seq(courses, crashes), label = Some(Label.Key("group.other"))),
-      PageGroup(
-        Seq(booksToRead, moviesToWatch, tripsToTake),
-        label = Some(Label.Key("group.todo"))
-      ),
-      PageGroup(Seq(statistics, years), label = Some(Label.Key("group.numbers")))
+      PageGroup(Seq(courses, crashes), label = Some(Label.Key("group.other")))
     )
+  )
+
+  val numbers = Page(
+    "page.numbers",
+    routes.Application.numbers,
+    groupChildren = singlePageGroup(years, statistics)
+  )
+
+  val todo = Page(
+    "page.todo",
+    routes.Application.todo,
+    groupChildren = singlePageGroup(booksToRead, moviesToWatch, tripsToTake)
   )
 
   val entombed = Page("page.entombed", routes.Application.entombed)
@@ -78,8 +81,6 @@ object Sitemap {
     groupChildren = singlePageGroup(entombed, xblast)
   )
 
-  val votes = Page("page.votes", Votes, routes.Application.votes)
-
   val pdfCv = Page("page.pdfcv", PdfCv, routes.Application.pdfCv)
   val wordCv = Page("page.wordcv", WordCv, routes.Application.wordCv)
 
@@ -89,9 +90,21 @@ object Sitemap {
     groupChildren = singlePageGroup(pdfCv, wordCv)
   )
 
+  val about = Page(
+    "page.about",
+    routes.Application.about,
+    groupChildren = singlePageGroup(profile, lifePrinciples, worldview, cv)
+  )
+
   // Shown under the title of pages that have no introduction of their own
   val pageNotes: Map[Page, String] =
-    Map(entombed -> "note.entombed", xblast -> "note.xblast", years -> "note.years")
+    Map(
+      entombed -> "note.entombed",
+      xblast -> "note.xblast",
+      years -> "note.years",
+      statistics -> "stats.description",
+      cv -> "cv.description"
+    )
 
   val blog = Page("page.blog", routes.Application.blogPosts)
 
@@ -100,7 +113,18 @@ object Sitemap {
   val root = Page(
     label = Label.Fixed(""),
     path = "",
-    groupChildren = singlePageGroup(home, about, blog, lists, votes, cv, projects, contacts)
+    groupChildren = singlePageGroup(
+      home,
+      blog,
+      greatStuff,
+      lists,
+      numbers,
+      todo,
+      votes,
+      projects,
+      about,
+      contacts
+    )
   )
 
   val posts = Page(

@@ -42,6 +42,9 @@ GET        /bookstoread                      controllers.Application.booksToRead
 GET        /moviestowatch                    controllers.Application.moviesToWatch
 GET        /tripstotake                      controllers.Application.tripsToTake
 
+GET        /numbers                          controllers.Application.numbers
+GET        /todo                             controllers.Application.todo
+
 GET        /statistics                       controllers.Application.statistics
 
 GET        /years                            controllers.YearsController.index

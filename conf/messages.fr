@@ -52,6 +52,8 @@ page.trips = Voyages
 page.bookstoread = Livres à lire
 page.moviestowatch = Films à voir
 page.tripstotake = Voyages à faire
+page.numbers = En chiffres
+page.todo = À faire
 page.statistics = Statistiques
 page.years = Bilans annuels
 page.seenontv = Vu à la télévision
@@ -87,8 +89,6 @@ group.media = Lu, vu, écouté
 group.live = Spectacles et expositions
 group.outdoors = Plein air et voyages
 group.other = Tout le reste
-group.todo = À faire
-group.numbers = En chiffres
 
 # What one item of a list is called
 item.articles = Article
