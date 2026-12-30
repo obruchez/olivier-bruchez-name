@@ -494,6 +494,12 @@ blockquote {
   white-space: nowrap;
 }
 
+/* The space before a pill: wider than a plain one, and gone when the pill starts a line. Nothing
+   but the space is in it, and no other space comes before it, or this one would be dropped. */
+.pill-gap {
+  word-spacing: 0.45em;
+}
+
 .total-pill b {
   font-weight: 600;
   color: var(--accent);

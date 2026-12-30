@@ -28,7 +28,7 @@
         @if(entries.exists(_._2.body.contains("auto-translation"))) {
           <p class="auto-note">@Html(Ui("translation.note", autoMark().body.trim))</p>
         }
-        <p class="list-total"><span data-total>@pastItems.size</span> @Ui.count("list.entries", pastItems.size)@byYear.flatMap(_._1).lastOption.map { firstYear => @Ui("list.since") <span data-since>@firstYear</span>}.@totalNote@ListMosaics.link(page, cacheable).map { mosaic => &ensp;@mosaicLink(mosaic) }</p>
+        <p class="list-total"><span data-total>@pastItems.size</span> @Ui.count("list.entries", pastItems.size)@byYear.flatMap(_._1).lastOption.map { firstYear => @Ui("list.since") <span data-since>@firstYear</span>}.@if(totalNote.body.trim.nonEmpty) {<span class="pill-gap"> </span>@Html(totalNote.body.trim)}@ListMosaics.link(page, cacheable).map { mosaic =><span class="pill-gap"> </span>@Html(mosaicLink(mosaic).body.trim)}</p>
       </div>
 
       <div class="list-tools">
