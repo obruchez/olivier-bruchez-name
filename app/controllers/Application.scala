@@ -251,23 +251,31 @@ class Application @Inject() (implicit
       ballets <- Cache.get(Ballets)
       books <- Cache.get(Books)
       comedyShows <- Cache.get(ComedyShows)
+      comics <- Cache.get(Comics)
       concerts <- Cache.get(Concerts)
       exhibitions <- Cache.get(Exhibitions)
+      hikes <- Cache.get(Hikes)
       movies <- Cache.get(Movies)
       operas <- Cache.get(Operas)
       plays <- Cache.get(Plays)
       podcasts <- Cache.get(Podcasts)
+      shows <- Cache.get(Shows)
+      trips <- Cache.get(Trips)
       top250 <- Cache.get(CurrentTop250)
       statistics = Statistics(
         ballets,
         books,
         comedyShows,
+        comics,
         concerts,
         exhibitions,
+        hikes,
         movies,
         operas,
         plays,
         podcasts,
+        shows,
+        trips,
         top250
       )
     } yield Ok(views.html.statistics(statistics))

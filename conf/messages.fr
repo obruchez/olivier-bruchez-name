@@ -263,6 +263,10 @@ stats.rank.playdirectors = Metteurs en scène les plus vus
 stats.rank.playactors = Comédiens les plus vus
 stats.rank.theatres = Théâtres les plus fréquentés
 stats.rank.podcasts = Podcasts les plus écoutés
+stats.rank.comicseries = Séries de bandes dessinées les plus lues
+stats.rank.museums = Musées les plus visités
+stats.rank.shows = Séries TV les plus regardées
+stats.shows.note = Une série compte une fois par saison.
 
 worldview.contents = Sommaire
 worldview.references = Références

@@ -42,11 +42,16 @@
     ("ballets", Sitemap.ballets.title, statistics.balletYearlyCounts),
     ("books", Sitemap.books.title, statistics.bookYearlyCounts),
     ("comedy-shows", Sitemap.comedyShows.title, statistics.comedyShowYearlyCounts),
+    ("comics", Sitemap.comics.title, statistics.comicYearlyCounts),
     ("concerts", Sitemap.concerts.title, statistics.concertYearlyCounts),
+    ("exhibitions", Sitemap.exhibitions.title, statistics.exhibitionYearlyCounts),
+    ("hikes", Sitemap.hikes.title, statistics.hikeYearlyCounts),
     ("movies", Sitemap.movies.title, statistics.movieYearlyCounts),
     ("operas", Sitemap.operas.title, statistics.operaYearlyCounts),
     ("plays", Sitemap.plays.title, statistics.playYearlyCounts),
-    ("podcasts", Sitemap.podcasts.title, statistics.podcastYearlyCounts)
+    ("podcasts", Sitemap.podcasts.title, statistics.podcastYearlyCounts),
+    ("tv-shows", Sitemap.shows.title, statistics.showYearlyCounts),
+    ("trips", Sitemap.trips.title, statistics.tripYearlyCounts)
   )
 }
 
@@ -95,6 +100,13 @@
     </div>
   }
 
+  @section("comics", Sitemap.comics.title) {
+    <div class="stat-grid">
+      @rank(statistics.mostReadComicSeries, "stats.rank.comicseries", 2)
+      @yearlyCounts(statistics.comicYearlyCounts, Sitemap.comics)
+    </div>
+  }
+
   @section("concerts", Sitemap.concerts.title) {
     <div class="stat-grid">
       @rank(statistics.mostSeenConcertArtists(mainMusiciansOnly = false), "stats.rank.concertartists", 6)
@@ -103,6 +115,21 @@
             @ratingsDistribution(statistics.concertRatingsDistribution, Sitemap.concerts)
       @ratingsEvolution(statistics.concertRatingsEvolution, Sitemap.concerts)
       @yearlyCounts(statistics.concertYearlyCounts, Sitemap.concerts)
+    </div>
+  }
+
+  @section("exhibitions", Sitemap.exhibitions.title) {
+    <div class="stat-grid">
+      @rank(statistics.mostVisitedMuseums, "stats.rank.museums", 2)
+      @ratingsDistribution(statistics.exhibitionRatingsDistribution, Sitemap.exhibitions)
+      @ratingsEvolution(statistics.exhibitionRatingsEvolution, Sitemap.exhibitions)
+      @yearlyCounts(statistics.exhibitionYearlyCounts, Sitemap.exhibitions)
+    </div>
+  }
+
+  @section("hikes", Sitemap.hikes.title) {
+    <div class="stat-grid">
+      @yearlyCounts(statistics.hikeYearlyCounts, Sitemap.hikes)
     </div>
   }
 
@@ -143,6 +170,19 @@
     <div class="stat-grid">
       @rank(statistics.mostListenedToPodcasts, "stats.rank.podcasts", 2)
       @yearlyCounts(statistics.podcastYearlyCounts, Sitemap.podcasts)
+    </div>
+  }
+
+  @section("tv-shows", Sitemap.shows.title) {
+    <div class="stat-grid">
+      @rank(statistics.mostWatchedShows, "stats.rank.shows", 2, Some(Ui("stats.shows.note")))
+      @yearlyCounts(statistics.showYearlyCounts, Sitemap.shows)
+    </div>
+  }
+
+  @section("trips", Sitemap.trips.title) {
+    <div class="stat-grid">
+      @yearlyCounts(statistics.tripYearlyCounts, Sitemap.trips)
     </div>
   }
 }

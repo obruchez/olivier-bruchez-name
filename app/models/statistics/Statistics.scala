@@ -18,14 +18,49 @@ case class Statistics(
     ballets: Ballets,
     books: Books,
     comedyShows: ComedyShows,
+    comics: Comics,
     concerts: Concerts,
     exhibitions: Exhibitions,
+    hikes: Hikes,
     movies: Movies,
     operas: Operas,
     plays: Plays,
     podcasts: Podcasts,
+    shows: Shows,
+    trips: Trips,
     top250: CurrentTop250
 ) {
+  def mostReadComicSeries: Seq[(Int, String)] =
+    sortedValuesWithLabels(comics.listItems.flatMap(_.series).filter(_.nonEmpty))
+
+  def comicYearlyCounts: Seq[(String, Int)] =
+    yearlyCounts(comics.listItems)
+
+  def mostVisitedMuseums: Seq[(Int, String)] =
+    sortedValuesWithLabels(exhibitions.listItems.map(_.museum).filter(_.nonEmpty))
+
+  def exhibitionRatingsDistribution: Seq[(String, Int)] =
+    ratingsDistribution(exhibitions.listItems.flatMap(_.rating))
+
+  def exhibitionRatingsEvolution: Seq[(String, MinAvgMax)] =
+    ratingsEvolution(exhibitions.listItems.flatMap(i => i.rating.map(r => (i.date, r))))
+
+  def exhibitionYearlyCounts: Seq[(String, Int)] =
+    yearlyCounts(exhibitions.listItems)
+
+  def hikeYearlyCounts: Seq[(String, Int)] =
+    yearlyCounts(hikes.listItems)
+
+  // A show counts once for each of its seasons
+  def mostWatchedShows: Seq[(Int, String)] =
+    sortedValuesWithLabels(shows.listItems.map(_.name))
+
+  def showYearlyCounts: Seq[(String, Int)] =
+    yearlyCounts(shows.listItems)
+
+  def tripYearlyCounts: Seq[(String, Int)] =
+    yearlyCounts(trips.listItems)
+
   def mostSeenBalletCompanies: Seq[(Int, String)] = {
     val companies = ballets.listItems.flatMap(_.company)
     sortedValuesWithLabels(companies)

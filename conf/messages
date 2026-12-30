@@ -261,6 +261,10 @@ stats.rank.playdirectors = Most seen play directors
 stats.rank.playactors = Most seen play actors
 stats.rank.theatres = Most visited theatres
 stats.rank.podcasts = Most listened to podcasts
+stats.rank.comicseries = Most read comics series
+stats.rank.museums = Most visited museums
+stats.rank.shows = Most watched TV shows
+stats.shows.note = A show counts once for each season.
 
 worldview.contents = Contents
 worldview.references = References
