@@ -6,6 +6,29 @@
 
   // ---------- List filter ----------
 
+  // ---------- Random entry of a list ----------
+
+  // One of the entries left by the filter, the entries in progress aside
+  function setUpRandomEntry() {
+    var button = document.getElementById("list-random");
+    if (!button) return;
+
+    button.hidden = false;
+    button.addEventListener("click", function () {
+      var entries = Array.prototype.filter.call(
+        document.querySelectorAll(".year-group:not(.year-group-next) .entry[id]"),
+        function (entry) {
+          return !entry.hidden;
+        }
+      );
+      if (!entries.length) return;
+
+      var entry = entries[Math.floor(Math.random() * entries.length)];
+      // Its address: the entry is shown and marked, and "back" does not go through every draw
+      window.location.replace("#" + encodeURIComponent(entry.id));
+    });
+  }
+
   function setUpListFilter() {
     var input = document.getElementById("list-filter");
     if (!input) return;
@@ -771,6 +794,7 @@
     setUpViewer();
     setUpComments();
     setUpPlaylists();
+    setUpRandomEntry();
     setUpListFilter();
     setUpStickyNav();
     setUpThemeSwitch();

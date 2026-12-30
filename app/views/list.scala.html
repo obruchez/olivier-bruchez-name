@@ -34,6 +34,8 @@
       <div class="list-tools">
         <label class="visually-hidden" for="list-filter">@Ui("list.filter")</label>
         <input type="search" id="list-filter" class="list-filter" placeholder="@Ui("list.filter")" data-clear-label="@Ui("list.clear")" autocomplete="off">
+        @* Shown by the script that makes it work *@
+        <button type="button" class="list-random" id="list-random" hidden>@Ui("list.random")</button>
       </div>
 
       @if(byYear.size > 1) {

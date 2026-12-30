@@ -130,6 +130,7 @@ list.entries.other = entries
 list.since = since
 list.filter = Filter this list
 list.clear = Clear the filter
+list.random = Random entry
 list.years = Years
 list.empty = Nothing in this list matches your filter.
 list.undated = Undated
