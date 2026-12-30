@@ -393,6 +393,14 @@ class Application @Inject() (implicit
     Ok(views.html.menu(Sitemap.projects, Map.empty)(using Language.of(request)))
   }
 
+  // The games used to live under /projects; what follows the address (?...) is kept
+  def movedGame(game: String) = Action { (request: Request[AnyContent]) =>
+    val page = if (game == "xblast") routes.Application.xblast else routes.Application.entombed
+    val query = Some(request.rawQueryString).filter(_.nonEmpty).fold("")("?" + _)
+
+    MovedPermanently(Language.of(request).url(page) + query)
+  }
+
   def entombed = Action { (request: Request[AnyContent]) =>
     Ok(views.html.entombed()(using Language.of(request)))
   }

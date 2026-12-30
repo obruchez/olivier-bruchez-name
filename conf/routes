@@ -35,8 +35,11 @@ GET        /trips                            controllers.Application.trips
 GET        /votes                            controllers.Application.votes
 
 GET        /projects                         controllers.Application.projects
-GET        /projects/entombed                controllers.Application.entombed
-GET        /projects/xblast                  controllers.Application.xblast
+GET        /entombed                         controllers.Application.entombed
+GET        /xblast                           controllers.Application.xblast
+# The games used to live under /projects
+GET        /projects/entombed                controllers.Application.movedGame(game = "entombed")
+GET        /projects/xblast                  controllers.Application.movedGame(game = "xblast")
 
 GET        /bookstoread                      controllers.Application.booksToRead
 GET        /moviestowatch                    controllers.Application.moviesToWatch
