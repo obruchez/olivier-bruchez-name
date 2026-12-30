@@ -54,7 +54,7 @@ page.bookstoread = Books to read
 page.moviestowatch = Movies to watch
 page.tripstotake = Trips to take
 page.numbers = In numbers
-page.todo = Still to do
+page.todo = Someday / Maybe
 page.statistics = Statistics
 page.years = Yearly reviews
 page.seenontv = Seen on TV
@@ -82,8 +82,8 @@ home.upcoming = Upcoming
 home.lately = Lately
 home.lists = All the lists
 home.onthisday = On this day
-home.blogs = From the blogroll
-home.blogroll = All the blogs
+home.blogs = From other blogs
+home.blogroll = The whole blogroll
 blogroll.latest = Latest post
 
 # Index of the lists

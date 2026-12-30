@@ -16,7 +16,7 @@ import javax.xml.parsers.SAXParserFactory
 import scala.util.Try
 import scala.xml.{Elem, Node, XML}
 
-/** The blogs I like to read (blogroll.xml), each with its latest post, which is read in its feed.
+/** The blogs I read (blogroll.xml), each with its latest post, which is read in its feed.
   */
 case class Blogroll(override val introductions: Localized[Introduction], blogs: Seq[Blogroll.Blog])
     extends Cacheable {
