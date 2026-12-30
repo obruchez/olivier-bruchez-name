@@ -1,4 +1,4 @@
-@(page: Page, item: ListItem, rating: Option[Double] = None, comments: Text = Localized.empty, description: Text = Localized.empty, ratingNote: Html = Html(""), parts: Seq[Note] = Seq())(title: Html)(details: Html)(implicit language: Language)
+@(page: Page, item: ListItem, rating: Option[Double] = None, comments: Text = Localized.empty, description: Text = Localized.empty, ratingNote: Html = Html(""), parts: Seq[Note] = Seq(), kind: Option[String] = None)(title: Html)(details: Html)(implicit language: Language)
 
 @import util.Date._
 
@@ -55,7 +55,8 @@
     }
   }
   <div class="entry-body">
-    <h3 class="entry-title">@title</h3>
+    @* The kind of the entry (a musical among the plays) follows the title without being part of it *@
+    <h3 class="entry-title">@title@kind.map { name => <span class="entry-kind">@name</span>}</h3>
     @if(details.body.trim.nonEmpty) { <div class="entry-details">@details</div> }
     @notes(comments, "")
     @commentsThenQuotes(parts)

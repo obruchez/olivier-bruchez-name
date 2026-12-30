@@ -13,7 +13,8 @@
 }
 
 @row(item: Play) = {
-  @entry(Sitemap.plays, item, item.rating, item.comments) {
+  @* A musical is counted apart in the yearly reviews: it says so after its title *@
+  @entry(Sitemap.plays, item, item.rating, item.comments, kind = Option(Ui("plays.musical")).filter(_ => item.musical)) {
     @item.name
   } {
     <p>@Vocabulary.words(Vocabulary.Place, item.location)</p>

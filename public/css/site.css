@@ -898,6 +898,22 @@ blockquote {
   font-weight: 400;
 }
 
+/* What kind of entry this is (a musical among the plays): a small pill after the title */
+.entry-kind {
+  display: inline-block;
+  margin-left: 0.2em;
+  padding: 0.05rem 0.55rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--muted);
+  white-space: nowrap;
+  vertical-align: 0.15em;
+}
+
 .entry-details {
   margin-top: 0.15rem;
   font-family: var(--sans);

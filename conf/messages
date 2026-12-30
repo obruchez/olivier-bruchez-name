@@ -377,6 +377,7 @@ review.role.friends = friends
 review.plays.one = {0} play
 review.plays.other = {0} plays
 review.musicals.one = {0} musical
+plays.musical = Musical
 review.musicals.other = {0} musicals
 review.nights.one = {0} night away
 review.nights.other = {0} nights away

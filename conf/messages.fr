@@ -383,6 +383,7 @@ review.role.friends = des amis
 review.plays.one = {0} pièce
 review.plays.other = {0} pièces
 review.musicals.one = {0} comédie musicale
+plays.musical = Comédie musicale
 review.musicals.other = {0} comédies musicales
 review.nights.one = {0} nuit en voyage
 review.nights.other = {0} nuits en voyage
