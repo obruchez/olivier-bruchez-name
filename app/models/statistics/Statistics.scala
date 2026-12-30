@@ -54,7 +54,7 @@ case class Statistics(
   // A season counts once it has been watched to the end
   private def watchedSeasons: Seq[Show] = shows.listItems.filterNot(_.next)
 
-  // A show counts once for each of its seasons
+  // The shows by number of seasons. A season watched twice counts twice, as in the list.
   def mostWatchedShows: Seq[(Int, String)] =
     sortedValuesWithLabels(watchedSeasons.map(_.name))
 
