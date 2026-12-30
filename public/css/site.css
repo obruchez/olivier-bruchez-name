@@ -2111,6 +2111,58 @@ a.rating-note:hover {
   color: var(--muted);
 }
 
+/* Values with a unit ("160 h") */
+.ranking-units li {
+  grid-template-columns: minmax(0, 45%) minmax(0, 1fr) 3.25rem;
+}
+
+/* Several rankings of the same thing: without the script they follow each other, with it one is
+   shown at a time and these buttons choose which */
+.stat-switch {
+  min-width: 0;
+}
+
+.stat-switch > .stat + .stat {
+  margin-top: 2.25rem;
+}
+
+.stat-switch > .stat[hidden] + .stat,
+.stat-switch > .stat + .stat[hidden] {
+  margin-top: 0;
+}
+
+.stat-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem;
+  margin: -0.25rem 0 0.7rem -0.6rem;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+}
+
+.stat-choices[hidden] {
+  display: none;
+}
+
+.stat-choices button {
+  padding: 0.05rem 0.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  font: inherit;
+  color: var(--muted);
+}
+
+.stat-choices button:hover {
+  color: var(--accent);
+}
+
+.stat-choices button[aria-pressed="true"] {
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 600;
+}
+
 /* Values like "39/40" need more room than a count, and their labels less */
 .ranking-fractions li {
   grid-template-columns: minmax(0, 32%) minmax(0, 1fr) 3.2rem;

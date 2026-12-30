@@ -51,9 +51,30 @@ case class Statistics(
   def hikeYearlyCounts: Seq[(String, Int)] =
     yearlyCounts(hikes.listItems)
 
+  // A season counts once it has been watched to the end
+  private def watchedSeasons: Seq[Show] = shows.listItems.filterNot(_.next)
+
   // A show counts once for each of its seasons
   def mostWatchedShows: Seq[(Int, String)] =
-    sortedValuesWithLabels(shows.listItems.map(_.name))
+    sortedValuesWithLabels(watchedSeasons.map(_.name))
+
+  /** The shows by number of episodes. A season watched twice counts twice, as in the list. */
+  def mostWatchedShowsByEpisodes: Seq[(Int, String)] =
+    showTotals(_.episodes)
+
+  /** The shows by hours spent watching them, rounded. */
+  def mostWatchedShowsByHours: Seq[(Int, String)] =
+    showTotals(_.minutes)
+      .map { case (minutes, name) => math.round(minutes / 60.0).toInt -> name }
+      .filter(_._1 > 0)
+
+  private def showTotals(value: Show => Option[Int]): Seq[(Int, String)] =
+    watchedSeasons
+      .groupBy(_.name)
+      .toSeq
+      .map { case (name, seasons) => seasons.flatMap(value).sum -> name }
+      .filter(_._1 > 0)
+      .sortBy { case (total, name) => (-total, name) }
 
   def showYearlyCounts: Seq[(String, Int)] =
     yearlyCounts(shows.listItems)

@@ -15,6 +15,8 @@ case class Show(
     series: Option[String],
     seriesUrl: Option[URL],
     seriesType: Option[SeriesType],
+    episodes: Option[Int],
+    minutes: Option[Int],
     comments: Text,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
@@ -57,6 +59,9 @@ object Show {
       series = Option(seriesNode.text.trim).filter(_.nonEmpty),
       seriesUrl = Option((seriesNode \@ "url").trim).filter(_.nonEmpty).map(Url.parse),
       seriesType = SeriesType.fromString((seriesNode \@ "type").trim),
+      // Of the season: how many episodes, and how long they last together (about)
+      episodes = (rootNode \ "episodes").text.trim.toIntOption,
+      minutes = (rootNode \ "minutes").text.trim.toIntOption,
       comments = Parsing.textFromNodes(rootNode \\ "comments")
     )
   }

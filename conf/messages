@@ -271,6 +271,14 @@ stats.rank.comicseries = Most read comics series
 stats.rank.museums = Most visited museums
 stats.rank.shows = Most watched TV shows
 stats.shows.note = A show counts once for each season.
+stats.shows.note.episodes = A season watched twice counts twice.
+stats.shows.note.hours = Approximate running time, without advertising.
+stats.shows.more = {0} more shows.
+stats.shows.by = Count by
+stats.shows.by.seasons = Seasons
+stats.shows.by.episodes = Episodes
+stats.shows.by.hours = Hours
+stats.hours = {0} h
 
 worldview.contents = Contents
 worldview.references = References

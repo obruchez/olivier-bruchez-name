@@ -29,6 +29,45 @@
     });
   }
 
+  // Several rankings of the same thing (the TV shows by seasons, episodes or hours): one at a time
+  function setUpStatSwitches() {
+    Array.prototype.forEach.call(document.querySelectorAll(".stat-switch"), function (group) {
+      var figures = Array.prototype.slice.call(group.querySelectorAll(".stat"));
+      if (!figures.length) return;
+
+      function show(id) {
+        figures.forEach(function (figure) {
+          figure.hidden = figure.id !== id;
+        });
+      }
+
+      Array.prototype.forEach.call(group.querySelectorAll(".stat-choices"), function (choices) {
+        choices.hidden = false;
+      });
+
+      group.addEventListener("click", function (event) {
+        var button = event.target.closest("[data-stat-choice]");
+        if (!button) return;
+
+        var id = button.getAttribute("data-stat-choice");
+        var figure = document.getElementById(id);
+        if (!figure) return;
+
+        show(id);
+        // The button that was pressed is now hidden: the same one of the ranking shown takes over
+        var current = figure.querySelector('[data-stat-choice="' + id + '"]');
+        if (current) current.focus();
+      });
+
+      // A link to one of the rankings shows that one
+      var wanted = decodeURIComponent(window.location.hash.slice(1));
+      var linked = figures.some(function (figure) {
+        return figure.id === wanted;
+      });
+      show(linked ? wanted : figures[0].id);
+    });
+  }
+
   function setUpListFilter() {
     var input = document.getElementById("list-filter");
     if (!input) return;
@@ -795,6 +834,7 @@
     setUpComments();
     setUpPlaylists();
     setUpRandomEntry();
+    setUpStatSwitches();
     setUpListFilter();
     setUpStickyNav();
     setUpThemeSwitch();

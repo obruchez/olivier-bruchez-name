@@ -13,6 +13,15 @@
   @ranking(slug(Ui(key)(using Language.English)), Ui(key), values, threshold, note)
 }
 
+@* The choice between the rankings of the TV shows, with the current one marked *@
+@showChoices(current: String) = {
+  <div class="stat-choices" role="group" aria-label="@Ui("stats.shows.by")" hidden>
+    @Seq("seasons" -> "most-watched-tv-shows", "episodes" -> "most-watched-tv-shows-episodes", "hours" -> "most-watched-tv-shows-hours").map { case (choice, target) =>
+      <button type="button" data-stat-choice="@target" aria-pressed="@(choice == current)">@Ui("stats.shows.by." + choice)</button>
+    }
+  </div>
+}
+
 @* The title of a chart about a list: "Ballet ratings (distribution)", "Ballets : répartition des notes" *@
 @title(key: String, list: Page)(version: Language) = @{ Ui(key, Sitemap.itemName(list)(using version), list.title(using version))(using version) }
 
@@ -175,7 +184,12 @@
 
   @section("tv-shows", Sitemap.shows.title) {
     <div class="stat-grid">
-      @rank(statistics.mostWatchedShows, "stats.rank.shows", 2, Some(Ui("stats.shows.note")))
+      @* The same ranking counted three ways; the script of the page shows one at a time *@
+      <div class="stat-switch">
+        @ranking("most-watched-tv-shows", Ui("stats.rank.shows"), statistics.mostWatchedShows, 2, Some(Ui("stats.shows.note")), tools = showChoices("seasons"))
+        @ranking("most-watched-tv-shows-episodes", Ui("stats.rank.shows"), statistics.mostWatchedShowsByEpisodes, 1, Some(Ui("stats.shows.note.episodes")), tools = showChoices("episodes"), moreKey = Some("stats.shows.more"))
+        @ranking("most-watched-tv-shows-hours", Ui("stats.rank.shows"), statistics.mostWatchedShowsByHours, 1, Some(Ui("stats.shows.note.hours")), tools = showChoices("hours"), valueKey = Some("stats.hours"), moreKey = Some("stats.shows.more"))
+      </div>
       @yearlyCounts(statistics.showYearlyCounts, Sitemap.shows)
     </div>
   }

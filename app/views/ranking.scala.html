@@ -1,23 +1,31 @@
-@(slug: String, title: String, values: Seq[(Int, String)], threshold: Int, note: Option[String] = None)(implicit language: Language)
+@(slug: String, title: String, values: Seq[(Int, String)], threshold: Int, note: Option[String] = None, tools: Html = Html(""), valueKey: Option[String] = None, moreKey: Option[String] = None)(implicit language: Language)
+
+@* tools: what comes between the title and the names (a choice between several rankings).
+   valueKey: the text a value is shown with ("{0} h"), when it is not a plain count.
+   moreKey: how the names left out are counted, when they are not entries of a list. *@
 
 @* Names ranked by count, as bars on a common scale; only names reaching the threshold are listed *@
 @defining(values.filter(_._1 >= threshold).take(15)) { shown =>
   @if(shown.nonEmpty) {
     <figure class="stat" id="@slug">
       <figcaption><a href="#@slug">@title</a></figcaption>
-      <ol class="ranking">
+      @tools
+      <ol class="ranking @if(valueKey.nonEmpty) {ranking-units}">
         @shown.map { case (count, label) =>
           <li>
             <span class="ranking-label">@label</span>
             <span class="ranking-bar"><span style="width: @{100.0 * count / shown.head._1}%"></span></span>
-            <span class="ranking-value">@count</span>
+            <span class="ranking-value">@valueKey.fold(count.toString)(Ui(_, count))</span>
           </li>
         }
       </ol>
       <p class="stat-note">
         @* The list stops at 15 names, sometimes in the middle of names with the same count *@
         @values.drop(shown.size).headOption.map { next =>
-          @if(next._1 == 1) {@Ui("stats.more.one", values.size - shown.size)} else {@Ui("stats.more.other", values.size - shown.size, next._1)}
+          @moreKey match {
+            case Some(key) => {@Ui(key, values.size - shown.size)}
+            case None => {@if(next._1 == 1) {@Ui("stats.more.one", values.size - shown.size)} else {@Ui("stats.more.other", values.size - shown.size, next._1)}}
+          }
         }
         @note.getOrElse("")
       </p>

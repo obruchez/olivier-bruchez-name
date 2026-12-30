@@ -273,6 +273,14 @@ stats.rank.comicseries = Séries de bandes dessinées les plus lues
 stats.rank.museums = Musées les plus visités
 stats.rank.shows = Séries TV les plus regardées
 stats.shows.note = Une série compte une fois par saison.
+stats.shows.note.episodes = Une saison regardée deux fois compte deux fois.
+stats.shows.note.hours = Durée approximative, sans la publicité.
+stats.shows.more = {0} autres séries.
+stats.shows.by = Compter par
+stats.shows.by.seasons = Saisons
+stats.shows.by.episodes = Épisodes
+stats.shows.by.hours = Heures
+stats.hours = {0} h
 
 worldview.contents = Sommaire
 worldview.references = Références
