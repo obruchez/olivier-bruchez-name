@@ -323,11 +323,17 @@ class Application @Inject() (implicit
 
   def greatStuff = Action.async { implicit request =>
     Cache.get(GreatStuff) map { greatStuff =>
-      framed(
-        Sitemap.greatStuff,
-        greatStuff.introductions,
-        greatStuff.content,
-        GreatStuff.language
+      val language = Language.of(request)
+      val content = greatStuff.contents.in(language)
+
+      Ok(
+        views.html.markdown(
+          Sitemap.greatStuff,
+          greatStuff.introduction,
+          content.map(_.value).getOrElse(HtmlContent.fromNonHtmlString("")),
+          foreign = content.flatMap(_.foreignTo(language)),
+          automatic = content.exists(_.automatic)
+        )
       )
     }
   }

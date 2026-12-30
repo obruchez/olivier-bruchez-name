@@ -1,10 +1,12 @@
 package models
 
-import java.net.URL
 import scala.util._
 import util._
 
-case class GreatStuff(override val introductions: Localized[Introduction], content: HtmlContent)
+/** The things I recommend, written in French (markdown/great-stuff.md), with a translation next to
+  * it (markdown/great-stuff.en.md) when there is one.
+  */
+case class GreatStuff(override val introductions: Localized[Introduction], contents: Text)
     extends Cacheable
 
 object GreatStuff extends Fetchable {
@@ -13,16 +15,15 @@ object GreatStuff extends Fetchable {
   override val name = "Great stuff"
   override val sourceUrl = Configuration.baseUrlWithFile("markdown/great-stuff.md").get
 
-  /** The language the page is written in. It is shown as it is in both languages: a list of titles
-    * and names. Only its frame (introduction, section headings) follows the language of the page.
-    */
-  val language: Language = Language.English
+  private val translationUrl = Configuration.baseUrlWithFile("markdown/great-stuff.en.md").get
 
-  override def fetch(): Try[GreatStuff] = apply(sourceUrlWithNoCacheParameter)
-
-  def apply(url: URL): Try[GreatStuff] =
-    for {
-      markdownContent <- MarkdownContent(url)
-      (introduction, content) <- markdownContent.toIntroductionAndMainContent(Some(language))
-    } yield GreatStuff(introduction, content)
+  override def fetch(): Try[GreatStuff] =
+    TranslatedMarkdown
+      .versions(
+        sourceUrlWithNoCacheParameter,
+        translationUrl,
+        original = Language.French,
+        translated = Language.English
+      )
+      .map { case (introductions, contents) => GreatStuff(introductions, contents) }
 }

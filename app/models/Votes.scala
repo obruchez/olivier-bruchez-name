@@ -2,7 +2,6 @@ package models
 
 import util._
 
-import java.net.URL
 import scala.util._
 
 /** My votes, written in French (markdown/votes.md), with a translation next to it
@@ -39,55 +38,15 @@ object Votes extends Fetchable {
   private val translationUrl = Configuration.baseUrlWithFile("markdown/votes.en.md").get
 
   override def fetch(): Try[Votes] =
-    for {
-      original <- MarkdownContent(sourceUrlWithNoCacheParameter)
-      (introduction, content) <- version(original, Language.French, automatic = false)
-    } yield {
-      // No translation yet, or one that cannot be read: the original alone
-      val translation = MarkdownContent(noCache(translationUrl)).toOption.flatMap { markdown =>
-        version(
-          MarkdownContent(markdown.lines.filterNot(isMark)),
-          Language.English,
-          automatic = markdown.lines.exists(isMark)
-        ).toOption
-      }
-
-      Votes(
-        Localized(Seq(introduction) ++ translation.map(_._1)),
-        Localized(Seq(content) ++ translation.map(_._2))
+    TranslatedMarkdown
+      .versions(
+        sourceUrlWithNoCacheParameter,
+        translationUrl,
+        original = Language.French,
+        translated = Language.English,
+        improved = withMarkedAnswers
       )
-    }
-
-  /** In the translation, each section made by the translation tool starts with a line that
-    * remembers the original it was made from: <!-- translation="auto" of="..." --> A quotation
-    * translated with the text around it is followed by <translated/>, which the page shows as a
-    * mark (HtmlContent.withTranslatedMarks).
-    */
-  private def isMark(line: String): Boolean =
-    line.trim.startsWith("<!--") && line.contains("translation=\"auto\"")
-
-  private def noCache(url: URL): URL =
-    if (url.getProtocol.startsWith("http"))
-      util.Url.parse(url.toString + "?_=" + System.currentTimeMillis())
-    else url
-
-  private def version(
-      markdown: MarkdownContent,
-      language: Language,
-      automatic: Boolean
-  ): Try[(Version[Introduction], Version[HtmlContent])] =
-    markdown.toIntroductionAndMainContent().map { case (introductions, content) =>
-      val introduction = introductions.original
-        .map(_.value)
-        .getOrElse(
-          Introduction(HtmlContent.fromNonHtmlString(""), HtmlContent.fromNonHtmlString(""))
-        )
-
-      (
-        Version(introduction, Some(language), automatic),
-        Version(withMarkedAnswers(content), Some(language), automatic)
-      )
-    }
+      .map { case (introductions, contents) => Votes(introductions, contents) }
 
   // "29 novembre 2026", "1er mars 2026"
   private val Day = """(\d{1,2}(?:er)?\s+\p{L}+\s+(\d{4}))""".r
