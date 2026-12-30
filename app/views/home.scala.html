@@ -1,7 +1,7 @@
 @import models.blog.Post
 @import util.Date._
 
-@(rightNow: Seq[(Page, Seq[ListItem])], upcoming: Seq[(Page, ItemTitles.Parts, Option[String])], lately: Seq[(Page, ListItem, ItemTitles.Parts, Option[String])], posts: Seq[Post], reviewYear: Int)(implicit language: Language)
+@(rightNow: Seq[(Page, Seq[ListItem])], upcoming: Seq[(Page, ItemTitles.Parts, Option[String])], lately: Seq[(Page, ListItem, ItemTitles.Parts, Option[String])], posts: Seq[Post], onThisDay: Seq[(Page, ListItem, ItemTitles.Parts)], reviewYear: Int)(implicit language: Language)
 
 @main(Sitemap.home, image = Some(routes.Assets.at("img/louvie.jpg").url)) {
   <section class="hello">
@@ -70,5 +70,19 @@
     </dl>
     <p class="more"><a href="@language.url(routes.Application.lists)">@Ui("home.lists")</a> <a href="@language.url(routes.YearsController.year(reviewYear))">@Ui("page.year", reviewYear.toString)</a></p>
   </section>
+
+  @if(onThisDay.nonEmpty) {
+    <section class="home-section">
+      <h2>@Ui("home.onthisday")</h2>
+      <dl class="now-list">
+        @onThisDay.map { case (page, item, title) =>
+          <div>
+            <dt><a class="with-icon" href="@page.url">@Html(ListIcons.svg(page))@Sitemap.itemName(page)</a></dt>
+            <dd><p>@itemTitle(title, Some(language.url(item.itemUrl.getOrElse(page.path))))@item.date.year.map { year =><span class="now-date">&nbsp;&middot; @year</span>}</p></dd>
+          </div>
+        }
+      </dl>
+    </section>
+  }
 
 }

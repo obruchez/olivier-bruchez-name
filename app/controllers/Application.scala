@@ -41,6 +41,9 @@ class Application @Inject() (implicit
         .take(count)
     }
 
+  // The home page stays short on a day when a lot happened over the years
+  private val OnThisDayCount = 8
+
   def home = Action.async { implicit request =>
     for {
       // The latest entry of each list, unless the list has been left alone for a year
@@ -48,6 +51,7 @@ class Application @Inject() (implicit
       rightNowActivity <- cacheables(Sitemap.rightNowPages)
       upcomingActivity <- cacheables(Sitemap.upcomingPages)
       posts <- Cache.get(Posts)
+      everyList <- cacheables(YearlyReviews.listPages)
     } yield {
       val rightNow =
         rightNowActivity
@@ -73,12 +77,29 @@ class Application @Inject() (implicit
           .filter(_._2.date.yyyymmddString >= oneYearAgo)
           .map { case (page, item) => (page, item, ItemTitles.title(item), ItemTitles.date(item)) }
 
+      // What was read, seen or heard on the same day of an earlier year, most recent first
+      val today = java.time.LocalDate.now(java.time.ZoneId.of("Europe/Zurich"))
+      val monthAndDay = today.toString.drop(4)
+      val onThisDay =
+        everyList
+          .flatMap { case (page, cacheable) =>
+            cacheable.listItems.withUrls(page).filterNot(_.next).map(page -> _)
+          }
+          .filter { case (_, item) =>
+            val date = item.date.yyyymmddString
+            date.length == 10 && date.endsWith(monthAndDay) && date < today.toString
+          }
+          .sortBy(_._2.date.yyyymmddString)(using Ordering[String].reverse)
+          .take(OnThisDayCount)
+          .map { case (page, item) => (page, item, ItemTitles.title(item)) }
+
       Ok(
         views.html.home(
           rightNow,
           upcoming,
           lately,
           posts.listItems.take(5),
+          onThisDay,
           YearlyReview.featuredYear
         )
       )

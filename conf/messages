@@ -77,6 +77,7 @@ home.now = Right now
 home.upcoming = Upcoming
 home.lately = Lately
 home.lists = All the lists
+home.onthisday = On this day
 
 # Index of the lists
 lists.text = I keep lists of nearly everything I read, watch, listen to and visit. I started the first ones in 2000; their oldest entries go back to the 1980s.
