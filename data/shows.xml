@@ -36,7 +36,7 @@
   <show>
     <date></date>
     <name url="https://en.wikipedia.org/wiki/Blackadder">Blackadder</name>
-    <series url="https://en.wikipedia.org/wiki/The_Black_Adder" type="series">3</series>
+    <series url="https://en.wikipedia.org/wiki/Blackadder_the_Third" type="series">3</series>
     <episodes>6</episodes>
     <minutes>180</minutes>
     <comments></comments>
@@ -262,7 +262,7 @@
   <show>
     <date>2025-02-14</date>
     <name url="https://en.wikipedia.org/wiki/Blackadder">Blackadder</name>
-    <series url="https://en.wikipedia.org/wiki/The_Black_Adder" type="series">2</series>
+    <series url="https://en.wikipedia.org/wiki/Blackadder_II" type="series">2</series>
     <episodes>6</episodes>
     <minutes>180</minutes>
     <comments lang="en">Now I'm pretty sure I saw this season on French television a long time ago (on FR3 / France 3?). Stephen Fry and Hugh Laurie have recurring roles.</comments>
@@ -589,13 +589,13 @@
   </show>
   <show>
     <date>2022-10-21</date>
-    <name url="https://en.wikipedia.org/wiki/Solar_Opposites">Solar Opposite</name>
+    <name url="https://en.wikipedia.org/wiki/Solar_Opposites">Solar Opposites</name>
     <series url="https://en.wikipedia.org/wiki/List_of_Solar_Opposites_episodes#Season_3_(2022)" type="season">3</series>
     <episodes>11</episodes>
     <minutes>256</minutes>
     <comments lang="en">Another great season.</comments>
     <comments lang="fr" translation="auto" of="4b25326c9dc2">Encore une excellente saison.</comments>
-    <image>Solar Opposite.jpg</image>
+    <image>Solar Opposites.jpg</image>
   </show>
   <show>
     <date>2022-10-19</date>
@@ -609,23 +609,23 @@
   </show>
   <show>
     <date>2022-10-01</date>
-    <name url="https://en.wikipedia.org/wiki/Solar_Opposites">Solar Opposite</name>
+    <name url="https://en.wikipedia.org/wiki/Solar_Opposites">Solar Opposites</name>
     <series url="https://en.wikipedia.org/wiki/List_of_Solar_Opposites_episodes#Season_2_(2021)" type="season">2</series>
     <episodes>8</episodes>
     <minutes>183</minutes>
     <comments lang="en">All in all, a great season (and show).</comments>
     <comments lang="fr" translation="auto" of="41700ae1a1ea">Dans l'ensemble, une excellente saison (et une excellente série).</comments>
-    <image>Solar Opposite.jpg</image>
+    <image>Solar Opposites.jpg</image>
   </show>
   <show>
     <date>2022-08-21</date>
-    <name url="https://en.wikipedia.org/wiki/Solar_Opposites">Solar Opposite</name>
+    <name url="https://en.wikipedia.org/wiki/Solar_Opposites">Solar Opposites</name>
     <series url="https://en.wikipedia.org/wiki/List_of_Solar_Opposites_episodes#Season_1_(2020)" type="season">1</series>
     <episodes>8</episodes>
     <minutes>200</minutes>
     <comments lang="en">A show quite similar to <i>Rick and Morty</i> (both shows were co-created by Justin Roiland). Maybe a bit easier to follow/understand.</comments>
     <comments lang="fr" translation="auto" of="1406b0f291ef">Une série assez similaire à <i>Rick and Morty</i> (les deux séries ont été cocréées par Justin Roiland). Peut-être un peu plus facile à suivre/comprendre.</comments>
-    <image>Solar Opposite.jpg</image>
+    <image>Solar Opposites.jpg</image>
   </show>
   <show>
     <date>2022-08-05</date>
@@ -1314,7 +1314,7 @@
   </show>
   <show>
     <date>2017-09-30</date>
-    <name url="https://en.wikipedia.org/wiki/Twin_Peak">Twin Peaks</name>
+    <name url="https://en.wikipedia.org/wiki/Twin_Peaks">Twin Peaks</name>
     <series url="https://en.wikipedia.org/wiki/Twin_Peaks_(2017_TV_series)" type="season">3</series>
     <episodes>18</episodes>
     <minutes>1044</minutes>
@@ -1927,6 +1927,13 @@
     <image>Bob's Burgers.jpg</image>
   </show>
   <show>
+    <date>2014-05-29</date>
+    <name url="https://en.wikipedia.org/wiki/The_Spoils_of_Babylon">The Spoils of Babylon</name>
+    <episodes>6</episodes>
+    <minutes>138</minutes>
+    <image>The Spoils of Babylon.jpg</image>
+  </show>
+  <show>
     <date>2014-05-19</date>
     <name url="https://en.wikipedia.org/wiki/The_Big_Bang_Theory">The Big Bang Theory</name>
     <series url="https://en.wikipedia.org/wiki/The_Big_Bang_Theory_(season_7)" type="season">7</series>
@@ -1991,13 +1998,6 @@
     <episodes>24</episodes>
     <minutes>504</minutes>
     <image>The Big Bang Theory.jpg</image>
-  </show>
-  <show>
-    <date>2013-05-29</date>
-    <name url="https://en.wikipedia.org/wiki/The_Spoils_of_Babylon">The Spoils of Babylon</name>
-    <episodes>6</episodes>
-    <minutes>138</minutes>
-    <image>The Spoils of Babylon.jpg</image>
   </show>
   <show>
     <date>2013-05-26</date>
