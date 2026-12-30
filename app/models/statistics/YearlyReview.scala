@@ -80,6 +80,10 @@ object YearlyReview {
     )
   }
 
+  /** Whether the list already had entries in an earlier year. */
+  def startedBefore(items: Seq[ListItem], year: Int): Boolean =
+    items.filterNot(_.next).flatMap(_.date.year).minOption.exists(_ < year)
+
   /** The difference with the year before. Not given for the year in progress, which is not over,
     * nor for the year the numbers start.
     */

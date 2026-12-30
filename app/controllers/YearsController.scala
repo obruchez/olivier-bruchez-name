@@ -153,17 +153,27 @@ class YearsController @Inject() (implicit
         val groups =
           listGroups.zipWithIndex
             .map { case ((title, pages), index) =>
-              val rows = pages.map { page =>
-                row(
-                  page,
-                  s"${page.url}#$year",
-                  YearlyReview.figure(items.getOrElse(page, Seq()), year, withCompany)
-                ).copy(mosaic = mosaics.get(page))
+              val rows = pages.flatMap { page =>
+                val pageItems = items.getOrElse(page, Seq())
+                val figure = YearlyReview.figure(pageItems, year, withCompany)
+
+                // A list that had started before keeps its line in a year without any entry: the
+                // zero is said. The line then leads to the list, which has nothing for that year.
+                if (figure.count > 0)
+                  Some(row(page, s"${page.url}#$year", figure).copy(mosaic = mosaics.get(page)))
+                else if (YearlyReview.startedBefore(pageItems, year))
+                  // Nothing again after a year with nothing: the difference is not worth saying
+                  Some(row(page, page.url, figure.copy(change = figure.change.filter(_ != 0))))
+                else
+                  None
               }
               // The blog and the votes are not lists: they close the last group
-              title -> (if (index == listGroups.size - 1) rows ++ Seq(blogRow, votesRow) else rows)
+              val others =
+                if (index == listGroups.size - 1) Seq(blogRow, votesRow).filter(_.figure.count > 0)
+                else Seq()
+
+              title -> (rows ++ others)
             }
-            .map { case (title, rows) => title -> rows.filter(_.figure.count > 0) }
             .filter(_._2.nonEmpty)
 
         Ok(
