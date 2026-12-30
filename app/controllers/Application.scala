@@ -6,7 +6,7 @@ import models.blog.Posts
 import models.ListItems._
 import models.lists._
 import util.Date._
-import models.statistics.Statistics
+import models.statistics.{Statistics, YearlyReview}
 import models.todo.{BooksToRead, MoviesToWatch, TripsToTake}
 import models._
 import play.api.mvc._
@@ -73,7 +73,15 @@ class Application @Inject() (implicit
           .filter(_._2.date.yyyymmddString >= oneYearAgo)
           .map { case (page, item) => (page, item, ItemTitles.title(item), ItemTitles.date(item)) }
 
-      Ok(views.html.home(rightNow, upcoming, lately, posts.listItems.take(5)))
+      Ok(
+        views.html.home(
+          rightNow,
+          upcoming,
+          lately,
+          posts.listItems.take(5),
+          YearlyReview.featuredYear
+        )
+      )
     }
   }
 

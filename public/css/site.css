@@ -710,6 +710,24 @@ blockquote {
   text-decoration: none;
 }
 
+.year-side {
+  display: flex;
+  align-items: baseline;
+  gap: 0.9rem;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+}
+
+.year-review {
+  color: var(--muted);
+  text-decoration-color: var(--rule);
+}
+
+.year-review:hover {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
+}
+
 .year-count {
   font-family: var(--sans);
   font-size: 0.9rem;
@@ -1242,6 +1260,13 @@ a.rating-note:hover {
   margin: 0.9rem 0 0;
   font-family: var(--sans);
   font-size: 0.95rem;
+}
+
+/* Under a section of the home page: links side by side */
+.home-section > .more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.5rem;
 }
 
 /* ---------- Index pages (logbook, about, CV) ---------- */

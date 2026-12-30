@@ -4,12 +4,13 @@
 @* totalNote: something more about the whole list, shown after the number of entries *@
 @(page: Page, cacheable: Cacheable, entries: Seq[(ListItem, Html)], totalNote: Html = Html(""))(implicit language: Language)
 
-@group(title: String, slug: String, items: Seq[(ListItem, Html)], showCount: Boolean) = {
+@* review: the year whose yearly review the group links to *@
+@group(title: String, slug: String, items: Seq[(ListItem, Html)], showCount: Boolean, review: Option[Int]) = {
   @if(items.nonEmpty) {
     <section class="year-group @if(!showCount) {year-group-next}" id="@slug">
       <header class="year-head">
         <h2><a href="#@slug">@title</a></h2>
-        @if(showCount) { <span class="year-count" data-count>@items.size</span> }
+        @if(showCount) { <span class="year-side">@review.map { year =><a class="year-review" href="@language.url(routes.YearsController.year(year))">@Ui("page.year", year.toString)</a>}<span class="year-count" data-count>@items.size</span></span> }
       </header>
       @items.map(_._2)
     </section>
@@ -43,9 +44,9 @@
 
       <p class="list-empty" hidden>@Ui("list.empty")</p>
 
-      @group(Sitemap.nextItemsTitle(page), "next", nextItems, showCount = false)
+      @group(Sitemap.nextItemsTitle(page), "next", nextItems, showCount = false, review = None)
       @byYear.map { case (year, items) =>
-        @group(year.fold(Ui("list.undated"))(_.toString), year.fold("?")(_.toString), items, showCount = true)
+        @group(year.fold(Ui("list.undated"))(_.toString), year.fold("?")(_.toString), items, showCount = true, review = year.filter(year => YearlyReviews.listPages.contains(page) && models.statistics.YearlyReview.years.contains(year)))
       }
     }
   }

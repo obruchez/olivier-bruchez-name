@@ -51,6 +51,14 @@ object YearlyReview {
 
   def currentYear: Int = (new LocalDate).getYear
 
+  /** The review worth pointing to: the one of the year in progress, or of the year just over in the
+    * first weeks of a year, when the new one has little to show.
+    */
+  def featuredYear: Int = {
+    val today = new LocalDate
+    if (today.getMonthOfYear <= 2) today.getYear - 1 else today.getYear
+  }
+
   /** Most recent first. */
   def years: Seq[Int] = (FirstYear to currentYear).reverse
 

@@ -1,7 +1,7 @@
 @import models.blog.Post
 @import util.Date._
 
-@(rightNow: Seq[(Page, Seq[ListItem])], upcoming: Seq[(Page, ItemTitles.Parts, Option[String])], lately: Seq[(Page, ListItem, ItemTitles.Parts, Option[String])], posts: Seq[Post])(implicit language: Language)
+@(rightNow: Seq[(Page, Seq[ListItem])], upcoming: Seq[(Page, ItemTitles.Parts, Option[String])], lately: Seq[(Page, ListItem, ItemTitles.Parts, Option[String])], posts: Seq[Post], reviewYear: Int)(implicit language: Language)
 
 @main(Sitemap.home, image = Some(routes.Assets.at("img/louvie.jpg").url)) {
   <section class="hello">
@@ -68,7 +68,7 @@
         </div>
       }
     </dl>
-    <p class="more"><a href="@language.url(routes.Application.lists)">@Ui("home.lists")</a></p>
+    <p class="more"><a href="@language.url(routes.Application.lists)">@Ui("home.lists")</a> <a href="@language.url(routes.YearsController.year(reviewYear))">@Ui("page.year", reviewYear.toString)</a></p>
   </section>
 
 }
