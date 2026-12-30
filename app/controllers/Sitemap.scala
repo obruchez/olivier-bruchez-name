@@ -15,11 +15,12 @@ object Sitemap {
   val lifePrinciples =
     Page("page.lifeprinciples", LifePrinciples, routes.Application.lifePrinciples)
   val worldview = Page("page.worldview", Worldview, routes.Application.worldview)
+  val greatStuff = Page("page.greatstuff", GreatStuff, routes.Application.greatStuff)
 
   val about = Page(
     "page.about",
     routes.Application.about,
-    groupChildren = singlePageGroup(profile, lifePrinciples, worldview)
+    groupChildren = singlePageGroup(profile, lifePrinciples, worldview, greatStuff)
   )
 
   val articles = Page("page.articles", Articles, routes.Application.articles)

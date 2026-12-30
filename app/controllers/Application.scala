@@ -302,6 +302,17 @@ class Application @Inject() (implicit
     )
   }
 
+  def greatStuff = Action.async { implicit request =>
+    Cache.get(GreatStuff) map { greatStuff =>
+      framed(
+        Sitemap.greatStuff,
+        greatStuff.introductions,
+        greatStuff.content,
+        GreatStuff.language
+      )
+    }
+  }
+
   def seenOnTv = Action.async { implicit request =>
     Cache.get(SeenOnTv) map { seenOnTv =>
       framed(Sitemap.seenOnTv, seenOnTv.introductions, seenOnTv.content, SeenOnTv.language)

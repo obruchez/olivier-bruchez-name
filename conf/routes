@@ -9,6 +9,7 @@ GET        /about                            controllers.Application.about
 GET        /profile                          controllers.Application.profile
 GET        /lifeprinciples                   controllers.Application.lifePrinciples
 GET        /worldview                        controllers.Application.worldview
+GET        /greatstuff                       controllers.Application.greatStuff
 
 GET        /lists                            controllers.Application.lists
 GET        /lifelogging                      controllers.Application.lifelogging
