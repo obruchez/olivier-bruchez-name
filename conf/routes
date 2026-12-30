@@ -74,6 +74,8 @@ GET        /reload                           controllers.Application.reload(toke
 GET        /feed.xml                         controllers.Application.feed
 GET        /covers/*path                     controllers.CoversController.cover(path: String)
 GET        /pictures/*path                   controllers.CoversController.picture(path: String)
+GET        /mosaics/$key<[a-z]+>.jpg         controllers.MosaicsController.list(key: String, min: Option[Double])
+GET        /mosaics/$key<[a-z]+>/$year<[0-9]{4}>.jpg  controllers.MosaicsController.year(key: String, year: Int, min: Option[Double])
 GET        /robots.txt                       controllers.Application.robots
 GET        /sitemap.xml                      controllers.Application.sitemapXml
 

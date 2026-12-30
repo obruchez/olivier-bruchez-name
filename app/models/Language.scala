@@ -105,7 +105,8 @@ object Language {
       "/cv/pdf",
       "/cv/word"
     )
-  private val SinglePrefixes = Seq("/assets/", "/covers/", "/pictures/", "/blog/images/")
+  private val SinglePrefixes =
+    Seq("/assets/", "/covers/", "/pictures/", "/mosaics/", "/blog/images/")
   private val Certificate = "/courses/[^/]+/certificate".r
 
   /** True for the path of a page (which exists in each language), false for a file or an address

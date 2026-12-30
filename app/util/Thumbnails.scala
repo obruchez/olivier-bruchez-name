@@ -105,7 +105,8 @@ object Thumbnails extends Logging {
   private val backgroundContext: ExecutionContext =
     executionContext("thumbnails-background", new LinkedBlockingQueue[Runnable]())
 
-  private lazy val directory: Option[Path] =
+  // The mosaics made from the thumbnails are kept there too
+  private[util] lazy val directory: Option[Path] =
     Configuration.string("thumbnails.directory").map(_.trim).filter(_.nonEmpty).flatMap { name =>
       Try(Files.createDirectories(Paths.get(name))) match {
         case Success(path) if Files.isWritable(path) =>
@@ -246,16 +247,21 @@ object Thumbnails extends Logging {
       graphics.drawImage(original.getScaledInstance(width, height, Image.SCALE_SMOOTH), 0, 0, null)
     } finally graphics.dispose()
 
+    encoded(thumbnail, kind.quality)
+  }
+
+  /** The image as a JPEG file. */
+  private[util] def encoded(image: BufferedImage, quality: Float): Array[Byte] = {
     val output = new ByteArrayOutputStream()
     val writer = ImageIO.getImageWritersByFormatName("jpeg").next()
     val parameters = writer.getDefaultWriteParam
     parameters.setCompressionMode(ImageWriteParam.MODE_EXPLICIT)
-    parameters.setCompressionQuality(kind.quality)
+    parameters.setCompressionQuality(quality)
 
     val imageOutput = new MemoryCacheImageOutputStream(output)
     try {
       writer.setOutput(imageOutput)
-      writer.write(null, new IIOImage(thumbnail, null, null), parameters)
+      writer.write(null, new IIOImage(image, null, null), parameters)
     } finally {
       writer.dispose()
       imageOutput.close()
