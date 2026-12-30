@@ -157,11 +157,12 @@ class YearsController @Inject() (implicit
                 val pageItems = items.getOrElse(page, Seq())
                 val figure = YearlyReview.figure(pageItems, year, withCompany)
 
-                // A list that had started before keeps its line in a year without any entry: the
-                // zero is said. The line then leads to the list, which has nothing for that year.
+                // A list keeps its line in a year without any entry when that year is a gap (there
+                // are entries the year before or after): the zero is said. The line then leads to
+                // the list, which has nothing for that year.
                 if (figure.count > 0)
                   Some(row(page, s"${page.url}#$year", figure).copy(mosaic = mosaics.get(page)))
-                else if (YearlyReview.startedBefore(pageItems, year))
+                else if (YearlyReview.gap(pageItems, year))
                   // Nothing again after a year with nothing: the difference is not worth saying
                   Some(row(page, page.url, figure.copy(change = figure.change.filter(_ != 0))))
                 else

@@ -88,9 +88,14 @@ object YearlyReview {
     )
   }
 
-  /** Whether the list already had entries in an earlier year. */
-  def startedBefore(items: Seq[ListItem], year: Int): Boolean =
-    items.filterNot(_.next).flatMap(_.date.year).minOption.exists(_ < year)
+  /** Whether a year without any entry is a gap in a list that is kept up: the list has entries the
+    * year before or the year after. A list left alone for years does not say so every year.
+    */
+  def gap(items: Seq[ListItem], year: Int): Boolean = {
+    val years = items.filterNot(item => item.next || item.upcoming).flatMap(_.date.year).toSet
+
+    years(year - 1) || years(year + 1)
+  }
 
   /** The difference with the year before. Not given for the year in progress, which is not over,
     * nor for the year the numbers start.
