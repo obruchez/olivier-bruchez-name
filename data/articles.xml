@@ -3,6 +3,11 @@
   <introduction lang="en">A list of articles I've read.</introduction>
   <introduction lang="fr" translation="auto" of="152333ca68b2">La liste des articles que j'ai lus.</introduction>
   <article>
+    <date>2026-12-09</date>
+    <title url="https://adiamond.me/2026/06/software-engineering-in-the-age-of-ai/">Software Engineering in the Age of AI</title>
+    <quote lang="en">"Why should you or I invest mental energy in something we used to actually like doing, something that now feels like a chore, when the bot can do it for us? [...] Letting the bot write for me would be like paying someone else to exercise for me and hoping that gets me in shape. [...] If you couldn't be bothered to write this, why should I bother reading it? [...] The bots ate up all the data, which used to be free, and now they sell it back to us. [...] But with no junior developers in the pipeline, learning the hard way how to solve the truly complex, broad and deep problems–problems whose scope is simply too large for AI to handle–where will tomorrow's senior developers come from? [...] The cost of maintaining millions of lines of code is enormous, especially when no one fully understands the code because no one actually wrote it. [...] My job is to react, not to create. [...] When choosing what to do with your time, choose wisely. Your library has more books than you could ever read."</quote>
+  </article>
+  <article>
     <date>2026-11-02</date>
     <title url="https://thewalrus.ca/my-year-of-listening-obsessively-to-keith-jarrett/">My Year of Listening Obsessively to Keith Jarrett after My Father-in-Law Died</title>
     <subtitle>I felt an urge to sit with the music as deeply as he had</subtitle>
