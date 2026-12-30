@@ -2363,7 +2363,8 @@ ul.prose > li::before {
   text-decoration: none;
 }
 
-.statement-group > p {
+.statement-group > p,
+.statement-group > ul {
   margin: 0.9rem 0 0;
 }
 
