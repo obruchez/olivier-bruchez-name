@@ -21,8 +21,15 @@ object ListMosaics {
     *   what the mosaic shows: "Movies 2026"
     * @param size
     *   width and height in CSS pixels, when the page shows the image itself and not only a link
+    * @param lone
+    *   made of a single image, which is shown at its own size and not across the page
     */
-  case class View(url: String, title: String, size: Option[(Int, Int)] = None)
+  case class View(
+      url: String,
+      title: String,
+      size: Option[(Int, Int)] = None,
+      lone: Boolean = false
+  )
 
   /** The mosaic of a whole list leaves out what was rated under this (out of 5), unless asked
     * otherwise: what is left is what was liked. Entries without a rating stay.
@@ -87,7 +94,8 @@ object ListMosaics {
     } yield View(
       s"${routes.MosaicsController.year(key, year, None).url}?v=${plan.signature}",
       s"${page.title} $year",
-      Some((plan.width, plan.height))
+      Some((plan.width, plan.height)),
+      lone = plan.images == 1
     )
 
   /** The mosaic of a whole list, as a link: nothing is read to make it. */

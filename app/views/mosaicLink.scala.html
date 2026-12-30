@@ -1,14 +1,16 @@
 @(mosaic: ListMosaics.View)(implicit language: Language)
 
 @import play.api.libs.json.Json
+@import util.Mosaic
 
 @* The mosaic of a list: the image itself when its size is known, else a link. Both open the viewer,
-   where a link leads to the image alone, to be seen at its full size. *@
+   where a link leads to the image alone, to be seen at its full size. The image is as wide as the
+   column, or takes the share of it that its layout asks for; a lone image keeps its own size. *@
 @viewer = @{ Json.stringify(Json.arr(Json.obj("src" -> mosaic.url, "source" -> mosaic.url))) }
 
 @mosaic.size match {
   case Some((width, height)) => {
-    <a class="mosaic viewer-link" href="@mosaic.url" data-viewer="@viewer" data-viewer-title="@mosaic.title" data-viewer-source="@Ui("mosaic.fullsize")" aria-label="@Ui("viewer.open", mosaic.title)"><img src="@mosaic.url" width="@width" height="@height" alt="" loading="lazy" decoding="async"></a>
+    <a class="mosaic viewer-link" @if(mosaic.lone) { style="width: @{width}px" } else { @if(width < Mosaic.PageWidth - 1) { style="width: @{math.round(1000.0 * width / Mosaic.PageWidth) / 10.0}%" } } href="@mosaic.url" data-viewer="@viewer" data-viewer-title="@mosaic.title" data-viewer-source="@Ui("mosaic.fullsize")" aria-label="@Ui("viewer.open", mosaic.title)"><img src="@mosaic.url" width="@width" height="@height" alt="" loading="lazy" decoding="async"></a>
   }
   case None => {
     <a class="total-pill viewer-link" href="@mosaic.url" data-viewer="@viewer" data-viewer-title="@mosaic.title" data-viewer-source="@Ui("mosaic.fullsize")">@Ui("mosaic.see")</a>

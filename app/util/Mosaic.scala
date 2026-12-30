@@ -31,7 +31,11 @@ object Mosaic {
   val CollageLimit = 12
 
   val PageWidth = 860.0
-  // An image is not shown higher than this in rows; in a collage it is the height of an average one
+  // A mosaic is as wide as the page, unless that makes it higher than wide: a lone upright poster
+  // is not shown as large as the page
+  private val MinShape = 1.0
+  private val LoneHeight = 230.0
+  // The height images are given in rows, as far as full rows allow
   private val MaxHeight = 200.0
 
   def layout(tiles: Seq[Tile]): Layout =
@@ -100,7 +104,7 @@ object Mosaic {
         PageWidth / aspects.slice(start, end).sum
       }
       val mean = heights.sum / heights.size
-      // Images that would be too high make the whole picture narrower than the page
+      // Images that would be too high count as if they were shown smaller
       val scale = math.min(1.0, wanted / mean)
       val score =
         2.5 * (heights.max / heights.min - 1) +
@@ -108,10 +112,10 @@ object Mosaic {
           // A picture higher than wide reads badly on a page
           3 * math.max(0.0, math.log(1.3 / (PageWidth / heights.sum)))
 
-      (score, starts, heights.map(_ * scale), scale)
+      (score, starts, heights)
     }
 
-    val (_, starts, heights, scale) = candidates.minBy(_._1)
+    val (_, starts, heights) = candidates.minBy(_._1)
     val tops = heights.scanLeft(0.0)(_ + _)
 
     val boxes =
@@ -123,7 +127,7 @@ object Mosaic {
         }
       }
 
-    Layout(PageWidth * scale, heights.sum, boxes)
+    Layout(PageWidth, heights.sum, boxes)
   }
 
   // ---------- Collage ----------
@@ -252,11 +256,10 @@ object Mosaic {
     }
 
     val (found, node, order) = best.get
-    val meanAspect = aspects.sum / count
-    val width = math.min(
-      PageWidth,
-      math.sqrt(count * MaxHeight * MaxHeight * meanAspect * found.aspect * 1.3)
-    )
+    val width =
+      // A lone image is no mosaic: it keeps a modest size
+      if (count == 1) math.min(PageWidth, LoneHeight * found.aspect)
+      else PageWidth * math.min(1.0, found.aspect / MinShape)
     val height = width / found.aspect
     val boxes = new Array[Box](count)
     place(node, order, 0, 0, width, height, boxes)

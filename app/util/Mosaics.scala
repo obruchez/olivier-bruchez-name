@@ -35,11 +35,13 @@ object Mosaics extends Logging {
     *   changes when the mosaic does: goes in its address, so that browsers can keep it for long
     * @param width
     *   in CSS pixels, like the height
+    * @param images
+    *   how many images the mosaic is made of
     */
-  case class Plan(signature: String, width: Int, height: Int)
+  case class Plan(signature: String, width: Int, height: Int, images: Int)
 
   // To be changed with the layout or the drawing: older mosaics are then made again
-  private val Version = "3"
+  private val Version = "6"
   private val Quality = 0.86f
   // In image pixels: a small image of a large mosaic is at least this high, as far as MaxWidth allows
   private val ReadableHeight = 150.0
@@ -120,7 +122,8 @@ object Mosaics extends Logging {
       Plan(
         prepared.signature.take(10),
         math.round(prepared.layout.width).toInt,
-        math.round(prepared.layout.height).toInt
+        math.round(prepared.layout.height).toInt,
+        prepared.layout.boxes.size
       )
     }
 
