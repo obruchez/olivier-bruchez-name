@@ -6,9 +6,12 @@ import models.ListItems._
 import models.blog.{Post, Posts}
 import models.statistics.{OtherFigures, YearFigure, YearlyReview}
 import play.api.mvc._
+import util.Thumbnails
 
+import java.util.concurrent.RejectedExecutionException
 import javax.inject.Inject
 import scala.concurrent.{ExecutionContext, Future}
+import scala.util.Try
 
 /** What a yearly review is made of: which lists, in which order, under which names. */
 object YearlyReviews {
@@ -20,8 +23,16 @@ object YearlyReviews {
     * @param unit
     *   what is counted, when the name of the list does not say it ("seasons" for the TV shows), in
     *   the language of the page
+    * @param mosaic
+    *   the covers or posters of the entries of the year, as one image
     */
-  case class Row(page: Page, url: String, unit: Option[String], figure: YearFigure)
+  case class Row(
+      page: Page,
+      url: String,
+      unit: Option[String],
+      figure: YearFigure,
+      mosaic: Option[ListMosaics.View] = None
+  )
 
   def page(year: Int)(implicit language: Language): Page =
     Page(Label.Fixed(Ui("page.year", year)), routes.YearsController.year(year).url)
@@ -82,6 +93,21 @@ class YearsController @Inject() (implicit
       )
       .map(_.toMap)
 
+  // The mosaic of each list for the year. The thumbnails are read: away from the threads that
+  // serve pages, and a page comes without its mosaics when that cannot be done.
+  private def mosaics(items: Map[Page, Seq[ListItem]], year: Int)(implicit
+      language: Language
+  ): Future[Map[Page, ListMosaics.View]] =
+    Future
+      .sequence(items.toSeq.map { case (page, pageItems) =>
+        Try(
+          Future(ListMosaics.ofYear(page, pageItems, year).map(page -> _))(using
+            Thumbnails.requestContext
+          )
+        ).fold(Future.failed, identity).recover { case _: RejectedExecutionException => None }
+      })
+      .map(_.flatten.toMap)
+
   def index = Action.async { implicit request =>
     listItems.map { items =>
       val counts = YearlyReview.years.map { year =>
@@ -101,6 +127,7 @@ class YearsController @Inject() (implicit
         posts <- Cache.get(Posts)
         votes <- Cache.get(Votes)
         numbers <- Cache.get(Years)
+        mosaics <- mosaics(items, year)
       } yield {
         def voteCount(year: Int): Int = votes.dayCountsByYear.getOrElse(year, 0)
 
@@ -131,7 +158,7 @@ class YearsController @Inject() (implicit
                   page,
                   s"${page.url}#$year",
                   YearlyReview.figure(items.getOrElse(page, Seq()), year, withCompany)
-                )
+                ).copy(mosaic = mosaics.get(page))
               }
               // The blog and the votes are not lists: they close the last group
               title -> (if (index == listGroups.size - 1) rows ++ Seq(blogRow, votesRow) else rows)

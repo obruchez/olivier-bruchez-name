@@ -1363,6 +1363,22 @@ a.rating-note:hover {
   text-decoration-color: var(--accent);
 }
 
+/* The covers or posters of the year, as one image that opens in the viewer */
+.mosaic {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0.6rem 0 0.5rem;
+  cursor: zoom-in;
+}
+
+.mosaic img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 3px;
+}
+
 /* The index of the reviews: years down, lists across. It scrolls sideways on a narrow screen. */
 .review-table-frame {
   overflow-x: auto;

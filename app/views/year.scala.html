@@ -29,6 +29,7 @@
                   case None => {@title}
                 }}@if(best.otherCount > 0) {, @Ui("review.and") <a href="@row.url">@Ui.count("review.more", best.otherCount)</a>}</p>
               }
+              @row.mosaic.map { mosaic => @mosaicLink(mosaic) }
             </dd>
           </div>
         }
