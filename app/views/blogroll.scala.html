@@ -1,0 +1,22 @@
+@(blogroll: Blogroll)(implicit language: Language)
+
+@import util.Date._
+
+@main(Sitemap.blogroll, description = blogroll.introduction.map(introduction => util.Strings.description(introduction.fullVersion.htmlString))) {
+  @blogroll.introductions.in(language).map { introduction =>
+    <div class="lead-in"><p @introduction.foreignTo(language).map { other => lang="@other.code" }>@introduction.value.fullVersion.html</p></div>
+  }
+
+  <ul class="index-list">
+    @blogroll.alphabetical.map { blog =>
+      <li>
+        <a class="index-title" href="@blog.url" @blog.language.filter(_ != language).map { other => lang="@other.code" }>@blog.name</a>
+        @blog.author.map { author => <span class="index-count">@author</span> }
+        @blog.latest.map { post =>
+          <time class="index-date" datetime="@post.day.toString">@post.date.shortString(withYear = true)</time>
+          <p class="index-note"><span class="index-label">@Ui("blogroll.latest")</span><a href="@post.url" @blog.language.filter(_ != language).map { other => lang="@other.code" }>@post.title</a></p>
+        }
+      </li>
+    }
+  </ul>
+}

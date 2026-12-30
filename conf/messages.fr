@@ -31,6 +31,7 @@ page.lifeprinciples = Principes de vie
 page.worldview = Vision du monde
 page.greatstuff = Ce que je recommande
 page.blog = Blog
+page.blogroll = Blogs amis
 page.posts = Billets
 page.lists = Listes
 page.articles = Articles
@@ -81,6 +82,9 @@ home.upcoming = À venir
 home.lately = Dernièrement
 home.lists = Toutes les listes
 home.onthisday = Ce jour-là
+home.blogs = Sur les blogs amis
+home.blogroll = Tous les blogs amis
+blogroll.latest = Dernier billet
 
 # Index of the lists
 lists.text = Je tiens des listes de presque tout ce que je lis, regarde, écoute et visite. J''ai commencé les premières en 2000 ; leurs entrées les plus anciennes remontent aux années 1980.

@@ -106,7 +106,13 @@ object Sitemap {
       cv -> "cv.description"
     )
 
-  val blog = Page("page.blog", routes.Application.blogPosts)
+  val blogroll = Page("page.blogroll", Blogroll, routes.Application.blogroll)
+
+  val blog = Page(
+    "page.blog",
+    routes.Application.blogPosts,
+    groupChildren = singlePageGroup(blogroll)
+  )
 
   val contacts = Page("page.contacts", Contacts, routes.Application.contacts)
 

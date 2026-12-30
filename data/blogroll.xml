@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<blogroll created="2026-12-30">
+  <introduction lang="en">Blogs I like to read. Each one comes with its latest post.</introduction>
+  <introduction lang="fr">Des blogs que j'aime lire, chacun avec son dernier billet.</introduction>
+  <blog>
+    <name>Erik's Ponderings</name>
+    <author>Erik Bruchez</author>
+    <url>https://blog.bruchez.name/</url>
+    <feed>https://blog.bruchez.name/feed.xml</feed>
+    <language>en</language>
+  </blog>
+  <blog>
+    <name>Alessandro Vernet's Blog</name>
+    <url>https://avernet.blogspot.com/</url>
+    <feed>https://avernet.blogspot.com/feeds/posts/default</feed>
+    <language>en</language>
+  </blog>
+  <blog>
+    <name>Alexandre Luy</name>
+    <url>https://alexandreluy.com/</url>
+    <feed>https://alexandreluy.com/feed/</feed>
+    <language>fr</language>
+  </blog>
+  <blog>
+    <name>Climb to the Stars</name>
+    <author>Stephanie Booth</author>
+    <url>https://climbtothestars.org/</url>
+    <feed>https://climbtothestars.org/feed/</feed>
+  </blog>
+  <blog>
+    <name>Entre vous et moi</name>
+    <url>https://www.entre-vous-et-moi.ch/</url>
+    <feed>https://www.entre-vous-et-moi.ch/feed/</feed>
+    <language>fr</language>
+  </blog>
+</blogroll>

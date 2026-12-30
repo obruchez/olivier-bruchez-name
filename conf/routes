@@ -57,6 +57,8 @@ GET        /cv                               controllers.Application.cv
 GET        /cv/pdf                           controllers.Application.pdfCv
 GET        /cv/word                          controllers.Application.wordCv
 
+GET        /blogroll                         controllers.Application.blogroll
+
 GET        /blog                             controllers.Application.blogPosts
 GET        /blog/feed.xml                    controllers.BlogPostsController.feed
 GET        /blog/images/*path                controllers.CoversController.blogImage(path: String)

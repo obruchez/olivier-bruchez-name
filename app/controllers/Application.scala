@@ -44,6 +44,9 @@ class Application @Inject() (implicit
   // The home page stays short on a day when a lot happened over the years
   private val OnThisDayCount = 8
 
+  // The home page shows the blogs of the blogroll that are alive: at most this many, the latest ones
+  private val BlogrollPostsCount = 5
+
   def home = Action.async { implicit request =>
     for {
       // The latest entry of each list, unless the list has been left alone for a year
@@ -52,6 +55,7 @@ class Application @Inject() (implicit
       upcomingActivity <- cacheables(Sitemap.upcomingPages)
       posts <- Cache.get(Posts)
       everyList <- cacheables(YearlyReviews.listPages)
+      blogroll <- Cache.get(Blogroll)
     } yield {
       val rightNow =
         rightNowActivity
@@ -72,6 +76,10 @@ class Application @Inject() (implicit
           .map { case (page, item) => (page, ItemTitles.title(item), ItemTitles.date(item)) }
 
       val oneYearAgo = java.time.LocalDate.now.minusYears(1).toString
+      val blogrollPosts =
+        blogroll.latestPosts
+          .filter(_._2.day.toString >= oneYearAgo)
+          .take(BlogrollPostsCount)
       val lately =
         latest
           .filter(_._2.date.yyyymmddString >= oneYearAgo)
@@ -100,7 +108,8 @@ class Application @Inject() (implicit
           lately,
           posts.listItems.take(5),
           onThisDay,
-          YearlyReview.featuredYear
+          YearlyReview.featuredYear,
+          blogrollPosts
         )
       )
     }
@@ -425,6 +434,10 @@ class Application @Inject() (implicit
     Cache.get(Posts) map { posts =>
       Ok(views.html.blogPosts(Sitemap.blog, posts.listItems))
     }
+  }
+
+  def blogroll = Action.async { implicit request =>
+    Cache.get(Blogroll).map(blogroll => Ok(views.html.blogroll(blogroll)))
   }
 
   def contacts = Action.async { implicit request =>

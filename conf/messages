@@ -31,6 +31,7 @@ page.lifeprinciples = Life principles
 page.worldview = Worldview
 page.greatstuff = Great stuff
 page.blog = Blog
+page.blogroll = Blogroll
 page.posts = Posts
 page.lists = Lists
 page.articles = Articles
@@ -81,6 +82,9 @@ home.upcoming = Upcoming
 home.lately = Lately
 home.lists = All the lists
 home.onthisday = On this day
+home.blogs = From the blogroll
+home.blogroll = All the blogs
+blogroll.latest = Latest post
 
 # Index of the lists
 lists.text = I keep lists of nearly everything I read, watch, listen to and visit. I started the first ones in 2000; their oldest entries go back to the 1980s.

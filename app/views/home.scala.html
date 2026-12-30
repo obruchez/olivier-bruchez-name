@@ -1,7 +1,7 @@
 @import models.blog.Post
 @import util.Date._
 
-@(rightNow: Seq[(Page, Seq[ListItem])], upcoming: Seq[(Page, ItemTitles.Parts, Option[String])], lately: Seq[(Page, ListItem, ItemTitles.Parts, Option[String])], posts: Seq[Post], onThisDay: Seq[(Page, ListItem, ItemTitles.Parts)], reviewYear: Int)(implicit language: Language)
+@(rightNow: Seq[(Page, Seq[ListItem])], upcoming: Seq[(Page, ItemTitles.Parts, Option[String])], lately: Seq[(Page, ListItem, ItemTitles.Parts, Option[String])], posts: Seq[Post], onThisDay: Seq[(Page, ListItem, ItemTitles.Parts)], reviewYear: Int, blogrollPosts: Seq[(Blogroll.Blog, Blogroll.Post)])(implicit language: Language)
 
 @main(Sitemap.home, image = Some(routes.Assets.at("img/louvie.jpg").url)) {
   <section class="hello">
@@ -85,4 +85,18 @@
     </section>
   }
 
+  @if(blogrollPosts.nonEmpty) {
+    <section class="home-section">
+      <h2>@Ui("home.blogs")</h2>
+      <ul class="dated-list">
+        @blogrollPosts.map { case (blog, post) =>
+          <li>
+            <time datetime="@post.day.toString">@post.date.shortString(withYear = true)</time>
+            <span><a class="post-title" href="@post.url" @blog.language.filter(_ != language).map { other => lang="@other.code" }>@post.title</a> <span class="item-detail">&middot;&nbsp;@blog.name</span></span>
+          </li>
+        }
+      </ul>
+      <p class="more"><a href="@Sitemap.blogroll.url">@Ui("home.blogroll")</a></p>
+    </section>
+  }
 }
