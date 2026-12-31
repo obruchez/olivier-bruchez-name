@@ -2447,6 +2447,7 @@
         <publishingyear>1924</publishingyear>
         <rating/>
         <url>https://fr.wikipedia.org/wiki/Le_Bal_du_comte_d%27Orgel</url>
+        <image>Le Bal du comte d'Orgel.jpg</image>
     </book>
     <book>
         <date>1996-??-??</date>
@@ -2518,6 +2519,15 @@
         <image>La fée carabine.jpg</image>
     </book>
     <book>
+        <date>1996-06-02</date>
+        <title>Le Banquet</title>
+        <author>Platon</author>
+        <publishingyear>-380</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/Le_Banquet_(Platon)</url>
+        <image>Le Banquet.jpg</image>
+    </book>
+    <book>
         <date>1996-05-16</date>
         <title>Au bonheur des ogres</title>
         <author>Daniel Pennac</author>
@@ -2536,6 +2546,7 @@
         <publishingyear>1969</publishingyear>
         <rating/>
         <url>https://www.bdfi.net/recueils/pages/legendes_mythe_cthulhu.php</url>
+        <image>La Chose des ténèbres.jpg</image>
     </book>
     <book>
         <date>1996-02-10</date>
@@ -2544,6 +2555,7 @@
         <publishingyear>1987</publishingyear>
         <rating/>
         <url>https://fr.wikipedia.org/wiki/2061_:_Odyss%C3%A9e_trois</url>
+        <image>2061 - Odyssée trois.jpg</image>
     </book>
     <book>
         <date>1995-10-18</date>
@@ -2552,6 +2564,7 @@
         <publishingyear>1802</publishingyear>
         <rating/>
         <url>https://fr.wikipedia.org/wiki/Ren%C3%A9_(roman)</url>
+        <image>René.jpg</image>
     </book>
     <book>
         <date>1995-08-17</date>
@@ -2589,6 +2602,7 @@
         <publishingyear>1639</publishingyear>
         <rating/>
         <url>https://fr.wikipedia.org/wiki/L%27Illusion_comique</url>
+        <image>L'Illusion comique.jpg</image>
     </book>
     <book>
         <date>1995-04-??</date>
@@ -2597,6 +2611,7 @@
         <publishingyear>1668</publishingyear>
         <rating/>
         <url>https://fr.wikipedia.org/wiki/Andromaque_(Racine)</url>
+        <image>Andromaque.jpg</image>
     </book>
     <book>
         <date>1995-04-15</date>
@@ -2605,6 +2620,7 @@
         <publishingyear>1678</publishingyear>
         <rating/>
         <url>https://fr.wikipedia.org/wiki/La_Princesse_de_Cl%C3%A8ves</url>
+        <image>La Princesse de Clèves.jpg</image>
     </book>
     <book>
         <date>1995-04-??</date>
@@ -2613,6 +2629,7 @@
         <publishingyear>1643</publishingyear>
         <rating/>
         <url>https://fr.wikipedia.org/wiki/Polyeucte</url>
+        <image>Polyeucte.jpg</image>
     </book>
     <book>
         <date>1994-12-08</date>
@@ -2651,6 +2668,7 @@
         <publishingyear>1969</publishingyear>
         <rating/>
         <url>https://www.bdfi.net/recueils/pages/legendes_mythe_cthulhu.php</url>
+        <image>L'Appel de Cthulhu.jpg</image>
     </book>
     <book>
         <date>1994-03-23</date>
