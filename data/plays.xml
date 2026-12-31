@@ -4808,6 +4808,15 @@ Conception affiche :        Bram Dauw
     <image kind="stage-photo" url="https://web.archive.org/web/20060512095237/http://www.pulloff.ch:80/galeries/galerie-5filles.html">Cinq filles couleur pêche 7.jpg</image>
   </play>
   <play>
+    <date>2006-03-19</date>
+    <location>Espace Culturel des Terreaux, Lausanne, Switzerland</location>
+    <name>Monsieur Ibrahim et les Fleurs du Coran</name>
+    <author>Eric-Emmanuel Schmitt</author>
+    <actor>?</actor>
+    <rating></rating>
+    <comments lang="fr">Pièce très prenante, un peu légère, humoristique et facile à suivre. J'étais fatigué, mais je n'ai pas regretté.</comments>
+  </play>
+  <play>
     <date>2006-02-12</date>
     <location>L'Octogone, Pully, Switzerland</location>
     <name>Le Pianiste</name>
@@ -4876,6 +4885,17 @@ Conception affiche :        Bram Dauw
     <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/akua">Akua 4.jpg</image>
     <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/akua">Akua 5.jpg</image>
     <image kind="stage-photo" url="https://www.karlskuehnegassenschau.ch/fr/nostalgie/akua">Akua 6.jpg</image>
+  </play>
+  <play>
+    <date>2004-07-11</date>
+    <location>Winter Garden Theatre, New York, NY, USA</location>
+    <name>Mamma Mia!</name>
+    <type>musical</type>
+    <author>Catherine Johnson</author>
+    <director>Phyllida Lloyd</director>
+    <actor>?</actor>
+    <rating></rating>
+    <comments lang="fr"></comments>
   </play>
   <play>
     <date>2004-04-16</date>
