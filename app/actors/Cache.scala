@@ -15,11 +15,13 @@ sealed trait CacheMessage
 case class GetCache(fetchable: Fetchable) extends CacheMessage
 case class SetCache(fetchable: Fetchable, cacheable: Cacheable) extends CacheMessage
 case class GetCachingTime(fetchable: Fetchable) extends CacheMessage
+case class PeekCache(fetchable: Fetchable) extends CacheMessage
 
 sealed trait CacheResultMessage
 case class CacheResult(fetchable: Fetchable, cacheable: Cacheable) extends CacheResultMessage
 case class CachingTimeResult(fetchable: Fetchable, cachingTime: Option[DateTime])
     extends CacheResultMessage
+case class PeekResult(fetchable: Fetchable, cacheable: Option[Cacheable]) extends CacheResultMessage
 
 class Cache extends Actor with Logging {
   private case class CachedValue(cacheable: Cacheable, cachingTime: DateTime)
@@ -52,6 +54,9 @@ class Cache extends Actor with Logging {
         fetchable,
         cachingTime = cachedValues.get(fetchable).map(_.cachingTime)
       )
+
+    case PeekCache(fetchable) =>
+      sender() ! PeekResult(fetchable, cachedValues.get(fetchable).map(_.cacheable))
   }
 }
 
@@ -66,6 +71,14 @@ object Cache {
     ask(Master.cache, GetCache(fetchable))
       .mapTo[CacheResult]
       .map(_.cacheable.asInstanceOf[fetchable.C])
+
+  /** What the cache holds now, without waiting for a first fetch: None for a file that has not been
+    * fetched yet, or that could not be.
+    */
+  def peek(fetchable: Fetchable): Future[Option[fetchable.C]] =
+    ask(Master.cache, PeekCache(fetchable))
+      .mapTo[PeekResult]
+      .map(_.cacheable.map(_.asInstanceOf[fetchable.C]))
 
   def cachingTime(fetchable: Fetchable): Future[Option[DateTime]] =
     ask(Master.cache, GetCachingTime(fetchable)).mapTo[CachingTimeResult].map(_.cachingTime)

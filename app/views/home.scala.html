@@ -1,7 +1,7 @@
 @import models.blog.Post
 @import util.Date._
 
-@(rightNow: Seq[(Page, Seq[ListItem])], upcoming: Seq[(Page, ItemTitles.Parts, Option[String])], lately: Seq[(Page, ListItem, ItemTitles.Parts, Option[String])], posts: Seq[Post], onThisDay: Seq[(Page, ListItem, ItemTitles.Parts)], reviewYear: Int, blogrollPosts: Seq[(Blogroll.Blog, Blogroll.Post)])(implicit language: Language)
+@(rightNow: Seq[(Page, Seq[ListItem])], upcoming: Seq[(Page, ItemTitles.Parts, Option[String])], lately: Seq[(Page, ListItem, ItemTitles.Parts, Option[String])], posts: Seq[Post], onThisDay: Seq[(Page, ListItem, ItemTitles.Parts)], reviewYear: Int, blogrollPosts: Seq[(Blogroll.Blog, Blogroll.Post)], quote: Option[Quote] = None)(implicit language: Language)
 
 @main(Sitemap.home, image = Some(routes.Assets.at("img/louvie.jpg").url)) {
   <section class="hello">
@@ -10,6 +10,8 @@
     <p>@Ui("home.text")</p>
     @autoNote(Sitemap.home, Ui.automatic("home"))
   </section>
+
+  @quote.map { quote => @quoteOfTheDay(quote) }
 
   @if(posts.nonEmpty) {
     <section class="home-section">

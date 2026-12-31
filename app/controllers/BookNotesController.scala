@@ -32,7 +32,7 @@ class BookNotesController @Inject() (implicit
 
         Cache.fileContent(notes.fileSource) map {
           case markdownContent: MarkdownContent =>
-            markdownContent.withoutHeadingTitle.toHtmlContent match {
+            Quotes.withoutMarks(markdownContent).withoutHeadingTitle.toHtmlContent match {
               case Success(htmlContent) =>
                 // The notes are in the language of the book, whatever the one of the page
                 val foreign = Language.guess(htmlContent.htmlString).filter(_ != language)

@@ -56,6 +56,8 @@ class Application @Inject() (implicit
       posts <- Cache.get(Posts)
       everyList <- cacheables(YearlyReviews.listPages)
       blogroll <- Cache.get(Blogroll)
+      books <- Cache.get(Books)
+      quotes <- Quotes.all(books)
     } yield {
       val rightNow =
         rightNowActivity
@@ -109,7 +111,8 @@ class Application @Inject() (implicit
           posts.listItems.take(5),
           onThisDay,
           YearlyReview.featuredYear,
-          blogrollPosts
+          blogrollPosts,
+          Quotes.ofTheDay(quotes)
         )
       )
     }
@@ -207,7 +210,10 @@ class Application @Inject() (implicit
   }
 
   def books = Action.async { implicit request =>
-    Cache.get(Books).map(books => Ok(views.html.books(books)))
+    for {
+      books <- Cache.get(Books)
+      quotes <- Quotes.all(books)
+    } yield Ok(views.html.books(books, Quotes.ofTheDay(quotes)))
   }
 
   def comedyShows = Action.async { implicit request =>

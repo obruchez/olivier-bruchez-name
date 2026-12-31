@@ -1,8 +1,9 @@
 @import models.Cacheable
 @import util.Date._
 
-@* totalNote: something more about the whole list, shown after the number of entries *@
-@(page: Page, cacheable: Cacheable, entries: Seq[(ListItem, Html)], totalNote: Html = Html(""))(implicit language: Language)
+@* totalNote: something more about the whole list, shown after the number of entries
+   above: something to show between the introduction and the list (the quote of the day, for the books) *@
+@(page: Page, cacheable: Cacheable, entries: Seq[(ListItem, Html)], totalNote: Html = Html(""), above: Html = Html(""))(implicit language: Language)
 
 @* review: the year whose yearly review the group links to *@
 @group(title: String, slug: String, items: Seq[(ListItem, Html)], showCount: Boolean, review: Option[Int]) = {
@@ -30,6 +31,8 @@
         }
         <p class="list-total"><span data-total>@pastItems.size</span> @Ui.count("list.entries", pastItems.size)@byYear.flatMap(_._1).lastOption.map { firstYear => @Ui("list.since") <span data-since>@firstYear</span>}.@if(totalNote.body.trim.nonEmpty) {<span class="pill-gap"> </span>@Html(totalNote.body.trim)}@ListMosaics.link(page, cacheable).map { mosaic =><span class="pill-gap"> </span>@Html(mosaicLink(mosaic).body.trim)}</p>
       </div>
+
+      @above
 
       <div class="list-tools">
         <label class="visually-hidden" for="list-filter">@Ui("list.filter")</label>

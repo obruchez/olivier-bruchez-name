@@ -1,6 +1,6 @@
 @import models.lists.{Book, BookNotes, Books}
 
-@(books: Books)(implicit language: Language)
+@(books: Books, quote: Option[Quote] = None)(implicit language: Language)
 
 @item(book: Book) = {
   @entry(Sitemap.books, book, book.rating, book.comments) {
@@ -10,4 +10,4 @@
   }
 }
 
-@list(Sitemap.books, books, books.listItems.map(book => book -> item(book)))
+@list(Sitemap.books, books, books.listItems.map(book => book -> item(book)), above = quote.fold(Html(""))(quoteOfTheDay(_)))

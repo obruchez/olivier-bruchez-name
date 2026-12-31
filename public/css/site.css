@@ -2877,3 +2877,82 @@ html.viewer-open {
     transition: none;
   }
 }
+
+/* ---------- Quote of the day ---------- */
+
+/* A card with a large quotation mark, on the home page and above the list of books */
+.quote-day {
+  position: relative;
+  max-width: var(--measure);
+  margin: 0 0 var(--section-gap);
+  padding: 1.3rem 1.5rem 1.2rem 3.6rem;
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.quote-day::before {
+  content: "\201C";
+  position: absolute;
+  top: 0.55rem;
+  left: 1rem;
+  font-family: var(--serif);
+  font-size: 4rem;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.quote-day blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.15rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.quote-day blockquote p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.quote-day-label {
+  margin: 0 0 0.35rem;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.quote-day-source {
+  margin-top: 0.6rem;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  text-align: right;
+  color: var(--muted);
+}
+
+.quote-day-source cite {
+  font-style: italic;
+}
+
+.quote-day-source a {
+  color: inherit;
+}
+
+/* Above a list: closer to what follows */
+.entries > .quote-day {
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 575.98px) {
+  .quote-day {
+    padding: 2.6rem 1.1rem 1.1rem;
+  }
+
+  .quote-day::before {
+    top: 0.5rem;
+    left: 0.9rem;
+    font-size: 3.2rem;
+  }
+}

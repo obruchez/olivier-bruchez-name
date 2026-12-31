@@ -1,0 +1,13 @@
+@import models.Quote
+
+@* The quote of the day, from the highlights of a book: a card with a large quotation mark. The quote
+   stays in the language of the book, and the title leads to the highlights. *@
+@(quote: Quote)(implicit language: Language)
+
+<figure class="quote-day">
+  <p class="quote-day-label">@Ui("quote.title")</p>
+  <blockquote @quote.language.filter(_ != language).map { other => lang="@other.code" }>
+    <p>@quote.html.html</p>
+  </blockquote>
+  <figcaption class="quote-day-source">@quote.book.author, <cite><a href="@language.url(routes.BookNotesController.bookNotes(quote.notes.slug))">@quote.book.title</a></cite></figcaption>
+</figure>
