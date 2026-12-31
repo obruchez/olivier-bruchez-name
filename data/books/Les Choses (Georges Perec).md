@@ -1,0 +1,3 @@
+# Les Choses (Georges Perec)
+* Ils auraient aimé, certes, comme tout le monde, se consacrer à quelque chose, sentir en eux un besoin puissant, qu'ils auraient appelé vocation, une ambition qui les aurait soulevés, une passion qui les aurait comblés. Hélas, ils ne s'en connaissaient qu'une : celle du mieux-vivre, et elle les épuisait. (p. 31)
+* Mais de nos jours et sous nos climats, de plus en plus de gens ne sont ni riches ni pauvres : ils rêvent de richesse et pourraient s'enrichir : c'est ici que leurs malheurs commencent. (p. 76)

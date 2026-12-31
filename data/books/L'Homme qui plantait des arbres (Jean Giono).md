@@ -1,0 +1,3 @@
+# L'Homme qui plantait des arbres (Jean Giono)
+* Depuis trois ans il plantait des arbres dans cette solitude. Il en avait planté cent mille. Sur les cent mille, vingt mille étaient sortis. Sur ces vingt mille, il comptait encore en perdre la moitié, du fait des rongeurs ou de tout ce qu'il y a d'impossible à prévoir dans les desseins de la Providence. Restaient dix mille chênes qui allaient pousser dans cet endroit où il n'y avait rien auparavant. (p. 18)
+* Il en sait beaucoup plus que tout le monde. Il a trouvé un fameux moyen d'être heureux. (p. 28)

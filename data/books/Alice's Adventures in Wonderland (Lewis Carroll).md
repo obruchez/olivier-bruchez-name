@@ -1,0 +1,7 @@
+# Alice's Adventures in Wonderland (Lewis Carroll)
+* For, you see, so many out-of-the-way things had happened lately that Alice had begun to think that very few things indeed were really impossible. (p. 4)
+* She generally gave herself very good advice (though she very seldom followed it). (p. 5)
+* For this curious child was very fond of pretending to be two people. "But it's no use now," thought poor Alice, "to pretend to be two people! Why, there's hardly enough of me left to make one respectable person!" (p. 5)
+* Alice had got so much into the way of expecting nothing but out-of-the-way things to happen that it seemed quite dull and stupid for life to go on in the common way. (p. 5)
+* But if I'm not the same, the next question is, Who in the world am I? Ah, that's the great puzzle! (p. 6)
+* "I quite agree with you," said the Duchess, "and the moral of that is—'Be what you would seem to be'; or, if you'd like it put more simply—'Never imagine yourself not to be otherwise than what it might appear to others that what you were or might have been was not otherwise than what you had been would have appeared to them to be otherwise.'" (p. 35)

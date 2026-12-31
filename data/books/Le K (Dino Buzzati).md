@@ -1,0 +1,7 @@
+# Le K (Dino Buzzati)
+* Les satisfactions que l'on tire d'une existence laborieuse, aisée et tranquille sont grandes, certes, mais l'attraction de l'abîme est encore supérieure. (p. 7)
+* La journée avait été mémorable et heureuse : comme toutes les grandes heures faites d'espoir, d'attente de choses belles sur le point de se produire mais qui ne sont pas encore : comme toutes les heures de jeunesse. (p. 17)
+* Parce que les dissemblances n'existent que tant que nous vivons, parlons, paradons, chacun récitant son rôle, et puis c'est fini : nous sommes tous égaux dans la position identique de la mort, si simple, si adaptée aux conditions requises par l'éternité. (p. 26)
+* Avec une stupeur désolée il constatait que même sans Lucio Predonzani le monde continuait à tourner comme avant : le soleil se levait et se couchait comme avant, comme avant les domestiques secouaient leurs tapis le matin, les trains fonçaient, les gens mangeaient et s'amusaient, et la nuit les garçons et les filles s'embrassaient, debout, contre les grilles sombres du parc, comme avant. (p. 36)
+* Mais il se mêlait aussi à cette sensation la nausée de la grande chose espérée et obtenue, qui subitement se dégonfle comme un sac plein d'air, et il ne vous reste plus rien entre les doigts. (p. 87)
+* Dieu qui par hasard passait par là l'aperçut et s'arrêta pour lui parler. Il lui tapota l'épaule. (p. 206)

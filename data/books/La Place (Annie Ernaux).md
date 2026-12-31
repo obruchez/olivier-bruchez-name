@@ -1,0 +1,5 @@
+# La Place (Annie Ernaux)
+* Un jour, il est monté par erreur en première avec un billet de seconde. Le contrôleur lui a fait payer le supplément. Autre souvenir de honte : chez le notaire, il a dû écrire le premier « lu et approuvé », il ne savait pas comment orthographier, il a choisi « à prouver ». Gêne, obsession de cette faute, sur la route du retour. L'ombre de l'indignité. (p. 59)
+* Devant les personnes qu'il jugait importantes, il avait une raideur timide, ne posant jamais aucune question. Bref, se comportant avec intelligence. Celle-ci consistait à percevoir notre infériorité et à la refuser en la cachant du mieux possible. (p. 60)
+* Tout ce qui touche au langage est dans mon souvenir motif de rancœur et de chicanes douloureuses, bien plus que l'argent. (p. 64)
+* Peut-être sa plus grande fierté, ou même, la justification de son existence : que j'appartienne au monde qui l'avait dédaigné. (p. 112)
