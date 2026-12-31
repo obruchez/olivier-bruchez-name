@@ -13,5 +13,5 @@
 * Do you realise that every day something like five hundred hours of radio and TV pour out over the various channels? If you went without sleep and did nothing else, you could follow less than a twentieth of the entertainment that's available at the turn of a switch! No wonder that people are becoming passive sponges — absorbing but never creating. Did you know that the average viewing time per person is now three hours a day? (loc. 2363-2367)
 * But they knew in their hearts that once science had declared a thing possible, there was no escape from its eventual realisation... (loc. 2490-2491)
 * And yet — no one could be sure. He might himself be putting on a superb act, following the performance by logic alone and with his own strange emotions completely untouched, as an anthropologist might take part in some primitive rite. The fact that he uttered the appropriate sounds, and made the expected responses, really proved nothing at all. (loc. 2745-2747)
-* No one of intelligence resents the inevitable. (loc. 3473-3474)
+* [quote auto] No one of intelligence resents the inevitable. (loc. 3473-3474)
 * Perhaps that's what the old religions were trying to say. But they got it all wrong; they thought mankind was so important, yet we're only one race in — do you know how many? (loc. 3657-3659)

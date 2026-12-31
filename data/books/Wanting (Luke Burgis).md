@@ -40,7 +40,7 @@
 * It's an action. (p. 163)
 * You believe you did well. (p. 163)
 * It brought you a sense of fulfillment. (p. 163)
-* The health of any human project that relies on the ability to adapt depends on the speed at which truth travels. That holds for a classroom, a family, and a country. (p. 177)
+* [quote auto] The health of any human project that relies on the ability to adapt depends on the speed at which truth travels. That holds for a classroom, a family, and a country. (p. 177)
 * (1) pay attention to the interior movements of the heart when contemplating different desires—which give a fleeting feeling of satisfaction and which give satisfaction that endures? (2) ask yourself which desire is more generous and loving; (3) put yourself on your deathbed in your mind's eye and ask yourself which desire you would be more at peace with having followed; (4) finally, and most importantly, ask yourself where a given desire comes from. (p. 180)
 * Solitary confinement is a good and necessary thing for a human being. I'm not referring to forced solitary confinement. Our criminal justice system uses it atrociously. I mean the free, voluntary decision to confine oneself to solitude in order to discern properly—to find out what it is you want, and what others want of you. (p. 181)
 * Silence is where we learn to be at peace with ourselves, where we learn the truth about who we are and what we want. If you're not sure what you want, there's no faster way to find out than to enter into complete silence for an extended period of time—not hours, but days. (p. 181)

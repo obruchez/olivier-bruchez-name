@@ -2,4 +2,4 @@
 * Tout ce qui nous entoure, tout ce que nous voyons sans le regarder, tout ce que nous frôlons sans le connaître, tout ce que nous touchons sans le palper, tout ce que nous rencontrons sans le distinguer, a sur nous, sur nos organes et, par eux, sur nos idées, sur notre coeur lui-même, des effets rapides, surprenants et inexplicables. (p. 3)
 * Je me tus devant ce simple raisonnement. Cet homme était un sage ou peut-être un sot. Je ne l'aurais pas pu affirmer au juste ; mais je me tus. (p. 8)
 * Certes, la solitude est dangereuse pour les intelligences qui travaillent. Il nous faut autour de nous, des hommes qui pensent et qui parlent. Quand nous sommes seuls longtemps, nous peuplons le vide de fantômes. (p. 11)
-* C'est pourtant fort bête d'être joyeux, à date fixe, par décret du gouvernement. (p. 12)
+* [quote auto] C'est pourtant fort bête d'être joyeux, à date fixe, par décret du gouvernement. (p. 12)

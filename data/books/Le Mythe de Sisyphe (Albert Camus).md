@@ -1,7 +1,7 @@
 # Le Mythe de Sisyphe (Albert Camus)
 * Il n'y a qu'un problème philosophique vraiment sérieux : c'est le suicide. Juger que la vie vaut ou ne vaut pas la peine d'être vécue, c'est répondre à la question fondamentale de la philosophie. Le reste, si le monde a trois dimensions, si l'esprit a neuf ou douze catégories, vient ensuite. Ce sont des jeux ; il faut d'abord répondre. (loc. 118-20)
 * Il existe un fait d'évidence qui semble tout à fait moral, c'est qu'un homme est toujours la proie de ses vérités. Une fois reconnues, il ne saurait s'en détacher. Il faut bien payer un peu. Un homme devenu conscient de l'absurde lui est lié pour jamais. (loc. 470-72)
-* L'important, disait l'abbé Galiani à Mme d'Epinay, n'est pas de guérir, mais de vivre avec ses maux. (loc. 551-52)
+* [quote auto] L'important, disait l'abbé Galiani à Mme d'Epinay, n'est pas de guérir, mais de vivre avec ses maux. (loc. 551-52)
 * Mais si je reconnais les limites de la raison, je ne la nie pas pour autant, reconnaissant ses pouvoirs relatifs. Je veux seulement me tenir dans ce chemin moyen où l'intelligence peut rester claire. (loc. 569-71)
 * Ce cri n'a pas de quoi arrêter l'homme absurde. Chercher ce qui est vrai n'est pas chercher ce qui est souhaitable. Si pour échapper à la question angoissée : « Que serait donc la vie ? » il faut comme l'âne se nourrir des roses de l'illusion, plutôt que de se résigner au mensonge, l'esprit absurde préfère adopter sans trembler la réponse de Kierkegaard : « le désespoir ». Tout bien considéré, une âme déterminée s'en arrangera toujours. (loc. 582-85)
 * C'est qu'en vérité le chemin importe peu, la volonté d'arriver suffit à tout. (loc. 660-61)

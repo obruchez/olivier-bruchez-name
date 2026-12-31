@@ -1,5 +1,5 @@
 # The Great Gatsby (F. Scott Fitzgerald)
-* "Whenever you feel like criticizing anyone," he told me, "just remember that all the people in this world haven't had the advantages that you've had." (p. 1)
+* [quote auto] "Whenever you feel like criticizing anyone," he told me, "just remember that all the people in this world haven't had the advantages that you've had." (p. 1)
 * Reserving judgments is a matter of infinite hope. I am still a little afraid of missing something if I forget that, as my father snobbishly suggested, and I snobbishly repeat, a sense of the fundamental decencies is parcelled out unequally at birth. (p. 1)
 * If personality is an unbroken series of successful gestures, then there was something gorgeous about him, some heightened sensitivity to the promises of life, as if he were related to one of those intricate machines that register earthquakes ten thousand miles away. (p. 1)
 * I looked around. Most of the remaining women were now having fights with men said to be their husbands. (p. 20)

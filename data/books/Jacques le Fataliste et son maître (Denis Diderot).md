@@ -5,7 +5,7 @@
 * JACQUES. Mais pourquoi est-ce qu'ils sont si méchants ? LE MAÎTRE. Je crois que c'est parce qu'ils sont moines... (loc. 776-778)
 * Dis la chose comme elle est !... Cela n'arrive peut-être pas deux fois en un jour dans toute une grande ville. Et celui qui vous écoute est-il mieux disposé que celui qui parle ? Non. D'où il doit arriver que deux fois à peine en un jour, dans toute une grande ville, on soit entendu comme on dit. (loc. 920-922)
 * Que diable, Jacques, voilà des maximes à proscrire l'usage de la langue et des oreilles, à ne rien dire, à ne rien écouter et à ne rien croire ! Cependant, dis comme toi, je t'écouterai comme moi, et je t'en croirai comme je pourrai. (loc. 923-925)
-* Rien de si difficile à pardonner que le mérite. (loc. 1143-1144)
+* [quote auto] Rien de si difficile à pardonner que le mérite. (loc. 1143-1144)
 * Vous êtes quelquefois si profond et si sublime que je ne vous entends pas. (loc. 1283-1283)
 * Notre position a cela d'avantageux qu'elle nous prive de tout ce qui nuit à la santé : voyez son visage, voyez ses bras ; voilà ce qu'on doit à la vie frugale et réglée, au sommeil, au travail, à la bonne conscience ; et c'est quelque chose... (loc. 2328-2330)
 * Nos deux voyageurs, qui s'étaient couchés tard et la tête un peu chaude de vin, dormirent la grasse matinée ; Jacques à terre ou sur des chaises, selon la version que vous aurez préférée ; son maître plus à son aise dans son lit. (loc. 2876-2877)

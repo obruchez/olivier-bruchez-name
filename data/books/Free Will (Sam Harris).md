@@ -3,7 +3,7 @@
 * Compatibilism amounts to nothing more than an assertion of the following creed: A puppet is free as long as he loves his strings. (p. 20)
 * People feel that they are the authors of their thoughts and actions, and this is the only reason why there seems to be a problem of free will worth talking about. (p. 26)
 * You are no more responsible for the next thing you think (and therefore do) than you are for the fact that you were born into this world. (p. 34)
-* You can do what you decide to do—but you cannot decide what you will decide to do. (p. 38)
+* [quote auto] You can do what you decide to do—but you cannot decide what you will decide to do. (p. 38)
 * I think that losing the sense of free will has only improved my ethics—by increasing my feelings of compassion and forgiveness, and diminishing my sense of entitlement to the fruits of my own good luck. (p. 45)
 * Thoughts and intentions simply arise in the mind. What else could they do? (p. 64)
 * The truth about us is stranger than many suppose: The illusion of free will is itself an illusion. (p. 64)

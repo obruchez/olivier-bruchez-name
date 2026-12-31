@@ -1,6 +1,6 @@
 # Self-Therapy (Jay Earley)
 * The human mind isn't a unitary thing that sometimes has irrational feelings. It is a complex system of interacting parts, each with a mind of its own. It's like an internal family--with wounded children, impulsive teenagers, rigid adults, hypercritical parents, caring friends, nurturing relatives, and so on. That's why this new therapy approach is called Internal Family Systems Therapy. (p. 3)
-* Real change rarely comes from intellectual insight alone. (p. 5)
+* [quote auto] Real change rarely comes from intellectual insight alone. (p. 5)
 * When we have problems in life, IFS doesn't see us as having a disease or deficit. It recognizes that we have the resources within us to solve our problems, though these resources may be blocked because of unconscious reactions to events in the past. (p. 7)
 * Any feeling reaction, thought sequence, behavior pattern, or body sensation can indicate the presence of a part. (p. 10)
 * Every part has a positive intent for you. It may want to protect you from harm or help you feel good about yourself. It may want to keep you from feeling pain or make other people like you. Every part of you is trying to help you feel good and avoid pain. (p. 11)

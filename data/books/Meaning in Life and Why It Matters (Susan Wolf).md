@@ -39,7 +39,7 @@
 * A second point at which there may be an analogy between the meaning of a life and the meaning of a linguistic utterance concerns communication. Both about someone's verbal statement and about someone's life, one can ask what it means to other people. (p. 80)
 * A third analogy has to do with rational or intelligible structure. (p. 80)
 * Something similar appears to be true about meaning in one's life, which seems to be undermined if one's major purposes do not cohere with each other, or do not remain stable over at least a significant period of time, or are not expressed in one's actions. (p. 80)
-* If our lives have meaning, we do not create it all by ourselves. (p. 81)
+* [quote auto] If our lives have meaning, we do not create it all by ourselves. (p. 81)
 * Wolf bets everything on the existence, or at least intelligibility, of objective value. I would bet against her. I do not think there can be such a thing as objective value in the form that she and many other philosophers hope to find. (p. 96)
 * From the perspective of hive psychology, modern humans are essentially bees who busted out of the hive during the Enlightenment, and who burned down the last honeycombs during the twentieth century. We now fly around free and unencumbered, calling ourselves atheists, reading Waiting for Godot, and wondering, what does it all mean? Where can I find meaning? A good hive must be larger than one's self. (p. 101)
 * One of the great challenges of modernity is that we must now find hives for ourselves. We can't create them on our own any more than we can create a language on our own. (p. 101)

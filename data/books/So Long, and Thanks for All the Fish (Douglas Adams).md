@@ -1,3 +1,3 @@
 # So Long, and Thanks for All the Fish (Douglas Adams)
-* Anyone who can go through Hyde Park on a summer's evening and not feel moved by it is probably going through in an ambulance with the sheet pulled up over his face. (loc. 9863-9864)
+* [quote auto] Anyone who can go through Hyde Park on a summer's evening and not feel moved by it is probably going through in an ambulance with the sheet pulled up over his face. (loc. 9863-9864)
 * There were little sandpipers running along the margin of the shore which seemed to have this problem: they needed to find their food in the sand which a wave had just washed over, but they couldn't bear to get their feet wet. To deal with this problem they ran with an odd kind of movement as if they'd been constructed by somebody very clever in Switzerland. (loc. 10486-10488)

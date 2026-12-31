@@ -7,5 +7,5 @@
 * Arthur lay in startled stillness on the acceleration couch. He wasn't certain whether he had just got space-sickness or religion. (loc. 6367-6368)
 * He could tell that he hadn't met the creature before from the simple fact that he was able to sleep at nights. (loc. 7329-7330)
 * Rule Six: The winning team shall be the first team that wins. (loc. 7548-7548)
-* It is a mistake to think you can solve any major problems just with potatoes. (loc. 7894-7895)
+* [quote auto] It is a mistake to think you can solve any major problems just with potatoes. (loc. 7894-7895)
 * He hoped and prayed that there wasn't an afterlife. Then he realized there was a contradiction involved here and merely hoped that there wasn't an afterlife. (loc. 8452-8453)

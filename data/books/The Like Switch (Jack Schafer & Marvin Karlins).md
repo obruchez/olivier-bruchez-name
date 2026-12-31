@@ -87,7 +87,7 @@
 * Don't forget a partner's significant milestones such as birthdays, anniversaries, special events, and so forth. (p. 196)
 * When appropriate, give "public recognition" to your partner by letting others know what special accomplishment he or she has achieved. (p. 196)
 * Angry people seek order in a world that no longer makes sense to them. The inability to make sense of a disordered world causes frustration. This frustration is expressed as anger. (p. 200)
-* Never write an email when you are extremely angry or distraught. (p. 220)
+* [quote auto] Never write an email when you are extremely angry or distraught. (p. 220)
 * When someone provides you with an answer to a question, simply ask them "Why should I believe you?" Honest people typically answer, "Because I am telling the truth" or some derivation thereof. (p. 230)
 * When people choose not to answer yes or no, they go to the Land of Is. The Land of Is occupies the space between truth and deception. This murky area contains a labyrinth of half-truths, excuses, and suppositions. (p. 228)
 * When you ask someone a direct yes-or-no question and they begin their answer with the "Well," there is a high probability of deception. (p. 227)

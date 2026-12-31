@@ -1,6 +1,6 @@
 # Les Frères Karamazov (Fiodor Dostoïevski)
 * Était-ce le miracle qui l'avait obligé à croire ? Très probablement que non ; il croyait parce qu'il désirait croire et peut-être avait-il déjà la foi entière dans les replis cachés de son cœur, même lorsqu'il déclarait : « je ne croirai pas avant d'avoir vu ». (loc. 673-675)
-* J'aime, me disait-il, l'humanité, mais, à ma grande surprise, plus j'aime l'humanité en général, moins j'aime les gens en particulier, comme individus. (loc. 1300-1301)
+* [quote auto] J'aime, me disait-il, l'humanité, mais, à ma grande surprise, plus j'aime l'humanité en général, moins j'aime les gens en particulier, comme individus. (loc. 1300-1301)
 * D'ailleurs, sans croire à l'immortalité de l'âme, l'humanité trouve en elle-même la force de vivre pour la vertu. Elle la puise dans son amour de la liberté, de l'égalité, de la fraternité... (loc. 1794-1795)
 * Il en est de même chez ceux qui ne sont pas riches ; quant aux pauvres, l'inassouvissement des besoins et l'envie sont pour le moment noyés dans l'ivresse. Mais bientôt, au lieu de vin, ils s'enivreront de sang, c'est le but vers lequel on les mène. (loc. 5926-5928)
 * Il faut toujours pardonner les paroles fâcheuses. Elles consolent l'âme... Sans elles la douleur serait insupportable. (loc. 6706-6706)

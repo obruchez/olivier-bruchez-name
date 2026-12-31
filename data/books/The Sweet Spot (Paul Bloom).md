@@ -1,5 +1,5 @@
 # The Sweet Spot (Paul Bloom)
-* Under the right circumstances and in the right doses, physical pain and emotional pain, difficulty and failure and loss, are exactly what we are looking for. (loc. 41-43)
+* [quote auto] Under the right circumstances and in the right doses, physical pain and emotional pain, difficulty and failure and loss, are exactly what we are looking for. (loc. 41-43)
 * It turns out that the right kind of pain can set the stage for enhanced pleasure later on; it's a cost we pay for a greater future reward. (loc. 47-48)
 * Surely we can be miserable in a world of abundance and joyous in the worst of circumstances. (loc. 122-123)
 * When experts insist that their societies are awash in misery, they are unknowingly illustrating one of the big findings in happiness research, which is that people underestimate how happy other people are—we tend to think of ourselves as lucky exceptions. (loc. 129-131)

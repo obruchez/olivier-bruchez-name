@@ -1,7 +1,7 @@
 # Plaidoyer pour les animaux (Matthieu Ricard)
 * Il ne s'agit donc pas de ne s'occuper que des animaux, mais de s'occuper aussi des animaux. (loc. 58-59)
 * Il ne s'agit pas non plus d'humaniser les animaux ou d'animaliser l'homme, mais d'étendre aux deux notre bienveillance. (loc. 59-60)
-* Le point commun le plus frappant entre l'homme et l'animal est la capacité de ressentir la souffrance. (loc. 82-83)
+* [quote auto] Le point commun le plus frappant entre l'homme et l'animal est la capacité de ressentir la souffrance. (loc. 82-83)
 * James Serpell, professeur d'éthique animale à l'université de Pennsylvanie, observe que seules les cultures ayant domestiqué des animaux défendent la thèse de leur infériorité par rapport à l'homme. (loc. 156-57)
 * Un être dit « sensible » est un organisme vivant capable de faire la différence entre un bien-être et une douleur, entre plusieurs façons d'être traité, c'est-à-dire entre différentes conditions propices ou néfastes à sa survie. Il est aussi capable de réagir en conséquence, c'est-à-dire d'éviter ou de s'éloigner de ce qui pourrait interrompre son existence et de rechercher ce qui la favorise. (loc. 526-28)
 * Comme le remarque Aymeric Caron : « A-t-on jamais vu une école organiser une sortie pédagogique dans un abattoir ? Jamais. Pourquoi ? D'où nous vient cette pudeur qui nous force à taire aux enfants le sort que nous réservons aux animaux ? Un égorgement, une électrocution, une éviscération sont-ils des scènes obscènes pour des yeux innocents ? La réponse est oui 8 . » (loc. 767-71)

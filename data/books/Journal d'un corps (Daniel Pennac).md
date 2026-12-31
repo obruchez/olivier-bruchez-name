@@ -1,6 +1,6 @@
 # Journal d'un corps (Daniel Pennac)
 * Ce que j'aime quand je m'endors c'est me réveiller pour le plaisir de me rendormir. (p. 19)
-* Papa disait : La prudence est l'intelligence du courage. (p. 39)
+* [quote auto] Papa disait : La prudence est l'intelligence du courage. (p. 39)
 * Mais pas de fil de poireau. Il s'agissait d'un message erroné que m'envoyait ma gencive, elle-même abusée par le souvenir d'une gêne antérieure. Ce n'est pas la première fois qu'elle me fait le coup. Ma gencive se fait des illusions ! (p. 104)
 * Cette question du tailleur que je n'ai pas comprise. Portez-vous à droite ou à gauche ? Il a fallu qu'il m'explique. (p. 111)
 * Il ne s'agit pas de célébrer le temps passé mais d'honorer celui qui ne passe pas ! (p. 113)

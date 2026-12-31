@@ -19,7 +19,7 @@ is to become visible
 while carrying
 what is hidden
 as a gift to others. (loc. 365-366)
-* Our human essence lies not in arrival, but in being almost there: we are creatures who are on our way, our journey a series of impending anticipated arrivals. (loc. 654-655)
+* [quote auto] Our human essence lies not in arrival, but in being almost there: we are creatures who are on our way, our journey a series of impending anticipated arrivals. (loc. 654-655)
 * We are in effect, always close; always close to the ultimate secret: that we are more real in our simple wish to find a way than any destination we could reach: the step between not understanding that and understanding that, is as close as we get to happiness. (loc. 661-663)
 * What is real is almost always, to begin with, hidden and does not want to be understood by the part of our mind that mistakenly thinks it knows what is happening. (loc. 672-674)
 * Hiding is an act of freedom from the misunderstanding of others, especially in the enclosing world of oppressive secret government and private entities, attempting to name us, to anticipate us, to leave us with no place to hide and grow in ways unmanaged by a creeping necessity for absolute naming, absolute tracking and absolute control. Hiding is a bid for independence, from others, from mistaken ideas we have about ourselves, from an oppressive and mistaken wish to keep us completely safe, completely ministered to, and therefore completely managed. Hiding is creative, necessary and beautifully subversive of outside interference and control. Hiding leaves life to itself, to become more of itself. Hiding is the radical independence necessary for our emergence into the light of a proper human future. (loc. 674-680)

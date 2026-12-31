@@ -1,5 +1,5 @@
 # What I Believe (Bertrand Russell)
-* The good life is one inspired by love and guided by knowledge. Knowledge and love are both indefinitely extensible; therefore, however good a life may be, a better life can be imagined. Neither love without knowledge, nor knowledge without love can produce a good life. (p. 29)
+* [quote auto] The good life is one inspired by love and guided by knowledge. Knowledge and love are both indefinitely extensible; therefore, however good a life may be, a better life can be imagined. Neither love without knowledge, nor knowledge without love can produce a good life. (p. 29)
 * The practical need of morals arises from the conflict of desires, whether of different people or of the same person at different times or even at one time. (p. 36)
 * Boys and girls should be taught respect for each other's liberty; they should be made to feel that nothing gives one human being rights over another, and that jealousy and possessiveness kill love. They should be taught that to bring another human being into the world is a very serious matter, only to be undertaken when the child will have a reasonable prospect of health, good surroundings, and parental care. (p. 42)
 * The harm to the murderer is wholly regrettable, like the pain of a surgical operation. It may be equally necessary, but it is not a subject for rejoicing. (p. 44)

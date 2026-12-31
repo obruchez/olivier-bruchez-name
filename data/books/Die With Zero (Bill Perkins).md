@@ -24,7 +24,7 @@
 * Economists generally think that annuities are such a rational way to deal with longevity risk that many experts have long wondered why more people don't buy annuities—a question economists call "the annuity puzzle." (p. 67)
 * A plan to spend a huge portion of your wealth during the last few weeks of life makes no sense. It's totally irrational. (p. 73)
 * But if we fail to look at our death date at all, we act as if we will live forever—and then there's no way [we are] going to get the balance anywhere close to right. (p. 74)
-* The reminder of death gives a much-needed urgency to one's life. (p. 74)
+* [quote auto] The reminder of death gives a much-needed urgency to one's life. (p. 74)
 * If you're nervous about someday running out of money before you die, then spend some time looking to annuities as a possible solution. (p. 76)
 * Give your children whatever you have allocated for them before you die. Why wait until you're gone? (p. 78)
 * What if he'd had a particularly costly disease, like Alzheimer's, which typically requires expensive long-term care? Wouldn't he have needed his savings for that? As noted earlier, if that's the main reason you feel compelled to keep saving and saving, remember that you can buy long-term care insurance, which costs far less than self-insuring by saving massive amounts of money for a crisis that may never come. (p. 85)

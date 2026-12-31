@@ -80,4 +80,4 @@
 * Carve out restorative niches. (p. 265)
 * Spend your free time the way you like, not the way you think you're supposed to. Stay home on New Year's Eve if that's what makes you happy. (p. 265)
 * Face-to-face contact is important because it builds trust, but group dynamics contain unavoidable impediments to creative thinking. (p. 266)
-* Don't mistake assertiveness or eloquence for good ideas. (p. 266)
+* [quote auto] Don't mistake assertiveness or eloquence for good ideas. (p. 266)
