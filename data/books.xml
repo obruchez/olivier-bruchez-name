@@ -2441,6 +2441,14 @@
         <image>Miles - L'autobiographie.jpg</image>
     </book>
     <book>
+        <date>1997-01-26</date>
+        <title>Le Bal du comte d'Orgel</title>
+        <author>Raymond Radiguet</author>
+        <publishingyear>1924</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/Le_Bal_du_comte_d%27Orgel</url>
+    </book>
+    <book>
         <date>1996-??-??</date>
         <title>L'Amérique</title>
         <author>Franz Kafka</author>
@@ -2521,6 +2529,31 @@
         <image>Au bonheur des ogres.jpg</image>
     </book>
     <book>
+        <date>1996-02-19</date>
+        <title>La Chose des ténèbres</title>
+        <subtitle>Légendes du mythe de Cthulhu, tome 2</subtitle>
+        <author>H. P. Lovecraft</author>
+        <publishingyear>1969</publishingyear>
+        <rating/>
+        <url>https://www.bdfi.net/recueils/pages/legendes_mythe_cthulhu.php</url>
+    </book>
+    <book>
+        <date>1996-02-10</date>
+        <title>2061 : Odyssée trois</title>
+        <author>Arthur C. Clarke</author>
+        <publishingyear>1987</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/2061_:_Odyss%C3%A9e_trois</url>
+    </book>
+    <book>
+        <date>1995-10-18</date>
+        <title>René</title>
+        <author>François-René de Chateaubriand</author>
+        <publishingyear>1802</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/Ren%C3%A9_(roman)</url>
+    </book>
+    <book>
         <date>1995-08-17</date>
         <title>2010 : Odyssée deux</title>
         <author>Arthur C. Clarke</author>
@@ -2550,6 +2583,38 @@
         <image>Night Ocean.jpg</image>
     </book>
     <book>
+        <date>1995-05-07</date>
+        <title>L'Illusion comique</title>
+        <author>Pierre Corneille</author>
+        <publishingyear>1639</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/L%27Illusion_comique</url>
+    </book>
+    <book>
+        <date>1995-04-??</date>
+        <title>Andromaque</title>
+        <author>Jean Racine</author>
+        <publishingyear>1668</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/Andromaque_(Racine)</url>
+    </book>
+    <book>
+        <date>1995-04-15</date>
+        <title>La Princesse de Clèves</title>
+        <author>Madame de La Fayette</author>
+        <publishingyear>1678</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/La_Princesse_de_Cl%C3%A8ves</url>
+    </book>
+    <book>
+        <date>1995-04-??</date>
+        <title>Polyeucte</title>
+        <author>Pierre Corneille</author>
+        <publishingyear>1643</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/Polyeucte</url>
+    </book>
+    <book>
         <date>1994-12-08</date>
         <title>Tartuffe</title>
         <author>Molière</author>
@@ -2577,6 +2642,15 @@
         <comments lang="fr">Lu dans le train, avec <i>Les Mouches</i>. Pièce vue au Collège huit jours plus tard.</comments>
         <comments lang="en" translation="auto" of="db1c41fbd621">Read on the train, with <i>Les Mouches</i>. Saw the play at the Collège eight days later.</comments>
         <image>Huis clos.jpg</image>
+    </book>
+    <book>
+        <date>1994-??-??</date>
+        <title>L'Appel de Cthulhu</title>
+        <subtitle>Légendes du mythe de Cthulhu, tome 1</subtitle>
+        <author>H. P. Lovecraft</author>
+        <publishingyear>1969</publishingyear>
+        <rating/>
+        <url>https://www.bdfi.net/recueils/pages/legendes_mythe_cthulhu.php</url>
     </book>
     <book>
         <date>1994-03-23</date>
