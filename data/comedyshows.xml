@@ -96,6 +96,14 @@
     <image>52 Minutes.jpg</image>
   </comedyshow>
   <comedyshow>
+    <date>2024-12-12</date>
+    <location>SwissTech Convention Center, EPFL, Ecublens, Switzerland</location>
+    <name>52 Minutes</name>
+    <comedian>Vincent Kucholl</comedian>
+    <comedian>Vincent Veillon</comedian>
+    <rating></rating>
+  </comedyshow>
+  <comedyshow>
     <date>2023-04-22</date>
     <location>Arena de Genève, Genève, Switzerland</location>
     <name>Boys Boys Boys</name>
@@ -226,5 +234,12 @@
     <rating>3.75</rating>
     <comments lang="fr">Il y avait de bonnes choses, mais ça reste un humour gentillet.</comments>
     <comments lang="en" translation="auto" of="40255ea687be">There were some good things, but the humor is still rather tame.</comments>
+  </comedyshow>
+  <comedyshow>
+    <date>1996-02-01</date>
+    <location>Collège de Saint-Maurice, Saint-Maurice, Switzerland</location>
+    <name>?</name>
+    <comedian>Pierre Palmade</comedian>
+    <rating></rating>
   </comedyshow>
 </comedyshows>
