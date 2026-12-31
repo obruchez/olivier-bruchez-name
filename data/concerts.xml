@@ -2879,6 +2879,7 @@
     <group>Fauve</group>
     <rating></rating>
     <comments lang="en">Musicians unknown.</comments>
+    <comments lang="fr" translation="auto" of="900b508982ee">Musiciens inconnus.</comments>
   </concert>
   <concert>
     <date>2006-07-28</date>
@@ -2897,6 +2898,7 @@
     <musician inst="guitar, vocals" main="true">Tracy Chapman</musician>
     <rating></rating>
     <comments lang="en">Other musicians unknown.</comments>
+    <comments lang="fr" translation="auto" of="f89c7d52dcdd">Autres musiciens inconnus.</comments>
   </concert>
   <concert>
     <date>2006-07-16</date>
@@ -3287,6 +3289,7 @@
     <musician inst="bass, keyboards, DJ">Shalom</musician>
     <rating></rating>
     <comments lang="en">Uncertain musicians.</comments>
+    <comments lang="fr" translation="auto" of="5b7617f57ea4">Musiciens incertains.</comments>
   </concert>
   <concert>
     <date>2004-12-10</date>
@@ -3296,6 +3299,7 @@
     <musician inst="cello">Vincent Ségal</musician>
     <rating></rating>
     <comments lang="en">Uncertain instruments.</comments>
+    <comments lang="fr" translation="auto" of="281b055f44ad">Instruments incertains.</comments>
   </concert>
   <concert>
     <date>2004-11-07</date>
