@@ -319,7 +319,7 @@
   </trip>
   <trip>
     <from>2018-09-07</from>
-    <to>2018-09-16</to>
+    <to>2018-09-17</to>
     <place>Cala Mesquida, Mallorca, Balearic Islands, Spain</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157671479966797">Mallorca</pictures>
     <image url="https://www.flickr.com/photos/bruchez/43002198360/in/album-72157671479966797/">2018-09-07 Cala Mesquida, Mallorca, Balearic Islands, Spain.jpg</image>
@@ -367,6 +367,12 @@
     <image url="https://www.flickr.com/photos/bruchez/36620423855/in/album-72157684952745471/">2017-07-28 Alcúdia, Mallorca, Balearic Islands, Spain.jpg</image>
     <comments lang="en">This is not the kind of trips I'm naturally "attracted" to. We spent seven nights at PortBlue Club Pollentia Resort &amp; Spa. We didn't visit the area. At all. Instead, we slept, ate, went to the swimming pool and to the spa, read books, etc. For six complete days. This was the plan and this is what we did. I finished <i>A Guide to the Good Life: The Ancient Art of Stoic Joy</i> and started <i>Homo Deus: A Brief History of Tomorrow</i>. The last time we did something similar was in 2013, when we went to Fuerteventura.</comments>
     <comments lang="fr" translation="auto" of="a31955e181c7">Ce n'est pas le genre de voyages qui m'"attire" naturellement. Nous avons passé sept nuits au PortBlue Club Pollentia Resort &amp; Spa. Nous n'avons pas visité la région. Du tout. À la place, nous avons dormi, mangé, été à la piscine et au spa, lu des livres, etc. Pendant six jours complets. C'était le plan et c'est ce que nous avons fait. J'ai terminé <i>A Guide to the Good Life: The Ancient Art of Stoic Joy</i> et commencé <i>Homo Deus: A Brief History of Tomorrow</i>. La dernière fois que nous avons fait quelque chose de similaire, c'était en 2013, quand nous sommes allés à Fuerteventura.</comments>
+  </trip>
+  <trip>
+    <from>2017-07-22</from>
+    <to>2017-07-24</to>
+    <place>Charmey / Gruyères, Switzerland</place>
+    <comments lang="en">Family weekend at the Hôtel Cailler in Charmey: thermal baths of Charmey, Maison Cailler in Broc, Maison du Gruyère in Pringy. My first visit to the baths of Charmey.</comments>
   </trip>
   <trip>
     <from>2017-04-08</from>
@@ -637,11 +643,23 @@
     <image url="https://www.flickr.com/photos/bruchez/4835421381/in/album-72157624599735434/">2010-07-17 Amsterdam, Netherlands.jpg</image>
   </trip>
     <trip>
+    <from>2010-05-18</from>
+    <to>2010-05-19</to>
+    <place>Basel / Rheinfelden, Switzerland</place>
+    <comments lang="en">One night at the Ibis hotel in Basel, on my own, to see Kenny Garrett at the Jazzclub Q4 in Rheinfelden; I came from work in Biel and went back to work in Biel the next morning.</comments>
+  </trip>
+    <trip>
     <from>2009-12-21</from>
     <to>2009-12-24</to>
     <place>Paris, France</place>
     <pictures url="http://www.flickr.com/photos/bruchez/sets/72157623320418088/"/>
     <image url="https://www.flickr.com/photos/bruchez/4316953705/in/album-72157623320418088/">2009-12-21 Paris, France.jpg</image>
+  </trip>
+    <trip>
+    <from>2009-10-16</from>
+    <to>2009-10-17</to>
+    <place>Zürich, Switzerland</place>
+    <comments lang="en">Short solo trip to Zürich for a Keith Jarrett solo concert at the Tonhalle (first row); one night in a hotel, back to Lausanne by train the next morning.</comments>
   </trip>
     <trip>
     <from>2009-10-10</from>
