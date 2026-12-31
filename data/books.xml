@@ -16,14 +16,15 @@
         <image>The Tripods - All For Nothing.jpg</image>
     </book> -->
     <book>
-        <date></date>
+        <date>2026-12-30</date>
         <title>Vingt-quatre heures de la vie d'une femme</title>
         <author>Stefan Zweig</author>
         <publishingyear>1927</publishingyear>
-        <rating></rating>
+        <rating>5.25</rating>
         <url>https://fr.wikipedia.org/wiki/Vingt-quatre_Heures_de_la_vie_d%27une_femme</url>
         <notes description="Kindle highlights">Vingt-quatre heures de la vie d'une femme (Stefan Zweig).md</notes>
-        <comments></comments>
+        <comments lang="fr">Un livre court et vraiment très prenant. La bonne traduction française fait une partie du travail, j'imagine. J'avais déjà beaucoup aimé <i>Le Joueur d'échecs</i>. Un auteur à découvrir un peu plus !</comments>
+        <comments lang="en" translation="auto" of="c6fba7124789">A short and really very gripping book. The good French translation does part of the work, I imagine. I had already liked <i>Le Joueur d'échecs</i> a lot. An author to discover a bit more!</comments>
         <image>Vingt-quatre heures de la vie d'une femme.jpg</image>
     </book>
     <book>
