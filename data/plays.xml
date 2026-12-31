@@ -4812,10 +4812,13 @@ Conception affiche :        Bram Dauw
     <location>Espace Culturel des Terreaux, Lausanne, Switzerland</location>
     <name>Monsieur Ibrahim et les Fleurs du Coran</name>
     <author>Eric-Emmanuel Schmitt</author>
-    <actor>?</actor>
+    <director>Bruno Abraham-Kremer</director>
+    <actor>Bruno Abraham-Kremer</actor>
     <rating></rating>
     <comments lang="fr">Pièce très prenante, un peu légère, humoristique et facile à suivre. J'étais fatigué, mais je n'ai pas regretté.</comments>
     <comments lang="en" translation="auto" of="5f0894da2144">Very engaging play, a bit light, humorous and easy to follow. I was tired, but I did not regret it.</comments>
+    <image kind="stage-photo" url="https://www.theatredelinvisible.com/spectacles/monsieur-ibrahim/">Monsieur Ibrahim et les Fleurs du Coran.jpg</image>
+    <image kind="stage-photo" url="https://www.theatredelinvisible.com/spectacles/monsieur-ibrahim/">Monsieur Ibrahim et les Fleurs du Coran 2.jpg</image>
   </play>
   <play>
     <date>2006-02-12</date>
@@ -4897,6 +4900,7 @@ Conception affiche :        Bram Dauw
     <actor>?</actor>
     <rating></rating>
     <comments lang="fr"></comments>
+    <image kind="programme" url="https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524">Mamma Mia!.jpg</image>
   </play>
   <play>
     <date>2004-04-16</date>
