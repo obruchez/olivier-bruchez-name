@@ -2006,6 +2006,7 @@
         <publishingyear>1956</publishingyear>
         <rating/>
         <url>https://en.wikipedia.org/wiki/The_Last_Question</url>
+        <image>The Last Question.jpg</image>
     </book>
     <book>
 		<date>2011-08-13</date>
@@ -2447,6 +2448,7 @@
         <rating/>
         <url>https://fr.wikipedia.org/wiki/L%27Am%C3%A9rique</url>
         <comments lang="en">Read between December 1995 and May 1996.</comments>
+        <comments lang="fr" translation="auto" of="c3ee3a00efb1">Lu entre décembre 1995 et mai 1996.</comments>
         <image>L'Amérique.jpg</image>
     </book>
     <book>
@@ -2493,6 +2495,7 @@
         <rating/>
         <url>https://fr.wikipedia.org/wiki/La_Petite_Marchande_de_prose</url>
         <comments lang="fr">Première lecture. Relu en 2010.</comments>
+        <comments lang="en" translation="auto" of="13b86d4a0712">First read. Read again in 2010.</comments>
         <image>La Petite Marchande de prose.jpg</image>
     </book>
     <book>
@@ -2503,6 +2506,7 @@
         <rating/>
         <url>https://fr.wikipedia.org/wiki/La_F%C3%A9e_Carabine</url>
         <comments lang="fr">Première lecture, entre le 16 mai et le 20 juin 1996. Relu en 2009.</comments>
+        <comments lang="en" translation="auto" of="6aca43ee92f3">First read between May 16 and June 20, 1996. Reread in 2009.</comments>
         <image>La fée carabine.jpg</image>
     </book>
     <book>
@@ -2513,6 +2517,7 @@
         <rating/>
         <url>https://fr.wikipedia.org/wiki/Au_bonheur_des_ogres</url>
         <comments lang="fr">Première lecture. Relu en 2009 et en 2025.</comments>
+        <comments lang="en" translation="auto" of="79aa4016cb03">First read. Read again in 2009 and in 2025.</comments>
         <image>Au bonheur des ogres.jpg</image>
     </book>
     <book>
@@ -2534,12 +2539,24 @@
         <image>2001 - L'Odyssée de l'espace.jpg</image>
     </book>
     <book>
+        <date>1995-06-28</date>
+        <title>Night Ocean</title>
+        <author>H. P. Lovecraft</author>
+        <publishingyear>1986</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/Night_Ocean</url>
+        <comments lang="fr">Recueil de nouvelles de Lovecraft et de ses collaborateurs, sans équivalent en anglais.</comments>
+        <comments lang="en" translation="auto" of="f913be539e9d">Collection of short stories by Lovecraft and his collaborators, with no equivalent in English.</comments>
+        <image>Night Ocean.jpg</image>
+    </book>
+    <book>
         <date>1994-12-08</date>
         <title>Tartuffe</title>
         <author>Molière</author>
         <publishingyear>1669</publishingyear>
         <rating/>
         <url>https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l%27Imposteur</url>
+        <image>Tartuffe.jpg</image>
     </book>
     <book>
         <date>1994-11-02</date>
@@ -2548,6 +2565,7 @@
         <publishingyear>1943</publishingyear>
         <rating/>
         <url>https://fr.wikipedia.org/wiki/Les_Mouches</url>
+        <image>Huis clos.jpg</image>
     </book>
     <book>
         <date>1994-11-02</date>
@@ -2557,6 +2575,8 @@
         <rating/>
         <url>https://fr.wikipedia.org/wiki/Huis_clos_(Sartre)</url>
         <comments lang="fr">Lu dans le train, avec <i>Les Mouches</i>. Pièce vue au Collège huit jours plus tard.</comments>
+        <comments lang="en" translation="auto" of="db1c41fbd621">Read on the train, with <i>Les Mouches</i>. Saw the play at the Collège eight days later.</comments>
+        <image>Huis clos.jpg</image>
     </book>
     <book>
         <date>1994-03-23</date>
@@ -2565,6 +2585,7 @@
         <publishingyear>1941</publishingyear>
         <rating>5.0</rating>
         <url>https://fr.wikipedia.org/wiki/L%27Affaire_Charles_Dexter_Ward</url>
+        <image>L'Affaire Charles Dexter Ward.jpg</image>
     </book>
     <book>
         <date>1993-12-23</date>
@@ -2574,6 +2595,8 @@
         <rating/>
         <url>https://fr.wikipedia.org/wiki/Terre_champ_de_bataille</url>
         <comments lang="fr">Trilogie en français, lue de fin juin à décembre 1993.</comments>
+        <comments lang="en" translation="auto" of="520988e4fb3d">Trilogy in French, read from late June to December 1993.</comments>
+        <image>Terre champ de bataille.jpg</image>
     </book>
     <book>
         <date>199?-??-??</date>
