@@ -2874,6 +2874,13 @@
     <comments/>
   </concert>
   <concert>
+    <date>2006-08-30</date>
+    <location>Cave du Bleu Lézard, Lausanne, Switzerland</location>
+    <group>Fauve</group>
+    <rating></rating>
+    <comments lang="en">Musicians unknown.</comments>
+  </concert>
+  <concert>
     <date>2006-07-28</date>
     <location>Théâtres Romains de Fourvière, Lyon, France</location>
     <event>Les Nuits De Fourvière</event>
@@ -2882,6 +2889,14 @@
     <musician inst="drums">Jack DeJohnette</musician>
     <rating>5.0</rating>
     <comments/>
+  </concert>
+  <concert>
+    <date>2006-07-21</date>
+    <location>Grande Scène, Nyon, Switzerland</location>
+    <event>Paléo Festival de Nyon</event>
+    <musician inst="guitar, vocals" main="true">Tracy Chapman</musician>
+    <rating></rating>
+    <comments lang="en">Other musicians unknown.</comments>
   </concert>
   <concert>
     <date>2006-07-16</date>
@@ -3260,6 +3275,27 @@
     <musician inst="bass">Big Doug Epting</musician>
     <comments lang="en">Not sure about Keith Anderson on saxophone and Big Doug Epting on bass.</comments>
     <comments lang="fr" translation="auto" of="8ab18c2d7eb2">Pas sûr pour Keith Anderson au saxophone et Big Doug Epting à la basse.</comments>
+  </concert>
+  <concert>
+    <date>2004-12-10</date>
+    <location>Arena, Geneva, Switzerland</location>
+    <group>-M-</group>
+    <musician inst="guitar, vocals" main="true">Matthieu Chedid</musician>
+    <musician inst="bass">Vincent Ségal</musician>
+    <musician inst="drums">Cyril Atef</musician>
+    <musician inst="guitar">Sébastien Martel</musician>
+    <musician inst="bass, keyboards, DJ">Shalom</musician>
+    <rating></rating>
+    <comments lang="en">Uncertain musicians.</comments>
+  </concert>
+  <concert>
+    <date>2004-12-10</date>
+    <location>Arena, Geneva, Switzerland</location>
+    <musician inst="guitar, vocals" main="true">Sébastien Martel</musician>
+    <musician inst="vocals" main="true">Nicolas Martel</musician>
+    <musician inst="cello">Vincent Ségal</musician>
+    <rating></rating>
+    <comments lang="en">Uncertain instruments.</comments>
   </concert>
   <concert>
     <date>2004-11-07</date>
