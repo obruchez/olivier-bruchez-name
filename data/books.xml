@@ -2000,6 +2000,14 @@
         <image>Lying.jpg</image>
 	</book>
     <book>
+        <date>2011-10-07</date>
+        <title>The Last Question</title>
+        <author>Isaac Asimov</author>
+        <publishingyear>1956</publishingyear>
+        <rating/>
+        <url>https://en.wikipedia.org/wiki/The_Last_Question</url>
+    </book>
+    <book>
 		<date>2011-08-13</date>
 		<title>God's Debris</title>
 		<subtitle>A Thought Experiment</subtitle>
@@ -2438,8 +2446,7 @@
         <publishingyear>1927</publishingyear>
         <rating/>
         <url>https://fr.wikipedia.org/wiki/L%27Am%C3%A9rique</url>
-        <comments lang="en">Read in 1995 or 1996.</comments>
-        <comments lang="fr" translation="auto" of="9090a079b77a">Lu en 1995 ou 1996.</comments>
+        <comments lang="en">Read between December 1995 and May 1996.</comments>
         <image>L'Amérique.jpg</image>
     </book>
     <book>
@@ -2479,7 +2486,37 @@
         <image>L'Insoutenable Légèreté de l'être.jpg</image>
     </book>
     <book>
-        <date>199?-??-??</date>
+        <date>1996-06-21</date>
+        <title>La Petite Marchande de prose</title>
+        <author>Daniel Pennac</author>
+        <publishingyear>1990</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/La_Petite_Marchande_de_prose</url>
+        <comments lang="fr">Première lecture. Relu en 2010.</comments>
+        <image>La Petite Marchande de prose.jpg</image>
+    </book>
+    <book>
+        <date>1996-??-??</date>
+        <title>La fée carabine</title>
+        <author>Daniel Pennac</author>
+        <publishingyear>1987</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/La_F%C3%A9e_Carabine</url>
+        <comments lang="fr">Première lecture, entre le 16 mai et le 20 juin 1996. Relu en 2009.</comments>
+        <image>La fée carabine.jpg</image>
+    </book>
+    <book>
+        <date>1996-05-16</date>
+        <title>Au bonheur des ogres</title>
+        <author>Daniel Pennac</author>
+        <publishingyear>1985</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/Au_bonheur_des_ogres</url>
+        <comments lang="fr">Première lecture. Relu en 2009 et en 2025.</comments>
+        <image>Au bonheur des ogres.jpg</image>
+    </book>
+    <book>
+        <date>1995-08-17</date>
         <title>2010 : Odyssée deux</title>
         <author>Arthur C. Clarke</author>
         <publishingyear>1982</publishingyear>
@@ -2488,13 +2525,55 @@
         <image>2010 - Odyssée deux.jpg</image>
     </book>
     <book>
-        <date>199?-??-??</date>
+        <date>1995-08-14</date>
         <title>2001 : L'Odyssée de l'espace</title>
         <author>Arthur C. Clarke</author>
         <publishingyear>1968</publishingyear>
         <rating/>
         <url>https://fr.wikipedia.org/wiki/2001_:_l%27Odyss%C3%A9e_de_l%27espace_(roman)</url>
         <image>2001 - L'Odyssée de l'espace.jpg</image>
+    </book>
+    <book>
+        <date>1994-12-08</date>
+        <title>Tartuffe</title>
+        <author>Molière</author>
+        <publishingyear>1669</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l%27Imposteur</url>
+    </book>
+    <book>
+        <date>1994-11-02</date>
+        <title>Les Mouches</title>
+        <author>Jean-Paul Sartre</author>
+        <publishingyear>1943</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/Les_Mouches</url>
+    </book>
+    <book>
+        <date>1994-11-02</date>
+        <title>Huis clos</title>
+        <author>Jean-Paul Sartre</author>
+        <publishingyear>1944</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/Huis_clos_(Sartre)</url>
+        <comments lang="fr">Lu dans le train, avec <i>Les Mouches</i>. Pièce vue au Collège huit jours plus tard.</comments>
+    </book>
+    <book>
+        <date>1994-03-23</date>
+        <title>L'Affaire Charles Dexter Ward</title>
+        <author>H. P. Lovecraft</author>
+        <publishingyear>1941</publishingyear>
+        <rating>5.0</rating>
+        <url>https://fr.wikipedia.org/wiki/L%27Affaire_Charles_Dexter_Ward</url>
+    </book>
+    <book>
+        <date>1993-12-23</date>
+        <title>Terre champ de bataille</title>
+        <author>L. Ron Hubbard</author>
+        <publishingyear>1982</publishingyear>
+        <rating/>
+        <url>https://fr.wikipedia.org/wiki/Terre_champ_de_bataille</url>
+        <comments lang="fr">Trilogie en français, lue de fin juin à décembre 1993.</comments>
     </book>
     <book>
         <date>199?-??-??</date>
