@@ -947,7 +947,7 @@
     <date>2018-11-14</date>
     <location>Alhambra, Geneva, Switzerland</location>
     <event>Les Créatives</event>
-    <group>The Fault</group>
+    <group>Your Fault</group>
     <musician inst="vocals" main="true">Julie Hugo</musician>
     <musician inst="keyboards">Tania Bochud</musician>
     <musician inst="drums">Fabien Vodoz</musician>
@@ -1184,8 +1184,8 @@
     <musician inst="piano">Bojan Z</musician>
     <musician inst="trumpet">Stéphane Belmondo</musician>
     <rating>4.5</rating>
-    <comments lang="en">I had already seen Erik Truffaz five times, mainly in Cully, incidentally. I had also already seen Bojan Z once, in Cully, in 2004, and Cyril Atef three times, with Mathieu Chedid, the last time in 2010. There were many good moments during the concert, as well as far more average moments. With 11 musicians on stage, never all at the same moment, it was to be expected. "A Taste of Honey", with Piers Faccini on vocals, was one of the highlights, for me.</comments>
-    <comments lang="fr" translation="auto" of="fa09811bdb5b">J'avais déjà vu Erik Truffaz cinq fois, principalement à Cully, d'ailleurs. J'avais aussi déjà vu Bojan Z une fois, à Cully, en 2004, et Cyril Atef trois fois, avec Mathieu Chedid, la dernière fois en 2010. Il y a eu beaucoup de bons moments pendant le concert, ainsi que des moments bien plus moyens. Avec 11 musiciens sur scène, jamais tous en même temps, il fallait s'y attendre. "A Taste of Honey", avec Piers Faccini au chant, a été l'un des moments forts, pour moi.</comments>
+    <comments lang="en">I had already seen Erik Truffaz five times, mainly in Cully, incidentally. I had also already seen Bojan Z once, in Cully, in 2004, and Cyril Atef three times, with Matthieu Chedid, the last time in 2010. There were many good moments during the concert, as well as far more average moments. With 11 musicians on stage, never all at the same moment, it was to be expected. "A Taste of Honey", with Piers Faccini on vocals, was one of the highlights, for me.</comments>
+    <comments lang="fr" translation="auto" of="4ea2e32ec028">J'avais déjà vu Erik Truffaz cinq fois, principalement à Cully, d'ailleurs. J'avais aussi déjà vu Bojan Z une fois, à Cully, en 2004, et Cyril Atef trois fois, avec Matthieu Chedid, la dernière fois en 2010. Il y a eu beaucoup de bons moments pendant le concert, ainsi que des moments bien plus moyens. Avec 11 musiciens sur scène, jamais tous en même temps, il fallait s'y attendre. "A Taste of Honey", avec Piers Faccini au chant, a été l'un des moments forts, pour moi.</comments>
   </concert>
   <concert>
     <date>2016-11-04</date>
@@ -1637,7 +1637,7 @@
     <musician inst="piano" main="true">Ahmad Jamal</musician>
     <musician inst="bass">Reginald Veal</musician>
     <musician inst="drums">Herlin Riley</musician>
-    <musician inst="percussions">Monolo Badrena</musician>
+    <musician inst="percussions">Manolo Badrena</musician>
     <rating>5.0</rating>
     <comments/>
   </concert>
@@ -1675,7 +1675,7 @@
     <location>Grande Scène, Nyon, Switzerland</location>
     <event>Paléo Festival de Nyon</event>
     <group>-M-</group>
-    <musician inst="vocals, guitar, keyboards" main="true">Mathieu Chedid</musician>
+    <musician inst="vocals, guitar, keyboards" main="true">Matthieu Chedid</musician>
     <musician inst="bass, guitar, sampler">Brad Thomas Ackley</musician>
     <musician inst="drums">Lawrence Clais</musician>
     <rating>4.75</rating>
@@ -1845,7 +1845,7 @@
     <musician inst="piano">François Lindemann</musician>
     <musician inst="drums">Olivier Clerc</musician>
     <musician inst="sax">Stefano Saccon</musician>
-    <musician inst="bass">Baenz Oster</musician>
+    <musician inst="bass">Baenz Oester</musician>
     <musician inst="vocals, guitar">Amy MacDonald</musician>
     <musician inst="vocals, guitar">Bastian Baker</musician>
     <musician inst="vocals, guitar">Stephan Eicher</musician>
@@ -2203,8 +2203,8 @@
     <location>Chapiteau, Cully, Switzerland</location>
     <event>Cully Jazz Festival</event>
     <group>Nicole Jo</group>
-    <musician inst="saxophone" main="true">Nicole Johängten</musician>
-    <musician inst="keyboards">Stefan Johänngten</musician>
+    <musician inst="saxophone" main="true">Nicole Johänntgen</musician>
+    <musician inst="keyboards">Stefan Johänntgen</musician>
     <musician inst="bass">Christian Konrad</musician>
     <musician inst="drums">Elmar Federkeil</musician>
     <rating>4.25</rating>
@@ -2250,7 +2250,7 @@
     <location>Grande Scène, Nyon, Switzerland</location>
     <event>Paléo Festival de Nyon</event>
     <group>-M-</group>
-    <musician inst="guitar, vocals" main="true">Mathieu Chedid</musician>
+    <musician inst="guitar, vocals" main="true">Matthieu Chedid</musician>
     <musician inst="keyboards, vocals">Anna Chedid</musician>
     <musician inst="drums, percussions">Cyril Atef</musician>
     <musician inst="drums, guitar, keyboards">Joseph Chedid</musician>
@@ -2362,7 +2362,7 @@
     <date>2010-03-24</date>
     <location>Arena, Geneva, Switzerland</location>
     <group>-M-</group>
-    <musician inst="guitar, vocals" main="true">Mathieu Chedid</musician>
+    <musician inst="guitar, vocals" main="true">Matthieu Chedid</musician>
     <musician inst="keyboards, vocals">Anna Chedid</musician>
     <musician inst="drums, percussions">Cyril Atef</musician>
     <musician inst="drums, guitar, keyboards">Joseph Chedid</musician>
@@ -2375,7 +2375,7 @@
   <concert>
     <date>2010-03-24</date>
     <location>Arena, Geneva, Switzerland</location>
-    <musician inst="vocals, drums" main="true">Ariane Moffat</musician>
+    <musician inst="vocals, drums" main="true">Ariane Moffatt</musician>
     <musician inst="guitar">François Lasserre</musician>
     <musician inst="bass">Frédéric Dupont</musician>
     <rating>3.5</rating>
@@ -2496,7 +2496,7 @@
     <musician inst="trumpet">Flavio Boltro</musician>
     <musician inst="piano">Jacky Terrasson</musician>
     <musician inst="bass">Ron Carter</musician>
-    <musician inst="drums">Payton Crosley</musician>
+    <musician inst="drums">Payton Crossley</musician>
     <rating>5.0</rating>
     <comments/>
   </concert>
@@ -2679,7 +2679,7 @@
     <event>Cully Jazz Festival</event>
     <group>Tre</group>
     <musician inst="trombone">Bernhard Bamert</musician>
-    <musician inst="drums">Christian Niederers</musician>
+    <musician inst="drums">Christian Niederer</musician>
     <musician inst="saxophone">Thomas Lüthi</musician>
     <rating>4.75</rating>
     <comments/>
@@ -2722,7 +2722,7 @@
     <musician inst="keyboards">Morris Hayes</musician>
     <musician inst="keyboards">Renato Neto</musician>
     <musician inst="trombone">Greg Boyer</musician>
-    <musician inst="saxophone">Mike Philips</musician>
+    <musician inst="saxophone">Mike Phillips</musician>
     <musician inst="trumpet">William Lee Hogan</musician>
     <musician inst="drums">Cora Duham</musician>
     <musician inst="bass">Josh Duham</musician>
@@ -2741,7 +2741,7 @@
     <musician inst="keyboards">Morris Hayes</musician>
     <musician inst="keyboards">Renato Neto</musician>
     <musician inst="trombone">Greg Boyer</musician>
-    <musician inst="saxophone">Mike Philips</musician>
+    <musician inst="saxophone">Mike Phillips</musician>
     <musician inst="trumpet">William Lee Hogan</musician>
     <musician inst="drums">Cora Duham</musician>
     <musician inst="bass">Josh Duham</musician>
@@ -2794,7 +2794,7 @@
     <musician inst="keyboards">Morris Hayes</musician>
     <musician inst="keyboards">Renato Neto</musician>
     <musician inst="trombone">Greg Boyer</musician>
-    <musician inst="saxophone">Mike Philips</musician>
+    <musician inst="saxophone">Mike Phillips</musician>
     <musician inst="trumpet">William Lee Hogan</musician>
     <musician inst="drums">Cora Duham</musician>
     <musician inst="bass">Josh Duham</musician>
@@ -2959,7 +2959,7 @@
     <date>2006-05-24</date>
     <location>Le Bout du Monde, Vevey, Switzerland</location>
     <group></group>
-    <musician inst="piano" main="true">Malcom Braff</musician>
+    <musician inst="piano" main="true">Malcolm Braff</musician>
     <musician inst="bass">Patrice Moret</musician>
     <musician inst="drums">Pascal ?</musician>
     <comments lang="en">Pascal ? was replacing Marcel Papaux.</comments>
@@ -2969,7 +2969,7 @@
     <date>2006-05-17</date>
     <location>Le Bout du Monde, Vevey, Switzerland</location>
     <group></group>
-    <musician inst="piano" main="true">Malcom Braff</musician>
+    <musician inst="piano" main="true">Malcolm Braff</musician>
     <musician inst="bass">Patrice Moret</musician>
     <musician inst="drums">Dominic Egli</musician>
     <comments lang="en">Two sets.</comments>
@@ -2980,21 +2980,21 @@
     <location>Le Bout du Monde, Vevey, Switzerland</location>
     <group>Mats-Up</group>
     <musician inst="trumpet" main="true">Matthias Spillmann</musician>
-    <musician inst="trombone">Andreas Tschoppi</musician>
+    <musician inst="trombone">Andreas Tschopp</musician>
     <musician inst="saxophone">Domenic Landolf</musician>
     <musician inst="saxophone">Thomas Lüthi</musician>
     <musician inst="piano">Léo Tardin</musician>
     <musician inst="bass">Patrice Moret</musician>
     <musician inst="drums">Dominic Egli</musician>
-    <comments lang="en">Two sets. No jam session. Andreas Tschoppi was replacing Bernhard Bamert.</comments>
-    <comments lang="fr" translation="auto" of="1c2b44f5ddb8">Deux sets. Pas de jam session. Andreas Tschoppi remplaçait Bernhard Bamert.</comments>
+    <comments lang="en">Two sets. No jam session. Andreas Tschopp was replacing Bernhard Bamert.</comments>
+    <comments lang="fr" translation="auto" of="f82e8a72140c">Deux sets. Pas de jam session. Andreas Tschopp remplaçait Bernhard Bamert.</comments>
   </concert> 
   <concert>
     <date>2006-04-26</date>
     <location>Le Bout du Monde, Vevey, Switzerland</location>
     <group></group>
     <musician inst="saxophone" main="true">Samuel Huguenin</musician>
-    <musician inst="bass">Julien Neuman</musician>
+    <musician inst="bass">Julien Neumann</musician>
     <musician inst="drums">? Frey</musician>
     <musician inst="piano">Julien Galant</musician>
     <comments lang="en">Julien Galant only played during the second set.</comments>
@@ -3006,7 +3006,7 @@
     <group></group>
     <musician inst="saxophone" main="true">Samuel Huguenin</musician>
     <musician inst="piano">Gabriel Zufferey</musician>
-    <musician inst="bass">Julien Neuman</musician>
+    <musician inst="bass">Julien Neumann</musician>
     <musician inst="drums">Gilles Dupuis</musician>
     <comments lang="en">Followed by a jam with two pianists, one drummer/percussionist, and Gabriel Zufferey playing the flugelhorn (?).</comments>
     <comments lang="fr" translation="auto" of="2f64b445a111">Suivi d'une jam avec deux pianistes, un batteur/percussionniste, et Gabriel Zufferey au bugle (?).</comments>
@@ -3080,7 +3080,7 @@
   <concert>
     <date>2006-03-22</date>
     <location>Le Bout du Monde, Vevey, Switzerland</location>
-    <musician inst="piano" main="true">Malcom Braff</musician>
+    <musician inst="piano" main="true">Malcolm Braff</musician>
     <musician inst="bass">Patrice Moret</musician>
     <musician inst="drums">Marcel Papaux</musician>
     <comments lang="en">Followed by a jam with two drummers and one bassist.</comments>
@@ -3089,7 +3089,7 @@
   <concert>
     <date>2006-03-15</date>
     <location>Le Bout du Monde, Vevey, Switzerland</location>
-    <musician inst="saxophone" main="true">Cyril Bugnon</musician>
+    <musician inst="saxophone" main="true">Cyrille Bugnon</musician>
     <musician inst="bass">Patrice Moret</musician>
     <musician inst="drums">Dominic Egli</musician>
     <comments lang="en">Followed by a jam with one pianist and one bassist.</comments>
@@ -3099,8 +3099,8 @@
     <date>2006-03-08</date>
     <location>Le Bout du Monde, Vevey, Switzerland</location>
     <group></group>
-    <musician inst="saxophone">Cyril Bugnon</musician>
-    <musician inst="piano">Collin Valon</musician>
+    <musician inst="saxophone">Cyrille Bugnon</musician>
+    <musician inst="piano">Colin Vallon</musician>
     <musician inst="bass">Patrice Moret</musician>
     <musician inst="drums">Samuel Rohrer</musician>
     <comments lang="en">Followed by a jam with two pianists (one after the other), one electric guitarist, and one drummer.</comments>
@@ -3295,7 +3295,7 @@
     <location>Espace Gruyère, Bulle, Switzerland</location>
     <event>Francomanias</event>
     <group>-M-</group>
-    <musician inst="guitar, vocals" main="true">Mathieu Chedid</musician>
+    <musician inst="guitar, vocals" main="true">Matthieu Chedid</musician>
     <musician inst="bass">Vincent Ségal</musician>
     <musician inst="drums">Cyril Atef</musician>
     <musician inst="guitar">Sébastien Martel</musician>
@@ -3353,7 +3353,7 @@
     <event>Cully Jazz Festival</event>
     <musician inst="piano" main="true">Thierry Lang</musician>
     <musician inst="bass">Heiri Kaenzig</musician>
-    <musician inst="drums">Peter Schmidli</musician>
+    <musician inst="drums">Peter Schmidlin</musician>
     <comments></comments>
   </concert>
   <concert>
@@ -3361,7 +3361,7 @@
     <location>Chapiteau, Cully, Switzerland</location>
     <event>Cully Jazz Festival</event>
     <musician inst="saxophone" main="true">Kenny Garrett</musician>
-    <musician inst="drums">Ronald Burner</musician>
+    <musician inst="drums">Ronald Bruner</musician>
     <musician inst="piano">Carlos McKinney</musician>
     <musician inst="bass">Kristopher Funn</musician>
     <comments></comments>
@@ -3420,8 +3420,8 @@
     <location>Studio 15, Radio Suisse Romande, Lausanne, Switzerland</location>
     <event>JazzZ</event>
     <musician inst="piano" main="true">Moncef Genoud</musician>
-    <musician inst="bass">Fréddéric Folmer</musician>
-    <musician inst="drums, percussions">Thiery Hochstätter</musician>
+    <musician inst="bass">Frédéric Folmer</musician>
+    <musician inst="drums, percussions">Thierry Hochstätter</musician>
     <musician inst="saxophone">Yvan Ischer</musician>
   </concert>
   <concert>
@@ -3448,10 +3448,10 @@
     <event>JazzZ</event>
     <musician inst="piano" main="true">Thierry Lang</musician>
     <musician inst="bass">Heiri Kaenzig</musician>
-    <musician inst="drums">Peter Schmidli</musician>
+    <musician inst="drums">Peter Schmidlin</musician>
     <musician inst="violin">Didier Lockwood</musician>
     <musician inst="trumpet">Paolo Fresu</musician>
-    <musician inst="tenor saxophone">Andy Scherer</musician>
+    <musician inst="tenor saxophone">Andy Scherrer</musician>
     <musician inst="harmonica">Olivier Ker Ourio</musician>
     <musician inst="alto saxophone">George Robert</musician>
     <comments></comments>
@@ -3854,7 +3854,7 @@
     <date>2001-07-15</date>
     <location>Auditorium Stravinski, Montreux, Switzerland</location>
     <event>Montreux Jazz Festival</event>
-    <musician inst="vocals" main="true">Donnie Mc Clurkin</musician>
+    <musician inst="vocals" main="true">Donnie McClurkin</musician>
     <musician inst="drums">Dana Davis</musician>
     <musician inst="keyboards">Kevin Bond</musician>
     <musician inst="vocals">Andrea Mellini</musician>
@@ -3914,9 +3914,9 @@
     <date>2000-03-28</date>
     <location>Next Step (?), Cully, Switzerland</location>
     <event>Cully Jazz Festival</event>
-    <group>Erik Truffaz &amp; Malcom Braff</group>
+    <group>Erik Truffaz &amp; Malcolm Braff</group>
     <musician inst="trumpet" main="true">Erik Truffaz</musician>
-    <musician inst="piano" main="true">Malcom Braff</musician>
+    <musician inst="piano" main="true">Malcolm Braff</musician>
     <comments/>
   </concert>
   <concert>
@@ -3953,7 +3953,7 @@
     <location>Auditorium Stravinski, Montreux, Switzerland</location>
     <event>Montreux Jazz Festival</event>
     <musician inst="guitar" main="true">Pat Metheny</musician>
-    <musician inst="bass"> Larry Grenadier</musician>
+    <musician inst="bass">Larry Grenadier</musician>
     <musician inst="drums">Bill Stewart</musician>
     <comments/>
   </concert>
