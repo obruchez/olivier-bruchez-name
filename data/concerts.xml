@@ -2586,6 +2586,16 @@
     <image kind="commons" credit="Raph_PH, CC BY 2.0" url="https://commons.wikimedia.org/wiki/File:Sting_in_April_2018.jpg">Sting.jpg</image>
   </concert>
   <concert>
+    <date>2010-09-19</date>
+    <location>Bluemax Theater, Berlin, Germany</location>
+    <group>Blue Man Group</group>
+    <rating></rating>
+    <comments lang="en">The resident show of the Bluemax Theater: three silent blue men on homemade percussion (PVC pipes, drums splashed with paint), with a live band and a lot of wordless humor. Very well done and gripping. More convincing than the show seen in Geneva in 2008.</comments>
+    <comments lang="fr" translation="auto" of="04b811e5b8fa">Le spectacle permanent du Bluemax Theater : trois hommes bleus muets sur des percussions faites maison (tuyaux en PVC, tambours éclaboussés de peinture), avec un groupe en live et beaucoup d'humour sans paroles. Très bien fait et prenant. Plus convaincant que le spectacle vu à Genève en 2008.</comments>
+    <image derived="blurred" from="Blue Man Group.jpg">Blue Man Group (blurred).jpg</image>
+    <image kind="theaudiodb" credit="TheAudioDB" url="https://www.theaudiodb.com/artist/134045">Blue Man Group.jpg</image>
+  </concert>
+  <concert>
     <date>2010-07-21</date>
     <location>Grande Scène, Nyon, Switzerland</location>
     <event>Paléo Festival de Nyon</event>
