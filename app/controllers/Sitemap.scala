@@ -122,7 +122,6 @@ object Sitemap {
     groupChildren = singlePageGroup(
       home,
       blog,
-      greatStuff,
       lists,
       numbers,
       todo,
@@ -142,7 +141,8 @@ object Sitemap {
 
   val seenOnTv = Page("page.seenontv", SeenOnTv, routes.Application.seenOnTv)
 
-  val nonRootPages = Seq(posts, seenOnTv)
+  // "Great stuff" is out of the menu until the document is more complete; the page itself still answers
+  val nonRootPages = Seq(posts, seenOnTv, greatStuff)
 
   // The lists, with the name their texts are filed under: "item.movies" is what one item is called
   // ("Movie"), "next.movies" how the items without a date yet are introduced ("Currently watching")
