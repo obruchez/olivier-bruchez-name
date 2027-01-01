@@ -2695,6 +2695,16 @@
     <image>The Simpsons.jpg</image>
   </show>
   <show>
+    <date>2004-03-04</date>
+    <name url="https://en.wikipedia.org/wiki/South_Park">South Park</name>
+    <series url="https://en.wikipedia.org/wiki/South_Park_season_7" type="season">7</series>
+    <episodes>15</episodes>
+    <minutes>330</minutes>
+    <comments lang="en">I watched the first seven seasons in 2003 and early 2004, without writing down when I finished each one. This is the day I finished the seventh.</comments>
+    <comments lang="fr" translation="auto" of="29caf89dcca1">J'ai regardé les sept premières saisons en 2003 et début 2004, sans noter quand j'ai terminé chacune d'elles. C'est le jour où j'ai terminé la septième.</comments>
+    <image>South Park (season 7).jpg</image>
+  </show>
+  <show>
     <date>2004-01-22</date>
     <name url="https://en.wikipedia.org/wiki/The_Simpsons">The Simpsons</name>
     <series url="https://en.wikipedia.org/wiki/The_Simpsons_(season_1)" type="season">1</series>
