@@ -15,4 +15,10 @@
   }
 }
 
-@list(Sitemap.shows, shows, shows.listItems.map(show => show -> item(show)))
+@* Under the number of entries: where the shows with no season to date are (watched on television
+   long ago, or started and never finished) *@
+@seenOnTv = {
+  <div class="list-extras">@Ui("shows.seenontv") <a href="@language.url(routes.Application.seenOnTv)">@Ui("page.seenontv")</a></div>
+}
+
+@list(Sitemap.shows, shows, shows.listItems.map(show => show -> item(show)), extras = seenOnTv)

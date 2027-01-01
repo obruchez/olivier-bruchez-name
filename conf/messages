@@ -160,6 +160,7 @@ concerts.extras.film = Film concerts
 concerts.extras.film.note = Movies shown with live music:
 concerts.extras.cancelled = Cancelled concerts
 concerts.extras.cancelled.note = I had a ticket, and the concert was cancelled:
+shows.seenontv = Watched on television long ago, or started and never finished:
 translation.note = Comments marked <span class="auto-translation">{0}</span> were translated automatically from French. The mark leads to the original.
 translation.page.fr = Translated automatically from French.
 translation.page.en = Translated automatically from English.
