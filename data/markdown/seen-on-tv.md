@@ -4,11 +4,14 @@
 
 * [ALF](https://www.imdb.com/title/tt0090390/)
 * [Ally McBeal](https://en.wikipedia.org/wiki/Ally_McBeal)
+* [Au-delà du réel : l'aventure continue](https://en.wikipedia.org/wiki/The_Outer_Limits_(1995_TV_series)) (The Outer Limits, en anglais)
 * [Aux frontières du réel](https://en.wikipedia.org/wiki/The_X-Files) (The X-Files, en anglais)
 * [Bioman](https://www.imdb.com/title/tt0086683/)
+* [Boston Common](https://en.wikipedia.org/wiki/Boston_Common)
 * [CHiPs](https://www.imdb.com/title/tt0075488/)
 * [Chocky](https://www.imdb.com/title/tt0202722/) / [Chocky's Children](https://www.imdb.com/title/tt0426664/) / [Chocky's Challenge](https://www.imdb.com/title/tt0426663/) (vu en tout cas "Chocky", pas sûr d'avoir vu la suite)
 * [Code Quantum](https://www.imdb.com/title/tt0096684/)
+* [Dingue de toi](https://en.wikipedia.org/wiki/Mad_About_You) (Mad About You, en anglais)
 * [Doogie Howser, M.D.](https://www.imdb.com/title/tt0096569/)
 * [Fame](https://www.imdb.com/title/tt0083412/)
 * [Fraggle Rock](https://www.imdb.com/title/tt0085017/)
@@ -29,6 +32,7 @@
 * [Les Twist](https://www.imdb.com/title/tt0103529/) (première saison, en tout cas, peut-être la seconde)
 * [Les Wombles](https://www.imdb.com/title/tt0159227/)
 * [Loin de ce monde](https://www.imdb.com/title/tt0092423/)
+* [Loïs et Clark](https://en.wikipedia.org/wiki/Lois_%26_Clark:_The_New_Adventures_of_Superman)
 * [MacGyver](https://www.imdb.com/title/tt0088559/)
 * [Maguy](https://www.imdb.com/title/tt0167643/)
 * [Monstres et Merveilles](https://www.imdb.com/title/tt0092383/) (The Storyteller, en anglais)
@@ -48,8 +52,13 @@
 
 ## Séries commencées, jamais terminées
 
+* [Bob's Burgers](https://en.wikipedia.org/wiki/Bob%27s_Burgers) (saison 7 : quelques épisodes, de 2021 à 2023)
+* [Joey](https://en.wikipedia.org/wiki/Joey_(TV_series)) (saison 2 : quelques épisodes, en 2005)
 * [Mr. Sunshine](https://en.wikipedia.org/wiki/Mr._Sunshine_(2011_TV_series)) (9 épisodes sur 13, de 2014 à 2017)
 * [The Michael J. Fox Show](https://en.wikipedia.org/wiki/The_Michael_J._Fox_Show) (au moins 16 épisodes sur 22, de 2013 à 2017)
+* [Utopia](https://en.wikipedia.org/wiki/Utopia_(British_TV_series)) (3 épisodes, en 2014 et 2015)
+* [Veep](https://en.wikipedia.org/wiki/Veep) (saison 4 : 5 épisodes sur 10, en 2017)
+* [Web Therapy](https://en.wikipedia.org/wiki/Web_Therapy_(TV_series)) (saison 2, de 2015 à 2017)
 
 ## Séries inconnues
 
