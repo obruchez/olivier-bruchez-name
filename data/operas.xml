@@ -102,7 +102,12 @@
     <rating>5.0</rating>
     <comments lang="fr">Superbe performance des chanteurs dans cet opéra en version concert, le premier de ce type que je vois. Pas de décors et de mise en scène, donc, mais un orchestre sur scène, ce qui est très agréable également.</comments>
     <comments lang="en" translation="auto" of="ab3449913550">Superb performance by the singers in this opera in concert version, the first of this kind that I have seen. No sets and no staging, then, but an orchestra on stage, which is very pleasant too.</comments>
-    <image>Agrippina.jpg</image>
+    <image kind="programme" url="https://www.opera-lausanne.ch/show/agrippina/">Agrippina.jpg</image>
+    <image kind="other" credit="Amandine Lauriol" url="https://festivalbach.ch/evenement/concert-7-10/">Agrippina 2.jpg</image>
+    <image kind="other" credit="Amandine Lauriol" url="https://festivalbach.ch/evenement/concert-7-10/">Agrippina 3.jpg</image>
+    <image kind="other" credit="Daniel Muster" url="https://festivalbach.ch/presse/">Agrippina 4.jpg</image>
+    <image>Agrippina 5.jpg</image>
+    <image kind="portrait" credit="Julia Wesely" url="https://festivalbach.ch/evenement/concert-7-10/">Agrippina 6.jpg</image>
     <!--
 	Version concert, coproduction avec le Festival Bach de Lausanne. Thibault Noally : direction musicale et violon.
 	Rôles : Magdalena Kožená (Agrippina), Julia Lezhneva (Poppea), Christophe Dumaux (Ottone), Adèle Charvet (Nerone), Nicolas Brooymans (Claudio), Adrien Fournaison (Pallante), Paul Figuier (Narciso), Matthieu Walendzik (Lesbo).
@@ -135,7 +140,13 @@
     <rating>5.0</rating>
     <comments lang="en">A truly excellent French production, with impressive sets and an inventive staging.</comments>
     <comments lang="fr" translation="auto" of="005101aa05d8">Une production française vraiment excellente, avec des décors impressionnants et une mise en scène inventive.</comments>
-    <image>Rigoletto.jpg</image>
+    <image kind="poster" url="https://www.opera-lausanne.ch/show/rigoletto/">Rigoletto.jpg</image>
+    <image>Rigoletto 2.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/wp-json/wp/v2/media?search=rigoletto">Rigoletto 3.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/rigoletto/">Rigoletto 4.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/rigoletto/">Rigoletto 5.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/rigoletto/">Rigoletto 6.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/rigoletto/">Rigoletto 7.jpg</image>
     <!--
 	Rôles : Davide Tuscano (Le Duc de Mantoue), Lionel Lhote (Rigoletto), Marie Lys (Gilda), Vartan Gabrielian (Sparafucile), Sophie Kidwell (Maddalena), Sulkhan Jaiani (Comte Monterone), Vincent Casagrande (Marullo), Matthieu Justine (Borsa), Kyu Choi (Le Comte Ceprano), Anouk Molendijk (Giovanna), Léa Sirera (Le Page), Solène Nancy (La Comtesse Ceprano), Agnès Letestu (La mère de Gilda, danseuse étoile).
 	Décors : Étienne Pluss. Costumes : Thibault Vancraenenbroeck. Lumières : Laurent Castaingt. Chorégraphie : Maxime Thomas. Dramaturgie : Catherine Ailloud-Nicolas. Collaboration à la mise en scène : Alex Crestey.
@@ -168,7 +179,13 @@
     <rating>5.0</rating>
     <comments lang="en">A comic opera we didn't know but enjoyed very much.</comments>
     <comments lang="fr" translation="auto" of="b0a03fc4b24e">Un opéra comique que nous ne connaissions pas, mais que nous avons beaucoup aimé.</comments>
-    <image>Barbe-Bleue.jpg</image>
+    <image kind="poster" url="https://www.opera-lausanne.ch/show/barbe-bleue/">Barbe-Bleue.jpg</image>
+    <image>Barbe-Bleue 2.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/barbe-bleue/">Barbe-Bleue 3.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/barbe-bleue/">Barbe-Bleue 4.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/barbe-bleue/">Barbe-Bleue 5.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/barbe-bleue/">Barbe-Bleue 6.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/barbe-bleue/">Barbe-Bleue 7.jpg</image>
   </opera>
   <opera>
     <date>2025-05-18</date>
@@ -199,7 +216,13 @@
     <rating>5.0</rating>
     <comments lang="en">One of the most well-known operas of all time. I first saw it in Avenches in 1996. The sets were simple, but everything else was excellent.</comments>
     <comments lang="fr" translation="auto" of="446f44dbf1bc">L'un des opéras les plus connus de tous les temps. Je l'ai vu pour la première fois à Avenches en 1996. Les décors étaient simples, mais tout le reste était excellent.</comments>
-    <image>Carmen 2025.jpg</image>
+    <image kind="poster" url="https://www.opera-lausanne.ch/show/carmen/">Carmen 2025.jpg</image>
+    <image>Carmen 2025 2.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/carmen/">Carmen 2025 3.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/carmen/">Carmen 2025 4.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/carmen/">Carmen 2025 5.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/carmen/">Carmen 2025 6.jpg</image>
+    <image kind="poster" url="https://www.opera-lausanne.ch/wp-json/wp/v2/media?search=carmen">Carmen 2025 7.jpg</image>
   </opera>
   <opera>
     <date>2025-04-13</date>
@@ -219,7 +242,13 @@
     <rating>5.25</rating>
     <comments lang="en">Very impressive sets and costumes. Good acting. A success.</comments>
     <comments lang="fr" translation="auto" of="441a696743d2">Décors et costumes très impressionnants. Bon jeu d'acteurs. Une réussite.</comments>
-    <image>Don Pasquale.png</image>
+    <image kind="poster" url="https://www.opera-lausanne.ch/show/don-pasquale/">Don Pasquale.jpg</image>
+    <image>Don Pasquale 2.png</image>
+    <image kind="stage-photo" credit="Opéra de Lausanne" url="https://www.opera-lausanne.ch/show/don-pasquale/">Don Pasquale 3.jpg</image>
+    <image kind="stage-photo" credit="Opéra de Lausanne" url="https://www.opera-lausanne.ch/show/don-pasquale/">Don Pasquale 4.jpg</image>
+    <image kind="stage-photo" credit="Opéra de Lausanne" url="https://www.opera-lausanne.ch/show/don-pasquale/">Don Pasquale 5.jpg</image>
+    <image kind="stage-photo" credit="Opéra de Lausanne" url="https://www.opera-lausanne.ch/show/don-pasquale/">Don Pasquale 6.jpg</image>
+    <image kind="stage-photo" credit="Opéra de Lausanne" url="https://www.opera-lausanne.ch/show/don-pasquale/">Don Pasquale 7.jpg</image>
   </opera>
   <opera>
     <date>2025-01-24</date>
@@ -237,7 +266,13 @@
     <rating>5.0</rating>
     <comments lang="en">Lyrical show with puppets, after <i>Orpheus and Eurydice</i> by Christoph Willibald Gluck. My wife, my 6-year-old son and I loved it. The puppets were hilarious. The audience as a whole loved it as well.</comments>
     <comments lang="fr" translation="auto" of="b1b4c54b2f27">Spectacle lyrique avec marionnettes, d'après <i>Orpheus and Eurydice</i> de Christoph Willibald Gluck. Ma femme, mon fils de 6 ans et moi avons adoré. Les marionnettes étaient hilarantes. Le public dans son ensemble a aussi adoré.</comments>
-    <image>Petite balade aux enfers.jpg</image>
+    <image kind="poster" url="https://www.opera-lausanne.ch/show/petite-balade-aux-enfers/">Petite balade aux enfers.jpg</image>
+    <image>Petite balade aux enfers 2.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/petite-balade-aux-enfers/">Petite balade aux enfers 3.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/petite-balade-aux-enfers/">Petite balade aux enfers 4.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/petite-balade-aux-enfers/">Petite balade aux enfers 5.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/petite-balade-aux-enfers/">Petite balade aux enfers 6.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/petite-balade-aux-enfers/">Petite balade aux enfers 7.jpg</image>
   </opera>
   <opera>
     <date>2024-10-06</date>
@@ -263,7 +298,13 @@
     <rating>4.75</rating>
     <comments lang="en">Apart from the overture, which is very famous, I didn't know anything about this long opera. All the singers were excellent. I was not particularly touched/moved by some of the themes (patriotism, freedom/tyranny).</comments>
     <comments lang="fr" translation="auto" of="be2043112084">À part l'ouverture, qui est très célèbre, je ne connaissais rien de ce long opéra. Tous les chanteurs étaient excellents. Je n'ai pas été particulièrement touché/ému par certains des thèmes (patriotisme, liberté/tyrannie).</comments>
-    <image>Guillaume Tell.png</image>
+    <image kind="poster" url="https://www.opera-lausanne.ch/show/guillaume-tell/">Guillaume Tell.jpg</image>
+    <image>Guillaume Tell 2.png</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/guillaume-tell/">Guillaume Tell 3.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/guillaume-tell/">Guillaume Tell 4.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/guillaume-tell/">Guillaume Tell 5.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/guillaume-tell/">Guillaume Tell 6.jpg</image>
+    <image kind="stage-photo" credit="Carole Parodi" url="https://www.opera-lausanne.ch/show/guillaume-tell/">Guillaume Tell 7.jpg</image>
   </opera>
   <opera>
     <date>2024-02-04</date>
@@ -285,6 +326,12 @@
     <comments lang="en">A convincing and entertaining reality TV version of this opera, which completely makes sense, when you think about it. It was already played in 2018, with a different set of musicians (except for Robert Gleadow).</comments>
     <comments lang="fr" translation="auto" of="16020f4e07e7">Une version téléréalité convaincante et divertissante de cet opéra, ce qui est tout à fait logique, quand on y pense. Elle avait déjà été jouée en 2018, avec d'autres musiciens (à l'exception de Robert Gleadow).</comments>
     <image>Così fan tutte.jpg</image>
+    <image kind="stage-photo" credit="Jean-Guy Python" url="https://www.opera-lausanne.ch/show/cosi-fan-tutte-2/">Così fan tutte 2.jpg</image>
+    <image kind="stage-photo" credit="Jean-Guy Python" url="https://www.opera-lausanne.ch/show/cosi-fan-tutte-2/">Così fan tutte 3.jpg</image>
+    <image kind="stage-photo" credit="Jean-Guy Python" url="https://www.opera-lausanne.ch/show/cosi-fan-tutte-2/">Così fan tutte 4.jpg</image>
+    <image kind="stage-photo" credit="Jean-Guy Python" url="https://www.opera-lausanne.ch/show/cosi-fan-tutte-2/">Così fan tutte 5.jpg</image>
+    <image kind="stage-photo" credit="Jean-Guy Python" url="https://www.opera-lausanne.ch/show/cosi-fan-tutte-2/">Così fan tutte 6.jpg</image>
+    <image kind="stage-photo" credit="Jean-Guy Python" url="https://www.opera-lausanne.ch/show/cosi-fan-tutte-2/">Così fan tutte 7.jpg</image>
   </opera>
   <opera>
     <date>2023-11-12</date>
@@ -305,6 +352,12 @@
     <comments lang="en">Our 5-and-a-half-year-old son's first opera. He loved it.</comments>
     <comments lang="fr" translation="auto" of="0946eb88d9f1">Le premier opéra de notre fils de 5 ans et demi. Il a adoré.</comments>
     <image>Cendrillon.png</image>
+    <image kind="stage-photo" credit="Cyril Zingaro" url="https://www.opera-lausanne.ch/show/cendrillon-pauline-viardot/">Cendrillon 2.jpg</image>
+    <image kind="stage-photo" credit="Cyril Zingaro" url="https://www.opera-lausanne.ch/show/cendrillon-pauline-viardot/">Cendrillon 3.jpg</image>
+    <image kind="stage-photo" credit="Cyril Zingaro" url="https://www.opera-lausanne.ch/show/cendrillon-pauline-viardot/">Cendrillon 4.jpg</image>
+    <image kind="stage-photo" credit="Cyril Zingaro" url="https://www.opera-lausanne.ch/show/cendrillon-pauline-viardot/">Cendrillon 5.jpg</image>
+    <image kind="stage-photo" credit="Cyril Zingaro" url="https://www.opera-lausanne.ch/show/cendrillon-pauline-viardot/">Cendrillon 6.jpg</image>
+    <image kind="stage-photo" credit="Cyril Zingaro" url="https://www.opera-lausanne.ch/show/cendrillon-pauline-viardot/">Cendrillon 7.jpg</image>
   </opera>
   <opera>
     <date>2018-04-22</date>
@@ -327,7 +380,13 @@
     <rating>4.75</rating>
     <comments lang="en">This was the last opera we will be able to attend for a while. It was an incredible experience as usual, but I was maybe a little bit underwhelmed by the production and the adaptation. Also, I'm not against nudity and eroticism, but it was probably a bit overused here.</comments>
     <comments lang="fr" translation="auto" of="939b2f4fe4b1">C'était le dernier opéra auquel nous pourrons assister avant un moment. C'était une expérience incroyable, comme d'habitude, mais j'ai peut-être été un peu déçu par la mise en scène et l'adaptation. De plus, je n'ai rien contre la nudité et l'érotisme, mais on en a probablement un peu abusé ici.</comments>
-    <image>La donna del lago.jpg</image>
+    <image kind="poster" url="https://www.opera-lausanne.ch/saison-2017-2018/">La donna del lago.jpg</image>
+    <image>La donna del lago 2.jpg</image>
+    <image kind="stage-photo" credit="Alan Humerose" url="https://www.opera-lausanne.ch/show/la-donna-del-lago/">La donna del lago 3.jpg</image>
+    <image kind="stage-photo" credit="Alan Humerose" url="https://www.opera-lausanne.ch/show/la-donna-del-lago/">La donna del lago 4.jpg</image>
+    <image kind="stage-photo" credit="Alan Humerose" url="https://www.opera-lausanne.ch/show/la-donna-del-lago/">La donna del lago 5.jpg</image>
+    <image kind="stage-photo" credit="Alan Humerose" url="https://www.opera-lausanne.ch/show/la-donna-del-lago/">La donna del lago 6.jpg</image>
+    <image kind="stage-photo" credit="Alan Humerose" url="https://www.opera-lausanne.ch/show/la-donna-del-lago/">La donna del lago 7.jpg</image>
   </opera>
   <opera>
     <date>2018-03-25</date>
@@ -348,7 +407,13 @@
     <rating>5.0</rating>
     <comments lang="en">Another very good production from the Opéra de Lausanne. The set was impressive, as often (monumental statues, scale model of Rome, etc.). Several "monologues" got well-deserved applause from the audience.</comments>
     <comments lang="fr" translation="auto" of="0d85c698ba05">Encore une très bonne production de l'Opéra de Lausanne. Le décor était impressionnant, comme souvent (statues monumentales, maquette de Rome, etc.). Plusieurs "monologues" ont reçu des applaudissements bien mérités de la part du public.</comments>
-    <image>La clemenza di Tito.jpg</image>
+    <image kind="poster" url="https://www.opera-lausanne.ch/saison-2017-2018/">La clemenza di Tito.jpg</image>
+    <image>La clemenza di Tito 2.jpg</image>
+    <image kind="stage-photo" credit="Alan Humerose" url="https://www.opera-lausanne.ch/show/la-clemenza-di-tito/">La clemenza di Tito 3.jpg</image>
+    <image kind="stage-photo" credit="Alan Humerose" url="https://www.opera-lausanne.ch/show/la-clemenza-di-tito/">La clemenza di Tito 4.jpg</image>
+    <image kind="stage-photo" credit="Alan Humerose" url="https://www.opera-lausanne.ch/show/la-clemenza-di-tito/">La clemenza di Tito 5.jpg</image>
+    <image kind="stage-photo" credit="Alan Humerose" url="https://www.opera-lausanne.ch/show/la-clemenza-di-tito/">La clemenza di Tito 6.jpg</image>
+    <image kind="stage-photo" credit="Alan Humerose" url="https://www.opera-lausanne.ch/show/la-clemenza-di-tito/">La clemenza di Tito 7.jpg</image>
   </opera>
   <opera>
     <date>2017-06-11</date>
@@ -372,6 +437,12 @@
     <comments lang="en">Yet another famous opera that I didn't know. A lot of excellent singers. The sets in the second part were particularly impressive (the scenes with the Statue), yet quite simple. Some of the colors/lights effects were also simple but effective. After seeing Molière's <i>Dom Juan</i> at Théâtre de Vidy last year, it was intriguing to see Mozart / Lorenzo da Ponte's take on the Don Juan character.</comments>
     <comments lang="fr" translation="auto" of="42cf73950f43">Encore un opéra célèbre que je ne connaissais pas. Beaucoup d'excellents chanteurs. Les décors de la deuxième partie étaient particulièrement impressionnants (les scènes avec la Statue), et pourtant assez simples. Certains effets de couleurs/lumières étaient eux aussi simples mais efficaces. Après avoir vu <i>Dom Juan</i> de Molière au Théâtre de Vidy l'année dernière, c'était intrigant de voir la version que Mozart / Lorenzo da Ponte donnent du personnage de Don Juan.</comments>
     <image>Don Giovanni.jpg</image>
+    <image kind="stage-photo" credit="M. Vanappelghem" url="https://www.opera-lausanne.ch/show/don-giovanni/">Don Giovanni 2.jpg</image>
+    <image kind="stage-photo" credit="M. Vanappelghem" url="https://www.opera-lausanne.ch/show/don-giovanni/">Don Giovanni 3.jpg</image>
+    <image kind="stage-photo" credit="M. Vanappelghem" url="https://www.opera-lausanne.ch/show/don-giovanni/">Don Giovanni 4.jpg</image>
+    <image kind="stage-photo" credit="M. Vanappelghem" url="https://www.opera-lausanne.ch/show/don-giovanni/">Don Giovanni 5.jpg</image>
+    <image kind="stage-photo" credit="M. Vanappelghem" url="https://www.opera-lausanne.ch/show/don-giovanni/">Don Giovanni 6.jpg</image>
+    <image kind="stage-photo" credit="M. Vanappelghem" url="https://www.opera-lausanne.ch/show/don-giovanni/">Don Giovanni 7.jpg</image>
   </opera>
   <opera>
     <date>2017-03-26</date>
@@ -396,6 +467,10 @@
     <comments lang="en">This was my fourth opera at the Opéra de Lausanne. As usual, I didn't know anything about the work (let's say I wanted to have a fresh, neophyte perspective - but I'm a bit lazy as well...). The first two acts (before the intermission) are very happy. Almost mushy. The last two acts are a bit more dramatic. The very end of the fourth act is really designed to make you cry. The main themes are quite common, a bit clichés: the poor artist, love at first sight, happiness in poverty, etc. The music is easy to follow. Overall, I really liked the simple (but not pared-down) set and the singers were very good. Some of the longer "monologues" got a lot of applause from the audience.</comments>
     <comments lang="fr" translation="auto" of="ac82f360c812">C'était mon quatrième opéra à l'Opéra de Lausanne. Comme d'habitude, je ne savais rien de l'œuvre (disons que je voulais avoir un regard neuf, de néophyte, mais je suis aussi un peu paresseux...). Les deux premiers actes (avant l'entracte) sont très joyeux. Presque mièvres. Les deux derniers actes sont un peu plus dramatiques. La toute fin du quatrième acte est vraiment conçue pour faire pleurer. Les thèmes principaux sont assez communs, un peu clichés : l'artiste pauvre, le coup de foudre, le bonheur dans la pauvreté, etc. La musique est facile à suivre. Dans l'ensemble, j'ai beaucoup aimé le décor simple (mais pas dépouillé) et les chanteurs étaient très bons. Certains des plus longs "monologues" ont été très applaudis par le public.</comments>
     <image>La Bohème.jpg</image>
+    <image kind="stage-photo" credit="M. Vanappelghem" url="https://www.opera-lausanne.ch/saison-2016-2017/">La Bohème 2.jpg</image>
+    <image kind="stage-photo" credit="M. Vanappelghem" url="https://www.opera-lausanne.ch/saison-2016-2017/">La Bohème 3.jpg</image>
+    <image kind="stage-photo" credit="M. Vanappelghem" url="https://www.opera-lausanne.ch/saison-2016-2017/">La Bohème 4.jpg</image>
+    <image kind="stage-photo" credit="M. Vanappelghem" url="https://www.opera-lausanne.ch/saison-2016-2017/">La Bohème 5.jpg</image>
   </opera>
   <opera>
     <date>2016-06-12</date>
@@ -417,6 +492,12 @@
     <rating>5.0</rating>
     <comments></comments>
     <image>Faust.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://www.opera-lausanne.ch/show/faust/">Faust 2.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://www.opera-lausanne.ch/show/faust/">Faust 3.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://www.opera-lausanne.ch/show/faust/">Faust 4.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://www.opera-lausanne.ch/show/faust/">Faust 5.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://www.opera-lausanne.ch/show/faust/">Faust 6.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://www.opera-lausanne.ch/show/faust/">Faust 7.jpg</image>
   </opera>
   <opera>
     <date>2015-10-09</date>
@@ -439,6 +520,12 @@
     <rating>5.0</rating>
     <comments></comments>
     <image>La Cenerentola.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://www.opera-lausanne.ch/show/la-cenerentola/">La Cenerentola 2.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://www.opera-lausanne.ch/show/la-cenerentola/">La Cenerentola 3.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://www.opera-lausanne.ch/show/la-cenerentola/">La Cenerentola 4.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://www.opera-lausanne.ch/show/la-cenerentola/">La Cenerentola 5.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://www.opera-lausanne.ch/show/la-cenerentola/">La Cenerentola 6.jpg</image>
+    <image kind="stage-photo" credit="Marc Vanappelghem" url="https://www.opera-lausanne.ch/show/la-cenerentola/">La Cenerentola 7.jpg</image>
   </opera>
   <opera>
     <date>2015-06-10</date>
@@ -469,6 +556,10 @@
     <rating>5.0</rating>
     <comments></comments>
     <image>Die Zauberflöte.jpg</image>
+    <image kind="stage-photo" credit="OPL" url="https://www.opera-lausanne.ch/saison-2014-2015/">Die Zauberflöte 2.jpg</image>
+    <image kind="stage-photo" credit="OPL" url="https://www.opera-lausanne.ch/saison-2014-2015/">Die Zauberflöte 3.jpg</image>
+    <image kind="stage-photo" credit="OPL" url="https://www.opera-lausanne.ch/saison-2014-2015/">Die Zauberflöte 4.jpg</image>
+    <image kind="stage-photo" credit="OPL" url="https://www.opera-lausanne.ch/saison-2014-2015/">Die Zauberflöte 5.jpg</image>
   </opera>
   <opera>
     <date>1999-07-24</date>
@@ -482,7 +573,14 @@
     <rating></rating>
     <comments lang="en">Unknown singers, choir, etc.</comments>
     <comments lang="fr" translation="auto" of="8cba8495daf6">Chanteurs, chœur, etc. inconnus.</comments>
-    <image>Nabucco.jpg</image>
+    <image derived="cropped" from="Nabucco.jpg" crop="35.2 45.5 1.1">Nabucco (cropped).jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20160709072558/http://www.avenchesopera.ch/fr/menu/1999-nabucco">Nabucco.jpg</image>
+    <image>Nabucco 2.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20160709072558/http://www.avenchesopera.ch/fr/menu/1999-nabucco">Nabucco 3.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20160709072558/http://www.avenchesopera.ch/fr/menu/1999-nabucco">Nabucco 4.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20160709072558/http://www.avenchesopera.ch/fr/menu/1999-nabucco">Nabucco 5.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20160709072558/http://www.avenchesopera.ch/fr/menu/1999-nabucco">Nabucco 6.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20160709072558/http://www.avenchesopera.ch/fr/menu/1999-nabucco">Nabucco 7.jpg</image>
     <!--
 	Festival d'opéra d'Avenches (5e édition), dernière représentation. Date corrigée le 2026-09-26 (1994 par erreur dans concerts.xml ; le festival a commencé en 1995).
     -->
@@ -497,6 +595,13 @@
     <musician inst="conductor">John Neschling</musician>
     <rating></rating>
     <comments></comments>
+    <image derived="cropped" from="Carmen.jpg" crop="78.4 50 1">Carmen (cropped).jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20160513030411/http://www.avenchesopera.ch/fr/menu/1996-carmen">Carmen.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20160513030411/http://www.avenchesopera.ch/fr/menu/1996-carmen">Carmen 2.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20160513030411/http://www.avenchesopera.ch/fr/menu/1996-carmen">Carmen 3.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20160513030411/http://www.avenchesopera.ch/fr/menu/1996-carmen">Carmen 4.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20160513030411/http://www.avenchesopera.ch/fr/menu/1996-carmen">Carmen 5.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20160513030411/http://www.avenchesopera.ch/fr/menu/1996-carmen">Carmen 6.jpg</image>
     <!--
 	Festival d'opéra d'Avenches (2e édition). Mise en scène : orthographe tirée d'une archive de presse numérisée (accents incertains).
 	Distribution en alternance, celle du 13.07.1996 est inconnue.

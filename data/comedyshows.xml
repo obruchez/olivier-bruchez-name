@@ -28,7 +28,12 @@
     <rating>5.0</rating>
     <comments lang="fr">Très sympa. Première partie assez moyenne. Première fois dans la salle où Keith Jarrett a joué en 1973 et 1975.</comments>
     <comments lang="en" translation="auto" of="b94fa8ebda6c">Very nice. Opening act quite average. First time in the venue where Keith Jarrett played in 1973 and 1975.</comments>
-    <image>Société Écrans.jpg</image>
+    <image kind="poster" url="https://thomaswiesel.com/">Société Écrans.jpg</image>
+    <image kind="portrait" credit="Adrien Perritaz" url="https://www.letemps.ch/culture/scenes/dans-societe-ecrans-thomas-wiesel-fait-defiler-nos-travers-numeriques">Société Écrans 2.jpg</image>
+    <image kind="stage-photo" credit="Vincent Guignet" url="https://thomaswiesel.com/">Société Écrans 3.jpg</image>
+    <image kind="stage-photo" credit="Timothy Cuenat" url="https://thomaswiesel.com/">Société Écrans 4.jpg</image>
+    <image kind="stage-photo" credit="Vincent Guignet" url="https://thomaswiesel.com/">Société Écrans 5.jpg</image>
+    <image kind="poster" url="https://thomaswiesel.com/">Société Écrans 6.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2026-04-03</date>
@@ -39,7 +44,9 @@
     <rating>4.0</rating>
     <comments lang="fr">Un bon moment, même si ce n'est pas trop mon type d'humour (très grand public).</comments>
     <comments lang="en" translation="auto" of="1e03b1c9cbd0">A good time, even if it's not really my type of humor (very mainstream).</comments>
-    <image>Les Dicodeurs - Le spectacle des 30 ans.jpg</image>
+    <image kind="poster" url="https://jokerscomedy.ch/event/les-dicodeurs-le-spectacle-des-30-ans-theatre-de-marens-nyon/">Les Dicodeurs - Le spectacle des 30 ans.jpg</image>
+    <image kind="stage-photo" credit="Anthony Demierre / Timothy Cuenat" url="https://barnabe.ch/cafe-theatre-barnabe/les-dicodeurs/">Les Dicodeurs - Le spectacle des 30 ans 2.jpg</image>
+    <image kind="stage-photo" credit="Anthony Demierre / Timothy Cuenat" url="https://barnabe.ch/cafe-theatre-barnabe/les-dicodeurs/">Les Dicodeurs - Le spectacle des 30 ans 3.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2025-11-27</date>
@@ -49,7 +56,12 @@
     <rating>5.0</rating>
     <comments lang="en">I had a good time, probably more than expected.</comments>
     <comments lang="fr" translation="auto" of="46ffadc7fac1">J'ai passé un bon moment, probablement plus que prévu.</comments>
-    <image>Mortality.jpg</image>
+    <image kind="poster" url="https://www.geneva-arena.ch/fr/events/ricky-gervais">Mortality.jpg</image>
+    <image kind="portrait" credit="Ray Burmiston" url="https://www.whats-on-netflix.com/news/netflix-sets-release-date-for-next-ricky-gervais-special-titled-mortality/">Mortality 2.jpg</image>
+    <image kind="stage-photo" credit="Matt Crockett/Netflix" url="https://www.whats-on-netflix.com/news/netflix-sets-release-date-for-next-ricky-gervais-special-titled-mortality/">Mortality 3.jpg</image>
+    <image kind="portrait" url="https://comedy.co.uk/live/news/8053/ricky-gervais-mortality-tour-first-uk-dates">Mortality 4.jpg</image>
+    <image>Mortality 5.jpg</image>
+    <image kind="poster" credit="Ray Burmiston" url="https://chortle.co.uk/news/2024/06/27/55898">Mortality 6.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2025-11-07</date>
@@ -60,6 +72,8 @@
     <comments lang="fr">Petite salle de 150 places, ambiance très différente de l'Arena. Spectacle réussi, avec pas mal de thèmes personnels (décès de ses parents, dépression, etc.).</comments>
     <comments lang="en" translation="auto" of="ecda1dd43a1b">Small 150-seat venue, very different atmosphere from the Arena. A successful show, with quite a few personal themes (death of his parents, depression, etc.).</comments>
     <image>Délicieux.jpg</image>
+    <image kind="portrait" credit="Thomas O'Brien" url="https://www.letemps.ch/culture/avec-david-castello-lopes-tout-le-plaisir-est-pour-vous">Délicieux 2.jpg</image>
+    <image kind="poster" url="https://www.davidcastellolopes.com/">Délicieux 3.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2025-09-18</date>
@@ -71,7 +85,12 @@
     <rating>5.0</rating>
     <comments lang="fr">J'avais quelques craintes (public nettement plus âgé que nous), puis je me suis laissé emporter. Un long monologue sur la famille et les souvenirs, drôle et émouvant.</comments>
     <comments lang="en" translation="auto" of="2944db23694d">I had a few fears (audience clearly older than us), then I let myself get carried away. A long monologue about family and memories, funny and moving.</comments>
+    <image derived="cropped" from="Merci pour le couteau à poisson, les conversations et les délices au jambon.jpg" crop="47.9 50.3 0.2">Merci pour le couteau à poisson, les conversations et les délices au jambon (cropped).jpg</image>
     <image>Merci pour le couteau à poisson, les conversations et les délices au jambon.jpg</image>
+    <image kind="stage-photo" credit="Anne Colliard" url="https://theatredujorat.ch/spectacle/merci-pour-le-couteau-a-poisson-les-conversations-et-les-delices-au-jambon/">Merci pour le couteau à poisson, les conversations et les délices au jambon 2.jpg</image>
+    <image kind="stage-photo" url="https://www.guidle.com/fr/evenements/petits-spectacles/sierre/merci-pour-le-couteau-a-poisson-les-conversations-et-les-delices-au-jambon_APvTkbV">Merci pour le couteau à poisson, les conversations et les délices au jambon 3.jpg</image>
+    <image kind="stage-photo" url="https://www.guidle.com/fr/evenements/populaire/monthey/brigitte-rosset_ACLaKMu">Merci pour le couteau à poisson, les conversations et les délices au jambon 4.jpg</image>
+    <image kind="other" url="https://www.brigitterosset.ch/">Merci pour le couteau à poisson, les conversations et les délices au jambon 5.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2025-05-24</date>
@@ -81,7 +100,12 @@
     <rating>5.0</rating>
     <comments lang="fr">Pas de redite des vidéos en ligne. Utilisation astucieuse de la vidéo sur scène, comme support ou comme transition.</comments>
     <comments lang="en" translation="auto" of="b0100371794c">No rehash of the online videos. Clever use of video on stage, as a support or as a transition.</comments>
-    <image>Authentique.jpg</image>
+    <image kind="poster" url="https://www.francetvpro.fr/contenu-de-presse/76015831">Authentique.jpg</image>
+    <image kind="stage-photo" credit="Timon Bachmann" url="https://www.francetvpro.fr/contenu-de-presse/76015831">Authentique 2.jpg</image>
+    <image kind="stage-photo" credit="Timon Bachmann" url="https://www.francetvpro.fr/contenu-de-presse/76015831">Authentique 3.jpg</image>
+    <image kind="stage-photo" credit="Timon Bachmann" url="https://www.francetvpro.fr/contenu-de-presse/76015831">Authentique 4.jpg</image>
+    <image kind="stage-photo" credit="Timon Bachmann" url="https://www.francetvpro.fr/contenu-de-presse/76015831">Authentique 5.jpg</image>
+    <image kind="portrait" url="https://www.davidcastellolopes.com/">Authentique 6.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2025-04-12</date>
@@ -93,7 +117,11 @@
     <rating>4.5</rating>
     <comments lang="fr">Enregistrement public de l'émission. Le temps a passé vite. La partie avec Thomas Wiesel était la plus drôle. Je me suis parfois senti un peu "hors" du spectacle (son, fatigue).</comments>
     <comments lang="en" translation="auto" of="bc8876efbb71">Public recording of the show. Time went by fast. The part with Thomas Wiesel was the funniest. I sometimes felt a bit "outside" of the show (sound, tiredness).</comments>
+    <image derived="blurred" from="52 Minutes.jpg">52 Minutes (blurred).jpg</image>
     <image>52 Minutes.jpg</image>
+    <image kind="stage-photo" url="https://www.rts.ch/play/tv/emission/52-minutes?id=11511172">52 Minutes 2.jpg</image>
+    <image kind="stage-photo" url="https://www.rts.ch/play/tv/emission/52-minutes?id=11511172">52 Minutes 3.jpg</image>
+    <image kind="stage-photo" url="https://www.rts.ch/play/tv/emission/52-minutes?id=11511172">52 Minutes 4.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2024-12-12</date>
@@ -113,6 +141,7 @@
     <comments lang="fr">Plus intelligent (moins "populaire") que ce à quoi je m'attendais. En fait, j'ai l'impression que j'ai la même réaction chaque fois que je la vois, i.e. "j'oublie, puis je redécouvre".</comments>
     <comments lang="en" translation="auto" of="42b930f8772a">Smarter (less "mainstream") than I expected. In fact, I feel like I have the same reaction every time I see her, i.e. "I forget, then I rediscover".</comments>
     <image>Boys Boys Boys.jpg</image>
+    <image kind="portrait" url="https://www.themoviedb.org/movie/1265725-florence-foresti-boys-boys-boys">Boys Boys Boys 2.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2022-03-30</date>
@@ -123,6 +152,9 @@
     <comments lang="fr">Spectacle très grand public auquel j'avais été invité par un membre de l'équipe technique de la tournée. La salle a beaucoup apprécié, mais ça n'est pas mon genre d'humour. Petit jeu de mot de Gad durant son sketch sur son propre enterrement entre "Morrens" et "mourant", l'une des personnes du public ayant déclaré venir de Brétigny-sur-Morrens.</comments>
     <comments lang="en" translation="auto" of="33f6658d584b">Very mainstream show, to which I had been invited by a member of the tour's technical crew. The audience liked it a lot, but it is not my kind of humor. Small pun by Gad during his sketch about his own funeral, between "Morrens" and "mourant" ("dying" in French), as one of the people in the audience had said they came from Brétigny-sur-Morrens.</comments>
     <image>D'ailleurs.jpg</image>
+    <image kind="portrait" url="https://www.themoviedb.org/movie/1076547-gad-elmaleh-d-ailleurs/images/backdrops">D'ailleurs 2.jpg</image>
+    <image kind="stage-photo" url="https://www.themoviedb.org/movie/1076547-gad-elmaleh-d-ailleurs/images/backdrops">D'ailleurs 3.jpg</image>
+    <image kind="stage-photo" credit="Rubens Hazon" url="https://lepetitjournal.com/expat-mag/culture/gad-elmaleh-dailleurs-expatrie-336983">D'ailleurs 4.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2016-03-18</date>
@@ -136,6 +168,7 @@
     <comments lang="fr">Spectacle vu avec des amis. Le public a beaucoup ri. Je suis resté en mode "sourire pincé". Je n'ai pas beaucoup apprécié la blague sur les végétariens/végans.</comments>
     <comments lang="en" translation="auto" of="734f06442606">Saw the show with friends. The audience laughed a lot. I stayed in "tight-lipped smile" mode. I didn't really like the joke about vegetarians/vegans.</comments>
     <image>Origines.jpg</image>
+    <image kind="portrait" url="https://www.offi.fr/theatre/le-bataclan-1526/baptiste-lecaplain-origines-56983.html">Origines 2.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2015-05-05</date>
@@ -146,6 +179,11 @@
     <comments lang="fr">Une heure et demie non stop, sans pause entre les sketches. Je ne peux pas dire que je suis fan d'elle, mais j'ai été assez impressionné par la performance.</comments>
     <comments lang="en" translation="auto" of="b633d15017b1">An hour and a half non-stop, with no break between the sketches. I can't say I'm a fan of hers, but I was quite impressed by the performance.</comments>
     <image>Madame Foresti.jpg</image>
+    <image kind="poster" url="https://www.offi.fr/theatre/le-zenith-3401/madame-foresti-54111.html">Madame Foresti 2.jpg</image>
+    <image kind="stage-photo" credit="Frédéric Sablon" url="https://www.lalibre.be/culture/scenes/2015/02/26/florence-foresti-un-regard-drole-sur-nous-memes-P6XVKQJHFBFDTIBGJUD3MYORI4/">Madame Foresti 3.jpg</image>
+    <image kind="stage-photo" url="https://www.senscritique.com/film/madame_foresti/13236059">Madame Foresti 4.jpg</image>
+    <image kind="stage-photo" url="https://www.senscritique.com/film/madame_foresti/13236059">Madame Foresti 5.jpg</image>
+    <image kind="portrait" url="https://www.senscritique.com/film/madame_foresti/13236059">Madame Foresti 6.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2010-12-01</date>
@@ -156,6 +194,9 @@
     <comments lang="fr">Premier rang, sur le côté de la scène. Je ne m'attendais pas à quelque chose d'exceptionnel, mais c'était mieux que prévu.</comments>
     <comments lang="en" translation="auto" of="c8d5f8bbc033">Front row, on the side of the stage. I wasn't expecting something exceptional, but it was better than expected.</comments>
     <image>Mother Fucker.jpg</image>
+    <image kind="portrait" url="https://thetvdb.com/movies/mother-fucker">Mother Fucker 2.jpg</image>
+    <image kind="stage-photo" url="https://www.avcesar.com/critique/florence-foresti-mother-fucker-760">Mother Fucker 3.jpg</image>
+    <image kind="stage-photo" url="https://www.avcesar.com/critique/florence-foresti-mother-fucker-760">Mother Fucker 4.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2009-12-23</date>
@@ -166,7 +207,8 @@
     <rating>3.5</rating>
     <comments lang="fr">Pas mal, mais pas génial. Pas très subtil et trop populaire à mon goût. Première partie (Lecommandeur) peu subtile également.</comments>
     <comments lang="en" translation="auto" of="548e41ab8ff6">Not bad, but not great. Not very subtle and too mainstream for my taste. Opening act (Lecommandeur) not very subtle either.</comments>
-    <image>Trop stylé.jpg</image>
+    <image kind="poster" url="https://thetvdb.com/movies/dany-boon-trop-style">Trop stylé.jpg</image>
+    <image kind="stage-photo" url="https://www.offi.fr/theatre/lolympia-2874/dany-boon-34538.html">Trop stylé 2.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2007-06-16</date>
@@ -182,6 +224,10 @@
     <comments lang="fr">Spectacle amusant et décalé.</comments>
     <comments lang="en" translation="auto" of="2b1d391ae251">Funny and quirky show.</comments>
     <image>Les Ravages De L'Ennui Chez Les Oursins.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20071013061331/http://www.pulloff.ch/galeries/galerie-ravagesennui.html">Les Ravages De L'Ennui Chez Les Oursins 2.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20071013061331/http://www.pulloff.ch/galeries/galerie-ravagesennui.html">Les Ravages De L'Ennui Chez Les Oursins 3.jpg</image>
+    <image kind="stage-photo" url="https://web.archive.org/web/20071013061331/http://www.pulloff.ch/galeries/galerie-ravagesennui.html">Les Ravages De L'Ennui Chez Les Oursins 4.jpg</image>
+    <image kind="portrait" url="https://web.archive.org/web/20071013061331/http://www.pulloff.ch/galeries/galerie-ravagesennui.html">Les Ravages De L'Ennui Chez Les Oursins 5.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2005-04-02</date>
@@ -198,6 +244,7 @@
     <comments lang="fr">Vu en famille. Objectivement bien fait, mais pas mon truc.</comments>
     <comments lang="en" translation="auto" of="8457f32642bf">Seen with my family. Objectively well done, but not my thing.</comments>
     <image>Délit de Suisse.jpg</image>
+    <image kind="stage-photo" url="https://www.rts.ch/play/tv/19h30/video/limitateur-yann-lambiel-repart-en-tournee-avec-un-nouveau-spectacle-intitule-delit-de-suisse?urn=urn:rts:video:115476">Délit de Suisse 2.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2003-05-17</date>
@@ -235,6 +282,8 @@
     <rating>3.75</rating>
     <comments lang="fr">Il y avait de bonnes choses, mais ça reste un humour gentillet.</comments>
     <comments lang="en" translation="auto" of="40255ea687be">There were some good things, but the humor is still rather tame.</comments>
+    <image derived="blurred" from="30 ans ferme !.jpg">30 ans ferme ! (blurred).jpg</image>
+    <image kind="stage-photo" url="https://www.rts.ch/play/tv/12h45/video/le-theatre-boulimie-fete-ses-30-ans?urn=urn:rts:video:580065">30 ans ferme !.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>1996-02-01</date>
