@@ -2050,6 +2050,14 @@
     <image>Arrested Development (season 3).jpg</image>
   </show>
   <show>
+    <date>2013-02-27</date>
+    <name url="https://fr.wikipedia.org/wiki/Bref._(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)">Bref.</name>
+    <series url="https://fr.wikipedia.org/wiki/Saison_1_de_Bref." type="season">1</series>
+    <episodes>82</episodes>
+    <minutes>164</minutes>
+    <image>Bref. (season 1).jpg</image>
+  </show>
+  <show>
     <date>2013-01-22</date>
     <name url="https://en.wikipedia.org/wiki/Arrested_Development_(TV_series)">Arrested Development</name>
     <series url="https://en.wikipedia.org/wiki/Arrested_Development_(season_2)" type="season">2</series>
@@ -2074,6 +2082,14 @@
     <episodes>24</episodes>
     <minutes>528</minutes>
     <image>The Office (US) (season 8).jpg</image>
+  </show>
+  <show>
+    <date>2012-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Futurama">Futurama</name>
+    <series url="https://en.wikipedia.org/wiki/Futurama_(season_6)" type="season">6</series>
+    <episodes>26</episodes>
+    <minutes>572</minutes>
+    <image>Futurama (season 6).jpg</image>
   </show>
   <show>
     <date>2012-08-24</date>
@@ -2116,6 +2132,14 @@
     <image>The Big Bang Theory (season 5).jpg</image>
   </show>
   <show>
+    <date>2012-04-??</date>
+    <name url="https://en.wikipedia.org/wiki/The_Office_(U.S._TV_series)">The Office (US)</name>
+    <series url="https://en.wikipedia.org/wiki/The_Office_(U.S._season_5)" type="season">5</series>
+    <episodes>28</episodes>
+    <minutes>616</minutes>
+    <image>The Office (US) (season 5).jpg</image>
+  </show>
+  <show>
     <date>2012-04-11</date>
     <name url="https://en.wikipedia.org/wiki/The_Office_(U.S._TV_series)">The Office (US)</name>
     <series url="https://en.wikipedia.org/wiki/The_Office_(U.S._season_4)" type="season">4</series>
@@ -2130,6 +2154,14 @@
     <episodes>25</episodes>
     <minutes>550</minutes>
     <image>The Office (US) (season 3).jpg</image>
+  </show>
+  <show>
+    <date>2012-03-??</date>
+    <name url="https://en.wikipedia.org/wiki/The_Office_(U.S._TV_series)">The Office (US)</name>
+    <series url="https://en.wikipedia.org/wiki/The_Office_(U.S._season_2)" type="season">2</series>
+    <episodes>22</episodes>
+    <minutes>484</minutes>
+    <image>The Office (US) (season 2).jpg</image>
   </show>
   <show>
     <date>2011-11-17</date>
@@ -2272,6 +2304,14 @@
     <image>The Big Bang Theory (season 3).jpg</image>
   </show>
   <show>
+    <date>2010-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
+    <series url="https://en.wikipedia.org/wiki/Friends_(season_9)" type="season">9</series>
+    <episodes>24</episodes>
+    <minutes>528</minutes>
+    <image>Friends (season 9).jpg</image>
+  </show>
+  <show>
     <date>2010-05-25</date>
     <name url="https://en.wikipedia.org/wiki/Lost_(TV_series)">Lost</name>
     <series url="https://en.wikipedia.org/wiki/Lost_(season_6)" type="season">6</series>
@@ -2304,6 +2344,14 @@
     <image>How I Met Your Mother (season 3).jpg</image>
   </show>
   <show>
+    <date>2009-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
+    <series url="https://en.wikipedia.org/wiki/Friends_(season_7)" type="season">7</series>
+    <episodes>24</episodes>
+    <minutes>528</minutes>
+    <image>Friends (season 7).jpg</image>
+  </show>
+  <show>
     <date>2009-11-14</date>
     <name url="https://en.wikipedia.org/wiki/How_I_Met_Your_Mother">How I Met Your Mother</name>
     <series url="https://en.wikipedia.org/wiki/How_I_Met_Your_Mother#Season_2" type="season">2</series>
@@ -2312,12 +2360,28 @@
     <image>How I Met Your Mother (season 2).jpg</image>
   </show>
   <show>
+    <date>2009-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
+    <series url="https://en.wikipedia.org/wiki/Friends_(season_6)" type="season">6</series>
+    <episodes>25</episodes>
+    <minutes>550</minutes>
+    <image>Friends (season 6).jpg</image>
+  </show>
+  <show>
     <date>2009-08-02</date>
     <name url="https://en.wikipedia.org/wiki/How_I_Met_Your_Mother">How I Met Your Mother</name>
     <series url="https://en.wikipedia.org/wiki/How_I_Met_Your_Mother#Season_1" type="season">1</series>
     <episodes>22</episodes>
     <minutes>484</minutes>
     <image>How I Met Your Mother (season 1).jpg</image>
+  </show>
+  <show>
+    <date>2009-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
+    <series url="https://en.wikipedia.org/wiki/Friends_(season_5)" type="season">5</series>
+    <episodes>24</episodes>
+    <minutes>528</minutes>
+    <image>Friends (season 5).jpg</image>
   </show>
   <show>
     <date>2009-05-19</date>
@@ -2344,12 +2408,36 @@
     <image>Friends (season 4).jpg</image>
   </show>
   <show>
+    <date>2009-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
+    <series url="https://en.wikipedia.org/wiki/Friends_(season_3)" type="season">3</series>
+    <episodes>25</episodes>
+    <minutes>550</minutes>
+    <image>Friends (season 3).jpg</image>
+  </show>
+  <show>
+    <date>2009-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
+    <series url="https://en.wikipedia.org/wiki/Friends_(season_2)" type="season">2</series>
+    <episodes>24</episodes>
+    <minutes>528</minutes>
+    <image>Friends (season 2).jpg</image>
+  </show>
+  <show>
     <date>2009-03-19</date>
     <name url="https://en.wikipedia.org/wiki/The_Big_Bang_Theory">The Big Bang Theory</name>
     <series url="https://en.wikipedia.org/wiki/The_Big_Bang_Theory_(season_1)" type="season">1</series>
     <episodes>17</episodes>
     <minutes>357</minutes>
     <image>The Big Bang Theory (season 1).jpg</image>
+  </show>
+  <show>
+    <date>2009-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
+    <series url="https://en.wikipedia.org/wiki/Friends_(season_1)" type="season">1</series>
+    <episodes>24</episodes>
+    <minutes>528</minutes>
+    <image>Friends (season 1).jpg</image>
   </show>
   <show>
     <date>2009-01-14</date>
@@ -2368,6 +2456,14 @@
     <image>Futurama (season 4).jpg</image>
   </show>
   <show>
+    <date>2008-12-??</date>
+    <name url="https://en.wikipedia.org/wiki/Futurama">Futurama</name>
+    <series url="https://en.wikipedia.org/wiki/Futurama_(season_3)" type="season">3</series>
+    <episodes>22</episodes>
+    <minutes>484</minutes>
+    <image>Futurama (season 3).jpg</image>
+  </show>
+  <show>
     <date>2008-11-14</date>
     <name url="https://en.wikipedia.org/wiki/Futurama">Futurama</name>
     <series url="https://en.wikipedia.org/wiki/Futurama_(season_2)" type="season">2</series>
@@ -2376,12 +2472,28 @@
     <image>Futurama (season 2).jpg</image>
   </show>
   <show>
+    <date>2008-11-??</date>
+    <name url="https://en.wikipedia.org/wiki/Futurama">Futurama</name>
+    <series url="https://en.wikipedia.org/wiki/Futurama_(season_1)" type="season">1</series>
+    <episodes>13</episodes>
+    <minutes>286</minutes>
+    <image>Futurama (season 1).jpg</image>
+  </show>
+  <show>
     <date>2008-10-29</date>
     <name url="https://en.wikipedia.org/wiki/The_Simpsons">The Simpsons</name>
     <series url="https://en.wikipedia.org/wiki/The_Simpsons_(season_10)" type="season">10</series>
     <episodes>23</episodes>
     <minutes>506</minutes>
     <image>The Simpsons (season 10).jpg</image>
+  </show>
+  <show>
+    <date>2008-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/The_Simpsons">The Simpsons</name>
+    <series url="https://en.wikipedia.org/wiki/The_Simpsons_(season_7)" type="season">7</series>
+    <episodes>25</episodes>
+    <minutes>550</minutes>
+    <image>The Simpsons.jpg</image>
   </show>
   <show>
     <date>2008-06-23</date>
@@ -2400,12 +2512,36 @@
     <image>Prison Break (season 3).jpg</image>
   </show>
   <show>
+    <date>200?-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/The_Simpsons">The Simpsons</name>
+    <series url="https://en.wikipedia.org/wiki/The_Simpsons_(season_6)" type="season">6</series>
+    <episodes>25</episodes>
+    <minutes>550</minutes>
+    <image>The Simpsons.jpg</image>
+  </show>
+  <show>
+    <date>2007-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/The_Simpsons">The Simpsons</name>
+    <series url="https://en.wikipedia.org/wiki/The_Simpsons_(season_5)" type="season">5</series>
+    <episodes>22</episodes>
+    <minutes>484</minutes>
+    <image>The Simpsons.jpg</image>
+  </show>
+  <show>
     <date>2007-07-18</date>
     <name url="https://en.wikipedia.org/wiki/Seinfeld">Seinfeld</name>
     <series url="https://en.wikipedia.org/wiki/Seinfeld_(season_4)" type="season">4</series>
     <episodes>24</episodes>
     <minutes>552</minutes>
     <image>Seinfeld (season 4).jpg</image>
+  </show>
+  <show>
+    <date>2007-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Seinfeld">Seinfeld</name>
+    <series url="https://en.wikipedia.org/wiki/Seinfeld_(season_3)" type="season">3</series>
+    <episodes>23</episodes>
+    <minutes>529</minutes>
+    <image>Seinfeld (season 3).jpg</image>
   </show>
   <show>
     <date>2007-05-27</date>
@@ -2430,6 +2566,22 @@
     <episodes>22</episodes>
     <minutes>946</minutes>
     <image>Prison Break (season 1).jpg</image>
+  </show>
+  <show>
+    <date>2006-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Seinfeld">Seinfeld</name>
+    <series url="https://en.wikipedia.org/wiki/Seinfeld_(season_2)" type="season">2</series>
+    <episodes>12</episodes>
+    <minutes>276</minutes>
+    <image>Seinfeld (season 2).jpg</image>
+  </show>
+  <show>
+    <date>2006-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Seinfeld">Seinfeld</name>
+    <series url="https://en.wikipedia.org/wiki/Seinfeld_(season_1)" type="season">1</series>
+    <episodes>5</episodes>
+    <minutes>115</minutes>
+    <image>Seinfeld (season 1).jpg</image>
   </show>
   <show>
     <date>2006-06-04</date>
@@ -2470,6 +2622,46 @@
     <episodes>24</episodes>
     <minutes>528</minutes>
     <image>Joey (season 1).jpg</image>
+  </show>
+  <show>
+    <date>2005-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/The_Simpsons">The Simpsons</name>
+    <series url="https://en.wikipedia.org/wiki/The_Simpsons_(season_4)" type="season">4</series>
+    <episodes>22</episodes>
+    <minutes>484</minutes>
+    <image>The Simpsons.jpg</image>
+  </show>
+  <show>
+    <date>2005-05-03</date>
+    <name url="https://en.wikipedia.org/wiki/Futurama">Futurama</name>
+    <series url="https://en.wikipedia.org/wiki/Futurama_(season_4)" type="season">4</series>
+    <episodes>18</episodes>
+    <minutes>396</minutes>
+    <image>Futurama (season 4).jpg</image>
+  </show>
+  <show>
+    <date>2005-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Futurama">Futurama</name>
+    <series url="https://en.wikipedia.org/wiki/Futurama_(season_3)" type="season">3</series>
+    <episodes>22</episodes>
+    <minutes>484</minutes>
+    <image>Futurama (season 3).jpg</image>
+  </show>
+  <show>
+    <date>200?-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Futurama">Futurama</name>
+    <series url="https://en.wikipedia.org/wiki/Futurama_(season_2)" type="season">2</series>
+    <episodes>19</episodes>
+    <minutes>418</minutes>
+    <image>Futurama (season 2).jpg</image>
+  </show>
+  <show>
+    <date>2004-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Futurama">Futurama</name>
+    <series url="https://en.wikipedia.org/wiki/Futurama_(season_1)" type="season">1</series>
+    <episodes>13</episodes>
+    <minutes>286</minutes>
+    <image>Futurama (season 1).jpg</image>
   </show>
   <show>
     <date>2004-05-17</date>
@@ -2527,6 +2719,14 @@
     <image>Friends (season 8).jpg</image>
   </show>
   <show>
+    <date>2002-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
+    <series url="https://en.wikipedia.org/wiki/Friends_(season_4)" type="season">4</series>
+    <episodes>24</episodes>
+    <minutes>528</minutes>
+    <image>Friends (season 4).jpg</image>
+  </show>
+  <show>
     <date>2002-11-14</date>
     <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
     <series url="https://en.wikipedia.org/wiki/Friends_(season_5)" type="season">5</series>
@@ -2541,6 +2741,14 @@
     <episodes>24</episodes>
     <minutes>528</minutes>
     <image>Friends (season 7).jpg</image>
+  </show>
+  <show>
+    <date>2002-10-??</date>
+    <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
+    <series url="https://en.wikipedia.org/wiki/Friends_(season_6)" type="season">6</series>
+    <episodes>25</episodes>
+    <minutes>550</minutes>
+    <image>Friends (season 6).jpg</image>
   </show>
   <show>
     <date>2001-12-08</date>
@@ -2575,6 +2783,38 @@
     <image>Friends (season 1).jpg</image>
   </show>
   <show>
+    <date>2000-11-12</date>
+    <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
+    <series url="https://en.wikipedia.org/wiki/Friends_(season_6)" type="season">6</series>
+    <episodes>25</episodes>
+    <minutes>550</minutes>
+    <image>Friends (season 6).jpg</image>
+  </show>
+  <show>
+    <date>1999-??-??</date>
+    <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
+    <series url="https://en.wikipedia.org/wiki/Friends_(season_5)" type="season">5</series>
+    <episodes>24</episodes>
+    <minutes>528</minutes>
+    <image>Friends (season 5).jpg</image>
+  </show>
+  <show>
+    <date>1998-11-21</date>
+    <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
+    <series url="https://en.wikipedia.org/wiki/Friends_(season_3)" type="season">3</series>
+    <episodes>25</episodes>
+    <minutes>550</minutes>
+    <image>Friends (season 3).jpg</image>
+  </show>
+  <show>
+    <date>1998-10-??</date>
+    <name url="https://en.wikipedia.org/wiki/Friends">Friends</name>
+    <series url="https://en.wikipedia.org/wiki/Friends_(season_2)" type="season">2</series>
+    <episodes>24</episodes>
+    <minutes>528</minutes>
+    <image>Friends (season 2).jpg</image>
+  </show>
+  <show>
     <date>1998-08-15</date>
     <name url="https://en.wikipedia.org/wiki/The_Tripods_(TV_series)">The Tripods</name>
     <series type="series">2</series>
@@ -2593,6 +2833,13 @@
     <image>The Tripods (series 1).jpg</image>
     <comments lang="en">An American fan of the <i>Tripods</i> copied what he had from the two series onto a few VHS tapes and shipped them to me (about half of the episodes from the first series and the whole second series). I watched the tapes over the course of two days.</comments>
     <comments lang="fr" translation="auto" of="171e53b2d76d">Un fan américain des <i>Tripods</i> a copié ce qu'il avait des deux saisons sur quelques cassettes VHS et me les a envoyées (environ la moitié des épisodes de la première saison et toute la deuxième saison). J'ai regardé les cassettes en deux jours.</comments>
+  </show>
+  <show>
+    <date>1995-12-16</date>
+    <name url="https://en.wikipedia.org/wiki/Blackadder">Blackadder</name>
+    <series url="https://en.wikipedia.org/wiki/Blackadder_Goes_Forth" type="series">4</series>
+    <episodes>6</episodes>
+    <minutes>180</minutes>
   </show>
   <show>
     <date>1988-06-01</date>
