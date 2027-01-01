@@ -7146,6 +7146,7 @@
   <movie>
     <date>2017-05-20</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Tim Burton</director>
     <title>Sleepy Hollow</title>
     <url>https://www.imdb.com/title/tt0162661/</url>
@@ -7374,6 +7375,7 @@
   <movie>
     <date>2017-01-21</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Tom Ford</director>
     <title>Nocturnal Animals</title>
     <url>https://www.imdb.com/title/tt4550098/</url>
@@ -7415,6 +7417,7 @@
   <movie>
     <date>2016-11-30</date>
     <theater>Forum Rolex, Learning Center, EPFL, Ecublens, Switzerland</theater>
+    <with>friends</with>
     <director>James Algar, Gaëtan Brizzi, Paul Brizzi, Hendel Butoy, Francis Glebas, Eric Goldberg, Don Hahn &amp; Pixote Hunt</director>
     <title>Fantasia 2000</title>
     <url>https://www.imdb.com/title/tt0120910/</url>
@@ -7495,6 +7498,7 @@
   <movie>
     <date>2016-10-08</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Steven Spielberg</director>
     <title>Schindler's List</title>
     <url>https://www.imdb.com/title/tt0108052/</url>
@@ -7519,6 +7523,7 @@
   <movie>
     <date>2016-09-11</date>
     <theater>Cinémathèque, Lausanne</theater>
+    <with>alone</with>
     <director>Prince &amp; Michael Ballhaus</director>
     <title>Under the Cherry Moon</title>
     <url>https://www.imdb.com/title/tt0092133/</url>
@@ -7838,6 +7843,7 @@
   <movie>
     <date>2015-10-13</date>
     <theater>Forum Rolex, Learning Center, EPFL, Ecublens, Switzerland</theater>
+    <with>wife</with>
     <director>Sergei M. Eisenstein</director>
     <title>Bronenosets Potyomkin</title>
     <title language="en">Battleship Potemkin</title>
@@ -7906,6 +7912,7 @@
   <movie>
     <date>2015-07-26</date>
     <theater home="true"/>
+    <with>friends</with>
     <director>Bryan Singer</director>
     <title>The Usual Suspects</title>
     <url>https://www.imdb.com/title/tt0114814/</url>
@@ -8021,6 +8028,7 @@
   <movie>
     <date>2015-05-30</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Irvin Kershner</director>
     <title>Star Wars: Episode V - The Empire Strikes Back</title>
     <url>https://www.imdb.com/title/tt0080684/</url>
@@ -8246,6 +8254,7 @@
   <movie>
     <date>2014-12-28</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Robert Zemeckis</director>
     <title>Back to the Future Part III</title>
     <url>https://www.imdb.com/title/tt0099088/</url>
@@ -8258,6 +8267,7 @@
   <movie>
     <date>2014-12-27</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Robert Zemeckis</director>
     <title>Back to the Future Part II</title>
     <url>https://www.imdb.com/title/tt0096874/</url>
@@ -8270,6 +8280,7 @@
   <movie>
     <date>2014-12-26</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Robert Zemeckis</director>
     <title>Back to the Future</title>
     <url>https://www.imdb.com/title/tt0088763/</url>
@@ -8309,6 +8320,7 @@
   <movie>
     <date>2014-11-29</date>
     <theater>Corso, Martigny</theater>
+    <with>wife</with>
     <director>Louis Clichy &amp; Alexandre Astier</director>
     <title>Astérix: Le Domaine des dieux</title>
     <url>https://www.imdb.com/title/tt3759416/</url>
@@ -8486,6 +8498,7 @@
   <movie>
     <date>2014-05-25</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Terry Jones</director>
     <title>Life of Brian</title>
     <url>https://www.imdb.com/title/tt0079470/</url>
@@ -8520,6 +8533,7 @@
   <movie>
     <date>2014-04-14</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Ethan Coen &amp; Joel Coen</director>
     <title>Raising Arizona</title>
     <url>https://www.imdb.com/title/tt0093822/</url>
@@ -8629,6 +8643,7 @@
   <movie>
     <date>2014-03-26</date>
     <theater>Cinémathèque, Lausanne</theater>
+    <with>wife</with>
     <director>Joel Coen &amp; Ethan Coen</director>
     <title>Miller's Crossing</title>
     <url>https://www.imdb.com/title/tt0100150/</url>
@@ -8761,6 +8776,7 @@
   <movie>
     <date>2014-01-18</date>
     <theater>Casino, Martigny</theater>
+    <with>wife</with>
     <director>Ben Stiller</director>
     <title>The Secret Life of Walter Mitty</title>
     <title language="fr">La vie rêvée de Walter Mitty</title>
@@ -8873,6 +8889,7 @@
   <movie>
     <date>2013-09-04</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Louis Leterrier</director>
     <title>Now You See Me</title>
     <url>https://www.imdb.com/title/tt1670345/</url>
@@ -8918,6 +8935,7 @@
   <movie>
     <date>2013-06-20</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>François Truffaut</director>
     <title>Les quatre cents coups</title>
     <url>https://www.imdb.com/title/tt0053198/</url>
@@ -8965,6 +8983,7 @@
   <movie>
     <date>2013-05-10</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Robert Zemeckis</director>
     <title>Forrest Gump</title>
     <url>https://www.imdb.com/title/tt0109830/</url>
@@ -9061,6 +9080,7 @@
   <movie>
     <date>2013-01-12</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Drew Goddard</director>
     <title>The Cabin in the Woods</title>
     <url>https://www.imdb.com/title/tt1259521/</url>
@@ -9425,6 +9445,7 @@
   <movie>
     <date>2011-09-01</date>
     <theater>Galeries, Lausanne</theater>
+    <with>friends</with>
     <director>Gustavo Taretto</director>
     <title>Medianeras</title>
     <url>https://www.imdb.com/title/tt1235841/</url>
@@ -9436,6 +9457,7 @@
   <movie>
     <date>2011-09-01</date>
     <theater>Galeries, Lausanne</theater>
+    <with>friends</with>
     <director>Patrick Jean</director>
     <title>Pixels</title>
     <url>https://www.imdb.com/title/tt1635656/</url>
@@ -9506,6 +9528,7 @@
   <movie>
     <date>2011-07-13</date>
     <theater>Flight LX 39, Swiss</theater>
+    <with>wife</with>
     <director>Gore Verbinski</director>
     <title>Rango</title>
     <version>fr</version>
@@ -9554,6 +9577,7 @@
   <movie>
     <date>2011-06-05</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Todd Phillips</director>
     <title>The Hangover</title>
     <url>https://www.imdb.com/title/tt1119646/</url>
@@ -9665,6 +9689,7 @@
   <movie>
     <date>2011-02-03</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Jean-Pierre Améris</director>
     <title>Les Émotifs anonymes</title>
     <url>https://www.imdb.com/title/tt1565958/</url>
@@ -9698,6 +9723,7 @@
   <movie>
     <date>2011-01-13</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Michel Leclerc</director>
     <title>Le nom des gens</title>
     <url>https://www.imdb.com/title/tt1646974/</url>
@@ -9793,6 +9819,7 @@
   <movie>
     <date>2010-08-28</date>
     <theater>Pathé Flon, Lausanne</theater>
+    <with>wife</with>
     <director>Christopher Nolan</director>
     <title>Inception</title>
     <url>https://www.imdb.com/title/tt1375666/</url>
@@ -9966,6 +9993,7 @@
   <movie>
     <date>2010-04-01</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Tim Burton</director>
     <title>Alice in Wonderland</title>
     <url>https://www.imdb.com/title/tt1014759/</url>
@@ -10064,6 +10092,7 @@
   <movie>
     <date>2010-01-27</date>
     <theater>Cinémathèque, Lausanne</theater>
+    <with>friends</with>
     <director>Terry Gilliam</director>
     <title>Twelve Monkeys</title>
     <url>https://www.imdb.com/title/tt0114746/</url>
@@ -10102,6 +10131,7 @@
   <movie>
     <date>2009-12-28</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>James Cameron</director>
     <title>Avatar</title>
     <url>https://www.imdb.com/title/tt0499549/</url>
@@ -10141,6 +10171,7 @@
   <movie>
     <date>2009-12-01</date>
     <theater>Galeries, Lausanne</theater>
+    <with>friends</with>
     <director>Cary Fukunaga</director>
     <title>Sin nombre</title>
     <url>https://www.imdb.com/title/tt1127715/</url>
@@ -10236,6 +10267,7 @@
   <movie>
     <date>2009-08-24</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Woody Allen</director>
     <title>Whatever Works</title>
     <url>https://www.imdb.com/title/tt1178663/</url>
@@ -10247,6 +10279,7 @@
   <movie>
     <date>2009-08-22</date>
     <theater>Casino, Martigny</theater>
+    <with>wife</with>
     <director>Pete Docter &amp; Bob Peterson</director>
     <title>Up</title>
     <title language="fr">Là-haut</title>
@@ -10389,6 +10422,7 @@
   <movie>
     <date>2009-05-25</date>
     <theater>Galeries, Lausanne</theater>
+    <with>friends</with>
     <director>Pedro Almodóvar</director>
     <title>Los abrazos rotos</title>
     <title language="fr">Étreintes brisées</title>
@@ -10415,6 +10449,7 @@
   <movie>
     <date>2009-05-18</date>
     <theater>City Club, Pully</theater>
+    <with>friends</with>
     <director>Agnès Varda</director>
     <title>Les plages d'Agnès</title>
     <title language="en">The Beaches of Agnès</title>
@@ -10427,6 +10462,7 @@
   <movie>
     <date>2009-05-06</date>
     <theater>Galeries, Lausanne</theater>
+    <with>friends</with>
     <director>Sergei Dvortsevoy</director>
     <title>Tulpan</title>
     <url>https://www.imdb.com/title/tt0436854/</url>
@@ -10461,6 +10497,7 @@
   <movie>
     <date>2009-04-21</date>
     <theater>Pathé Flon, Lausanne</theater>
+    <with>friends</with>
     <director>Michel Hazanavicius</director>
     <title>OSS 117 : Rio ne répond plus</title>
     <url>https://www.imdb.com/title/tt1167660/</url>
@@ -10543,6 +10580,7 @@
   <movie>
     <date>2009-04-01</date>
     <theater>Galeries, Lausanne</theater>
+    <with>friends</with>
     <director>Clint Eastwood</director>
     <title>Gran Torino</title>
     <url>https://www.imdb.com/title/tt1205489/</url>
@@ -10593,6 +10631,7 @@
   <movie>
     <date>2009-03-12</date>
     <theater>Cinéma de Verbier, Verbier</theater>
+    <with>wife</with>
     <director>David Frankel</director>
     <title>Marley &amp; Me</title>
     <title language="fr">Marley et moi</title>
@@ -10653,6 +10692,7 @@
   <movie>
     <date>2009-02-06</date>
     <theater>Hackesche Höfe Filmtheater, Berlin</theater>
+    <with>wife</with>
     <director>Laurent Cantet</director>
     <title>Entre les murs</title>
     <url>https://www.imdb.com/title/tt1068646/</url>
@@ -10688,6 +10728,7 @@
   <movie>
     <date>2009-01-07</date>
     <theater>Galeries, Lausanne</theater>
+    <with>friends</with>
     <director>Joel Coen &amp; Ethan Coen</director>
     <title>Burn After Reading</title>
     <url>https://www.imdb.com/title/tt0887883/</url>
@@ -10700,6 +10741,7 @@
   <movie>
     <date>2008-12-27</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Til Schweiger</director>
     <title>Barfuss</title>
     <url>https://www.imdb.com/title/tt0405743/</url>
@@ -10712,6 +10754,7 @@
   <movie>
     <date>2008-12-09</date>
     <theater>Bellevaux, Lausanne</theater>
+    <with>friends</with>
     <director>Matteo Garrone</director>
     <title>Gomorra</title>
     <url>https://www.imdb.com/title/tt0929425/</url>
@@ -10734,6 +10777,7 @@
   <movie>
     <date>2008-11-12</date>
     <theater>City Club, Pully</theater>
+    <with>friends</with>
     <director>Juan José Lozano</director>
     <title>Témoin indésirable</title>
     <url>https://www.imdb.com/title/tt1286852/</url>
@@ -10772,6 +10816,7 @@
   <movie>
     <date>2008-10-22</date>
     <theater>Galeries, Lausanne</theater>
+    <with>friends</with>
     <director>Ursula Meier</director>
     <title>Home</title>
     <url>https://www.imdb.com/title/tt1319569/</url>
@@ -11180,6 +11225,7 @@
   <movie>
     <date>2008-05-20</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Tim Burton</director>
     <title>Sweeney Todd: The Demon Barber of Fleet Street</title>
     <title language="fr">Sweeney Todd : Le diabolique barbier de Fleet Street</title>
@@ -11205,6 +11251,7 @@
   <movie>
     <date>2008-05-17</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Joel Coen &amp; Ethan Coen</director>
     <title>The Big Lebowski</title>
     <url>https://www.imdb.com/title/tt0118715/</url>
@@ -11297,6 +11344,8 @@
   <movie>
     <date>2008-03-17</date>
     <theater>Le Capitole, Lausanne</theater>
+    <with>wife</with>
+    <with>friends</with>
     <director>Dany Boon</director>
     <title>Bienvenue chez les Ch'tis</title>
     <rating>4.5</rating>
@@ -11643,6 +11692,8 @@
   <movie>
     <date>2007-11-05</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
+    <with>friends</with>
     <director>Woody Allen</director>
     <title>Cassandra's Dream</title>
     <title language="fr">Le rêve de Cassandre</title>
@@ -11714,6 +11765,7 @@
   <movie>
     <date>2007-08-08</date>
     <theater>Galeries, Lausanne</theater>
+    <with>friends</with>
     <director>David Silverman</director>
     <title>The Simpsons Movie</title>
     <title language="fr">Les Simpson : Le film</title>
@@ -11850,6 +11902,7 @@
   <movie>
     <date>2007-04-19</date>
     <theater>Flonplex, Lausanne</theater>
+    <with>friends</with>
     <director>Danny Boyle</director>
     <title>Sunshine</title>
     <rating>4.5</rating>
@@ -11871,6 +11924,7 @@
   <movie>
     <date>2007-03-16</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Marc Lawrence</director>
     <title>Music and Lyrics</title>
     <title language="fr">Le come-back</title>
@@ -11907,6 +11961,7 @@
   <movie>
     <date>2007-01-25</date>
     <theater>Galeries, Lausanne</theater>
+    <with>friends</with>
     <director>Emilio Estevez</director>
     <title>Bobby</title>
     <rating>4.5</rating>
@@ -11919,6 +11974,7 @@
   <movie>
     <date>2007-01-16</date>
     <theater>Flonplex, Lausanne</theater>
+    <with>wife</with>
     <director>Marc Forster</director>
     <title>Stranger Than Fiction</title>
     <title language="fr">L'incroyable destin de Harold Crick</title>
@@ -11932,6 +11988,7 @@
   <movie>
     <date>2007-01-12</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>John Cameron Mitchell</director>
     <title>Shortbus</title>
     <rating>4.0</rating>
@@ -11956,6 +12013,7 @@
   <movie>
     <date>2007-01-03</date>
     <theater>Cinéma de Verbier, Verbier</theater>
+    <with>wife</with>
     <director>Nancy Meyers</director>
     <title>The Holiday</title>
     <rating>4.5</rating>
@@ -11992,6 +12050,7 @@
   <movie>
     <date>2006-11-30</date>
     <theater>Zinéma, Lausanne</theater>
+    <with>wife</with>
     <director>Andrea Staka</director>
     <title>Das Fräulein</title>
     <rating>4.5</rating>
@@ -12222,6 +12281,7 @@
   <movie>
     <date>2006-10-18</date>
     <theater>Flonplex, Lausanne</theater>
+    <with>wife</with>
     <director>Zabou Breitman</director>
     <title>L'homme de sa vie</title>
     <rating>5.0</rating>
@@ -12233,6 +12293,7 @@
   <movie>
     <date>2006-10-06</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Jonathan Dayton &amp; Valerie Faris</director>
     <title>Little Miss Sunshine</title>
     <rating>5.0</rating>
@@ -12271,6 +12332,7 @@
   <movie>
     <date>2006-08-25</date>
     <theater>Flonplex, Lausanne</theater>
+    <with>wife</with>
     <director>Alejandro Agresti</director>
     <title>The Lake House</title>
     <title language="fr">Entre deux rives</title>
@@ -12298,6 +12360,7 @@
   <movie>
     <date>2006-08-12</date>
     <theater>Casino, Martigny</theater>
+    <with>wife</with>
     <director>Gore Verbinski</director>
     <title>Pirates of the Caribbean: Dead Man's Chest</title>
     <title language="fr">Pirates des Caraïbes : Le secret du coffre maudit</title>
@@ -12312,6 +12375,7 @@
   <movie>
     <date>2006-07-27</date>
     <theater>Galeries, Lausanne</theater>
+    <with>friends</with>
     <director>Paul Greengrass</director>
     <title>United 93</title>
     <title language="fr">Vol 93</title>
@@ -12338,6 +12402,7 @@
   <movie>
     <date>2006-07-08</date>
     <theater>Casino, Martigny</theater>
+    <with>wife</with>
     <director>Tim Johnson &amp; Karey Kirkpatrick</director>
     <title>Over the Hedge</title>
     <title language="fr">Nos voisins, les hommes</title>
@@ -12357,6 +12422,7 @@
     <url>https://www.imdb.com/title/tt0441909/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
+    <rating>5.0</rating>
     <image>Volver.jpg</image>
   </movie>
   <movie>
@@ -12404,6 +12470,7 @@
     <url>https://www.imdb.com/title/tt0377109/</url>
     <genre>Horror</genre>
     <genre>Mystery</genre>
+    <rating>3.5</rating>
     <image>The Ring Two.jpg</image>
   </movie>
   <movie>
@@ -12457,6 +12524,7 @@
   <movie>
     <date>2006-04-18</date>
     <theater>Casino, Martigny</theater>
+    <with>wife</with>
     <director>Carlos Saldanha</director>
     <title>Ice Age: The Meltdown</title>
     <title language="fr">L'âge de glace 2</title>
@@ -12471,6 +12539,7 @@
   <movie>
     <date>2006-04-07</date>
     <theater>Atlantic, Lausanne</theater>
+    <with>friends</with>
     <director>Carlos Saldanha</director>
     <title>Ice Age: The Meltdown</title>
     <title language="fr">L'âge de glace 2</title>
@@ -12510,6 +12579,7 @@
   <movie>
     <date>2006-03-23</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>George Clooney</director>
     <title>Good Night, and Good Luck.</title>
     <rating>5.0</rating>
@@ -12548,6 +12618,8 @@
   <movie>
     <date>2006-02-23</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
+    <with>friends</with>
     <director>Stephen Gaghan</director>
     <title>Syriana</title>
     <rating>5.0</rating>
@@ -12572,6 +12644,7 @@
   <movie>
     <date>2006-02-15</date>
     <theater>Cine Qua Non, Lausanne</theater>
+    <with>friends</with>
     <director>Terrence Malick</director>
     <title>The New World</title>
     <title language="fr">Le Nouveau Monde</title>
@@ -12585,6 +12658,8 @@
   <movie>
     <date>2006-02-08</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
+    <with>friends</with>
     <director>Ang Lee</director>
     <title>Brokeback Mountain</title>
     <title language="fr">Le secret de Brokeback Mountain</title>
@@ -12667,6 +12742,7 @@
   <movie>
     <date>2006-01-02</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Roberto Benigni</director>
     <title>La tigre e la neve</title>
     <title language="fr">Le tigre et la neige</title>
@@ -12681,6 +12757,7 @@
   <movie>
     <date>2005-12-14</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Howard Zieff</director>
     <title>My Girl</title>
     <version>fr</version>
@@ -12730,6 +12807,7 @@
   <movie>
     <date>2005-11-25</date>
     <theater>Bellevaux, Lausanne</theater>
+    <with>wife</with>
     <director>Michael Haneke</director>
     <title>Caché</title>
     <rating>4.5</rating>
@@ -12742,6 +12820,7 @@
   <movie>
     <date>2005-11-24</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>David Cronenberg</director>
     <title>A History of Violence</title>
     <rating>4.5</rating>
@@ -12754,6 +12833,7 @@
   <movie>
     <date>2005-11-19</date>
     <theater>Corso, Lausanne</theater>
+    <with>wife</with>
     <director>Curtis Hanson</director>
     <title>In Her Shoes</title>
     <rating>4.5</rating>
@@ -12995,6 +13075,7 @@
   <movie>
     <date>2005-11-12</date>
     <theater>Casino, Lausanne</theater>
+    <with>wife</with>
     <director>Judd Apatow</director>
     <title>The 40 Year Old Virgin</title>
     <title language="fr">40 ans, toujours puceau</title>
@@ -13021,6 +13102,8 @@
   <movie>
     <date>2005-11-03</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
+    <with>friends</with>
     <director>Woody Allen</director>
     <title>Match Point</title>
     <rating>4.5</rating>
@@ -13071,6 +13154,7 @@
     <title>Le père Noël est une ordure</title>
     <url>https://www.imdb.com/title/tt0084555/</url>
     <genre>Comedy</genre>
+    <rating>4.0</rating>
     <image>Le père Noël est une ordure.jpg</image>
   </movie>
   <movie>
@@ -13113,6 +13197,7 @@
   <movie>
     <date>2005-08-17</date>
     <theater>Orange Cinema, Lausanne</theater>
+    <with>friends</with>
     <director>Jean-Pierre Dardenne &amp; Luc Dardenne</director>
     <title>L'enfant</title>
     <rating>4.5</rating>
@@ -13243,6 +13328,7 @@
   <movie>
     <date>2005-06-25</date>
     <theater>Casino, Martigny</theater>
+    <with>friends</with>
     <director>Christopher Nolan</director>
     <title>Batman Begins</title>
     <rating>4.5</rating>
@@ -13292,10 +13378,12 @@
   <movie>
     <date>2005-05-07</date>
     <theater>Casino, Martigny</theater>
+    <with>friends</with>
     <director>James Huth</director>
     <title>Brice de Nice</title>
     <url>https://www.imdb.com/title/tt0412535/</url>
     <genre>Comedy</genre>
+    <rating>4.0</rating>
     <image>Brice de Nice.jpg</image>
   </movie>
   <movie>
@@ -13314,6 +13402,7 @@
     <title>L'antidote</title>
     <url>https://www.imdb.com/title/tt0412422/</url>
     <genre>Comedy</genre>
+    <rating>4.0</rating>
     <image>L'antidote.jpg</image>
   </movie>
   <movie>
@@ -13344,6 +13433,7 @@
   <movie>
     <date>2005-03-24</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Gore Verbinski</director>
     <title>The Ring</title>
     <url>https://www.imdb.com/title/tt0298130/</url>
@@ -13379,6 +13469,7 @@
   <movie>
     <date>2005-02-24</date>
     <theater>Galeries, Lausanne</theater>
+    <with>wife</with>
     <director>Marc Forster</director>
     <title>Finding Neverland</title>
     <rating>4.0</rating>
@@ -13405,6 +13496,7 @@
   <movie>
     <date>2005-02-16</date>
     <theater>Galeries, Lausanne</theater>
+    <with>friends</with>
     <director>Alejandro Amenábar</director>
     <title>Mar adentro</title>
     <rating>5.0</rating>
@@ -13428,6 +13520,7 @@
   <movie>
     <date>2005-02-02</date>
     <theater>Cine Qua Non, Lausanne</theater>
+    <with>wife</with>
     <director>Mike Nichols</director>
     <title>Closer</title>
     <rating>4.5</rating>
@@ -13439,6 +13532,7 @@
   <movie>
     <date>2005-01-19</date>
     <theater>Richemont, Lausanne</theater>
+    <with>friends</with>
     <director>Joshua Marston</director>
     <title>Maria Full of Grace</title>
     <rating>5.0</rating>
@@ -13476,6 +13570,7 @@
   </movie>
   <movie>
     <date>2005-01-06</date>
+    <with>friends</with>
     <director>Jon Turteltaub</director>
     <title>National Treasure</title>
     <title language="fr">Benjamin Gates et le trésor des Templiers</title>
@@ -13654,15 +13749,18 @@
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Romance</genre>
+    <rating>3.75</rating>
     <image>Bridget Jones - The Edge of Reason.jpg</image>
   </movie>
   <movie>
     <date>2004-12-02</date>
+    <with>friends</with>
     <director>Tristan Aurouet &amp; Gilles Lellouche</director>
     <title>Narco</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0381442/</url>
     <genre>Comedy</genre>
+    <rating>3.5</rating>
     <image>Narco.jpg</image>
   </movie>
   <movie>
@@ -13707,6 +13805,7 @@
     <genre>Comedy</genre>
     <genre>Family</genre>
     <genre>Fantasy</genre>
+    <rating>3.5</rating>
     <image>batteries not included.jpg</image>
   </movie>
   <movie>
@@ -13717,6 +13816,7 @@
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Music</genre>
+    <rating>4.75</rating>
     <image>Comme une image.jpg</image>
   </movie>
   <movie>
@@ -13727,10 +13827,12 @@
     <genre>Drama</genre>
     <genre>Mystery</genre>
     <genre>Romance</genre>
+    <rating>5.0</rating>
     <image>Un long dimanche de fiançailles.jpg</image>
   </movie>
   <movie>
     <date>2004-10-27</date>
+    <with>wife</with>
     <director>Michel Gondry</director>
     <title>Eternal Sunshine of the Spotless Mind</title>
     <url>https://www.imdb.com/title/tt0338013/</url>
@@ -13756,10 +13858,12 @@
     <title>Vipère au poing</title>
     <url>https://www.imdb.com/title/tt0380798/</url>
     <genre>Drama</genre>
+    <rating>4.5</rating>
     <image>Vipère au poing.jpg</image>
   </movie>
   <movie>
     <date>2004-09-30</date>
+    <with>friends</with>
     <director>Michael Mann</director>
     <title>Collateral</title>
     <title language="fr">Collatéral</title>
@@ -13768,6 +13872,7 @@
     <genre>Action</genre>
     <genre>Crime</genre>
     <genre>Drama</genre>
+    <rating>4.0</rating>
     <image>Collateral.jpg</image>
   </movie>
   <movie>
@@ -13780,6 +13885,7 @@
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Romance</genre>
+    <rating>4.0</rating>
     <image>The Terminal.jpg</image>
   </movie>
   <movie>
@@ -13834,6 +13940,7 @@
     <genre>Drama</genre>
     <genre>Mystery</genre>
     <genre>Thriller</genre>
+    <rating>4.5</rating>
     <image>The Village.jpg</image>
   </movie>
   <movie>
@@ -13854,6 +13961,7 @@
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Music</genre>
+    <rating>4.5</rating>
     <image>Ils se marièrent et eurent beaucoup d'enfants.jpg</image>
   </movie>
   <movie>
@@ -13885,6 +13993,7 @@
     <genre>Adventure</genre>
     <genre>Drama</genre>
     <genre>Horror</genre>
+    <rating>3.5</rating>
     <image>Open Water.jpg</image>
   </movie>
   <movie>
@@ -13897,6 +14006,7 @@
     <genre>Comedy</genre>
     <genre>Fantasy</genre>
     <genre>Romance</genre>
+    <rating>4.0</rating>
     <image>13 Going on 30.jpg</image>
   </movie>
   <movie>
@@ -13914,6 +14024,7 @@
   <movie>
     <date>2004-08-08</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Aaron Blaise &amp; Robert Walker</director>
     <title>Brother Bear</title>
     <title language="fr">Frère des ours</title>
@@ -13922,6 +14033,7 @@
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Comedy</genre>
+    <rating>4.25</rating>
     <image>Brother Bear.jpg</image>
   </movie>
   <movie>
@@ -13934,6 +14046,7 @@
     <genre>Adventure</genre>
     <genre>Sci-Fi</genre>
     <top250 url="https://web.archive.org/web/20040804021020/http://imdb.com:80/chart/top">243</top250>
+    <rating>4.5</rating>
     <image>Spider-Man 2.jpg</image>
   </movie>
   <movie>
@@ -13985,6 +14098,7 @@
   <movie>
     <date>2004-07-19</date>
     <theater>Québec, QC, Canada</theater>
+    <with>wife</with>
     <director>Michael Moore</director>
     <title>Fahrenheit 9/11</title>
     <url>https://www.imdb.com/title/tt0361596/</url>
@@ -14023,6 +14137,7 @@
     <title>Super Size Me</title>
     <url>https://www.imdb.com/title/tt0390521/</url>
     <genre>Documentary</genre>
+    <rating>4.5</rating>
     <image>Super Size Me.jpg</image>
   </movie>
   <movie>
@@ -14035,6 +14150,7 @@
     <genre>Action</genre>
     <genre>Adventure</genre>
     <genre>Sci-Fi</genre>
+    <rating>4.5</rating>
     <image>The Day After Tomorrow.jpg</image>
   </movie>
   <movie>
@@ -14051,12 +14167,14 @@
   </movie>
   <movie>
     <date>2004-06-09</date>
+    <with>friends</with>
     <director>Joel Coen &amp; Ethan Coen</director>
     <title>The Ladykillers</title>
     <url>https://www.imdb.com/title/tt0335245/</url>
     <genre>Comedy</genre>
     <genre>Crime</genre>
     <genre>Thriller</genre>
+    <rating>4.75</rating>
     <image>The Ladykillers.jpg</image>
   </movie>
   <movie>
@@ -14074,6 +14192,7 @@
   </movie>
   <movie>
     <date>2004-06-08</date>
+    <with>friends</with>
     <director>Emir Kusturica</director>
     <title>Zivot je cudo</title>
     <title language="fr">La vie est un miracle</title>
@@ -14127,6 +14246,7 @@
     <url>https://www.imdb.com/title/tt0353161/</url>
     <genre>Comedy</genre>
     <genre>Romance</genre>
+    <rating>3.5</rating>
     <image>Achtung, fertig, Charlie!.jpg</image>
   </movie>
   <movie>
@@ -14148,6 +14268,7 @@
     <genre>Biography</genre>
     <genre>Crime</genre>
     <genre>Drama</genre>
+    <rating>3.75</rating>
     <image>Monster.jpg</image>
   </movie>
   <movie>
@@ -14183,6 +14304,7 @@
   </movie>
   <movie>
     <date>2004-04-18</date>
+    <with>wife</with>
     <director>Todd Phillips</director>
     <title>Starsky &amp; Hutch</title>
     <title language="fr">Starsky et Hutch</title>
@@ -14190,6 +14312,7 @@
     <url>https://www.imdb.com/title/tt0335438/</url>
     <genre>Comedy</genre>
     <genre>Crime</genre>
+    <rating>4.0</rating>
     <image>Starsky &amp; Hutch.jpg</image>
   </movie>
   <movie>
@@ -14215,12 +14338,14 @@
   </movie>
   <movie>
     <date>2004-04-08</date>
+    <with>wife</with>
     <director>Christophe Barratier</director>
     <title>Les choristes</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0372824/</url>
     <genre>Drama</genre>
     <genre>Music</genre>
+    <rating>4.5</rating>
     <image>Les choristes.jpg</image>
   </movie>
   <movie>
@@ -14251,6 +14376,7 @@
     <genre>Drama</genre>
     <genre>Sci-Fi</genre>
     <genre>Thriller</genre>
+    <rating>4.75</rating>
     <image>Immortel (ad vitam).jpg</image>
   </movie>
   <movie>
@@ -14269,6 +14395,7 @@
   </movie>
   <movie>
     <date>2004-03-10</date>
+    <with>friends</with>
     <director>Tim Burton</director>
     <title>Big Fish</title>
     <url>https://www.imdb.com/title/tt0319061/</url>
@@ -14276,6 +14403,7 @@
     <genre>Drama</genre>
     <genre>Fantasy</genre>
     <top250 url="https://web.archive.org/web/20040606043027/http://www.imdb.com:80/chart/top">205</top250>
+    <rating>5.0</rating>
     <image>Big Fish.jpg</image>
   </movie>
   <movie>
@@ -14339,6 +14467,7 @@
   <movie>
     <date>2004-01-18</date>
     <theater home="true"/>
+    <with>wife</with>
     <director>Gabriel Aghion</director>
     <title>Pédale douce</title>
     <url>https://www.imdb.com/title/tt0117412/</url>
@@ -14356,6 +14485,7 @@
   </movie>
   <movie>
     <date>2004-01-08</date>
+    <with>wife</with>
     <director>Bobby Farrelly &amp; Peter Farrelly</director>
     <title>Stuck on You</title>
     <title language="fr">Deux en un</title>
@@ -14371,10 +14501,12 @@
     <url>https://www.imdb.com/title/tt0337909/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
+    <rating>4.75</rating>
     <image>Calendar Girls.jpg</image>
   </movie>
   <movie>
     <date>2003-12-27</date>
+    <with>friends</with>
     <director>Peter Jackson</director>
     <title>The Lord of the Rings: The Return of the King</title>
     <title language="fr">Le seigneur des anneaux : Le retour du roi</title>
@@ -14399,6 +14531,7 @@
   </movie>
   <movie>
     <date>2003-12-21</date>
+    <with>wife</with>
     <director>Joe Dante</director>
     <title>Looney Tunes: Back in Action</title>
     <title language="fr">Les Looney Tunes passent à l'action</title>
@@ -14423,6 +14556,7 @@
   </movie>
   <movie>
     <date>2003-12-11</date>
+    <with>friends</with>
     <director>Marco Tullio Giordana</director>
     <title>Nos meilleures années (deuxième partie)</title>
     <url>https://www.imdb.com/title/tt0346336/</url>
@@ -14442,6 +14576,7 @@
   </movie>
   <movie>
     <date>2003-12-06</date>
+    <with>wife</with>
     <director>Richard Curtis</director>
     <title>Love Actually</title>
     <version>fr</version>
@@ -14462,6 +14597,7 @@
   </movie>
   <movie>
     <date>2003-11-26</date>
+    <with>wife</with>
     <director>Quentin Tarantino</director>
     <title>Kill Bill: Vol. 1</title>
     <title language="fr">Kill Bill : Volume 1</title>
@@ -14480,10 +14616,12 @@
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Comedy</genre>
+    <rating>5.0</rating>
     <image>Finding Nemo.jpg</image>
   </movie>
   <movie>
     <date>2003-11-16</date>
+    <with>wife</with>
     <director>Joel Coen &amp; Ethan Coen</director>
     <title>Intolerable Cruelty</title>
     <title language="fr">Intolérable cruauté</title>
@@ -14492,6 +14630,7 @@
     <genre>Comedy</genre>
     <genre>Crime</genre>
     <genre>Romance</genre>
+    <rating>4.75</rating>
     <image>Intolerable Cruelty.jpg</image>
   </movie>
   <movie>
@@ -14507,6 +14646,7 @@
   </movie>
   <movie>
     <date>2003-11-12</date>
+    <with>friends</with>
     <director>Takeshi Kitano</director>
     <title>Zatôichi</title>
     <url>https://www.imdb.com/title/tt0363226/</url>
@@ -14537,12 +14677,14 @@
   </movie>
   <movie>
     <date>2003-10-29</date>
+    <with>friends</with>
     <director>Gus Van Sant</director>
     <title>Elephant</title>
     <url>https://www.imdb.com/title/tt0363589/</url>
     <genre>Crime</genre>
     <genre>Drama</genre>
     <genre>Thriller</genre>
+    <rating>4.0</rating>
     <image>Elephant (2003).jpg</image>
   </movie>
   <movie>
@@ -14557,21 +14699,25 @@
   </movie>
   <movie>
     <date>2003-10-02</date>
+    <with>friends</with>
     <director>James Mangold</director>
     <title>Identity</title>
     <url>https://www.imdb.com/title/tt0309698/</url>
     <genre>Mystery</genre>
     <genre>Thriller</genre>
+    <rating>4.5</rating>
     <image>Identity.jpg</image>
   </movie>
   <movie>
     <date>2003-09-28</date>
+    <with>wife</with>
     <director>Yann Samuell</director>
     <title>Jeux d'enfants</title>
     <url>https://www.imdb.com/title/tt0364517/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <genre>Romance</genre>
+    <rating>4.25</rating>
     <image>Jeux d'enfants.jpg</image>
   </movie>
   <movie>
@@ -14606,6 +14752,7 @@
     <genre>Action</genre>
     <genre>Adventure</genre>
     <genre>Fantasy</genre>
+    <rating>4.5</rating>
     <image>Pirates of the Caribbean - The Curse of the Black Pearl.jpg</image>
   </movie>
   <movie>
@@ -14617,6 +14764,7 @@
     <url>https://www.imdb.com/title/tt0183649/</url>
     <genre>Crime</genre>
     <genre>Thriller</genre>
+    <rating>4.75</rating>
     <image>Phone Booth.jpg</image>
   </movie>
   <movie>
@@ -14629,10 +14777,12 @@
     <genre>Drama</genre>
     <genre>Horror</genre>
     <genre>Sci-Fi</genre>
+    <rating>4.75</rating>
     <image>28 Days Later.jpg</image>
   </movie>
   <movie>
     <date>2003-07-24</date>
+    <with>friends</with>
     <director>Tom Shadyac</director>
     <title>Bruce Almighty</title>
     <title language="fr">Bruce tout-puissant</title>
@@ -14644,6 +14794,7 @@
   </movie>
   <movie>
     <date>2003-05-20</date>
+    <with>friends</with>
     <director>Lana Wachowski &amp; Lilly Wachowski</director>
     <title>The Matrix Reloaded</title>
     <title language="fr">Matrix Reloaded</title>
@@ -14654,6 +14805,7 @@
   </movie>
   <movie>
     <date>2003-05-08</date>
+    <with>friends</with>
     <director>Peter Howitt</director>
     <title>Johnny English</title>
     <version>fr</version>
@@ -14661,6 +14813,7 @@
     <genre>Action</genre>
     <genre>Adventure</genre>
     <genre>Comedy</genre>
+    <rating>4.0</rating>
     <image>Johnny English.jpg</image>
   </movie>
   <movie>
@@ -14671,6 +14824,7 @@
     <genre>Adventure</genre>
     <genre>Biography</genre>
     <genre>Drama</genre>
+    <rating>4.75</rating>
     <image>Rabbit-Proof Fence.jpg</image>
   </movie>
   <movie>
@@ -14682,6 +14836,7 @@
     <genre>Drama</genre>
     <genre>Mystery</genre>
     <genre>Sci-Fi</genre>
+    <rating>4.5</rating>
     <image>Contact.jpg</image>
   </movie>
   <movie>
@@ -14693,10 +14848,12 @@
     <genre>Drama</genre>
     <genre>Mystery</genre>
     <genre>Sci-Fi</genre>
+    <rating>4.0</rating>
     <image>Unbreakable.jpg</image>
   </movie>
   <movie>
     <date>2003-04-10</date>
+    <with>friends</with>
     <director>Alexander Payne</director>
     <title>About Schmidt</title>
     <url>https://www.imdb.com/title/tt0257360/</url>
@@ -14738,11 +14895,13 @@
   </movie>
   <movie>
     <date>2003-03-20</date>
+    <with>friends</with>
     <director>Curtis Hanson</director>
     <title>8 Mile</title>
     <url>https://www.imdb.com/title/tt0298203/</url>
     <genre>Drama</genre>
     <genre>Music</genre>
+    <rating>4.0</rating>
     <image>8 Mile.jpg</image>
   </movie>
   <movie>
@@ -14764,6 +14923,7 @@
     <genre>Comedy</genre>
     <genre>Crime</genre>
     <genre>Musical</genre>
+    <rating>4.75</rating>
     <image>Chicago.jpg</image>
   </movie>
   <movie>
@@ -14775,6 +14935,7 @@
     <genre>Horror</genre>
     <genre>Mystery</genre>
     <genre>Sci-Fi</genre>
+    <rating>3.75</rating>
     <image>Cube 2 - Hypercube.jpg</image>
   </movie>
   <movie>
@@ -14809,6 +14970,7 @@
   </movie>
   <movie>
     <date>2003-02-24</date>
+    <with>friends</with>
     <director>Chris Eyre</director>
     <title>Smoke Signals</title>
     <url>https://www.imdb.com/title/tt0120321/</url>
@@ -14848,6 +15010,7 @@
     <url>https://www.imdb.com/title/tt0185937/</url>
     <genre>Horror</genre>
     <genre>Mystery</genre>
+    <rating>3.75</rating>
     <image>The Blair Witch Project.jpg</image>
   </movie>
   <movie>
@@ -14869,6 +15032,7 @@
     <genre>Action</genre>
     <genre>Adventure</genre>
     <genre>Fantasy</genre>
+    <rating>3.0</rating>
     <image>Reign of Fire.jpg</image>
   </movie>
   <movie>
@@ -14879,6 +15043,7 @@
     <url>https://www.imdb.com/title/tt0178868/</url>
     <genre>Horror</genre>
     <genre>Mystery</genre>
+    <rating>4.0</rating>
     <image>Ringu.jpg</image>
   </movie>
   <movie>
@@ -14889,6 +15054,7 @@
     <url>https://www.imdb.com/title/tt0298130/</url>
     <genre>Horror</genre>
     <genre>Mystery</genre>
+    <rating>4.0</rating>
     <image>The Ring.jpg</image>
   </movie>
   <movie>
@@ -14952,6 +15118,7 @@
   </movie>
   <movie>
     <date>2002-11-27</date>
+    <with>friends</with>
     <director>Aki Kaurismäki</director>
     <title>Mies vailla menneisyyttä</title>
     <title language="fr">L'homme sans passé</title>
@@ -14973,6 +15140,7 @@
   </movie>
   <movie>
     <date>2002-11-15</date>
+    <with>friends</with>
     <director>Brett Ratner</director>
     <title>Red Dragon</title>
     <title language="fr">Dragon rouge</title>
@@ -15019,6 +15187,7 @@
   </movie>
   <movie>
     <date>2002-10-10</date>
+    <with>friends</with>
     <director>Doug Liman</director>
     <title>The Bourne Identity</title>
     <title language="fr">La mémoire dans la peau</title>
@@ -15031,6 +15200,7 @@
   </movie>
   <movie>
     <date>2002-10-02</date>
+    <with>friends</with>
     <director>Steven Spielberg</director>
     <title>Minority Report</title>
     <version>fr</version>
@@ -15038,10 +15208,12 @@
     <genre>Action</genre>
     <genre>Crime</genre>
     <genre>Mystery</genre>
+    <rating>4.0</rating>
     <image>Minority Report.jpg</image>
   </movie>
   <movie>
     <date>2002-09-18</date>
+    <with>friends</with>
     <director>M. Night Shyamalan</director>
     <title>Signs</title>
     <url>https://www.imdb.com/title/tt0286106/</url>
@@ -15052,12 +15224,14 @@
   </movie>
   <movie>
     <date>2002-08-21</date>
+    <with>friends</with>
     <director>Christopher Nolan</director>
     <title>Insomnia</title>
     <url>https://www.imdb.com/title/tt0278504/</url>
     <genre>Drama</genre>
     <genre>Mystery</genre>
     <genre>Thriller</genre>
+    <rating>4.25</rating>
     <image>Insomnia.jpg</image>
   </movie>
   <movie>
@@ -15080,6 +15254,7 @@
     <genre>Crime</genre>
     <genre>Drama</genre>
     <genre>Mystery</genre>
+    <rating>3.75</rating>
     <image>8MM.jpg</image>
   </movie>
   <movie>
@@ -15092,6 +15267,7 @@
     <genre>Horror</genre>
     <genre>Mystery</genre>
     <genre>Sci-Fi</genre>
+    <rating>4.5</rating>
     <image>Cube.jpg</image>
   </movie>
   <movie>
@@ -15141,6 +15317,7 @@
     <url>https://www.imdb.com/title/tt0162346/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
+    <rating>4.75</rating>
     <image>Ghost World.jpg</image>
   </movie>
   <movie>
@@ -15162,6 +15339,7 @@
     <genre>Drama</genre>
     <genre>Mystery</genre>
     <genre>Thriller</genre>
+    <rating>4.75</rating>
     <image>Eyes Wide Shut.jpg</image>
   </movie>
   <movie>
@@ -15190,6 +15368,7 @@
   </movie>
   <movie>
     <date>2002-05-01</date>
+    <with>friends</with>
     <director>David Fincher</director>
     <title>Panic Room</title>
     <version>fr</version>
@@ -15209,6 +15388,7 @@
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Family</genre>
+    <rating>5.0</rating>
     <image>Sen to Chihiro no kamikakushi.jpg</image>
   </movie>
   <movie>
@@ -15231,6 +15411,7 @@
     <genre>Adventure</genre>
     <genre>Animation</genre>
     <genre>Comedy</genre>
+    <rating>5.0</rating>
     <image>Monsters, Inc..jpg</image>
   </movie>
   <movie>
@@ -15247,6 +15428,7 @@
   </movie>
   <movie>
     <date>2002-03-30</date>
+    <with>friends</with>
     <director>Simon Wells</director>
     <title>The Time Machine</title>
     <title language="fr">La machine à explorer le temps</title>
@@ -15255,6 +15437,7 @@
     <genre>Action</genre>
     <genre>Adventure</genre>
     <genre>Sci-Fi</genre>
+    <rating>3.25</rating>
     <image>The Time Machine (2002).jpg</image>
   </movie>
   <movie>
@@ -15298,20 +15481,24 @@
     <genre>Fantasy</genre>
     <genre>Mystery</genre>
     <genre>Romance</genre>
+    <rating>4.5</rating>
     <image>Vanilla Sky.jpg</image>
   </movie>
   <movie>
     <date>2002-02-06</date>
+    <with>friends</with>
     <director>Steven Soderbergh</director>
     <title>Ocean's Eleven</title>
     <version>fr</version>
     <url>https://www.imdb.com/title/tt0240772/</url>
     <genre>Crime</genre>
     <genre>Thriller</genre>
+    <rating>4.75</rating>
     <image>Ocean's Eleven.jpg</image>
   </movie>
   <movie>
     <date>2002-01-23</date>
+    <with>friends</with>
     <director>Todd Solondz</director>
     <title>Storytelling</title>
     <url>https://www.imdb.com/title/tt0250081/</url>
@@ -15322,6 +15509,7 @@
   </movie>
   <movie>
     <date>2002-01-16</date>
+    <with>friends</with>
     <director>Tony Scott</director>
     <title>Spy Game</title>
     <title language="fr">Spy Game : Jeu d'espions</title>
@@ -15356,12 +15544,14 @@
   </movie>
   <movie>
     <date>2001-12-13</date>
+    <with>friends</with>
     <director>Chris Columbus</director>
     <title>Harry Potter and the Sorcerer's Stone</title>
     <url>https://www.imdb.com/title/tt0241527/</url>
     <genre>Adventure</genre>
     <genre>Family</genre>
     <genre>Fantasy</genre>
+    <rating>4.25</rating>
     <image>Harry Potter and the Sorcerer's Stone.jpg</image>
   </movie>
   <movie>
@@ -15372,6 +15562,7 @@
     <genre>Drama</genre>
     <genre>Mystery</genre>
     <genre>Thriller</genre>
+    <rating>5.0</rating>
     <image>Mulholland Dr..jpg</image>
   </movie>
   <movie>
@@ -16463,6 +16654,7 @@
   </movie>
   <movie>
     <date>1999-06-03</date>
+    <with>alone</with>
     <director>Robert Rodriguez</director>
     <title>The Faculty</title>
     <version>fr</version>
@@ -16470,6 +16662,7 @@
     <genre>Horror</genre>
     <genre>Mystery</genre>
     <genre>Sci-Fi</genre>
+    <rating>3.75</rating>
     <image>The Faculty.jpg</image>
   </movie>
   <movie>
@@ -16482,10 +16675,12 @@
     <genre>Action</genre>
     <genre>Crime</genre>
     <genre>Thriller</genre>
+    <rating>4.75</rating>
     <image>Cours, Lola, cours.jpg</image>
   </movie>
   <movie>
     <date>1999-05-26</date>
+    <with>alone</with>
     <director>Tom Tykwer</director>
     <title>Lola rennt</title>
     <title language="fr">Cours, Lola, cours</title>
@@ -16498,6 +16693,7 @@
   </movie>
   <movie>
     <date>1999-05-18</date>
+    <with>friends</with>
     <director>Jon Amiel</director>
     <title>Entrapment</title>
     <title language="fr">Haute voltige</title>
@@ -16510,6 +16706,7 @@
   </movie>
   <movie>
     <date>1999-04-27</date>
+    <with>friends</with>
     <director>Clint Eastwood</director>
     <title>True Crime</title>
     <title language="fr">Jugé coupable</title>
@@ -16518,10 +16715,12 @@
     <genre>Crime</genre>
     <genre>Drama</genre>
     <genre>Mystery</genre>
+    <rating>4.75</rating>
     <image>True Crime.jpg</image>
   </movie>
   <movie>
     <date>1999-04-22</date>
+    <with>friends</with>
     <director>Mark Pellington</director>
     <title>Arlington Road</title>
     <version>fr</version>
@@ -16533,6 +16732,7 @@
   </movie>
   <movie>
     <date>1999-04-15</date>
+    <with>friends</with>
     <director>David Cronenberg</director>
     <title>eXistenZ</title>
     <version>fr</version>
@@ -16540,6 +16740,7 @@
     <genre>Horror</genre>
     <genre>Mystery</genre>
     <genre>Sci-Fi</genre>
+    <rating>4.5</rating>
     <image>eXistenZ.jpg</image>
   </movie>
   <movie>
@@ -16555,6 +16756,7 @@
   </movie>
   <movie>
     <date>1999-03-31</date>
+    <with>friends</with>
     <director>Sam Raimi</director>
     <title>A Simple Plan</title>
     <title language="fr">Un plan simple</title>
@@ -16563,6 +16765,7 @@
     <genre>Crime</genre>
     <genre>Drama</genre>
     <genre>Thriller</genre>
+    <rating>3.75</rating>
     <image>A Simple Plan.jpg</image>
   </movie>
   <movie>
@@ -16578,6 +16781,7 @@
   </movie>
   <movie>
     <date>1999-03-18</date>
+    <with>friends</with>
     <director>Griffin Dunne</director>
     <title>Practical Magic</title>
     <title language="fr">Les ensorceleuses</title>
@@ -16603,6 +16807,7 @@
   </movie>
   <movie>
     <date>1999-03-11</date>
+    <with>friends</with>
     <director>Joel Schumacher</director>
     <title>8MM</title>
     <version>fr</version>
@@ -16614,15 +16819,18 @@
   </movie>
   <movie>
     <date>1999-03-10</date>
+    <with>friends</with>
     <director>Woody Allen</director>
     <title>Celebrity</title>
     <url>https://www.imdb.com/title/tt0120533/</url>
     <genre>Comedy</genre>
     <genre>Drama</genre>
+    <rating>4.75</rating>
     <image>Celebrity.jpg</image>
   </movie>
   <movie>
     <date>1999-03-08</date>
+    <with>friends</with>
     <director>Stephen Norrington</director>
     <title>Blade</title>
     <version>fr</version>
@@ -16643,6 +16851,7 @@
   </movie>
   <movie>
     <date>1999-01-28</date>
+    <with>friends</with>
     <director>Nora Ephron</director>
     <title>You've Got Mail</title>
     <title language="fr">Vous avez un mess@ge</title>
@@ -16655,6 +16864,7 @@
   </movie>
   <movie>
     <date>1999-01-14</date>
+    <with>friends</with>
     <director>Roberto Benigni</director>
     <title>La vita è bella</title>
     <title language="fr">La vie est belle</title>
@@ -16667,6 +16877,7 @@
   </movie>
   <movie>
     <date>1999-01-11</date>
+    <with>friends</with>
     <director>Martin Brest</director>
     <title>Meet Joe Black</title>
     <title language="fr">Rencontre avec Joe Black</title>
@@ -16702,6 +16913,7 @@
   </movie>
   <movie>
     <date>1998-12-17</date>
+    <with>friends</with>
     <director>Brenda Chapman, Steve Hickner &amp; Simon Wells</director>
     <title>The Prince of Egypt</title>
     <title language="fr">Le prince d'Égypte</title>
@@ -16725,6 +16937,7 @@
   </movie>
   <movie>
     <date>1998-12-03</date>
+    <with>friends</with>
     <director>Tony Bancroft &amp; Barry Cook</director>
     <title>Mulan</title>
     <version>fr</version>
@@ -16736,6 +16949,7 @@
   </movie>
   <movie>
     <date>1998-11-30</date>
+    <with>friends</with>
     <director>John Frankenheimer</director>
     <title>Ronin</title>
     <version>fr</version>
@@ -16743,10 +16957,12 @@
     <genre>Action</genre>
     <genre>Crime</genre>
     <genre>Thriller</genre>
+    <rating>3.75</rating>
     <image>Ronin.jpg</image>
   </movie>
   <movie>
     <date>1998-11-26</date>
+    <with>friends</with>
     <director>Brian De Palma</director>
     <title>Snake Eyes</title>
     <version>fr</version>
@@ -17036,6 +17252,7 @@
   </movie>
   <movie>
     <date>1998-01-13</date>
+    <with>friends</with>
     <director>James Cameron</director>
     <title>Titanic</title>
     <version>fr</version>
@@ -17077,10 +17294,12 @@
     <genre>Drama</genre>
     <genre>Mystery</genre>
     <genre>Thriller</genre>
+    <rating>5.0</rating>
     <image>The Game.jpg</image>
   </movie>
   <movie>
     <date>1997-12-02</date>
+    <with>friends</with>
     <director>Jean-Jacques Annaud</director>
     <title>Seven Years in Tibet</title>
     <title language="fr">Sept ans au Tibet</title>
@@ -17116,6 +17335,7 @@
   </movie>
   <movie>
     <date>1997-11-06</date>
+    <with>friends</with>
     <director>Steven Spielberg</director>
     <title>The Lost World: Jurassic Park</title>
     <title language="fr">Le monde perdu : Jurassic Park</title>
@@ -17124,6 +17344,7 @@
     <genre>Action</genre>
     <genre>Adventure</genre>
     <genre>Sci-Fi</genre>
+    <rating>3.75</rating>
     <image>The Lost World - Jurassic Park.jpg</image>
   </movie>
   <movie>
@@ -17198,6 +17419,7 @@
   </movie>
   <movie>
     <date>1997-07-26</date>
+    <with>friends</with>
     <director>Jan de Bont</director>
     <title>Speed 2: Cruise Control</title>
     <title language="fr">Speed 2 : Cap sur le danger</title>

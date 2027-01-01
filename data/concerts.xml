@@ -2598,7 +2598,7 @@
     <date>2010-09-19</date>
     <location>Bluemax Theater, Berlin, Germany</location>
     <group>Blue Man Group</group>
-    <rating></rating>
+    <rating>5.0</rating>
     <comments lang="en">The resident show of the Bluemax Theater: three silent blue men on homemade percussion (PVC pipes, drums splashed with paint), with a live band and a lot of wordless humor. Very well done and gripping. More convincing than the show seen in Geneva in 2008.</comments>
     <comments lang="fr" translation="auto" of="04b811e5b8fa">Le spectacle permanent du Bluemax Theater : trois hommes bleus muets sur des percussions faites maison (tuyaux en PVC, tambours éclaboussés de peinture), avec un groupe en live et beaucoup d'humour sans paroles. Très bien fait et prenant. Plus convaincant que le spectacle vu à Genève en 2008.</comments>
     <image derived="blurred" from="Blue Man Group.jpg">Blue Man Group (blurred).jpg</image>
@@ -3714,6 +3714,7 @@
     <musician inst="piano">Mathias Algotsson</musician>
     <musician inst="bass">Fredrik Jonsson</musician>
     <musician inst="drums">Jonas Holgersson</musician>
+    <rating>5.0</rating>
     <comments></comments>
     <image derived="cropped" from="Magnus Lindgren.jpg" crop="50 50 1">Magnus Lindgren (cropped).jpg</image>
     <image kind="commons" credit="Svíčková, CC BY-SA 3.0" url="https://commons.wikimedia.org/wiki/File:Magnus_Lindgren.JPG">Magnus Lindgren.jpg</image>
@@ -4144,6 +4145,7 @@
     <musician inst="keyboards">Bruce Flowers</musician>
     <musician inst="tenor saxophone">Roger Byam</musician>
     <musician inst="trumpet">Michael "Patches" Stewart</musician>
+    <rating>5.0</rating>
     <comments></comments>
     <image kind="commons" credit="Quejaytee, CC BY-SA 4.0" url="https://commons.wikimedia.org/wiki/File:Marcus_Miller,_2026_(cropped).jpg">Marcus Miller.jpg</image>
   </concert>
@@ -4155,6 +4157,7 @@
     <musician inst="tenor sax, keyboards" main="true">Joshua Redman</musician>
     <musician inst="organ">Sam Yahel</musician>
     <musician inst="drums">Jefferson Ballard</musician>
+    <rating>4.5</rating>
     <comments></comments>
     <image derived="cropped" from="Joshua Redman Elastic Band.jpg" crop="50 50 1">Joshua Redman Elastic Band (cropped).jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/64290">Joshua Redman Elastic Band.jpg</image>
@@ -4209,6 +4212,7 @@
     <musician inst="piano" main="true">Keith Jarrett</musician>
     <musician inst="bass">Gary Peacock</musician>
     <musician inst="drums">Jack DeJohnette</musician>
+    <rating>5.0</rating>
     <comments></comments>
     <image derived="cropped" from="Keith Jarrett.jpg" crop="50 50 1">Keith Jarrett (cropped).jpg</image>
     <image kind="theaudiodb" credit="TheAudioDB" url="https://www.theaudiodb.com/artist/125608">Keith Jarrett.jpg</image>
@@ -4445,6 +4449,7 @@
     <musician inst="drums, megaphone">Philippe Garcia</musician>
     <musician inst="alto saxophone, soprano saxophone">Julien Lourau</musician>
     <musician inst="vocals">Mounir Troudi</musician>
+    <rating>4.75</rating>
     <comments/>
     <image derived="cropped" from="Erik Truffaz.jpg" crop="50 50 1">Erik Truffaz (cropped).jpg</image>
     <image kind="commons" credit="Schorle, CC BY-SA 4.0" url="https://commons.wikimedia.org/wiki/File:Kobylinski_Truffaz_Duo_07.jpg">Erik Truffaz.jpg</image>

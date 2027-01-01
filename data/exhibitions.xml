@@ -251,12 +251,14 @@
         <date>2025-04-25</date>
         <name>Picasso lo straniero</name>
         <museum>Museo del Corso - Palazzo Cipolla, Rome, Italy</museum>
+        <rating>5.0</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720326328513"/>
     </exhibition>
     <exhibition>
         <date>2025-04-25</date>
         <name>Permanent exhibition</name>
         <museum>Galleria Colonna, Rome, Italy</museum>
+        <rating>5.0</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720326307996"/>
     </exhibition>
     <exhibition>
@@ -577,6 +579,7 @@
         <date>2023-08-09</date>
         <name>Permanent exhibition</name>
         <museum>The Story Museum, Oxford, UK</museum>
+        <rating>4.75</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720310642672"/>
     </exhibition>
     <exhibition>
@@ -806,6 +809,7 @@
         <date>2022-07-10</date>
         <name>Permanent exhibition</name>
         <museum>Museo Egizio, Turin, Italy</museum>
+        <rating>4.75</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720301754642"/>
     </exhibition>
     <exhibition>
@@ -2092,6 +2096,7 @@
         <date>2012-10-26</date>
         <name>Permanent exhibition</name>
         <museum>Museo de Bellas Artes, Seville, Spain</museum>
+        <rating>4.75</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157631969950707"/>
     </exhibition>
     <exhibition>
@@ -2150,6 +2155,7 @@
         <date>2011-08-12</date>
         <name>Permanent exhibition</name>
         <museum>National Gallery of Ireland, Dublin, Ireland</museum>
+        <rating>4.75</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157627634407281"/>
     </exhibition>
     <exhibition>
@@ -2263,6 +2269,7 @@
         <date>2010-07-17</date>
         <name>Permanent exhibition</name>
         <museum>Rijksmuseum, Amsterdam, Netherlands</museum>
+        <rating>4.0</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157624599735434"/>
     </exhibition>
     <exhibition>
@@ -2298,17 +2305,20 @@
         <date>2009-11-21</date>
         <name>De Courbet à Picasso</name>
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
+        <rating>4.75</rating>
     </exhibition>
     <exhibition>
         <date>2009-10-12</date>
         <name>Permanent exhibition</name>
         <museum>Altes Museum, Berlin, Germany</museum>
+        <rating>4.75</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157623318080640"/>
     </exhibition>
     <exhibition>
         <date>2009-10-11</date>
         <name>Permanent exhibition</name>
         <museum>Gemäldegalerie, Berlin, Germany</museum>
+        <rating>4.75</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157623318080640"/>
     </exhibition>
     <exhibition>
@@ -2332,6 +2342,7 @@
         <date>2009-07-21</date>
         <name>Permanent exhibition</name>
         <museum>Moderna Museet, Stockholm, Sweden</museum>
+        <rating>4.75</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157621891490488"/>
     </exhibition>
     <exhibition>
@@ -2364,6 +2375,7 @@
         <date>2009-04-19</date>
         <name>Permanent exhibition</name>
         <museum>Dalí - Die Ausstellung am Potsdamer Platz, Berlin, Germany</museum>
+        <rating>4.75</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157617350512617"/>
     </exhibition>
     <exhibition>
@@ -2446,6 +2458,7 @@
         <date>2008-02-21</date>
         <name>Permanent exhibition</name>
         <museum>Musée Olympique, Lausanne, Switzerland</museum>
+        <rating>4.0</rating>
     </exhibition>
     <exhibition>
         <date>2008-02-14</date>
@@ -2469,6 +2482,7 @@
         <date>2007-11-10</date>
         <name>Chagall</name>
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
+        <rating>4.75</rating>
     </exhibition>
     <exhibition>
         <date>2007-10-24</date>
@@ -2515,12 +2529,14 @@
         <date>2007-02-19</date>
         <name>Hergé</name>
         <museum>Centre Pompidou, Paris, France</museum>
+        <rating>5.0</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157594553508379"/>
     </exhibition>
     <exhibition>
         <date>2006-08-19</date>
         <name>Les Babibouchettes</name>
         <museum>Espace Arlaud, Lausanne, Switzerland</museum>
+        <rating>4.75</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157594244724246"/>
     </exhibition>
     <exhibition>
@@ -2556,6 +2572,7 @@
         <date>2004-11-07</date>
         <name>Degas</name>
         <museum>Complesso del Vittoriano, Rome, Italy</museum>
+        <rating>4.25</rating>
     </exhibition>
     <exhibition>
         <date>2004-11-06</date>
@@ -2622,6 +2639,7 @@
         <date>2001-08-18</date>
         <name>Permanent exhibition</name>
         <museum>Miami Museum of Science, Miami, USA</museum>
+        <rating>3.75</rating>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157594285340144"/>
     </exhibition>
     <exhibition>
