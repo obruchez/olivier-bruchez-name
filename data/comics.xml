@@ -3,6 +3,20 @@
   <introduction lang="en">A list of comics I've read.</introduction>
   <introduction lang="fr" translation="auto" of="bf0475fb677e">La liste des bandes dessinées que j'ai lues.</introduction>
   <comic>
+    <date>2025-06-05</date>
+    <writer>Herji</writer>
+    <artist>Herji</artist>
+    <volume url="https://www.epflpress.org/product/1557/9782889156634/utop-ia">Utop'IA</volume>
+    <image>Utop'IA.jpg</image>
+  </comic>
+  <comic>
+    <date>2024-08-25</date>
+    <writer>Don Rosa</writer>
+    <artist>Don Rosa</artist>
+    <volume url="https://picsou.fandom.com/fr/wiki/La_Prisonni%C3%A8re_de_la_vall%C3%A9e_de_l%27Agonie_Blanche">La Prisonnière de la vallée de l'Agonie blanche</volume>
+    <image>Don Rosa - La Prisonnière de la vallée de l'Agonie blanche.jpg</image>
+  </comic>
+  <comic>
     <date>2023-12-30</date>
     <writer>De Groot</writer>
     <artist>Turk</artist>
@@ -1272,6 +1286,14 @@
     <image>Lapinot - Pour de vrai.jpg</image>
   </comic>
   <comic>
+    <date>2017-07-26</date>
+    <writer>Peyo</writer>
+    <artist>Peyo</artist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Schtroumpfs">Les Schtroumpfs</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Cosmoschtroumpf" number="6">Le Cosmoschtroumpf</volume>
+    <image>Les Schtroumpfs - Le Cosmoschtroumpf.jpg</image>
+  </comic>
+  <comic>
     <date>2017-07-19</date>
     <writer>Frank Le Gall</writer>
     <artist>Lewis Trondheim</artist>
@@ -1464,7 +1486,7 @@
     <artist>Luiz Eduardo de Oliveira</artist>
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_de_B.C3.A9telgeuse">Bételgeuse</series>
-    <volume url="https://fr.wikipedia.omantrg/wiki/L'Autre_(B%C3%A9telgeuse)" number="5">L'autre</volume>
+    <volume url="https://fr.wikipedia.org/wiki/L'Autre_(B%C3%A9telgeuse)" number="5">L'autre</volume>
     <comments lang="fr">Des rencontres, avec la risse, avec ce qui se cache derrière la "boule mystérieuse", du sexe, comme d'habitude, et une conclusion un peu bateau laissant deviner une suite.</comments>
     <comments lang="en" translation="auto" of="74f8671a0f0c">Encounters, with the risse, with what is hiding behind the "mysterious ball", sex, as usual, and a rather unoriginal conclusion that hints at a sequel.</comments>
     <image>Bételgeuse - L'autre.jpg</image>
@@ -1514,7 +1536,7 @@
     <image>Bételgeuse - La planète.jpg</image>
   </comic>
   <comic>
-    <date>2016-09-03</date>
+    <date>2016-09-02</date>
     <writer>Luiz Eduardo de Oliveira</writer>
     <artist>Luiz Eduardo de Oliveira</artist>
     <colorist>Luiz Eduardo de Oliveira</colorist>
@@ -1728,6 +1750,1167 @@
     <image>Le Retour à la Terre - Les Révolutions.jpg</image>
   </comic>
   <comic>
+    <date>2011-04-27</date>
+    <writer>Divers</writer>
+    <artist>Divers</artist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Tr%C3%A9sors_de_Picsou">Les Trésors de Picsou</series>
+    <volume number="14">Les Trésors de Picsou 14</volume>
+    <image>Les Trésors de Picsou 14.jpg</image>
+  </comic>
+  <comic>
+    <date>2010-02-09</date>
+    <writer>Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <colorist>Luiz Eduardo de Oliveira</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_d.27Antar.C3.A8s">Antarès</series>
+    <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Antares/Antares-tome-2-Episode-2" number="2">Épisode 2</volume>
+    <image>Antarès - Épisode 2.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-12-22</date>
+    <writer>Zep</writer>
+    <artist>Zep</artist>
+    <volume>Happy Sex</volume>
+    <image>Happy Sex.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-12-11</date>
+    <writer>Divers</writer>
+    <artist>Divers</artist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Tr%C3%A9sors_de_Picsou">Les Trésors de Picsou</series>
+    <volume number="9">Les Trésors de Picsou 9</volume>
+    <image>Les Trésors de Picsou 9.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-07-16</date>
+    <writer>Yves Sente</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Bouclier_de_Thor" number="31">Le Bouclier de Thor</volume>
+    <image>Thorgal - Le Bouclier de Thor.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-07-07</date>
+    <writer>Don Rosa</writer>
+    <artist>Don Rosa</artist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Tr%C3%A9sors_de_Picsou">Les Trésors de Picsou</series>
+    <volume number="1">Les Trésors de Picsou 1 : La Jeunesse de Picsou</volume>
+    <image>Les Trésors de Picsou 1.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-05-24</date>
+    <writer>F'murr</writer>
+    <artist>F'murr</artist>
+    <colorist>F'murr</colorist>
+    <volume>Au loup</volume>
+  </comic>
+  <comic>
+    <date>2009-05-24</date>
+    <writer>F'murr</writer>
+    <artist>F'murr</artist>
+    <colorist>F'murr</colorist>
+    <volume>Tartine de clous</volume>
+  </comic>
+  <comic>
+    <date>2009-02-03</date>
+    <writer>F'murr</writer>
+    <artist>F'murr</artist>
+    <colorist>F'murr</colorist>
+    <volume url="https://www.bdtheque.com/series/8827/les-aveugles">Les Aveugles</volume>
+    <image>Les Aveugles.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-02-01</date>
+    <writer>F'murr</writer>
+    <artist>F'murr</artist>
+    <colorist>F'murr</colorist>
+    <volume>Porfirio et Gabriel</volume>
+    <image>Porfirio et Gabriel.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-28</date>
+    <writer>Yves Sente</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Moi,_Jolan" number="30">Moi, Jolan</volume>
+    <image>Thorgal - Moi, Jolan.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-28</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Sacrifice_(Thorgal)" number="29">Le Sacrifice</volume>
+    <image>Thorgal - Le Sacrifice.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-28</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Graza</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Kriss_de_Valnor_(bande_dessin%C3%A9e)" number="28">Kriss de Valnor</volume>
+    <image>Thorgal - Kriss de Valnor.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-28</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Graza</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Barbare" number="27">Le Barbare</volume>
+    <image>Thorgal - Le Barbare.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-27</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Graza</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Royaume_sous_le_sable" number="26">Le Royaume sous le sable</volume>
+    <image>Thorgal - Le Royaume sous le sable.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-27</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Graza</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Mal_bleu" number="25">Le Mal bleu</volume>
+    <image>Thorgal - Le Mal bleu.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-26</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Graza</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Arachn%C3%A9a" number="24">Arachnéa</volume>
+    <image>Thorgal - Arachnéa.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-26</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Graza</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Cage_(Thorgal)" number="23">La Cage</volume>
+    <image>Thorgal - La Cage.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-26</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Graza</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/G%C3%A9ants_(Thorgal)" number="22">Géants</volume>
+    <image>Thorgal - Géants.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-25</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Graza</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Couronne_d%27Ogota%C3%AF" number="21">La Couronne d'Ogotaï</volume>
+    <image>Thorgal - La Couronne d'Ogotaï.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-25</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Graza</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Marque_des_bannis" number="20">La Marque des bannis</volume>
+    <image>Thorgal - La Marque des bannis.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-24</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Graza</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Forteresse_invisible" number="19">La Forteresse invisible</volume>
+    <image>Thorgal - La Forteresse invisible.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-24</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Les_Archers" number="9">Les Archers</volume>
+    <image>Thorgal - Les Archers.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-23</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/L%27Enfant_des_%C3%A9toiles" number="7">L'Enfant des étoiles</volume>
+    <image>Thorgal - L'Enfant des étoiles.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-23</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Au-del%C3%A0_des_ombres" number="5">Au-delà des ombres</volume>
+    <image>Thorgal - Au-delà des ombres.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-23</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/L%27%C3%8Ele_des_mers_gel%C3%A9es" number="2">L'Île des mers gelées</volume>
+    <image>Thorgal - L'Île des mers gelées.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-22</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/L%27%C3%89p%C3%A9e-soleil" number="18">L'Épée-Soleil</volume>
+    <image>Thorgal - L'Épée-Soleil.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-22</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Gardienne_des_cl%C3%A9s" number="17">La Gardienne des clés</volume>
+    <image>Thorgal - La Gardienne des clés.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-22</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Louve_(Thorgal)" number="16">Louve</volume>
+    <image>Thorgal - Louve.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-21</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Ma%C3%AEtre_des_montagnes" number="15">Le Maître des montagnes</volume>
+    <image>Thorgal - Le Maître des montagnes.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-20</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Aaricia" number="14">Aaricia</volume>
+    <image>Thorgal - Aaricia.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-20</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Entre_terre_et_lumi%C3%A8re" number="13">Entre terre et lumière</volume>
+    <image>Thorgal - Entre terre et lumière.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-20</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Cit%C3%A9_du_dieu_perdu" number="12">La Cité du dieu perdu</volume>
+    <image>Thorgal - La Cité du dieu perdu.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-20</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Les_Yeux_de_Tanatloc" number="11">Les Yeux de Tanatloc</volume>
+    <image>Thorgal - Les Yeux de Tanatloc.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-19</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Pays_Q%C3%A2" number="10">Le Pays Qâ</volume>
+    <image>Thorgal - Le Pays Qâ.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-19</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Alino%C3%AB" number="8">Alinoë</volume>
+    <image>Thorgal - Alinoë.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-15</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Chute_de_Brek_Zarith" number="6">La Chute de Brek Zarith</volume>
+    <image>Thorgal - La Chute de Brek Zarith.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-15</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Gal%C3%A8re_noire" number="4">La Galère noire</volume>
+    <image>Thorgal - La Galère noire.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-15</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/Les_Trois_Vieillards_du_pays_d%27Aran" number="3">Les Trois Vieillards du pays d'Aran</volume>
+    <image>Thorgal - Les Trois Vieillards du pays d'Aran.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-14</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Grzegorz Rosiński</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Magicienne_trahie" number="1">La Magicienne trahie</volume>
+    <image>Thorgal - La Magicienne trahie.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-11</date>
+    <writer>René Goscinny</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Grand_Vizir_Iznogoud" number="1">Le Grand Vizir Iznogoud</volume>
+    <image>Iznogoud - Le Grand Vizir Iznogoud.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-11</date>
+    <writer>René Goscinny</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Les_Complots_du_grand_vizir_Iznogoud" number="2">Les Complots du grand vizir Iznogoud</volume>
+    <image>Iznogoud - Les Complots du grand vizir Iznogoud.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-09</date>
+    <writer>René Goscinny</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Les_Vacances_du_calife" number="3">Les Vacances du calife</volume>
+    <image>Iznogoud - Les Vacances du calife.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-08</date>
+    <writer>René Goscinny</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Iznogoud_l%27inf%C3%A2me" number="4">Iznogoud l'infâme</volume>
+    <image>Iznogoud - Iznogoud l'infâme.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-06</date>
+    <writer>René Goscinny</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Des_astres_pour_Iznogoud" number="5">Des astres pour Iznogoud</volume>
+    <image>Iznogoud - Des astres pour Iznogoud.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-06</date>
+    <writer>René Goscinny</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Iznogoud_et_l%27Ordinateur_magique" number="6">Iznogoud et l'ordinateur magique</volume>
+    <image>Iznogoud - Iznogoud et l'ordinateur magique.jpg</image>
+  </comic>
+  <comic>
+    <date>2009-01-02</date>
+    <writer>Jean-David Morvan &amp; Yann</writer>
+    <artist>José Luis Munuera</artist>
+    <series url="https://fr.wikipedia.org/wiki/Spirou_et_Fantasio">Spirou et Fantasio</series>
+    <volume url="https://fr.wikipedia.org/wiki/Aux_sources_du_Z" number="50">Aux sources du Z</volume>
+    <image>Spirou et Fantasio - Aux sources du Z.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-12-17</date>
+    <writer>René Goscinny</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Jour_des_fous_(bande_dessin%C3%A9e)" number="8">Le Jour des fous</volume>
+    <image>Iznogoud - Le Jour des fous.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-12-16</date>
+    <writer>René Goscinny</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Tapis_magique" number="9">Le Tapis magique</volume>
+    <image>Iznogoud - Le Tapis magique.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-12-14</date>
+    <writer>René Goscinny</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Iznogoud_l%27acharn%C3%A9" number="10">Iznogoud l'acharné</volume>
+    <image>Iznogoud - Iznogoud l'acharné.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-12-10</date>
+    <writer>Jean-David Morvan</writer>
+    <artist>Philippe Buchet</artist>
+    <series url="https://fr.wikipedia.org/wiki/Sillage_(bande_dessin%C3%A9e)">Sillage</series>
+    <volume number="9">Infiltrations</volume>
+    <image>Sillage - Infiltrations.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-12-10</date>
+    <writer>René Goscinny</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_T%C3%AAte_de_turc_d%27Iznogoud" number="11">La Tête de turc d'Iznogoud</volume>
+    <image>Iznogoud - La Tête de turc d'Iznogoud.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-12-08</date>
+    <writer>Greg</writer>
+    <artist>Greg</artist>
+    <series url="https://fr.wikipedia.org/wiki/Achille_Talon">Achille Talon</series>
+    <volume>Les Vacances d'Achille Talon</volume>
+  </comic>
+  <comic>
+    <date>2008-12-08</date>
+    <writer>Jean-David Morvan</writer>
+    <artist>Philippe Buchet</artist>
+    <series url="https://fr.wikipedia.org/wiki/Sillage_(bande_dessin%C3%A9e)">Sillage</series>
+    <volume number="8">Nature humaine</volume>
+    <image>Sillage - Nature humaine.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-12-08</date>
+    <writer>Jean-David Morvan</writer>
+    <artist>Philippe Buchet</artist>
+    <series url="https://fr.wikipedia.org/wiki/Sillage_(bande_dessin%C3%A9e)">Sillage</series>
+    <volume number="7">Q.H.I.</volume>
+    <image>Sillage - Q.H.I.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-12-08</date>
+    <writer>Jean-David Morvan</writer>
+    <artist>Philippe Buchet</artist>
+    <series url="https://fr.wikipedia.org/wiki/Sillage_(bande_dessin%C3%A9e)">Sillage</series>
+    <volume number="6">Artifices</volume>
+    <image>Sillage - Artifices.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-12-08</date>
+    <writer>Jean-David Morvan</writer>
+    <artist>Philippe Buchet</artist>
+    <series url="https://fr.wikipedia.org/wiki/Sillage_(bande_dessin%C3%A9e)">Sillage</series>
+    <volume number="5">J.V.J.</volume>
+    <image>Sillage - J.V.J.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-12-07</date>
+    <writer>Jean-David Morvan</writer>
+    <artist>Philippe Buchet</artist>
+    <series url="https://fr.wikipedia.org/wiki/Sillage_(bande_dessin%C3%A9e)">Sillage</series>
+    <volume number="4">Le Signe des démons</volume>
+    <image>Sillage - Le Signe des démons.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-12-06</date>
+    <writer>Jean-David Morvan</writer>
+    <artist>Philippe Buchet</artist>
+    <series url="https://fr.wikipedia.org/wiki/Sillage_(bande_dessin%C3%A9e)">Sillage</series>
+    <volume number="3">Engrenages</volume>
+    <image>Sillage - Engrenages.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-12-05</date>
+    <writer>Jean-David Morvan</writer>
+    <artist>Philippe Buchet</artist>
+    <series url="https://fr.wikipedia.org/wiki/Sillage_(bande_dessin%C3%A9e)">Sillage</series>
+    <volume number="2">Collection privée</volume>
+    <image>Sillage - Collection privée.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-12-05</date>
+    <writer>Don Rosa</writer>
+    <artist>Don Rosa</artist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Tr%C3%A9sors_de_Picsou">Les Trésors de Picsou</series>
+    <volume number="7">Les Trésors de Picsou 7</volume>
+    <image>Les Trésors de Picsou 7.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-27</date>
+    <writer>Jean Tabary</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/L%27Enfance_d%27Iznogoud" number="15">L'Enfance d'Iznogoud</volume>
+    <image>Iznogoud - L'Enfance d'Iznogoud.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-26</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Mœbius</artist>
+    <series url="https://fr.wikipedia.org/wiki/L%27Incal">L'Incal</series>
+    <volume number="6">La Cinquième Essence, 2e partie : La Planète Difool</volume>
+    <image>L'Incal - La Cinquième Essence, 2e partie - La Planète Difool.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-25</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Mœbius</artist>
+    <series url="https://fr.wikipedia.org/wiki/L%27Incal">L'Incal</series>
+    <volume number="5">La Cinquième Essence, 1re partie : Galaxie qui songe</volume>
+    <image>L'Incal - La Cinquième Essence, 1re partie - Galaxie qui songe.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-??</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Mœbius</artist>
+    <series url="https://fr.wikipedia.org/wiki/L%27Incal">L'Incal</series>
+    <volume number="4">Ce qui est en haut</volume>
+    <image>L'Incal - Ce qui est en haut.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-??</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Mœbius</artist>
+    <series url="https://fr.wikipedia.org/wiki/L%27Incal">L'Incal</series>
+    <volume number="3">Ce qui est en bas</volume>
+    <image>L'Incal - Ce qui est en bas.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-??</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Mœbius</artist>
+    <series url="https://fr.wikipedia.org/wiki/L%27Incal">L'Incal</series>
+    <volume number="2">L'Incal lumière</volume>
+    <image>L'Incal - L'Incal lumière.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-21</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Mœbius</artist>
+    <series url="https://fr.wikipedia.org/wiki/L%27Incal">L'Incal</series>
+    <volume number="1">L'Incal noir</volume>
+    <image>L'Incal - L'Incal noir.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-12</date>
+    <writer>Jean Tabary</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Iznogoud_et_les_Femmes" number="16">Iznogoud et les femmes</volume>
+    <image>Iznogoud - Iznogoud et les femmes.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-12</date>
+    <writer>Alain Buhler</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Les_Cauchemars_d%27Iznogoud" number="17">Les Cauchemars d'Iznogoud (tome 4)</volume>
+    <image>Iznogoud - Les Cauchemars d'Iznogoud (tome 4).jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-11</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Fred Beltran</artist>
+    <series url="https://fr.wikipedia.org/wiki/Megalex">Megalex</series>
+    <volume number="3">Le Cœur de Kavatah</volume>
+    <image>Megalex - Le Cœur de Kavatah.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-10</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Fred Beltran</artist>
+    <series url="https://fr.wikipedia.org/wiki/Megalex">Megalex</series>
+    <volume number="2">L'Ange bossu</volume>
+    <image>Megalex - L'Ange bossu.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-09</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Fred Beltran</artist>
+    <series url="https://fr.wikipedia.org/wiki/Megalex">Megalex</series>
+    <volume number="1">L'Anomalie</volume>
+    <image>Megalex - L'Anomalie.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-09</date>
+    <writer>Gotlib</writer>
+    <artist>Gotlib</artist>
+    <volume>Inédits</volume>
+    <image>Gotlib - Inédits.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-08</date>
+    <writer>Jean Tabary</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Complice_d%27Iznogoud" number="18">Le Complice d'Iznogoud</volume>
+    <image>Iznogoud - Le Complice d'Iznogoud.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-06</date>
+    <writer>Jean Tabary</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume number="19">L'Anniversaire d'Iznogoud</volume>
+    <image>Iznogoud - L'Anniversaire d'Iznogoud.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-06</date>
+    <writer>Jean Tabary</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume number="21">Le Piège de la sirène</volume>
+    <image>Iznogoud - Le Piège de la sirène.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-03</date>
+    <writer>René Goscinny</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Les_Cauchemars_d%27Iznogoud" number="22">Les Cauchemars d'Iznogoud (tome 2)</volume>
+    <image>Iznogoud - Les Cauchemars d'Iznogoud (tome 2).jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-02</date>
+    <writer>René Goscinny &amp; Alain Buhler</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume url="https://fr.wikipedia.org/wiki/Les_Cauchemars_d%27Iznogoud" number="23">Les Cauchemars d'Iznogoud (tome 3)</volume>
+    <image>Iznogoud - Les Cauchemars d'Iznogoud (tome 3).jpg</image>
+  </comic>
+  <comic>
+    <date>2008-11-01</date>
+    <writer>Jean Tabary &amp; René Goscinny</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume number="24">Les Retours d'Iznogoud</volume>
+    <image>Iznogoud - Les Retours d'Iznogoud.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-10-28</date>
+    <writer>Jean Tabary</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume number="25">Qui a tué le calife ?</volume>
+    <image>Iznogoud - Qui a tué le calife.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-10-22</date>
+    <writer>Jean Tabary</writer>
+    <artist>Jean Tabary</artist>
+    <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
+    <volume number="26">Un monstre sympathique</volume>
+    <image>Iznogoud - Un monstre sympathique.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-10-19</date>
+    <writer>Benoît Peeters</writer>
+    <artist>François Schuiten</artist>
+    <colorist>François Schuiten</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Cit%C3%A9s_obscures">Les Cités obscures</series>
+    <volume url="https://fr.wikipedia.org/wiki/L%27Ombre_d%27un_homme_(bande_dessin%C3%A9e)" number="7">L'Ombre d'un homme</volume>
+    <image>Les Cités obscures - L'Ombre d'un homme.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-10-13</date>
+    <writer>Jean-Yves Ferri</writer>
+    <artist>Manu Larcenet</artist>
+    <colorist>Brigitte Findakly &amp; Dominique Thomas</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre">Le Retour à la Terre</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre#Le_D%C3%A9luge_(2006)" number="4">Le Déluge</volume>
+    <image>Le Retour à la Terre - Le Déluge.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-10-12</date>
+    <writer>Jean-Yves Ferri</writer>
+    <artist>Manu Larcenet</artist>
+    <colorist>Brigitte Findakly &amp; Dominique Thomas</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre">Le Retour à la Terre</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre#Le_Vaste_Monde_(2005)" number="3">Le Vaste Monde</volume>
+    <image>Le Retour à la Terre - Le Vaste Monde.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-10-11</date>
+    <writer>Benoît Peeters</writer>
+    <artist>François Schuiten</artist>
+    <colorist>François Schuiten</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Cit%C3%A9s_obscures">Les Cités obscures</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Tour_(bande_dessin%C3%A9e)" number="3">La Tour</volume>
+    <image>Les Cités obscures - La Tour.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-10-08</date>
+    <writer>Lewis Trondheim</writer>
+    <artist>Lewis Trondheim</artist>
+    <colorist>Brigitte Findakly</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot#Les_Formidables_Aventures_sans_Lapinot">Les Formidables Aventures sans Lapinot</series>
+    <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-sans-Lapinot-Les/Formidables-aventures-sans-Lapinot-Les-tome-1-Aventures-de-l-Univers-Les" number="1">Les Aventures de l'univers</volume>
+    <image>Les Aventures de l'univers.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-10-05</date>
+    <writer>De Groot</writer>
+    <artist>Turk</artist>
+    <series url="https://fr.wikipedia.org/wiki/L%C3%A9onard_(bande_dessin%C3%A9e)">Léonard</series>
+    <volume number="35">Le génie donne sa langue au chat</volume>
+    <image>Léonard - Le génie donne sa langue au chat.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-09-02</date>
+    <writer>Éric Corbeyran</writer>
+    <artist>Richard Guérineau</artist>
+    <series url="https://fr.wikipedia.org/wiki/Le_Chant_des_Stryges">Le Chant des Stryges</series>
+    <volume number="1">Ombres</volume>
+    <image>Le Chant des Stryges - Ombres.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-08-28</date>
+    <writer>Pascal Renard</writer>
+    <artist>Youri Jigounov</artist>
+    <series url="https://fr.wikipedia.org/wiki/Alpha_(bande_dessin%C3%A9e)">Alpha</series>
+    <volume number="1">L'Échange</volume>
+    <image>Alpha - L'Échange.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-08-25</date>
+    <writer>Frank Giroud</writer>
+    <artist>Michel Faure</artist>
+    <series url="https://fr.wikipedia.org/wiki/Le_D%C3%A9calogue_(bande_dessin%C3%A9e)">Le Décalogue</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Papyrus_de_Kom_Ombo" number="9">Le Papyrus de Kôm-Ombo</volume>
+    <image>Le Décalogue - Le Papyrus de Kôm-Ombo.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-08-16</date>
+    <writer>Frank Giroud</writer>
+    <artist>Lucien Rollin</artist>
+    <series url="https://fr.wikipedia.org/wiki/Le_D%C3%A9calogue_(bande_dessin%C3%A9e)">Le Décalogue</series>
+    <volume url="https://fr.wikipedia.org/wiki/Nahik" number="8">Nahik</volume>
+    <image>Le Décalogue - Nahik.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-08-12</date>
+    <writer>Christophe Arleston</writer>
+    <artist>Didier Tarquin</artist>
+    <series url="https://fr.wikipedia.org/wiki/Lanfeust_de_Troy">Lanfeust de Troy</series>
+    <volume number="8">La Bête fabuleuse</volume>
+    <image>Lanfeust de Troy - La Bête fabuleuse.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-??-??</date>
+    <writer>Christophe Arleston</writer>
+    <artist>Didier Tarquin</artist>
+    <series url="https://fr.wikipedia.org/wiki/Lanfeust_de_Troy">Lanfeust de Troy</series>
+    <volume number="7">Les Pétaures se cachent pour mourir</volume>
+    <image>Lanfeust de Troy - Les Pétaures se cachent pour mourir.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-??-??</date>
+    <writer>Christophe Arleston</writer>
+    <artist>Didier Tarquin</artist>
+    <series url="https://fr.wikipedia.org/wiki/Lanfeust_de_Troy">Lanfeust de Troy</series>
+    <volume number="6">Cixi impératrice</volume>
+    <image>Lanfeust de Troy - Cixi impératrice.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-08-01</date>
+    <writer>Aurélia Aurita</writer>
+    <artist>Aurélia Aurita</artist>
+    <series>Fraise et Chocolat</series>
+    <volume number="1">Fraise et Chocolat</volume>
+    <image>Fraise et Chocolat - 1.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-07-29</date>
+    <writer>Christophe Arleston</writer>
+    <artist>Didier Tarquin</artist>
+    <series url="https://fr.wikipedia.org/wiki/Lanfeust_de_Troy">Lanfeust de Troy</series>
+    <volume number="5">Le Frisson de l'haruspice</volume>
+    <image>Lanfeust de Troy - Le Frisson de l'haruspice.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-07-29</date>
+    <writer>Christophe Arleston</writer>
+    <artist>Didier Tarquin</artist>
+    <series url="https://fr.wikipedia.org/wiki/Lanfeust_de_Troy">Lanfeust de Troy</series>
+    <volume number="4">Le Paladin d'Eckmül</volume>
+    <image>Lanfeust de Troy - Le Paladin d'Eckmül.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-07-29</date>
+    <writer>Christophe Arleston</writer>
+    <artist>Didier Tarquin</artist>
+    <series url="https://fr.wikipedia.org/wiki/Lanfeust_de_Troy">Lanfeust de Troy</series>
+    <volume number="3">Castel Or-Azur</volume>
+    <image>Lanfeust de Troy - Castel Or-Azur.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-07-28</date>
+    <writer>Christophe Arleston</writer>
+    <artist>Didier Tarquin</artist>
+    <series url="https://fr.wikipedia.org/wiki/Lanfeust_de_Troy">Lanfeust de Troy</series>
+    <volume number="2">Thanos l'incongru</volume>
+    <image>Lanfeust de Troy - Thanos l'incongru.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-07-27</date>
+    <writer>Zep</writer>
+    <artist>Zep</artist>
+    <series url="https://fr.wikipedia.org/wiki/Titeuf">Titeuf</series>
+    <volume url="https://fr.wikipedia.org/wiki/Mes_meilleurs_copains_(bande_dessin%C3%A9e)" number="11">Mes meilleurs copains</volume>
+    <image>Titeuf - Mes meilleurs copains.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-07-27</date>
+    <writer>Lewis Trondheim</writer>
+    <artist>Manu Larcenet</artist>
+    <colorist>Brigitte Findakly</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Cosmonautes_du_futur">Les Cosmonautes du futur</series>
+    <volume url="https://fr.wikipedia.org/wiki/Les_Cosmonautes_du_futur_(album)" number="1">Les Cosmonautes du futur</volume>
+    <image>Les Cosmonautes du futur - Les Cosmonautes du futur.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-07-26</date>
+    <writer>Jean-Yves Ferri</writer>
+    <artist>Manu Larcenet</artist>
+    <colorist>Brigitte Findakly &amp; Dominique Thomas</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre">Le Retour à la Terre</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre#Le_D%C3%A9luge_(2006)" number="4">Le Déluge</volume>
+    <image>Le Retour à la Terre - Le Déluge.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-07-26</date>
+    <writer>Jean-Yves Ferri</writer>
+    <artist>Manu Larcenet</artist>
+    <colorist>Brigitte Findakly &amp; Dominique Thomas</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre">Le Retour à la Terre</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre#Le_Vaste_Monde_(2005)" number="3">Le Vaste Monde</volume>
+    <image>Le Retour à la Terre - Le Vaste Monde.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-07-24</date>
+    <writer>Lewis Trondheim</writer>
+    <artist>Lewis Trondheim</artist>
+    <colorist>Brigitte Findakly</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot">Les Formidables Aventures de Lapinot</series>
+    <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-de-Lapinot-Les/Formidables-aventures-de-Lapinot-Les-tome-1-Blacktown" number="1">Blacktown</volume>
+    <image>Lapinot - Blacktown.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-07-23</date>
+    <writer>Lewis Trondheim</writer>
+    <artist>Lewis Trondheim</artist>
+    <colorist>Brigitte Findakly</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot#Les_Formidables_Aventures_sans_Lapinot">Les Formidables Aventures sans Lapinot</series>
+    <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-sans-Lapinot-Les/Formidables-aventures-sans-Lapinot-Les-tome-3-Cyberculture-mon-amour" number="3">Cyberculture mon amour</volume>
+    <image>Cyberculture mon amour.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-07-22</date>
+    <writer>Don Rosa</writer>
+    <artist>Don Rosa</artist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Tr%C3%A9sors_de_Picsou">Les Trésors de Picsou</series>
+    <volume number="6">Les Trésors de Picsou 6</volume>
+    <image>Les Trésors de Picsou 6.jpg</image>
+  </comic>
+  <comic>
+    <date>2008-07-09</date>
+    <writer>Rodolphe &amp; Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <series url="https://fr.wikipedia.org/wiki/Kenya_(bande_dessin%C3%A9e)">Kenya</series>
+    <volume number="5">Illusions</volume>
+    <image>Kenya - Illusions.jpg</image>
+  </comic>
+  <comic>
+    <date>2007-06-04</date>
+    <writer>Hugues Fléchard</writer>
+    <artist>Stéphane Douay</artist>
+    <series>Matière Fantôme</series>
+    <volume number="1">Alpha</volume>
+  </comic>
+  <comic>
+    <date>2007-06-04</date>
+    <writer>Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <colorist>Luiz Eduardo de Oliveira</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_d.27Antar.C3.A8s">Antarès</series>
+    <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Antares/Antares-tome-1-Episode-1" number="1">Épisode 1</volume>
+    <image>Antarès - Épisode 1.jpg</image>
+  </comic>
+  <comic>
+    <date>2007-05-23</date>
+    <writer>Lewis Trondheim</writer>
+    <artist>Lewis Trondheim</artist>
+    <colorist>Brigitte Findakly</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot">Les Formidables Aventures de Lapinot</series>
+    <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-de-Lapinot-Les/Formidables-aventures-de-Lapinot-Les-tome-1-Blacktown" number="1">Blacktown</volume>
+    <image>Lapinot - Blacktown.jpg</image>
+  </comic>
+  <comic>
+    <date>2006-03-26</date>
+    <writer>Rodolphe &amp; Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <series url="https://fr.wikipedia.org/wiki/Kenya_(bande_dessin%C3%A9e)">Kenya</series>
+    <volume number="4">Interventions</volume>
+    <image>Kenya - Interventions.jpg</image>
+  </comic>
+  <comic>
+    <date>2006-02-01</date>
+    <writer>Georges Abolin</writer>
+    <artist>Olivier Pont</artist>
+    <series url="https://fr.wikipedia.org/wiki/O%C3%B9_le_regard_ne_porte_pas...">Où le regard ne porte pas...</series>
+    <volume number="2">Où le regard ne porte pas...</volume>
+    <image>Où le regard ne porte pas... - 2.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-12-25</date>
+    <writer>Georges Abolin</writer>
+    <artist>Olivier Pont</artist>
+    <series url="https://fr.wikipedia.org/wiki/O%C3%B9_le_regard_ne_porte_pas...">Où le regard ne porte pas...</series>
+    <volume number="1">Où le regard ne porte pas...</volume>
+    <image>Où le regard ne porte pas... - 1.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-10-25</date>
+    <writer>Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <colorist>Luiz Eduardo de Oliveira</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_de_B.C3.A9telgeuse">Bételgeuse</series>
+    <volume url="https://fr.wikipedia.org/wiki/L'Autre_(B%C3%A9telgeuse)" number="5">L'autre</volume>
+    <image>Bételgeuse - L'autre.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-06-20</date>
+    <writer>F'murr</writer>
+    <artist>F'murr</artist>
+    <colorist>F'murr</colorist>
+    <volume url="https://www.bdtheque.com/series/8827/les-aveugles">Les Aveugles</volume>
+    <image>Les Aveugles.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-06-??</date>
+    <writer>Philippe Dupuy &amp; Charles Berberian</writer>
+    <artist>Philippe Dupuy &amp; Charles Berberian</artist>
+    <series url="https://fr.wikipedia.org/wiki/Monsieur_Jean">Monsieur Jean</series>
+    <volume number="1">L'Amour, la concierge</volume>
+    <image>Monsieur Jean - L'Amour, la concierge.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-06-06</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Zoran Janjetov</artist>
+    <colorist>Fred Beltran</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Technop%C3%A8res">Les Technopères</series>
+    <volume number="1">La Pré-école Techno</volume>
+    <image>Les Technopères - La Pré-école Techno.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-06-05</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Zoran Janjetov</artist>
+    <series url="https://fr.wikipedia.org/wiki/Avant_l%27Incal">Avant l'Incal</series>
+    <volume number="1">Adieu, le père</volume>
+    <image>Avant l'Incal - Adieu, le père.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-06-02</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Grand_Pouvoir_du_Chninkel">Le Grand Pouvoir du Chninkel</volume>
+    <image>Le Grand Pouvoir du Chninkel.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-05-24</date>
+    <writer>Hao</writer>
+    <artist>Pierre Seron</artist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Petits_Hommes">Les Petits Hommes</series>
+    <volume number="4">Le Lac de l'auto</volume>
+    <image>Les Petits Hommes - Le Lac de l'auto.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-05-16</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Mœbius</artist>
+    <series url="https://fr.wikipedia.org/wiki/L%27Incal">L'Incal</series>
+    <volume number="5">La Cinquième Essence, 1re partie : Galaxie qui songe</volume>
+    <image>L'Incal - La Cinquième Essence, 1re partie - Galaxie qui songe.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-??-??</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Mœbius</artist>
+    <series url="https://fr.wikipedia.org/wiki/L%27Incal">L'Incal</series>
+    <volume number="4">Ce qui est en haut</volume>
+    <image>L'Incal - Ce qui est en haut.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-??-??</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Mœbius</artist>
+    <series url="https://fr.wikipedia.org/wiki/L%27Incal">L'Incal</series>
+    <volume number="3">Ce qui est en bas</volume>
+    <image>L'Incal - Ce qui est en bas.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-??-??</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Mœbius</artist>
+    <series url="https://fr.wikipedia.org/wiki/L%27Incal">L'Incal</series>
+    <volume number="2">L'Incal lumière</volume>
+    <image>L'Incal - L'Incal lumière.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-??-??</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Mœbius</artist>
+    <series url="https://fr.wikipedia.org/wiki/L%27Incal">L'Incal</series>
+    <volume number="1">L'Incal noir</volume>
+    <image>L'Incal - L'Incal noir.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-03-21</date>
+    <writer>Jean-Yves Ferri</writer>
+    <artist>Manu Larcenet</artist>
+    <colorist>Brigitte Findakly &amp; Dominique Thomas</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre">Le Retour à la Terre</series>
+    <volume url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre#Les_Projets_(2003)" number="2">Les Projets</volume>
+    <image>Le Retour à la Terre - Les Projets.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-??-??</date>
+    <writer>Rodolphe &amp; Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <series url="https://fr.wikipedia.org/wiki/Kenya_(bande_dessin%C3%A9e)">Kenya</series>
+    <volume number="2">Rencontres</volume>
+    <image>Kenya - Rencontres.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-??-??</date>
+    <writer>Rodolphe &amp; Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <series url="https://fr.wikipedia.org/wiki/Kenya_(bande_dessin%C3%A9e)">Kenya</series>
+    <volume number="1">Apparitions</volume>
+    <image>Kenya - Apparitions.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-03-02</date>
+    <writer>Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <colorist>Luiz Eduardo de Oliveira</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_de_B.C3.A9telgeuse">Bételgeuse</series>
+    <volume number="4">Les cavernes</volume>
+    <image>Bételgeuse - Les cavernes.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-??-??</date>
+    <writer>Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <colorist>Luiz Eduardo de Oliveira</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_de_B.C3.A9telgeuse">Bételgeuse</series>
+    <volume url="https://fr.wikipedia.org/wiki/L'Exp%C3%A9dition_(B%C3%A9telgeuse)" number="3">L'expédition</volume>
+    <image>Bételgeuse - L'expédition.png</image>
+  </comic>
+  <comic>
+    <date>2005-??-??</date>
+    <writer>Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <colorist>Luiz Eduardo de Oliveira</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_de_B.C3.A9telgeuse">Bételgeuse</series>
+    <volume url="https://fr.wikipedia.org/wiki/Les_Survivants_(B%C3%A9telgeuse)" number="2">Les survivants</volume>
+    <image>Bételgeuse - Les survivants.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-??-??</date>
+    <writer>Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <colorist>Luiz Eduardo de Oliveira</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_de_B.C3.A9telgeuse">Bételgeuse</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Plan%C3%A8te_(B%C3%A9telgeuse)" number="1">La planète</volume>
+    <image>Bételgeuse - La planète.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-02-21</date>
+    <writer>Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <colorist>Luiz Eduardo de Oliveira</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_d.27Ald.C3.A9baran">Aldébaran</series>
+    <volume number="5">La créature</volume>
+    <image>Aldébaran - La créature.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-02-??</date>
+    <writer>Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <colorist>Luiz Eduardo de Oliveira</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_d.27Ald.C3.A9baran">Aldébaran</series>
+    <volume number="4">Le groupe</volume>
+    <image>Aldébaran - Le groupe.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-02-20</date>
+    <writer>Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <colorist>Luiz Eduardo de Oliveira</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_d.27Ald.C3.A9baran">Aldébaran</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Photo_(Ald%C3%A9baran)" number="3">La photo</volume>
+    <image>Aldébaran - La photo.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-02-20</date>
+    <writer>Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <colorist>Luiz Eduardo de Oliveira</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_d.27Ald.C3.A9baran">Aldébaran</series>
+    <volume number="2">La blonde</volume>
+    <image>Aldébaran - La blonde.jpg</image>
+  </comic>
+  <comic>
+    <date>2005-02-17</date>
+    <writer>Luiz Eduardo de Oliveira</writer>
+    <artist>Luiz Eduardo de Oliveira</artist>
+    <colorist>Luiz Eduardo de Oliveira</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_d.27Ald.C3.A9baran">Aldébaran</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Catastrophe_(Ald%C3%A9baran)" number="1">La catastrophe</volume>
+    <image>Aldébaran - La catastrophe.jpg</image>
+  </comic>
+  <comic>
+    <date>2004-09-28</date>
+    <writer>Alejandro Jodorowsky</writer>
+    <artist>Georges Bess</artist>
+    <series url="https://fr.wikipedia.org/wiki/Juan_Solo">Juan Solo</series>
+    <volume>Juan Solo (intégrale)</volume>
+    <image>Juan Solo.jpg</image>
+  </comic>
+  <comic>
     <date>2004-06-05</date>
     <writer>Jean Van Hamme</writer>
     <artist>Grzegorz Rosiński</artist>
@@ -1806,6 +2989,33 @@
     <series url="https://fr.wikipedia.org/wiki/Les_Cit%C3%A9s_obscures">Les Cités obscures</series>
     <volume url="https://fr.wikipedia.org/wiki/Br%C3%BCsel" number="5">Brüsel</volume>
     <image>Les Cités obscures - Brüsel.jpg</image>
+  </comic>
+  <comic>
+    <date>2003-07-??</date>
+    <writer>Benoît Peeters</writer>
+    <artist>François Schuiten</artist>
+    <colorist>François Schuiten</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Cit%C3%A9s_obscures">Les Cités obscures</series>
+    <volume>L'Écho des Cités</volume>
+    <image>Les Cités obscures - L'Écho des Cités.jpg</image>
+  </comic>
+  <comic>
+    <date>2003-07-??</date>
+    <writer>Benoît Peeters</writer>
+    <artist>François Schuiten</artist>
+    <colorist>François Schuiten</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Les_Cit%C3%A9s_obscures">Les Cités obscures</series>
+    <volume url="https://fr.wikipedia.org/wiki/La_Route_d%27Armilia" number="4">La Route d'Armilia</volume>
+    <image>Les Cités obscures - La Route d'Armilia.jpg</image>
+  </comic>
+  <comic>
+    <date>2003-07-20</date>
+    <writer>Jean Van Hamme</writer>
+    <artist>Grzegorz Rosiński</artist>
+    <colorist>Graza</colorist>
+    <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
+    <volume url="https://fr.wikipedia.org/wiki/G%C3%A9ants_(Thorgal)" number="22">Géants</volume>
+    <image>Thorgal - Géants.jpg</image>
   </comic>
   <comic>
     <date>2003-06-25</date>
