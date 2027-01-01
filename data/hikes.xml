@@ -33,6 +33,10 @@
     <comments lang="en">Nice hike with our 8-year-old son in an area I barely know.</comments>
   </hike>
   <hike>
+    <date>2026-06-06</date>
+    <place>La Thomassette (Le Chenit) / Roche Champion, Vallée de Joux, Switzerland</place>
+  </hike>
+  <hike>
     <date>2025-10-18</date>
     <place>Louvie / Le Dâ / Le Crêt / Le Vasevay / Mauvoisin, Switzerland</place>
     <!-- <pictures url="/"/> -->
@@ -46,6 +50,14 @@
     <comments lang="en">A small hike after e-biking from Montagnier to Pindin (in the area above Cabane Brunet).</comments>
   </hike>
   <hike>
+    <date>2025-05-29</date>
+    <place>Fionnay / Louvie (halfway), Switzerland</place>
+  </hike>
+  <hike>
+    <date>2024-11-03</date>
+    <place>Col du Mollendruz, Switzerland</place>
+  </hike>
+  <hike>
     <date>2024-10-21</date>
     <place>Lac de Mauvoisin / Glacier d'Otemma / Lac de Crête Sèche, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720321753627"/>
@@ -54,7 +66,7 @@
   </hike>
   <hike>
     <date>2024-07-20</date>
-    <place>Bisse du Trient Switzerland</place>
+    <place>Bisse du Trient, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720319290930/"/>
     <image url="https://www.flickr.com/photos/bruchez/53899274773/in/album-72177720319290930/">2024-07-20 Bisse du Trient Switzerland.jpg</image>
     <comments lang="en">A small and easy hike done with my 6-year old son. The Buvette du Glacier du Trient at the end of the bisse is a nice reward.</comments>
@@ -267,6 +279,10 @@
     <image url="https://www.flickr.com/photos/bruchez/14776022327/in/album-72157646191712249/">2014-08-17 Le Catogne, Switzerland.jpg</image>
   </hike>
   <hike>
+    <date>2014-01-25</date>
+    <place>Couvert de Prarion, Vernamiège, Switzerland</place>
+  </hike>
+  <hike>
     <date>2013-10-26</date>
     <place>Col des Avouillons, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157637028732275/"/>
@@ -291,6 +307,10 @@
     <image url="https://www.flickr.com/photos/bruchez/10090315694/in/album-72157636194244833/">2013-08-10 Cabane FXB Panossière, Switzerland.jpg</image>
   </hike>
   <hike>
+    <date>2013-02-17</date>
+    <place>Col des Planches / La Crevasse, Switzerland</place>
+  </hike>
+  <hike>
     <date>2012-10-13</date>
     <place>Grand-Tsai / Col de Mille, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157631877647311/"/>
@@ -313,6 +333,10 @@
     <place>Sovereu / Col du Sarshlau / Ecuries du Crêt, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157636242618063"/>
     <image url="https://www.flickr.com/photos/bruchez/10114160206/in/album-72157636242618063/">2011-10-02 Sovereu - Col du Sarshlau - Ecuries du Crêt, Switzerland.jpg</image>
+  </hike>
+  <hike>
+    <date>2011-06-25</date>
+    <place>Sovereu / Le Dâ / Col du Bec d'Aigle / Louvie, Switzerland</place>
   </hike>
   <hike>
     <date>2010-10-03</date>
@@ -453,7 +477,7 @@
   </hike>
   <hike>
     <date>2006-10-22</date>
-    <place>Louvie / Sovereu</place>
+    <place>Louvie / Sovereu, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157594342543116/"/>
     <image url="https://www.flickr.com/photos/bruchez/277626733/in/album-72157594342543116/">2006-10-22 Louvie - Sovereu.jpg</image>
   </hike>
@@ -532,6 +556,10 @@
     <place>Les Jeurs, Switzerland</place>
   </hike>
   <hike>
+    <date>2004-05-29</date>
+    <place>Croix de Cœur / Pierre Avoi, Switzerland</place>
+  </hike>
+  <hike>
     <date>2003-09-22</date>
     <place>Pierre Avoi, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72057594073525360/"/>
@@ -555,7 +583,7 @@
   </hike>
   <hike>
     <date>2003-08-09</date>
-    <place>Chanrion, Switzerland</place>
+    <place>Chanrion / Col de Fenêtre / Mont Avril, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72057594073531851/"/>
     <image url="https://www.flickr.com/photos/bruchez/103356967/in/album-72057594073531851/">2003-08-09 Chanrion, Switzerland.jpg</image>
     <comments lang="en">Two-day hike.</comments>
@@ -639,6 +667,10 @@
   <hike>
     <date>2002-08-18</date>
     <place>Emosson, Switzerland</place>
+  </hike>
+  <hike>
+    <date>2002-06-01</date>
+    <place>Six Blanc, Switzerland</place>
   </hike>
   <hike>
     <date>2001-11-04</date>
@@ -734,9 +766,45 @@
     <place>Combe de l'A, Switzerland</place>
   </hike>
   <hike>
+    <date>1998-09-22</date>
+    <place>Sovereu, Switzerland</place>
+  </hike>
+  <hike>
     <date>1998-08-08</date>
     <place>Mont Rogneux, Switzerland</place>
     <pictures url="https://www.flickr.com/photos/bruchez/sets/72157594303016728/"/>
     <image url="https://www.flickr.com/photos/bruchez/254684995/in/album-72157594303016728/">1998-08-08 Mont Rogneux, Switzerland.jpg</image>
+  </hike>
+  <hike>
+    <date>1998-08-02</date>
+    <place>Cabane Brunet, Switzerland</place>
+  </hike>
+  <hike>
+    <date>1998-07-12</date>
+    <place>Six Blanc / Tête de la Payanne / Col de Mille, Switzerland</place>
+  </hike>
+  <hike>
+    <date>1998-07-10</date>
+    <place>Cabane FXB Panossière, Switzerland</place>
+  </hike>
+  <hike>
+    <date>1998-07-06</date>
+    <place>Louvie, Switzerland</place>
+  </hike>
+  <hike>
+    <date>1996-06-30</date>
+    <place>Sovereu, Switzerland</place>
+  </hike>
+  <hike>
+    <date>1996-06-23</date>
+    <place>Fionnay / Louvie, Switzerland</place>
+  </hike>
+  <hike>
+    <date>1996-06-16</date>
+    <place>Cabane Brunet, Switzerland</place>
+  </hike>
+  <hike>
+    <date>1996-06-09</date>
+    <place>Fionnay / Panossière, Switzerland</place>
   </hike>
 </hikes>
