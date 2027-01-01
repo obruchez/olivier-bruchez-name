@@ -11262,7 +11262,7 @@
     <image>Il y a longtemps que je t'aime.jpg</image>
   </movie>
   <movie>
-    <date>2008-04-05</date>
+    <date>2008-04-03</date>
     <theater>Galeries, Lausanne</theater>
     <director>Rodrigo Plá</director>
     <title>La Zona</title>
@@ -11652,6 +11652,17 @@
     <genre>Drama</genre>
     <genre>Romance</genre>
     <image>Cassandra's Dream.jpg</image>
+  </movie>
+  <movie>
+    <date>2007-10-12</date>
+    <theater>City Club, Pully</theater>
+    <director>Chris Kraus</director>
+    <title>Vier Minuten</title>
+    <title language="en">Four Minutes</title>
+    <url>https://www.imdb.com/title/tt0461694/</url>
+    <genre>Drama</genre>
+    <genre>Music</genre>
+    <image>Vier Minuten.jpg</image>
   </movie>
   <movie>
     <date>2007-10-05</date>
@@ -12363,6 +12374,16 @@
     <image>Majo no takkyûbin.jpg</image>
   </movie>
   <movie>
+    <date>2006-06-10</date>
+    <theater home="true"/>
+    <director>Laetitia Colombani</director>
+    <title>À la folie... pas du tout</title>
+    <url>https://www.imdb.com/title/tt0291579/</url>
+    <genre>Romance</genre>
+    <genre>Thriller</genre>
+    <image>À la folie... pas du tout.jpg</image>
+  </movie>
+  <movie>
     <date>2006-06-03</date>
     <theater>Galeries, Lausanne</theater>
     <director>Jean-Marc Vallée</director>
@@ -13065,6 +13086,18 @@
     <image>Kiss Kiss Bang Bang.jpg</image>
   </movie>
   <movie>
+    <date>2005-09-11</date>
+    <theater home="true"/>
+    <director>Robert Stevenson</director>
+    <title>The Love Bug</title>
+    <title language="fr">Un amour de Coccinelle</title>
+    <url>https://www.imdb.com/title/tt0064603/</url>
+    <genre>Comedy</genre>
+    <genre>Family</genre>
+    <genre>Sport</genre>
+    <image>The Love Bug.jpg</image>
+  </movie>
+  <movie>
     <date>2005-08-23</date>
     <theater>Cine Qua Non, Lausanne</theater>
     <director>Garth Jennings</director>
@@ -13663,6 +13696,18 @@
     <genre>Romance</genre>
     <genre>Sci-Fi</genre>
     <image>2046.jpg</image>
+  </movie>
+  <movie>
+    <date>2004-11-21</date>
+    <theater home="true"/>
+    <director>Matthew Robbins</director>
+    <title>*batteries not included</title>
+    <title language="fr">Miracle sur la 8ème rue</title>
+    <url>https://www.imdb.com/title/tt0092494/</url>
+    <genre>Comedy</genre>
+    <genre>Family</genre>
+    <genre>Fantasy</genre>
+    <image>batteries not included.jpg</image>
   </movie>
   <movie>
     <date>2004-11-18</date>
@@ -15027,6 +15072,17 @@
     <image>40 Days and 40 Nights.jpg</image>
   </movie>
   <movie>
+    <date>2002-08-11</date>
+    <theater home="true"/>
+    <director>Joel Schumacher</director>
+    <title>8MM</title>
+    <url>https://www.imdb.com/title/tt0134273/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Mystery</genre>
+    <image>8MM.jpg</image>
+  </movie>
+  <movie>
     <date>2002-08-10</date>
     <theater home="true"/>
     <director>Vincenzo Natali</director>
@@ -15450,6 +15506,17 @@
     <image>Dance of the Vampires.jpg</image>
   </movie>
   <movie>
+    <date>2001-09-06</date>
+    <theater>New York-Paris flight</theater>
+    <director>Steve Carr</director>
+    <title>Dr. Dolittle 2</title>
+    <url>https://www.imdb.com/title/tt0240462/</url>
+    <genre>Comedy</genre>
+    <genre>Family</genre>
+    <genre>Fantasy</genre>
+    <image>Dr. Dolittle 2.jpg</image>
+  </movie>
+  <movie>
     <date>2001-08-16</date>
     <theater>Paris-Miami flight</theater>
     <director>Andrew Adamson &amp; Vicky Jenson</director>
@@ -15495,6 +15562,19 @@
     <genre>Animation</genre>
     <genre>Comedy</genre>
     <image>Shrek.jpg</image>
+  </movie>
+  <movie>
+    <date>2001-06-27</date>
+    <theater home="true"/>
+    <director>Phil Alden Robinson</director>
+    <title>Sneakers</title>
+    <title language="fr">Les experts</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0105435/</url>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <image>Sneakers.jpg</image>
   </movie>
   <movie>
     <date>2001-06-27</date>
@@ -16029,6 +16109,18 @@
     <image>The Whole Nine Yards.jpg</image>
   </movie>
   <movie>
+    <date>2000-05-01</date>
+    <theater home="true"/>
+    <director>Milos Forman</director>
+    <title>The People vs. Larry Flynt</title>
+    <title language="fr">Larry Flynt</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0117318/</url>
+    <genre>Biography</genre>
+    <genre>Drama</genre>
+    <image>The People vs. Larry Flynt.jpg</image>
+  </movie>
+  <movie>
     <date>2000-04-30</date>
     <theater home="true"/>
     <director>David Fincher</director>
@@ -16149,16 +16241,6 @@
   </movie>
   <movie>
     <date>2000-01-19</date>
-    <director>Trey Parker</director>
-    <title>South Park: Bigger, Longer &amp; Uncut</title>
-    <url>https://www.imdb.com/title/tt0158983/</url>
-    <genre>Animation</genre>
-    <genre>Comedy</genre>
-    <genre>Fantasy</genre>
-    <image>South Park - Bigger, Longer &amp; Uncut.jpg</image>
-  </movie>
-  <movie>
-    <date>2000-01-17</date>
     <director>M. Night Shyamalan</director>
     <title>The Sixth Sense</title>
     <title language="fr">Le sixième sens</title>
@@ -16168,6 +16250,16 @@
     <genre>Mystery</genre>
     <genre>Thriller</genre>
     <image>The Sixth Sense.jpg</image>
+  </movie>
+  <movie>
+    <date>2000-01-19</date>
+    <director>Trey Parker</director>
+    <title>South Park: Bigger, Longer &amp; Uncut</title>
+    <url>https://www.imdb.com/title/tt0158983/</url>
+    <genre>Animation</genre>
+    <genre>Comedy</genre>
+    <genre>Fantasy</genre>
+    <image>South Park - Bigger, Longer &amp; Uncut.jpg</image>
   </movie>
   <movie>
     <date>1999-12-21</date>
@@ -16192,6 +16284,19 @@
     <genre>Drama</genre>
     <genre>Fantasy</genre>
     <image>Being John Malkovich.jpg</image>
+  </movie>
+  <movie>
+    <date>1999-12-04</date>
+    <theater home="true"/>
+    <director>Nicholas Meyer</director>
+    <title>Time After Time</title>
+    <title language="fr">C'était demain</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0080025/</url>
+    <genre>Adventure</genre>
+    <genre>Drama</genre>
+    <genre>Sci-Fi</genre>
+    <image>Time After Time.jpg</image>
   </movie>
   <movie>
     <date>1999-12-01</date>
@@ -16260,6 +16365,18 @@
     <genre>Comedy</genre>
     <genre>Drama</genre>
     <image>Les convoyeurs attendent.jpg</image>
+  </movie>
+  <movie>
+    <date>1999-10-25</date>
+    <theater home="true"/>
+    <director>Ron Howard</director>
+    <title>Apollo 13</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0112384/</url>
+    <genre>Adventure</genre>
+    <genre>Drama</genre>
+    <genre>History</genre>
+    <image>Apollo 13.jpg</image>
   </movie>
   <movie>
     <date>1999-10-18</date>
@@ -16472,6 +16589,19 @@
     <image>Practical Magic.jpg</image>
   </movie>
   <movie>
+    <date>1999-03-14</date>
+    <theater home="true"/>
+    <director>Richard Franklin</director>
+    <title>Psycho II</title>
+    <title language="fr">Psychose II</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0086154/</url>
+    <genre>Crime</genre>
+    <genre>Horror</genre>
+    <genre>Mystery</genre>
+    <image>Psycho II.jpg</image>
+  </movie>
+  <movie>
     <date>1999-03-11</date>
     <director>Joel Schumacher</director>
     <title>8MM</title>
@@ -16674,7 +16804,7 @@
   </movie>
   <movie>
     <date>1998-10-03</date>
-    <theater home="true"/>
+    <theater>Casino, Martigny</theater>
     <director>Steven Spielberg</director>
     <title>Saving Private Ryan</title>
     <title language="fr">Il faut sauver le soldat Ryan</title>
@@ -16766,6 +16896,18 @@
     <image>U.S. Marshals.jpg</image>
   </movie>
   <movie>
+    <date>1998-04-14</date>
+    <theater home="true"/>
+    <director>Steven Spielberg</director>
+    <title>Close Encounters of the Third Kind</title>
+    <title language="fr">Rencontres du troisième type</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0075860/</url>
+    <genre>Drama</genre>
+    <genre>Sci-Fi</genre>
+    <image>Close Encounters of the Third Kind.jpg</image>
+  </movie>
+  <movie>
     <date>1998-04-01</date>
     <director>Jim Gillespie</director>
     <title>I Know What You Did Last Summer</title>
@@ -16775,6 +16917,17 @@
     <genre>Horror</genre>
     <genre>Mystery</genre>
     <image>I Know What You Did Last Summer.jpg</image>
+  </movie>
+  <movie>
+    <date>1998-03-20</date>
+    <theater home="true"/>
+    <director>Douglas Trumbull</director>
+    <title>Brainstorm</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0085271/</url>
+    <genre>Sci-Fi</genre>
+    <genre>Thriller</genre>
+    <image>Brainstorm.jpg</image>
   </movie>
   <movie>
     <date>1998-03-17</date>
@@ -16800,6 +16953,53 @@
     <image>Cop Land.jpg</image>
   </movie>
   <movie>
+    <date>1998-03-02</date>
+    <theater home="true"/>
+    <director>George Pal</director>
+    <title>The Time Machine</title>
+    <title language="fr">La machine à explorer le temps</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0054387/</url>
+    <genre>Adventure</genre>
+    <genre>Romance</genre>
+    <genre>Sci-Fi</genre>
+    <image>The Time Machine (1960).jpg</image>
+  </movie>
+  <movie>
+    <date>1998-03-02</date>
+    <theater home="true"/>
+    <director>George P. Cosmatos</director>
+    <title>Leviathan</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0097737/</url>
+    <genre>Adventure</genre>
+    <genre>Horror</genre>
+    <genre>Mystery</genre>
+    <image>Leviathan.jpg</image>
+  </movie>
+  <movie>
+    <date>1998-03-01</date>
+    <theater home="true"/>
+    <director>Spike Lee</director>
+    <title>Girl 6</title>
+    <url>https://www.imdb.com/title/tt0116414/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <image>Girl 6.jpg</image>
+  </movie>
+  <movie>
+    <date>1998-02-23</date>
+    <theater home="true"/>
+    <director>Jan de Bont</director>
+    <title>Speed</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0111257/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Thriller</genre>
+    <image>Speed.jpg</image>
+  </movie>
+  <movie>
     <date>1998-01-29</date>
     <director>Taylor Hackford</director>
     <title>The Devil's Advocate</title>
@@ -16812,6 +17012,29 @@
     <image>The Devil's Advocate.jpg</image>
   </movie>
   <movie>
+    <date>1998-01-28</date>
+    <theater home="true"/>
+    <director>Bruce Joel Rubin</director>
+    <title>My Life</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0107630/</url>
+    <genre>Drama</genre>
+    <image>My Life.jpg</image>
+  </movie>
+  <movie>
+    <date>1998-01-26</date>
+    <theater home="true"/>
+    <director>David Cronenberg</director>
+    <title>The Dead Zone</title>
+    <title language="fr">Dead Zone</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0085407/</url>
+    <genre>Drama</genre>
+    <genre>Fantasy</genre>
+    <genre>Thriller</genre>
+    <image>The Dead Zone.jpg</image>
+  </movie>
+  <movie>
     <date>1998-01-13</date>
     <director>James Cameron</director>
     <title>Titanic</title>
@@ -16820,6 +17043,30 @@
     <genre>Drama</genre>
     <genre>Romance</genre>
     <image>Titanic.jpg</image>
+  </movie>
+  <movie>
+    <date>1998-01-05</date>
+    <theater home="true"/>
+    <director>Robert Zemeckis</director>
+    <title>Forrest Gump</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0109830/</url>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
+    <image>Forrest Gump.jpg</image>
+  </movie>
+  <movie>
+    <date>1998-01-03</date>
+    <theater home="true"/>
+    <director>William Shatner</director>
+    <title>Star Trek V: The Final Frontier</title>
+    <title language="fr">Star Trek V : L'ultime frontière</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0098382/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Fantasy</genre>
+    <image>Star Trek V - The Final Frontier.jpg</image>
   </movie>
   <movie>
     <date>1997-12-18</date>
@@ -16843,6 +17090,17 @@
     <genre>Biography</genre>
     <genre>Drama</genre>
     <image>Seven Years in Tibet.jpg</image>
+  </movie>
+  <movie>
+    <date>1997-11-29</date>
+    <theater home="true"/>
+    <director>Garry Marshall</director>
+    <title>Pretty Woman</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0100405/</url>
+    <genre>Comedy</genre>
+    <genre>Romance</genre>
+    <image>Pretty Woman.jpg</image>
   </movie>
   <movie>
     <date>1997-11-12</date>
@@ -16890,6 +17148,32 @@
     <image>Men in Black.jpg</image>
   </movie>
   <movie>
+    <date>1997-09-02</date>
+    <theater home="true"/>
+    <director>Richard Marquand</director>
+    <title>Star Wars: Episode VI - Return of the Jedi</title>
+    <title language="fr">Star Wars, épisode VI : Le retour du Jedi</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0086190/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Fantasy</genre>
+    <image>Star Wars - Episode VI - Return of the Jedi.jpg</image>
+  </movie>
+  <movie>
+    <date>1997-09-02</date>
+    <theater home="true"/>
+    <director>Irvin Kershner</director>
+    <title>Star Wars: Episode V - The Empire Strikes Back</title>
+    <title language="fr">Star Wars, épisode V : L'empire contre-attaque</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0080684/</url>
+    <genre>Adventure</genre>
+    <genre>Fantasy</genre>
+    <genre>Sci-Fi</genre>
+    <image>Star Wars, épisode V - L'empire contre-attaque.jpg</image>
+  </movie>
+  <movie>
     <date>1997-08-19</date>
     <director>Roland Emmerich</director>
     <title>Independence Day</title>
@@ -16902,6 +17186,17 @@
     <image>Independence Day.jpg</image>
   </movie>
   <movie>
+    <date>1997-08-05</date>
+    <theater>Flight to Los Angeles</theater>
+    <director>Phillip Noyce</director>
+    <title>The Saint</title>
+    <url>https://www.imdb.com/title/tt0120053/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Romance</genre>
+    <image>The Saint.jpg</image>
+  </movie>
+  <movie>
     <date>1997-07-26</date>
     <director>Jan de Bont</director>
     <title>Speed 2: Cruise Control</title>
@@ -16912,6 +17207,18 @@
     <genre>Adventure</genre>
     <genre>Crime</genre>
     <image>Speed 2 - Cruise Control.jpg</image>
+  </movie>
+  <movie>
+    <date>1997-05-30</date>
+    <theater home="true"/>
+    <director>Paul Verhoeven</director>
+    <title>Total Recall</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0100802/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Sci-Fi</genre>
+    <image>Total Recall.jpg</image>
   </movie>
   <movie>
     <date>1997-05-16</date>
@@ -16950,6 +17257,31 @@
     <image>La guerre des étoiles.jpg</image>
   </movie>
   <movie>
+    <date>1997-02-11</date>
+    <theater home="true"/>
+    <director>Fred M. Wilcox</director>
+    <title>Forbidden Planet</title>
+    <title language="fr">Planète interdite</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0049223/</url>
+    <genre>Adventure</genre>
+    <genre>Sci-Fi</genre>
+    <image>Forbidden Planet.jpg</image>
+  </movie>
+  <movie>
+    <date>1997-02-10</date>
+    <theater home="true"/>
+    <director>Clint Eastwood</director>
+    <title>A Perfect World</title>
+    <title language="fr">Un monde parfait</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0107808/</url>
+    <genre>Crime</genre>
+    <genre>Drama</genre>
+    <genre>Thriller</genre>
+    <image>A Perfect World.jpg</image>
+  </movie>
+  <movie>
     <date>1997-02-01</date>
     <theater home="true"/>
     <director>Victor Fleming, George Cukor, Mervyn LeRoy, Norman Taurog. Richard Thorpe &amp; King Vidor</director>
@@ -16977,34 +17309,103 @@
     <image>The Shining.jpg</image>
   </movie>
   <movie>
-    <date>1995-??-??</date>
-    <theater>St-Maurice</theater>
-    <director>Percy Adlon</director>
-    <title>Out of Rosenheim</title>
-    <title language="fr">Bagdad Café</title>
-    <url>https://www.imdb.com/title/tt0095801/</url>
-    <genre>Comedy</genre>
-    <genre>Drama</genre>
-    <comments lang="en">Probably seen in 1995.</comments>
-    <comments lang="fr" translation="auto" of="59346f8211c3">Probablement vu en 1995.</comments>
-    <image>Out of Rosenheim.jpg</image>
-  </movie>
-  <movie>
-    <date>1994-??-??</date>
-    <theater>St-Maurice</theater>
-    <director>Milos Forman</director>
-    <title>One Flew Over the Cuckoo's Nest</title>
-    <title language="fr">Vol au-dessus d'un nid de coucou</title>
+    <date>1996-09-20</date>
+    <theater home="true"/>
+    <director>George Pal</director>
+    <title>The Time Machine</title>
+    <title language="fr">La machine à explorer le temps</title>
     <version>fr</version>
-    <url>https://www.imdb.com/title/tt0073486/</url>
-    <genre>Drama</genre>
-    <comments lang="en">Probably seen in 1994, maybe in 1993 or 1995, in French and in German (?).</comments>
-    <comments lang="fr" translation="auto" of="0c56cfe4fe2a">Probablement vu en 1994, peut-être en 1993 ou 1995, en français et en allemand (?).</comments>
-    <image>One Flew Over the Cuckoo's Nest.jpg</image>
+    <url>https://www.imdb.com/title/tt0054387/</url>
+    <genre>Adventure</genre>
+    <genre>Romance</genre>
+    <genre>Sci-Fi</genre>
+    <image>The Time Machine (1960).jpg</image>
   </movie>
   <movie>
-    <date>1994-??-??</date>
-    <theater>St-Maurice</theater>
+    <date>1996-09-06</date>
+    <theater home="true"/>
+    <director>Nick Castle</director>
+    <title>Dennis the Menace</title>
+    <title language="fr">Denis la malice</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0106701/</url>
+    <genre>Comedy</genre>
+    <genre>Family</genre>
+    <image>Dennis the Menace.jpg</image>
+  </movie>
+  <movie>
+    <date>1996-08-16</date>
+    <theater home="true"/>
+    <director>Michael Apted</director>
+    <title>Thunderheart</title>
+    <title language="fr">Cœur de tonnerre</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0105585/</url>
+    <genre>Crime</genre>
+    <genre>Mystery</genre>
+    <genre>Thriller</genre>
+    <image>Thunderheart.jpg</image>
+  </movie>
+  <movie>
+    <date>1996-08-05</date>
+    <theater home="true"/>
+    <director>Andrew Bergman</director>
+    <title>The Freshman</title>
+    <title language="fr">Premiers pas dans la mafia</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0099615/</url>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
+    <image>The Freshman.jpg</image>
+  </movie>
+  <movie>
+    <date>1996-07-27</date>
+    <theater home="true"/>
+    <director>Henri Verneuil</director>
+    <title>Mayrig</title>
+    <url>https://www.imdb.com/title/tt0102421/</url>
+    <genre>Drama</genre>
+    <image>Mayrig.jpg</image>
+  </movie>
+  <movie>
+    <date>1996-07-22</date>
+    <theater home="true"/>
+    <director>Roman Polanski</director>
+    <title>Bitter Moon</title>
+    <title language="fr">Lunes de fiel</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0104779/</url>
+    <genre>Drama</genre>
+    <genre>Romance</genre>
+    <genre>Thriller</genre>
+    <image>Bitter Moon.jpg</image>
+  </movie>
+  <movie>
+    <date>1996-07-15</date>
+    <theater home="true"/>
+    <director>Jon Avnet</director>
+    <title>Fried Green Tomatoes</title>
+    <title language="fr">Beignets de tomates vertes</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0101921/</url>
+    <genre>Drama</genre>
+    <image>Fried Green Tomatoes.jpg</image>
+  </movie>
+  <movie>
+    <date>1996-06-15</date>
+    <theater home="true"/>
+    <director>Michael Anderson</director>
+    <title>Logan's Run</title>
+    <title language="fr">L'âge de cristal</title>
+    <url>https://www.imdb.com/title/tt0074812/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Sci-Fi</genre>
+    <image>Logan's Run.jpg</image>
+  </movie>
+  <movie>
+    <date>1996-05-08</date>
+    <theater>Hospice du Simplon</theater>
     <director>Steven Spielberg</director>
     <title>Schindler's List</title>
     <title language="fr">La liste de Schindler</title>
@@ -17013,9 +17414,410 @@
     <genre>Biography</genre>
     <genre>Drama</genre>
     <genre>History</genre>
-    <comments lang="en">Probably seen in 1994, maybe in 1993 or 1995 (?).</comments>
-    <comments lang="fr" translation="auto" of="07513f2587be">Probablement vu en 1994, peut-être en 1993 ou 1995 (?).</comments>
     <image>Schindler's List.jpg</image>
+  </movie>
+  <movie>
+    <date>1996-04-01</date>
+    <theater home="true"/>
+    <director>Jean-Marie Poiré</director>
+    <title>Les visiteurs</title>
+    <url>https://www.imdb.com/title/tt0108500/</url>
+    <genre>Comedy</genre>
+    <genre>Fantasy</genre>
+    <image>Les visiteurs.jpg</image>
+  </movie>
+  <movie>
+    <date>1996-01-06</date>
+    <theater home="true"/>
+    <director>Franklin J. Schaffner</director>
+    <title>Planet of the Apes</title>
+    <title language="fr">La planète des singes</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0063442/</url>
+    <genre>Adventure</genre>
+    <genre>Sci-Fi</genre>
+    <image>Planet of the Apes.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-12-30</date>
+    <theater>Casino, Martigny</theater>
+    <director>Martin Campbell</director>
+    <title>GoldenEye</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0113189/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Thriller</genre>
+    <image>GoldenEye.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-09-03</date>
+    <theater home="true"/>
+    <director>David Fincher</director>
+    <title>Alien³</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0103644/</url>
+    <genre>Action</genre>
+    <genre>Horror</genre>
+    <genre>Sci-Fi</genre>
+    <image>Alien³.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-08-05</date>
+    <theater home="true"/>
+    <director>Allan Moyle</director>
+    <title>Pump Up the Volume</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0100436/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Music</genre>
+    <image>Pump Up the Volume.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-07-24</date>
+    <theater home="true"/>
+    <director>Joel Schumacher</director>
+    <title>Flatliners</title>
+    <title language="fr">L'expérience interdite</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0099582/</url>
+    <genre>Drama</genre>
+    <genre>Horror</genre>
+    <genre>Sci-Fi</genre>
+    <image>Flatliners.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-07-14</date>
+    <theater home="true"/>
+    <director>Alfred Hitchcock</director>
+    <title>The Birds</title>
+    <title language="fr">Les oiseaux</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0056869/</url>
+    <genre>Drama</genre>
+    <genre>Horror</genre>
+    <genre>Mystery</genre>
+    <image>The Birds.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-07-10</date>
+    <theater home="true"/>
+    <director>Robert Zemeckis</director>
+    <title>Back to the Future Part III</title>
+    <title language="fr">Retour vers le futur 3</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0099088/</url>
+    <genre>Adventure</genre>
+    <genre>Comedy</genre>
+    <genre>Sci-Fi</genre>
+    <image>Back to the Future Part III.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-07-01</date>
+    <theater home="true"/>
+    <director>Ken Wiederhorn</director>
+    <title>Return of the Living Dead: Part II</title>
+    <title language="fr">Le retour des morts vivants II</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0095990/</url>
+    <genre>Comedy</genre>
+    <genre>Horror</genre>
+    <genre>Sci-Fi</genre>
+    <image>Return of the Living Dead - Part II.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-06-26</date>
+    <theater home="true"/>
+    <director>Robert Zemeckis</director>
+    <title>Back to the Future Part II</title>
+    <title language="fr">Retour vers le futur 2</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0096874/</url>
+    <genre>Adventure</genre>
+    <genre>Comedy</genre>
+    <genre>Sci-Fi</genre>
+    <image>Back to the Future Part II.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-05-20</date>
+    <theater home="true"/>
+    <director>Renny Harlin</director>
+    <title>Die Hard 2</title>
+    <title language="fr">58 minutes pour vivre</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0099423/</url>
+    <genre>Action</genre>
+    <genre>Thriller</genre>
+    <image>Die Hard 2.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-04-22</date>
+    <theater home="true"/>
+    <director>George A. Romero</director>
+    <title>Creepshow</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0083767/</url>
+    <genre>Comedy</genre>
+    <genre>Fantasy</genre>
+    <genre>Horror</genre>
+    <image>Creepshow.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-02-28</date>
+    <theater home="true"/>
+    <director>Prince &amp; Michael Ballhaus</director>
+    <title>Under the Cherry Moon</title>
+    <url>https://www.imdb.com/title/tt0092133/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Music</genre>
+    <image>Under the Cherry Moon.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-01-21</date>
+    <theater home="true"/>
+    <director>John G. Avildsen</director>
+    <title>The Karate Kid Part II</title>
+    <title language="fr">Karate Kid II</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0091326/</url>
+    <genre>Action</genre>
+    <genre>Family</genre>
+    <genre>Sport</genre>
+    <image>The Karate Kid Part II.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-01-07</date>
+    <theater home="true"/>
+    <director>Steven Spielberg</director>
+    <title>Indiana Jones and the Last Crusade</title>
+    <title language="fr">Indiana Jones et la dernière croisade</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0097576/</url>
+    <genre>Adventure</genre>
+    <image>Indiana Jones and the Last Crusade.jpg</image>
+  </movie>
+  <movie>
+    <date>1995-01-05</date>
+    <theater home="true"/>
+    <director>Frank Marshall</director>
+    <title>Arachnophobia</title>
+    <title language="fr">Arachnophobie</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0099052/</url>
+    <genre>Comedy</genre>
+    <genre>Horror</genre>
+    <genre>Thriller</genre>
+    <image>Arachnophobia.jpg</image>
+  </movie>
+  <movie>
+    <date>1994-12-26</date>
+    <theater home="true"/>
+    <director>Blake Edwards</director>
+    <title>The Party</title>
+    <title language="fr">La party</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0063415/</url>
+    <genre>Comedy</genre>
+    <genre>Romance</genre>
+    <image>The Party.jpg</image>
+  </movie>
+  <movie>
+    <date>1994-11-02</date>
+    <theater home="true"/>
+    <director>Prince &amp; Michael Ballhaus</director>
+    <title>Under the Cherry Moon</title>
+    <url>https://www.imdb.com/title/tt0092133/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <genre>Music</genre>
+    <image>Under the Cherry Moon.jpg</image>
+  </movie>
+  <movie>
+    <date>1994-10-27</date>
+    <theater>St-Maurice</theater>
+    <director>Percy Adlon</director>
+    <title>Out of Rosenheim</title>
+    <title language="fr">Bagdad Café</title>
+    <url>https://www.imdb.com/title/tt0095801/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <comments lang="en">Seen in German class, in three parts: October 20, 24 and 27, 1994.</comments>
+    <comments lang="fr" translation="auto" of="e2e7f09a1253">Vu en cours d'allemand, en trois parties : les 20, 24 et 27 octobre 1994.</comments>
+    <image>Out of Rosenheim.jpg</image>
+  </movie>
+  <movie>
+    <date>1994-04-09</date>
+    <theater home="true"/>
+    <director>John Glen</director>
+    <title>Licence to Kill</title>
+    <title language="fr">Permis de tuer</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0097742/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Thriller</genre>
+    <image>Licence to Kill.jpg</image>
+  </movie>
+  <movie>
+    <date>1994-03-26</date>
+    <theater home="true"/>
+    <director>Terence Young</director>
+    <title>Dr. No</title>
+    <title language="fr">James Bond 007 contre Dr. No</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0055928/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Thriller</genre>
+    <image>Dr. No.jpg</image>
+  </movie>
+  <movie>
+    <date>1994-03-22</date>
+    <theater>St-Maurice</theater>
+    <director>Michael Cacoyannis</director>
+    <title>Ifigeneia</title>
+    <title language="fr">Iphigénie</title>
+    <title language="en">Iphigenia</title>
+    <url>https://www.imdb.com/title/tt0076208/</url>
+    <genre>Drama</genre>
+    <genre>Fantasy</genre>
+    <image>Ifigeneia.jpg</image>
+  </movie>
+  <movie>
+    <date>1994-03-19</date>
+    <theater home="true"/>
+    <director>Guy Hamilton</director>
+    <title>Diamonds Are Forever</title>
+    <title language="fr">Les diamants sont éternels</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0066995/</url>
+    <genre>Action</genre>
+    <genre>Adventure</genre>
+    <genre>Thriller</genre>
+    <image>Diamonds Are Forever.jpg</image>
+  </movie>
+  <movie>
+    <date>1994-03-17</date>
+    <theater>St-Maurice</theater>
+    <director>Milos Forman</director>
+    <title>One Flew Over the Cuckoo's Nest</title>
+    <title language="fr">Vol au-dessus d'un nid de coucou</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0073486/</url>
+    <genre>Drama</genre>
+    <comments lang="en">Seen in German class, in two parts: March 11 and March 17, 1994.</comments>
+    <comments lang="fr" translation="auto" of="71115f93cfee">Vu en cours d'allemand, en deux parties : le 11 et le 17 mars 1994.</comments>
+    <image>One Flew Over the Cuckoo's Nest.jpg</image>
+  </movie>
+  <movie>
+    <date>1994-01-28</date>
+    <theater>Car (sortie de ski du Collège aux Crosets)</theater>
+    <director>Jean-Marie Poiré</director>
+    <title>Les visiteurs</title>
+    <url>https://www.imdb.com/title/tt0108500/</url>
+    <genre>Comedy</genre>
+    <genre>Fantasy</genre>
+    <image>Les visiteurs.jpg</image>
+  </movie>
+  <movie>
+    <date>1994-01-03</date>
+    <theater home="true"/>
+    <director>Chris Columbus</director>
+    <title>Home Alone</title>
+    <title language="fr">Maman, j'ai raté l'avion !</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0099785/</url>
+    <genre>Comedy</genre>
+    <genre>Family</genre>
+    <image>Home Alone.jpg</image>
+  </movie>
+  <movie>
+    <date>1993-12-29</date>
+    <theater home="true"/>
+    <director>George Miller</director>
+    <title>The Witches of Eastwick</title>
+    <title language="fr">Les sorcières d'Eastwick</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0094332/</url>
+    <genre>Comedy</genre>
+    <genre>Fantasy</genre>
+    <genre>Horror</genre>
+    <image>The Witches of Eastwick.jpg</image>
+  </movie>
+  <movie>
+    <date>1993-11-13</date>
+    <theater>Casino, Martigny</theater>
+    <director>Steven Spielberg</director>
+    <title>Jurassic Park</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0107290/</url>
+    <genre>Adventure</genre>
+    <genre>Sci-Fi</genre>
+    <image>Jurassic Park.jpg</image>
+  </movie>
+  <movie>
+    <date>1993-09-??</date>
+    <theater home="true"/>
+    <director>Peter Weir</director>
+    <title>Dead Poets Society</title>
+    <title language="fr">Le cercle des poètes disparus</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0097165/</url>
+    <genre>Comedy</genre>
+    <genre>Drama</genre>
+    <image>Dead Poets Society.jpg</image>
+  </movie>
+  <movie>
+    <date>1993-06-27</date>
+    <theater home="true"/>
+    <director>Charles Crichton</director>
+    <title>A Fish Called Wanda</title>
+    <title language="fr">Un poisson nommé Wanda</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0095159/</url>
+    <genre>Comedy</genre>
+    <genre>Crime</genre>
+    <image>A Fish Called Wanda.jpg</image>
+  </movie>
+  <movie>
+    <date>1993-05-01</date>
+    <theater home="true"/>
+    <director>Irvin Kershner</director>
+    <title>Star Wars: Episode V - The Empire Strikes Back</title>
+    <title language="fr">Star Wars, épisode V : L'empire contre-attaque</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0080684/</url>
+    <genre>Adventure</genre>
+    <genre>Fantasy</genre>
+    <genre>Sci-Fi</genre>
+    <image>Star Wars, épisode V - L'empire contre-attaque.jpg</image>
+  </movie>
+  <movie>
+    <date>1993-04-05</date>
+    <theater home="true"/>
+    <director>Amy Heckerling</director>
+    <title>Look Who's Talking</title>
+    <title language="fr">Allô maman, ici bébé !</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0097778/</url>
+    <genre>Comedy</genre>
+    <genre>Romance</genre>
+    <image>Look Who's Talking.jpg</image>
+  </movie>
+  <movie>
+    <date>1993-04-04</date>
+    <theater home="true"/>
+    <director>James Cameron</director>
+    <title>The Abyss</title>
+    <title language="fr">Abyss</title>
+    <version>fr</version>
+    <url>https://www.imdb.com/title/tt0096754/</url>
+    <genre>Adventure</genre>
+    <genre>Drama</genre>
+    <genre>Mystery</genre>
+    <image>The Abyss.jpg</image>
   </movie>
   <movie>
     <date>1991-??-??</date>
