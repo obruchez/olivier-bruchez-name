@@ -3244,6 +3244,18 @@
     <comments></comments>
   </concert>
   <concert>
+    <date>2005-05-04</date>
+    <location>Kaufleuten, Zurich, Switzerland</location>
+    <musician inst="bass, bass clarinet, saxophone" main="true">Marcus Miller</musician>
+    <musician inst="guitar">Dean Brown</musician>
+    <musician inst="saxophone">Keith Anderson</musician>
+    <musician inst="trumpet">Michael "Patches" Stewart</musician>
+    <musician inst="drums">Poogie Bell</musician>
+    <musician inst="bass">Big Doug Epting</musician>
+    <comments lang="en">Not sure about Keith Anderson on saxophone and Big Doug Epting on bass.</comments>
+    <comments lang="fr" translation="auto" of="8ab18c2d7eb2">Pas sûr pour Keith Anderson au saxophone et Big Doug Epting à la basse.</comments>
+  </concert>
+  <concert>
     <date>2005-04-07</date>
     <location>Chapiteau, Cully, Switzerland</location>
     <event>Cully Jazz Festival</event>
@@ -3266,18 +3278,6 @@
     <musician inst="guitar">Tomas Sauter</musician>
     <comments/>
   </concert> 
-  <concert>
-    <date>2005-05-04</date>
-    <location>Kaufleuten, Zurich, Switzerland</location>
-    <musician inst="bass, bass clarinet, saxophone" main="true">Marcus Miller</musician>
-    <musician inst="guitar">Dean Brown</musician>
-    <musician inst="saxophone">Keith Anderson</musician>
-    <musician inst="trumpet">Michael "Patches" Stewart</musician>
-    <musician inst="drums">Poogie Bell</musician>
-    <musician inst="bass">Big Doug Epting</musician>
-    <comments lang="en">Not sure about Keith Anderson on saxophone and Big Doug Epting on bass.</comments>
-    <comments lang="fr" translation="auto" of="8ab18c2d7eb2">Pas sûr pour Keith Anderson au saxophone et Big Doug Epting à la basse.</comments>
-  </concert>
   <concert>
     <date>2004-12-10</date>
     <location>Arena, Geneva, Switzerland</location>
