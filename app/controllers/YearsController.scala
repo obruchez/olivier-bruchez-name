@@ -131,7 +131,8 @@ class YearsController @Inject() (implicit
       } yield {
         def voteCount(year: Int): Int = votes.dayCountsByYear.getOrElse(year, 0)
 
-        // "?with=1" adds who the movies were seen with: in the data, but not said by default
+        // "?with=1" says who the movies were seen with: by default, only how many were seen alone
+        // and how many with others
         val withCompany = request.getQueryString("with").isDefined
 
         val blogRow =

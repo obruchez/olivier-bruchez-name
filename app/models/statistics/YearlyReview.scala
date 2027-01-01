@@ -69,7 +69,7 @@ object YearlyReview {
   /** @param items
     *   all the entries of a list, most recent first, with their addresses
     * @param withCompany
-    *   also says who the movies were seen with
+    *   says who the movies were seen with, and not only how many were seen with others
     */
   def figure(items: Seq[ListItem], year: Int, withCompany: Boolean = false)(implicit
       language: Language
@@ -188,11 +188,11 @@ object YearlyReview {
 
     Seq(
       Option(movies).filter(_.nonEmpty).flatMap(moviePlaces),
-      Option(movies).filter(_.nonEmpty).flatMap(movieDirectors),
-      Option(movies).filter(_.nonEmpty).flatMap(movieGenres),
-      Option(movies).filter(_.nonEmpty).flatMap(moviesOfTop250),
+      Option(movies).filter(_.nonEmpty).flatMap(movieCompany(_, detailed = withCompany)),
       Option(movies).filter(_.nonEmpty).flatMap(moviesSeenBefore(_, allMovies)),
-      Option(movies).filter(_ => withCompany).flatMap(movieCompany),
+      Option(movies).filter(_.nonEmpty).flatMap(movieGenres),
+      Option(movies).filter(_.nonEmpty).flatMap(movieDirectors),
+      Option(movies).filter(_.nonEmpty).flatMap(moviesOfTop250),
       Option(concerts).filter(_.nonEmpty).map(concertPlaces),
       Option(plays).filter(_.nonEmpty).flatMap(musicals),
       Option(trips)
@@ -283,23 +283,36 @@ object YearlyReview {
     Option(seenBefore).filter(_ > 0).map(Ui.count("review.movies.seenbefore", _))
   }
 
-  // "39 alone, 14 with wife and son, 7 with wife": said only on request, and for a year with tags
-  private def movieCompany(movies: Seq[Movie])(implicit language: Language): Option[String] = {
+  // "39 alone, 25 with others" for a year with tags; who the others are ("39 alone, 14 with wife
+  // and son, 7 with wife") is said only on request
+  private def movieCompany(movies: Seq[Movie], detailed: Boolean)(implicit
+      language: Language
+  ): Option[String] = {
     // "wife" in the data: "wife" or "ma femme" on the page
     def name(role: String): String =
       Option(s"review.role.$role").filter(Ui.has).fold(role)(Ui(_))
 
-    // The people a movie was seen with, as one text; empty for a movie seen alone
-    val companies = byCount(movies.filter(_.company.nonEmpty).map { movie =>
-      movie.company.map(name) match {
-        case _ if movie.company == Seq("alone") => ""
-        case Seq(one)                           => one
-        case init :+ last => s"${init.mkString(", ")} ${Ui("review.and")} $last"
-      }
-    }).map {
-      case ("", count)     => Ui("review.company.alone", count)
-      case (people, count) => Ui("review.company.with", count, people)
-    }
+    val known = movies.filter(_.company.nonEmpty)
+    val alone = known.count(_.company == Seq("alone"))
+
+    val companies =
+      if (detailed)
+        // The people a movie was seen with, as one text; empty for a movie seen alone
+        byCount(known.map { movie =>
+          movie.company.map(name) match {
+            case _ if movie.company == Seq("alone") => ""
+            case Seq(one)                           => one
+            case init :+ last => s"${init.mkString(", ")} ${Ui("review.and")} $last"
+          }
+        }).map {
+          case ("", count)     => Ui("review.company.alone", count)
+          case (people, count) => Ui("review.company.with", count, people)
+        }
+      else
+        Seq(
+          Option(alone).filter(_ > 0).map(Ui("review.company.alone", _)),
+          Option(known.size - alone).filter(_ > 0).map(Ui("review.company.others", _))
+        ).flatten
     val unknown = movies.count(_.company.isEmpty)
 
     Option(

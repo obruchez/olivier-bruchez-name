@@ -374,6 +374,7 @@ review.movies.seenbefore.one = {0} déjà vu
 review.movies.seenbefore.other = {0} déjà vus
 review.company.alone = {0} seul
 review.company.with = {0} avec {1}
+review.company.others = {0} avec d''autres
 review.company.unknown.one = {0} non précisé
 review.company.unknown.other = {0} non précisés
 review.role.wife = ma femme
