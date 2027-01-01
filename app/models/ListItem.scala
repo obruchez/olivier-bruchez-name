@@ -56,6 +56,25 @@ case class ListItems(listItems: Seq[ListItem], fetchable: Fetchable) {
 }
 
 object ListItems {
+
+  /** The entries of a list page by year, the most recent year first, each year in the order of the
+    * file. An entry with no year that is placed among dated ones keeps its place: it is listed
+    * under the year of the next dated entry below it (a season watched "around then", between two
+    * others). Only the entries with no year and nothing dated below them are left undated.
+    */
+  def byListingYear[A](entries: Seq[(ListItem, A)]): Seq[(Option[Int], Seq[(ListItem, A)])] = {
+    val years =
+      entries.scanRight(Option.empty[Int])((entry, below) => entry._1.date.year.orElse(below)).init
+
+    entries
+      .zip(years)
+      .groupBy(_._2)
+      .toSeq
+      .sortBy(_._1)
+      .reverse
+      .map { case (year, group) => year -> group.map(_._1) }
+  }
+
   extension [L <: ListItem { type T = L }](listItems: Seq[L]) {
     def withNextFlags: Seq[L] = {
       val headItemWithNoDateCount =
