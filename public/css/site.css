@@ -482,6 +482,34 @@ blockquote {
   color: var(--muted);
 }
 
+/* At the end of the introduction of a list: what is named there without being an entry (parts of
+   concerts, film concerts, cancelled concerts) */
+.list-extras {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.list-extras summary {
+  width: fit-content;
+  cursor: pointer;
+}
+
+.list-extras-count {
+  margin-left: 0.15rem;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.75;
+}
+
+.lead-in .list-extras p {
+  margin: 0.2rem 0 0.6rem 1rem;
+}
+
+.lead-in .list-extras a {
+  color: inherit;
+}
+
 /* One more number about the whole list, after the number of entries: "IMDb top 250 · 240 / 250" */
 .total-pill {
   display: inline-block;

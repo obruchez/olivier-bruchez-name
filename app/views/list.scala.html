@@ -2,8 +2,9 @@
 @import util.Date._
 
 @* totalNote: something more about the whole list, shown after the number of entries
-   above: something to show between the introduction and the list (the quote of the day, for the books) *@
-@(page: Page, cacheable: Cacheable, entries: Seq[(ListItem, Html)], totalNote: Html = Html(""), above: Html = Html(""))(implicit language: Language)
+   above: something to show between the introduction and the list (the quote of the day, for the books)
+   extras: the last lines of the introduction, under the number of entries (for the concerts, what is not counted) *@
+@(page: Page, cacheable: Cacheable, entries: Seq[(ListItem, Html)], totalNote: Html = Html(""), above: Html = Html(""), extras: Html = Html(""))(implicit language: Language)
 
 @* review: the year whose yearly review the group links to *@
 @group(title: String, slug: String, items: Seq[(ListItem, Html)], showCount: Boolean, review: Option[Int]) = {
@@ -30,6 +31,7 @@
           <p class="auto-note">@Html(Ui("translation.note", autoMark().body.trim))</p>
         }
         <p class="list-total"><span data-total>@pastItems.size</span> @Ui.count("list.entries", pastItems.size)@byYear.flatMap(_._1).lastOption.map { firstYear => @Ui("list.since") <span data-since>@firstYear</span>}.@if(totalNote.body.trim.nonEmpty) {<span class="pill-gap"> </span>@Html(totalNote.body.trim)}@ListMosaics.link(page, cacheable).map { mosaic =><span class="pill-gap"> </span>@Html(mosaicLink(mosaic).body.trim)}</p>
+        @extras
       </div>
 
       @above

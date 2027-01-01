@@ -154,6 +154,12 @@ mosaic.fullsize = Full size
 rating.label = Rated {0} out of 5
 pictures.one = Pictures
 pictures.many = Pictures:
+concerts.extras.partial = Bits and pieces
+concerts.extras.partial.note = Concerts I only saw a part of:
+concerts.extras.film = Film concerts
+concerts.extras.film.note = Movies shown with live music:
+concerts.extras.cancelled = Cancelled concerts
+concerts.extras.cancelled.note = I had a ticket, and the concert was cancelled:
 translation.note = Comments marked <span class="auto-translation">{0}</span> were translated automatically from French. The mark leads to the original.
 translation.page.fr = Translated automatically from French.
 translation.page.en = Translated automatically from English.

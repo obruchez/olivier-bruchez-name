@@ -95,9 +95,31 @@ object Concert {
   }
 }
 
+/** Something that is not counted as a concert: a part of a concert, a movie shown with live music,
+  * a cancelled concert. It is only named above the list. A movie is linked to its entry in the
+  * movies.
+  */
+case class ConcertExtra(date: Partial, name: String, place: String, movieSlug: Option[String])
+
+object ConcertExtra {
+  def apply(rootNode: Node): Try[ConcertExtra] = Try {
+    ConcertExtra(
+      date = Parsing.dateFromString(rootNode \@ "date").get,
+      name = rootNode.text.trim,
+      place = (rootNode \@ "place").trim,
+      movieSlug = Option((rootNode \@ "movie").trim).filter(_.nonEmpty)
+    )
+  }
+}
+
+/** The extras of one kind ("partial", "film", "cancelled"), the kind being the key of their texts.
+  */
+case class ConcertExtras(kind: String, extras: Seq[ConcertExtra])
+
 case class Concerts(
     override val introductions: Localized[Introduction],
-    override val listItems: Seq[Concert]
+    override val listItems: Seq[Concert],
+    extras: Seq[ConcertExtras] = Seq()
 ) extends Cacheable
 
 object Concerts extends Fetchable {
@@ -119,7 +141,11 @@ object Concerts extends Fetchable {
     val introduction = Parsing.introductionsFromNode(concertsNode).get
     val concertsSeq = (concertsNode \\ "concert").map(Concert(_).get)
 
-    Concerts(introduction, concertsSeq.withSlugs.withNextFlags)
+    val extras = (concertsNode \ "extras").map { extrasNode =>
+      ConcertExtras((extrasNode \@ "kind").trim, (extrasNode \ "extra").map(ConcertExtra(_).get))
+    }
+
+    Concerts(introduction, concertsSeq.withSlugs.withNextFlags, extras.filter(_.extras.nonEmpty))
   }
 
   // "A, B, and C", in French "A, B et C"

@@ -154,6 +154,12 @@ mosaic.fullsize = Taille réelle
 rating.label = Note : {0} sur 5
 pictures.one = Photos
 pictures.many = Photos :
+concerts.extras.partial = Bouts de concerts
+concerts.extras.partial.note = Concerts dont je n''ai vu qu''une partie :
+concerts.extras.film = Ciné-concerts
+concerts.extras.film.note = Films projetés avec de la musique jouée en direct :
+concerts.extras.cancelled = Concerts annulés
+concerts.extras.cancelled.note = J''avais un billet, et le concert a été annulé :
 translation.note = Les commentaires marqués <span class="auto-translation">{0}</span> sont traduits automatiquement de l''anglais. La marque mène à l''original.
 translation.page.fr = Traduit automatiquement du français.
 translation.page.en = Traduit automatiquement de l''anglais.

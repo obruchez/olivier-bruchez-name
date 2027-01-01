@@ -2,6 +2,8 @@
 
 @(concerts: Concerts)(implicit language: Language)
 
+@import util.Date._
+
 @lineUp(concert: Concert) = @{
   // The line-up only adds something if it says more than the title already does
   val detailed = concert.musicians.exists(_.instrument.nonEmpty) || concert.band.nonEmpty || concert.musicians.exists(!_.main)
@@ -20,4 +22,20 @@
   }
 }
 
-@list(Sitemap.concerts, concerts, concerts.listItems.map(concert => concert -> item(concert)))
+@* What was heard but is not counted as a concert, named in a few closed lines at the end of the introduction *@
+@extras = {
+  @if(concerts.extras.nonEmpty) {
+    <div class="list-extras">
+      @concerts.extras.map { group =>
+        <details>
+          <summary>@Ui("concerts.extras." + group.kind) <span class="list-extras-count">@group.extras.size</span></summary>
+          <p>@Ui("concerts.extras." + group.kind + ".note") @Html(group.extras.map(extra => extraName(extra).body.trim).mkString(", ")).</p>
+        </details>
+      }
+    </div>
+  }
+}
+
+@extraName(extra: models.lists.ConcertExtra) = {@extra.movieSlug.map { slug =><a href="@language.url(routes.Application.movies)#@slug"><i>@extra.name</i></a>}.getOrElse {@extra.name} (@Vocabulary.words(Vocabulary.Place, extra.place)@extra.date.year.map { year =>, @year})}
+
+@list(Sitemap.concerts, concerts, concerts.listItems.map(concert => concert -> item(concert)), extras = extras)
