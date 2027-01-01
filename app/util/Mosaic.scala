@@ -37,6 +37,8 @@ object Mosaic {
   private val LoneHeight = 230.0
   // The height images are given in rows, as far as full rows allow
   private val MaxHeight = 200.0
+  // A mosaic in rows can be this many times flatter than the shape wanted, and no more
+  private val MaxFlatness = 1.8
 
   def layout(tiles: Seq[Tile]): Layout =
     if (tiles.isEmpty) Layout(0, 0, Seq())
@@ -110,7 +112,12 @@ object Mosaic {
         2.5 * (heights.max / heights.min - 1) +
           math.abs(math.log(mean * scale / wanted)) +
           // A picture higher than wide reads badly on a page
-          3 * math.max(0.0, math.log(1.3 / (PageWidth / heights.sum)))
+          3 * math.max(0.0, math.log(1.3 / (PageWidth / heights.sum))) +
+          // A few very low rows: the images are too small
+          3 * math.max(
+            0.0,
+            math.log(PageWidth / heights.sum / (MaxFlatness * shape(tiles.size)))
+          )
 
       (score, starts, heights)
     }
