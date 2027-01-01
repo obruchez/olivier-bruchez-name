@@ -9,8 +9,15 @@ package models
   *   who took the photo, when it is known
   * @param source
   *   the page the image comes from
+  * @param whole
+  *   the photo this image shows whole on a blurred background of itself, to fit an upright frame
   */
-case class ItemImage(path: String, credit: Option[String] = None, source: Option[String] = None)
+case class ItemImage(
+    path: String,
+    credit: Option[String] = None,
+    source: Option[String] = None,
+    whole: Option[String] = None
+)
 
 object ItemImage {
 

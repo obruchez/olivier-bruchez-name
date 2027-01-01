@@ -115,15 +115,20 @@ object Parsing {
     (node \ "image").flatMap { image =>
       def attribute(name: String): Option[String] = Some((image \@ name).trim).filter(_.nonEmpty)
 
+      def composed(file: String): String =
+        java.text.Normalizer.normalize(file, java.text.Normalizer.Form.NFC)
+
       Some(image.text.trim)
         .filter(_.nonEmpty)
-        .map(file => java.text.Normalizer.normalize(file, java.text.Normalizer.Form.NFC))
         .map { file =>
           ItemImage(
-            s"$directory/$file",
+            s"$directory/${composed(file)}",
             credit = attribute("credit"),
             source = attribute("url")
-              .filter(url => url.startsWith("https://") || url.startsWith("http://"))
+              .filter(url => url.startsWith("https://") || url.startsWith("http://")),
+            whole = attribute("from")
+              .filter(_ => attribute("derived").contains("blurred"))
+              .map(file => s"$directory/${composed(file)}")
           )
         }
     }

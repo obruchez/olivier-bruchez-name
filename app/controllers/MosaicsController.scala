@@ -74,7 +74,7 @@ object ListMosaics {
     val candidates = items.reverse
       .filter(item => !item.next && year.forall(item.date.year.contains))
       .filter(item => minimum.forall(least => rating(item).forall(_ >= least)))
-      .flatMap(item => item.image.map(Mosaics.Entry(_, weight(item))))
+      .flatMap(item => item.mosaicImage.map(Mosaics.Entry(_, weight(item))))
     // The seasons of a show share an image, and a movie can be seen twice: once is enough, where
     // it comes first and with its best rating
     val weights = candidates.groupMapReduce(_.image)(_.weight)(math.max)

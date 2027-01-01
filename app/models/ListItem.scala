@@ -32,6 +32,12 @@ abstract class ListItem(
   /** Every image of the item, the cover first: what the viewer shows. */
   def images: Seq[ItemImage] = image.map(ItemImage(_, source = imageUrl)).toSeq
 
+  /** The image of the item in a mosaic. A mosaic takes images of any shape: when the cover is a
+    * photo on a blurred background of itself, made to fit the upright frame of the list, the photo
+    * itself is used.
+    */
+  def mosaicImage: Option[String] = images.headOption.flatMap(_.whole).orElse(image)
+
   def withNext(next: Boolean): T
   def withSlug(slug: Option[String]): T
   def withUrl(url: Option[String]): T
