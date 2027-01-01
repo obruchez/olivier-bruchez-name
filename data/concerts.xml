@@ -4229,4 +4229,42 @@
     <comments></comments>
   </concert>
   -->
+  <!-- Not counted as concerts, only named at the top of the page: parts of concerts, movies shown
+       with live music (movie = the anchor of the entry in the list of movies), and cancelled
+       concerts I had a ticket for -->
+  <extras kind="partial">
+    <extra date="2018-06-29" place="Montreux Jazz Festival">Nils Frahm</extra>
+    <extra date="2018-06-29" place="Montreux Jazz Festival">Paolo Conte</extra>
+    <extra date="2016-07-06" place="Montreux Jazz Club">French Quarter</extra>
+    <extra date="2016-07-06" place="Montreux Jazz Lab">Slayer</extra>
+    <extra date="2016-07-06" place="Auditorium Stravinski, Montreux">Patti Smith</extra>
+    <extra date="2016-07-06" place="Montreux Jazz Lab">Meshuggah</extra>
+    <extra date="2016-07-01" place="Auditorium Stravinski, Montreux">Air</extra>
+    <extra date="2016-07-01" place="Montreux Jazz Lab">FKJ</extra>
+    <extra date="2016-07-01" place="Auditorium Stravinski, Montreux">Anohni</extra>
+    <extra date="2015-07-14" place="Montreux Jazz Club">The Bad Plus Joshua Redman</extra>
+    <extra date="2015-07-11" place="Montreux Jazz Club">Kronos Quartet</extra>
+    <extra date="2014-07-05" place="Montreux Jazz Lab">Selah Sue</extra>
+    <extra date="2014-07-04" place="Montreux Jazz Festival">Amy Macdonald</extra>
+    <extra date="2013-07-09" place="Caux">Bastian Baker</extra>
+    <extra date="2006-07-21" place="Paléo Festival, Nyon">Amadou &amp; Mariam</extra>
+  </extras>
+  <extras kind="film">
+    <extra date="2026-08-15" place="Théâtre du Jorat, Mézières" movie="2026-08-15">The Gold Rush</extra>
+    <extra date="2025-08-16" place="Théâtre du Jorat, Mézières" movie="2025-08-16">The General</extra>
+    <extra date="2016-11-30" place="Forum Rolex, EPFL" movie="2016-11-30">Fantasia 2000</extra>
+    <extra date="2016-08-24" place="Le Capitole, Lausanne" movie="2016-08-24-2">A Dog's Life</extra>
+    <extra date="2016-08-24" place="Le Capitole, Lausanne" movie="2016-08-24-1">The Pilgrim</extra>
+    <extra date="2015-10-13" place="Forum Rolex, EPFL" movie="2015-10-13">Bronenosets Potyomkin</extra>
+    <extra date="2015-08-26" place="Le Capitole, Lausanne" movie="2015-08-26">The Gold Rush</extra>
+    <extra date="2014-08-27" place="Le Capitole, Lausanne" movie="2014-08-27-2">The Kid</extra>
+    <extra date="2014-08-27" place="Le Capitole, Lausanne" movie="2014-08-27-1">Kid Auto Races at Venice</extra>
+  </extras>
+  <extras kind="cancelled">
+    <extra date="2024-11-??" place="Geneva">Kenny Garrett</extra>
+    <extra date="2024-07-23" place="Milan">KNOWER</extra>
+    <extra date="2021-11-28" place="Vevey">Erik Truffaz &amp; Shai Maestro</extra>
+    <extra date="2010-07-12" place="Geneva">Prince</extra>
+    <extra date="1999-04-15" place="Teatro alla Scala, Milan">Keith Jarrett</extra>
+  </extras>
 </concerts>
