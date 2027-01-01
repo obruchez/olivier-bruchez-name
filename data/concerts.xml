@@ -3813,9 +3813,8 @@
     <rating></rating>
     <comments lang="en">Uncertain instruments.</comments>
     <comments lang="fr" translation="auto" of="281b055f44ad">Instruments incertains.</comments>
-    <image derived="side" from="Sébastien Martel.jpg, Nicolas Martel.jpg">Sébastien Martel &amp; Nicolas Martel (side).jpg</image>
-    <image kind="commons" credit="Thesupermat, CC BY-SA 3.0" url="https://commons.wikimedia.org/wiki/File:Seb_Martel_et_ses_invit%C3%A9s_-_F%C3%AAte_de_l%27Humanit%C3%A9_2012_-_001.jpg">Sébastien Martel.jpg</image>
-    <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/9698">Nicolas Martel.jpg</image>
+    <image derived="blurred" from="Sébastien Martel &amp; Nicolas Martel.jpg">Sébastien Martel &amp; Nicolas Martel (blurred).jpg</image>
+    <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/9698">Sébastien Martel &amp; Nicolas Martel.jpg</image>
   </concert>
   <concert>
     <date>2004-11-07</date>
