@@ -7,6 +7,8 @@
     <writer>Herji</writer>
     <artist>Herji</artist>
     <volume url="https://www.epflpress.org/product/1557/9782889156634/utop-ia">Utop'IA</volume>
+    <comments lang="fr">Ne traite pas de ce à quoi je m'attendais (impacts philosophiques et sociétaux de l'IA), mais essentiellement de l'impact environnemental.</comments>
+    <comments lang="en" translation="auto" of="95ed27b1040e">Doesn't deal with what I expected (philosophical and societal impacts of AI), but mainly with the environmental impact.</comments>
     <image>Utop'IA.jpg</image>
   </comic>
   <comic>
@@ -14,6 +16,8 @@
     <writer>Don Rosa</writer>
     <artist>Don Rosa</artist>
     <volume url="https://picsou.fandom.com/fr/wiki/La_Prisonni%C3%A8re_de_la_vall%C3%A9e_de_l%27Agonie_Blanche">La Prisonnière de la vallée de l'Agonie blanche</volume>
+    <comments lang="fr">Lu à mon fils de 6 ans.</comments>
+    <comments lang="en" translation="auto" of="8adb500279f6">Read to my 6-year-old son.</comments>
     <image>Don Rosa - La Prisonnière de la vallée de l'Agonie blanche.jpg</image>
   </comic>
   <comic>
@@ -1764,6 +1768,8 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_d.27Antar.C3.A8s">Antarès</series>
     <volume url="http://www.dargaud.com/bd/Mondes-d-Aldebaran-Les/Antares/Antares-tome-2-Episode-2" number="2">Épisode 2</volume>
+    <comments lang="fr">Très moyen.</comments>
+    <comments lang="en" translation="auto" of="3e2e4a155e12">Very average.</comments>
     <image>Antarès - Épisode 2.jpg</image>
   </comic>
   <comic>
@@ -1771,6 +1777,8 @@
     <writer>Zep</writer>
     <artist>Zep</artist>
     <volume>Happy Sex</volume>
+    <comments lang="fr">Carrément porno. Moyen, même si quelques planches sont assez drôles.</comments>
+    <comments lang="en" translation="auto" of="0721bbf0baf3">Downright porn. Average, even if a few pages are quite funny.</comments>
     <image>Happy Sex.jpg</image>
   </comic>
   <comic>
@@ -1779,6 +1787,8 @@
     <artist>Divers</artist>
     <series url="https://fr.wikipedia.org/wiki/Les_Tr%C3%A9sors_de_Picsou">Les Trésors de Picsou</series>
     <volume number="9">Les Trésors de Picsou 9</volume>
+    <comments lang="fr">Spécial Miss Tick, rien de particulièrement intéressant.</comments>
+    <comments lang="en" translation="auto" of="68ee220389a9">Miss Tick special, nothing particularly interesting.</comments>
     <image>Les Trésors de Picsou 9.jpg</image>
   </comic>
   <comic>
@@ -1788,6 +1798,8 @@
     <colorist>Grzegorz Rosiński</colorist>
     <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Bouclier_de_Thor" number="31">Le Bouclier de Thor</volume>
+    <comments lang="fr">Lu sur mon iPhone.</comments>
+    <comments lang="en" translation="auto" of="f6ce4fd23b54">Read on my iPhone.</comments>
     <image>Thorgal - Le Bouclier de Thor.jpg</image>
   </comic>
   <comic>
@@ -1796,6 +1808,8 @@
     <artist>Don Rosa</artist>
     <series url="https://fr.wikipedia.org/wiki/Les_Tr%C3%A9sors_de_Picsou">Les Trésors de Picsou</series>
     <volume number="1">Les Trésors de Picsou 1 : La Jeunesse de Picsou</volume>
+    <comments lang="fr">Relecture de La Jeunesse de Picsou.</comments>
+    <comments lang="en" translation="auto" of="fb2132d59648">Reread of La Jeunesse de Picsou.</comments>
     <image>Les Trésors de Picsou 1.jpg</image>
   </comic>
   <comic>
@@ -1804,6 +1818,8 @@
     <artist>F'murr</artist>
     <colorist>F'murr</colorist>
     <volume>Au loup</volume>
+    <comments lang="fr">Relecture. Plus sombre et plus difficile d'accès que le Génie des alpages.</comments>
+    <comments lang="en" translation="auto" of="6bd1d9c9ff44">Reread. Darker and harder to get into than le Génie des alpages.</comments>
   </comic>
   <comic>
     <date>2009-05-24</date>
@@ -1811,6 +1827,8 @@
     <artist>F'murr</artist>
     <colorist>F'murr</colorist>
     <volume>Tartine de clous</volume>
+    <comments lang="fr">Relecture. Plus sombre et plus difficile d'accès que le Génie des alpages.</comments>
+    <comments lang="en" translation="auto" of="6bd1d9c9ff44">Reread. Darker and harder to get into than le Génie des alpages.</comments>
   </comic>
   <comic>
     <date>2009-02-03</date>
@@ -1818,6 +1836,8 @@
     <artist>F'murr</artist>
     <colorist>F'murr</colorist>
     <volume url="https://www.bdtheque.com/series/8827/les-aveugles">Les Aveugles</volume>
+    <comments lang="fr">Relecture.</comments>
+    <comments lang="en" translation="auto" of="3a0eb8e21859">Reread.</comments>
     <image>Les Aveugles.jpg</image>
   </comic>
   <comic>
@@ -2096,6 +2116,8 @@
     <colorist>Grzegorz Rosiński</colorist>
     <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Magicienne_trahie" number="1">La Magicienne trahie</volume>
+    <comments lang="fr">Relecture de toute la série en deux semaines (janvier 2009), en grande partie pendant des insomnies.</comments>
+    <comments lang="en" translation="auto" of="9d93d68de757">Reread the whole series in two weeks (January 2009), mostly during sleepless nights.</comments>
     <image>Thorgal - La Magicienne trahie.jpg</image>
   </comic>
   <comic>
@@ -2152,6 +2174,8 @@
     <artist>José Luis Munuera</artist>
     <series url="https://fr.wikipedia.org/wiki/Spirou_et_Fantasio">Spirou et Fantasio</series>
     <volume url="https://fr.wikipedia.org/wiki/Aux_sources_du_Z" number="50">Aux sources du Z</volume>
+    <comments lang="fr">Se termine bizarrement.</comments>
+    <comments lang="en" translation="auto" of="d4c4f44b7bcc">Ends strangely.</comments>
     <image>Spirou et Fantasio - Aux sources du Z.jpg</image>
   </comic>
   <comic>
@@ -2200,6 +2224,8 @@
     <artist>Greg</artist>
     <series url="https://fr.wikipedia.org/wiki/Achille_Talon">Achille Talon</series>
     <volume>Les Vacances d'Achille Talon</volume>
+    <comments lang="fr">Recueil au format 16/22.</comments>
+    <comments lang="en" translation="auto" of="f995f9155b05">Collection in the 16/22 format.</comments>
   </comic>
   <comic>
     <date>2008-12-08</date>
@@ -2319,6 +2345,8 @@
     <artist>Mœbius</artist>
     <series url="https://fr.wikipedia.org/wiki/L%27Incal">L'Incal</series>
     <volume number="1">L'Incal noir</volume>
+    <comments lang="fr">Relecture (sauf, je crois, le dernier tome).</comments>
+    <comments lang="en" translation="auto" of="32b5008f6e0a">Reread (except, I think, the last volume).</comments>
     <image>L'Incal - L'Incal noir.jpg</image>
   </comic>
   <comic>
@@ -2335,6 +2363,8 @@
     <artist>Jean Tabary</artist>
     <series url="https://fr.wikipedia.org/wiki/Iznogoud">Iznogoud</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Cauchemars_d%27Iznogoud" number="17">Les Cauchemars d'Iznogoud (tome 4)</volume>
+    <comments lang="fr">Les quatre tomes de "Cauchemars" ne sont vraiment pas très bons, différents des autres albums.</comments>
+    <comments lang="en" translation="auto" of="40d9b3843c14">The four "Cauchemars" volumes are really not very good, different from the other albums.</comments>
     <image>Iznogoud - Les Cauchemars d'Iznogoud (tome 4).jpg</image>
   </comic>
   <comic>
@@ -2343,6 +2373,8 @@
     <artist>Fred Beltran</artist>
     <series url="https://fr.wikipedia.org/wiki/Megalex">Megalex</series>
     <volume number="3">Le Cœur de Kavatah</volume>
+    <comments lang="fr">Conclusion un peu rapide et "gnan-gnan", bâclée.</comments>
+    <comments lang="en" translation="auto" of="d93c7d8f2ad3">A somewhat quick and "sappy" conclusion, rushed.</comments>
     <image>Megalex - Le Cœur de Kavatah.jpg</image>
   </comic>
   <comic>
@@ -2366,6 +2398,8 @@
     <writer>Gotlib</writer>
     <artist>Gotlib</artist>
     <volume>Inédits</volume>
+    <comments lang="fr">Relecture.</comments>
+    <comments lang="en" translation="auto" of="3a0eb8e21859">Reread.</comments>
     <image>Gotlib - Inédits.jpg</image>
   </comic>
   <comic>
@@ -2439,6 +2473,8 @@
     <colorist>François Schuiten</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Cit%C3%A9s_obscures">Les Cités obscures</series>
     <volume url="https://fr.wikipedia.org/wiki/L%27Ombre_d%27un_homme_(bande_dessin%C3%A9e)" number="7">L'Ombre d'un homme</volume>
+    <comments lang="fr">Pas ma BD favorite de la série.</comments>
+    <comments lang="en" translation="auto" of="b4e4faba10fb">Not my favorite comic in the series.</comments>
     <image>Les Cités obscures - L'Ombre d'un homme.jpg</image>
   </comic>
   <comic>
@@ -2448,6 +2484,8 @@
     <colorist>Brigitte Findakly &amp; Dominique Thomas</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre">Le Retour à la Terre</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre#Le_D%C3%A9luge_(2006)" number="4">Le Déluge</volume>
+    <comments lang="fr">Relecture.</comments>
+    <comments lang="en" translation="auto" of="3a0eb8e21859">Reread.</comments>
     <image>Le Retour à la Terre - Le Déluge.jpg</image>
   </comic>
   <comic>
@@ -2457,6 +2495,8 @@
     <colorist>Brigitte Findakly &amp; Dominique Thomas</colorist>
     <series url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre">Le Retour à la Terre</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Retour_%C3%A0_la_terre#Le_Vaste_Monde_(2005)" number="3">Le Vaste Monde</volume>
+    <comments lang="fr">Relecture.</comments>
+    <comments lang="en" translation="auto" of="3a0eb8e21859">Reread.</comments>
     <image>Le Retour à la Terre - Le Vaste Monde.jpg</image>
   </comic>
   <comic>
@@ -2466,6 +2506,8 @@
     <colorist>François Schuiten</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Cit%C3%A9s_obscures">Les Cités obscures</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Tour_(bande_dessin%C3%A9e)" number="3">La Tour</volume>
+    <comments lang="fr">Relu en anglais (The Tower). J'aime vraiment cette BD.</comments>
+    <comments lang="en" translation="auto" of="19be34d23d33">Reread in English (The Tower). I really like this comic.</comments>
     <image>Les Cités obscures - La Tour.jpg</image>
   </comic>
   <comic>
@@ -2483,6 +2525,8 @@
     <artist>Turk</artist>
     <series url="https://fr.wikipedia.org/wiki/L%C3%A9onard_(bande_dessin%C3%A9e)">Léonard</series>
     <volume number="35">Le génie donne sa langue au chat</volume>
+    <comments lang="fr">Vraiment très moyen.</comments>
+    <comments lang="en" translation="auto" of="ac5642b60b31">Really very average.</comments>
     <image>Léonard - Le génie donne sa langue au chat.jpg</image>
   </comic>
   <comic>
@@ -2507,6 +2551,8 @@
     <artist>Michel Faure</artist>
     <series url="https://fr.wikipedia.org/wiki/Le_D%C3%A9calogue_(bande_dessin%C3%A9e)">Le Décalogue</series>
     <volume url="https://fr.wikipedia.org/wiki/Le_Papyrus_de_Kom_Ombo" number="9">Le Papyrus de Kôm-Ombo</volume>
+    <comments lang="fr">Suite du précédent, pas mal.</comments>
+    <comments lang="en" translation="auto" of="11df5846d744">Follow-up to the previous one, not bad.</comments>
     <image>Le Décalogue - Le Papyrus de Kôm-Ombo.jpg</image>
   </comic>
   <comic>
@@ -2587,6 +2633,8 @@
     <artist>Zep</artist>
     <series url="https://fr.wikipedia.org/wiki/Titeuf">Titeuf</series>
     <volume url="https://fr.wikipedia.org/wiki/Mes_meilleurs_copains_(bande_dessin%C3%A9e)" number="11">Mes meilleurs copains</volume>
+    <comments lang="fr">Très moyen.</comments>
+    <comments lang="en" translation="auto" of="3e2e4a155e12">Very average.</comments>
     <image>Titeuf - Mes meilleurs copains.jpg</image>
   </comic>
   <comic>
@@ -2596,6 +2644,8 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Cosmonautes_du_futur">Les Cosmonautes du futur</series>
     <volume url="https://fr.wikipedia.org/wiki/Les_Cosmonautes_du_futur_(album)" number="1">Les Cosmonautes du futur</volume>
+    <comments lang="fr">Relecture.</comments>
+    <comments lang="en" translation="auto" of="3a0eb8e21859">Reread.</comments>
     <image>Les Cosmonautes du futur - Les Cosmonautes du futur.jpg</image>
   </comic>
   <comic>
@@ -2623,6 +2673,8 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot">Les Formidables Aventures de Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-de-Lapinot-Les/Formidables-aventures-de-Lapinot-Les-tome-1-Blacktown" number="1">Blacktown</volume>
+    <comments lang="fr">Relecture.</comments>
+    <comments lang="en" translation="auto" of="3a0eb8e21859">Reread.</comments>
     <image>Lapinot - Blacktown.jpg</image>
   </comic>
   <comic>
@@ -2632,6 +2684,8 @@
     <colorist>Brigitte Findakly</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Formidables_Aventures_de_Lapinot#Les_Formidables_Aventures_sans_Lapinot">Les Formidables Aventures sans Lapinot</series>
     <volume url="http://www.dargaud.com/bd/Lapinot/Formidables-aventures-sans-Lapinot-Les/Formidables-aventures-sans-Lapinot-Les-tome-3-Cyberculture-mon-amour" number="3">Cyberculture mon amour</volume>
+    <comments lang="fr">Relecture. Une histoire où je me retrouve bien.</comments>
+    <comments lang="en" translation="auto" of="af3d74c64e02">Reread. A story I can really relate to.</comments>
     <image>Cyberculture mon amour.jpg</image>
   </comic>
   <comic>
@@ -2640,6 +2694,8 @@
     <artist>Don Rosa</artist>
     <series url="https://fr.wikipedia.org/wiki/Les_Tr%C3%A9sors_de_Picsou">Les Trésors de Picsou</series>
     <volume number="6">Les Trésors de Picsou 6</volume>
+    <comments lang="fr">Don Rosa, toujours excellent ; j'avais déjà lu une bonne partie des histoires.</comments>
+    <comments lang="en" translation="auto" of="e94a474b1b4f">Don Rosa, always excellent; I had already read a good part of the stories.</comments>
     <image>Les Trésors de Picsou 6.jpg</image>
   </comic>
   <comic>
@@ -2648,6 +2704,8 @@
     <artist>Luiz Eduardo de Oliveira</artist>
     <series url="https://fr.wikipedia.org/wiki/Kenya_(bande_dessin%C3%A9e)">Kenya</series>
     <volume number="5">Illusions</volume>
+    <comments lang="fr">Moyen.</comments>
+    <comments lang="en" translation="auto" of="86266a450b68">Average.</comments>
     <image>Kenya - Illusions.jpg</image>
   </comic>
   <comic>
@@ -2714,6 +2772,8 @@
     <artist>F'murr</artist>
     <colorist>F'murr</colorist>
     <volume url="https://www.bdtheque.com/series/8827/les-aveugles">Les Aveugles</volume>
+    <comments lang="fr">Relecture. Assez bien fait, à la fois absurde et cohérent.</comments>
+    <comments lang="en" translation="auto" of="f5a53d022a66">Reread. Quite well done, both absurd and coherent.</comments>
     <image>Les Aveugles.jpg</image>
   </comic>
   <comic>
@@ -2746,6 +2806,8 @@
     <writer>Jean Van Hamme</writer>
     <artist>Grzegorz Rosiński</artist>
     <volume url="https://fr.wikipedia.org/wiki/Le_Grand_Pouvoir_du_Chninkel">Le Grand Pouvoir du Chninkel</volume>
+    <comments lang="fr">Fin triste et somme toute un peu facile : dommage de créer un univers pareil pour ensuite le détruire.</comments>
+    <comments lang="en" translation="auto" of="ee0152caf47d">Sad ending, and all in all a bit too easy: a pity to create such a universe and then destroy it.</comments>
     <image>Le Grand Pouvoir du Chninkel.jpg</image>
   </comic>
   <comic>
@@ -2828,6 +2890,8 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d'Ald%C3%A9baran#Cycle_de_B.C3.A9telgeuse">Bételgeuse</series>
     <volume number="4">Les cavernes</volume>
+    <comments lang="fr">Fin du cycle (à l'époque) : très prenant et assez original.</comments>
+    <comments lang="en" translation="auto" of="aafbb3592102">End of the cycle (at the time): very gripping and quite original.</comments>
     <image>Bételgeuse - Les cavernes.jpg</image>
   </comic>
   <comic>
@@ -2864,6 +2928,8 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_d.27Ald.C3.A9baran">Aldébaran</series>
     <volume number="5">La créature</volume>
+    <comments lang="fr">Série intéressante, mais fin un peu trop "happy end" pour moi.</comments>
+    <comments lang="en" translation="auto" of="45e7d977a2dd">Interesting series, but the ending is a bit too much of a "happy ending" for me.</comments>
     <image>Aldébaran - La créature.jpg</image>
   </comic>
   <comic>
@@ -2900,6 +2966,8 @@
     <colorist>Luiz Eduardo de Oliveira</colorist>
     <series url="https://fr.wikipedia.org/wiki/Les_Mondes_d%27Ald%C3%A9baran#Cycle_d.27Ald.C3.A9baran">Aldébaran</series>
     <volume url="https://fr.wikipedia.org/wiki/La_Catastrophe_(Ald%C3%A9baran)" number="1">La catastrophe</volume>
+    <comments lang="fr">Première lecture, sur recommandation de mon frère.</comments>
+    <comments lang="en" translation="auto" of="bf61477ba747">First read, on my brother's recommendation.</comments>
     <image>Aldébaran - La catastrophe.jpg</image>
   </comic>
   <comic>
@@ -2908,6 +2976,8 @@
     <artist>Georges Bess</artist>
     <series url="https://fr.wikipedia.org/wiki/Juan_Solo">Juan Solo</series>
     <volume>Juan Solo (intégrale)</volume>
+    <comments lang="fr">Intégrale des quatre tomes, lue en deux jours. Ultra violent, pas très touché par ce genre de BD.</comments>
+    <comments lang="en" translation="auto" of="9bf277f50085">Complete edition of the four volumes, read in two days. Ultra violent, not very moved by this kind of comic.</comments>
     <image>Juan Solo.jpg</image>
   </comic>
   <comic>
@@ -3015,6 +3085,8 @@
     <colorist>Graza</colorist>
     <series url="https://fr.wikipedia.org/wiki/Thorgal">Thorgal</series>
     <volume url="https://fr.wikipedia.org/wiki/G%C3%A9ants_(Thorgal)" number="22">Géants</volume>
+    <comments lang="fr">Premier album de la série que je trouve un peu tiré par les cheveux.</comments>
+    <comments lang="en" translation="auto" of="d9ecec5aa919">First album of the series that I find a bit far-fetched.</comments>
     <image>Thorgal - Géants.jpg</image>
   </comic>
   <comic>
