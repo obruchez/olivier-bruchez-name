@@ -57,7 +57,9 @@ case class Concert(
     comments: Text,
     override val itemSlug: Option[String] = None,
     override val itemUrl: Option[String] = None,
-    override val next: Boolean = false
+    override val next: Boolean = false,
+    override val image: Option[String] = None,
+    override val images: Seq[ItemImage] = Seq()
 ) extends ListItem(
       date,
       HtmlContent.fromNonHtmlString(
@@ -90,7 +92,10 @@ object Concert {
       band = Option((rootNode \\ "group").text.trim).filter(_.nonEmpty),
       musicians = musicans,
       rating = Parsing.ratingFromString((rootNode \\ "rating").text),
-      comments = Parsing.textFromNodes(rootNode \\ "comments")
+      comments = Parsing.textFromNodes(rootNode \\ "comments"),
+      // A photo of the main act, the same for all its concerts
+      image = Parsing.imageFromNode(rootNode, "concerts"),
+      images = Parsing.imagesFromNode(rootNode, "concerts")
     )
   }
 }
