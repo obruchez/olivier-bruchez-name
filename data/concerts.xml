@@ -35,6 +35,7 @@
     <musician inst="orchestra">Orchestre de Chambre de Lausanne</musician>
     <rating></rating>
     <comments></comments>
+    <image derived="blurred" from="Martha Argerich, Renaud Capuçon &amp; Gautier Capuçon (side).jpg">Martha Argerich, Renaud Capuçon &amp; Gautier Capuçon (blurred).jpg</image>
     <image derived="side" from="Martha Argerich.jpg, Renaud Capuçon.jpg, Gautier Capuçon.jpg">Martha Argerich, Renaud Capuçon &amp; Gautier Capuçon (side).jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/72019">Martha Argerich.jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/409258">Renaud Capuçon.jpg</image>
@@ -139,6 +140,7 @@
     <rating>4.5</rating>
     <comments lang="en">I'd briefly seen François Lindemann at the Funky Claude evening in 2013. This was my first real concert with him. I'd already seen Greg Osby in 2017 (with Dave Liebman, Joe Lovano, etc.), Robin Eubanks in 2004 (with Dave Holland), Heiri Känzig in 2000 (with Thierry Lang), and Alvin Queen in 2005 (with Oscar Peterson). Gary Bartz and Eddie Henderson were originally supposed to be there, but unfortunately they couldn't make it.</comments>
     <comments lang="fr" translation="auto" of="bfde541ba594">J'avais brièvement vu François Lindemann à la soirée Funky Claude en 2013. C'était mon premier vrai concert avec lui. J'avais déjà vu Greg Osby en 2017 (avec Dave Liebman, Joe Lovano, etc.), Robin Eubanks en 2004 (avec Dave Holland), Heiri Känzig en 2000 (avec Thierry Lang) et Alvin Queen en 2005 (avec Oscar Peterson). Gary Bartz et Eddie Henderson devaient être là à l'origine, mais ils n'ont malheureusement pas pu venir.</comments>
+    <image derived="blurred" from="François Lindemann &amp; Alvin Queen Sextet (side).jpg">François Lindemann &amp; Alvin Queen Sextet (blurred).jpg</image>
     <image derived="side" from="François Lindemann.jpg, Alvin Queen.jpg">François Lindemann &amp; Alvin Queen Sextet (side).jpg</image>
     <image kind="site" url="https://www.francoislindemann.com/">François Lindemann.jpg</image>
     <image kind="theaudiodb" credit="TheAudioDB" url="https://www.theaudiodb.com/artist/130729">Alvin Queen.jpg</image>
@@ -167,6 +169,7 @@
     <rating>5.0</rating>
     <comments lang="en">My 15<sup>th</sup> Brad Mehldau concert, this time in a more classical setting. They played Brad's own compositions, but also compositions by Fauré and Brahms. The idea (a dialogue between two pianists) was fun.</comments>
     <comments lang="fr" translation="auto" of="674c373047dc">Mon 15<sup>e</sup> concert de Brad Mehldau, cette fois dans un cadre plus classique. Ils ont joué des compositions de Brad, mais aussi des compositions de Fauré et de Brahms. L'idée (un dialogue entre deux pianistes) était amusante.</comments>
+    <image derived="blurred" from="Kirill Gerstein &amp; Brad Mehldau (side).jpg">Kirill Gerstein &amp; Brad Mehldau (blurred).jpg</image>
     <image derived="side" from="Kirill Gerstein.jpg, Brad Mehldau.jpg">Kirill Gerstein &amp; Brad Mehldau (side).jpg</image>
     <image kind="commons" credit="Marco Borggreve, CC BY-SA 4.0" url="https://commons.wikimedia.org/wiki/File:Kirill_Gerstein000.jpg">Kirill Gerstein.jpg</image>
     <image kind="theaudiodb" credit="TheAudioDB" url="https://www.theaudiodb.com/artist/125303">Brad Mehldau.jpg</image>
@@ -472,6 +475,7 @@
     <rating>4.5</rating>
     <comments lang="en">I love Chris Potter, but they played some very cerebral music and I was very tired. The encore was a bit easier to follow.</comments>
     <comments lang="fr" translation="auto" of="e0609a5cf9af">J'adore Chris Potter, mais ils ont joué une musique très cérébrale et j'étais très fatigué. Le rappel était un peu plus facile à suivre.</comments>
+    <image derived="blurred" from="Chris Potter &amp; Craig Taborn (side).jpg">Chris Potter &amp; Craig Taborn (blurred).jpg</image>
     <image derived="side" from="Chris Potter.jpg, Craig Taborn.jpg">Chris Potter &amp; Craig Taborn (side).jpg</image>
     <image kind="theaudiodb" credit="TheAudioDB" url="https://www.theaudiodb.com/artist/150336">Chris Potter.jpg</image>
     <image kind="commons" credit="Dirk Neven, CC BY 2.0" url="https://commons.wikimedia.org/wiki/File:Craig_Taborn_Trio_8_october_2014_BIM_Amsterdam_-_Craig_Taborn_(51288597267).jpg">Craig Taborn.jpg</image>
@@ -1484,6 +1488,7 @@
     <musician inst="guitar, vocals" main="true">Dean Brown</musician>
     <rating>5.25</rating>
     <comments/>
+    <image derived="blurred" from="Bill Evans, Darryl Jones, Dennis Chambers &amp; Dean Brown (side).jpg">Bill Evans, Darryl Jones, Dennis Chambers &amp; Dean Brown (blurred).jpg</image>
     <image derived="side" from="Bill Evans.jpg, Darryl Jones.jpg, Dennis Chambers.jpg, Dean Brown.jpg">Bill Evans, Darryl Jones, Dennis Chambers &amp; Dean Brown (side).jpg</image>
     <image kind="theaudiodb" credit="TheAudioDB" url="https://www.theaudiodb.com/artist/142204">Bill Evans.jpg</image>
     <image kind="commons" credit="P. Baumbach, Public domain" url="https://commons.wikimedia.org/wiki/File:Darryljones.jpg">Darryl Jones.jpg</image>
@@ -1529,6 +1534,7 @@
     <musician inst="drums" main="true">Mark Guiliana</musician>
     <rating>5.0</rating>
     <comments/>
+    <image derived="blurred" from="Scofield Mehldau Guiliana (side).jpg">Scofield Mehldau Guiliana (blurred).jpg</image>
     <image derived="side" from="John Scofield.jpg, Brad Mehldau.jpg, Mark Guiliana.jpg">Scofield Mehldau Guiliana (side).jpg</image>
     <image kind="commons" credit="Dirk Neven, CC BY 2.0" url="https://commons.wikimedia.org/wiki/File:John_Scofield_%27Combo_66%27,_12_mei_2019_LantarenVenster_Rotterdam_-_John_Scofield_(51500195188).jpg">John Scofield.jpg</image>
     <image kind="theaudiodb" credit="TheAudioDB" url="https://www.theaudiodb.com/artist/125303">Brad Mehldau.jpg</image>
@@ -1770,6 +1776,7 @@
     <musician inst="orchestra">Geneva Camerata</musician>
     <rating>5.25</rating>
     <comments/>
+    <image derived="blurred" from="Yaron Herman &amp; David Greilsammer (side).jpg">Yaron Herman &amp; David Greilsammer (blurred).jpg</image>
     <image derived="side" from="Yaron Herman.jpg, David Greilsammer.jpg">Yaron Herman &amp; David Greilsammer (side).jpg</image>
     <image kind="commons" credit="Olivier Ezratty (modifications by Olivier Cleynen), CC BY 2.5" url="https://commons.wikimedia.org/wiki/File:Yaron_Herman_%C3%A0_TEDx_Paris_en_2014_(2,_cropped,_rotated,_retouched).jpg">Yaron Herman.jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/259440">David Greilsammer.jpg</image>
@@ -2412,6 +2419,7 @@
     <musician inst="guitar">Sylvain Luc</musician>
     <rating>4.5</rating>
     <comments/>
+    <image derived="blurred" from="Chemirani's invitent Sylvain Luc (side).jpg">Chemirani's invitent Sylvain Luc (blurred).jpg</image>
     <image derived="side" from="Trio Chemirani.jpg, Sylvain Luc.jpg">Chemirani's invitent Sylvain Luc (side).jpg</image>
     <image kind="theaudiodb" credit="TheAudioDB" url="https://www.theaudiodb.com/artist/170814">Trio Chemirani.jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/338300">Sylvain Luc.jpg</image>
@@ -2425,6 +2433,7 @@
     <musician inst="piano" main="true">Tigran Hamasyan</musician>
     <rating>5.0</rating>
     <comments/>
+    <image derived="blurred" from="Trilok Gurtu &amp; Tigran Hamasyan (side).jpg">Trilok Gurtu &amp; Tigran Hamasyan (blurred).jpg</image>
     <image derived="side" from="Trilok Gurtu.jpg, Tigran Hamasyan.jpg">Trilok Gurtu &amp; Tigran Hamasyan (side).jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/14642">Trilok Gurtu.jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/150420">Tigran Hamasyan.jpg</image>
@@ -2672,6 +2681,7 @@
     <musician inst="saxophone, clarinet" main="true">Michel Portal</musician>
     <rating>5.0</rating>
     <comments/>
+    <image derived="blurred" from="Yaron Herman &amp; Michel Portal (side).jpg">Yaron Herman &amp; Michel Portal (blurred).jpg</image>
     <image derived="side" from="Yaron Herman.jpg, Michel Portal.jpg">Yaron Herman &amp; Michel Portal (side).jpg</image>
     <image kind="commons" credit="Olivier Ezratty (modifications by Olivier Cleynen), CC BY 2.5" url="https://commons.wikimedia.org/wiki/File:Yaron_Herman_%C3%A0_TEDx_Paris_en_2014_(2,_cropped,_rotated,_retouched).jpg">Yaron Herman.jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/78877">Michel Portal.jpg</image>
@@ -2686,6 +2696,7 @@
     <rating>5.0</rating>
     <comments lang="en">7:30 PM concert.</comments>
     <comments lang="fr" translation="auto" of="6e035860bae6">Concert de 19h30.</comments>
+    <image derived="blurred" from="Charlie Haden &amp; John Taylor (side).jpg">Charlie Haden &amp; John Taylor (blurred).jpg</image>
     <image derived="side" from="Charlie Haden.jpg, John Taylor.jpg">Charlie Haden &amp; John Taylor (side).jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/15424">Charlie Haden.jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/81016">John Taylor.jpg</image>
@@ -3430,6 +3441,7 @@
     <musician inst="organ">Larry Goldings</musician>
     <rating>5.0</rating>
     <comments/>
+    <image derived="blurred" from="Trio Beyond (side).jpg">Trio Beyond (blurred).jpg</image>
     <image derived="side" from="Jack DeJohnette.jpg, Larry Goldings.jpg, John Scofield.jpg">Trio Beyond (side).jpg</image>
     <image kind="commons" credit="Oliver Abels, CC BY-SA 4.0" url="https://commons.wikimedia.org/wiki/File:Deutsches_Jazzfestival_2015_-_DeJonette_Mitchell_Garrison_-_Jack_DeJohnette_-_01.jpg">Jack DeJohnette.jpg</image>
     <image kind="commons" credit="Scott Engelhardt from Seattle, United States, CC BY 2.0" url="https://commons.wikimedia.org/wiki/File:Larry_Goldings2.jpg">Larry Goldings.jpg</image>
@@ -3973,6 +3985,7 @@
     <musician inst="bass">Baenz Oester</musician>
     <musician inst="drums">Marcel Papaux</musician>
     <comments></comments>
+    <image derived="blurred" from="Harald Haerter featuring Michael Brecker &amp; Erik Truffaz (side).jpg">Harald Haerter featuring Michael Brecker &amp; Erik Truffaz (blurred).jpg</image>
     <image derived="side" from="Harald Haerter.jpg, Michael Brecker.jpg, Erik Truffaz.jpg">Harald Haerter featuring Michael Brecker &amp; Erik Truffaz (side).jpg</image>
     <image kind="site" url="https://jazz-schmiede.de/en/events/2025/02/harald-haerter-s-electric-roses">Harald Haerter.jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/80950">Michael Brecker.jpg</image>
@@ -3986,6 +3999,7 @@
     <musician inst="saxophone" main="true">Charles Lloyd</musician>
     <musician inst="piano" main="true">Geri Allen</musician>
     <comments></comments>
+    <image derived="blurred" from="Charles Lloyd &amp; Geri Allen (side).jpg">Charles Lloyd &amp; Geri Allen (blurred).jpg</image>
     <image derived="side" from="Charles Lloyd.jpg, Geri Allen.jpg">Charles Lloyd &amp; Geri Allen (side).jpg</image>
     <image kind="commons" credit="Jindřich Nosek (NoJin), CC BY 4.0" url="https://commons.wikimedia.org/wiki/File:Charles_Lloyd_(2026)_III.jpg">Charles Lloyd.jpg</image>
     <image kind="theaudiodb" credit="TheAudioDB" url="https://www.theaudiodb.com/artist/158802">Geri Allen.jpg</image>
@@ -4316,6 +4330,7 @@
     <musician inst="double bass" main="true">Charlie Haden</musician>
     <musician inst="acoustic guitar, electric guitar, Pikasso guitar" main="true">Pat Metheny</musician>
     <comments></comments>
+    <image derived="blurred" from="Charlie Haden &amp; Pat Metheny (side).jpg">Charlie Haden &amp; Pat Metheny (blurred).jpg</image>
     <image derived="side" from="Charlie Haden.jpg, Pat Metheny.jpg">Charlie Haden &amp; Pat Metheny (side).jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/15424">Charlie Haden.jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/12358">Pat Metheny.jpg</image>
@@ -4332,6 +4347,7 @@
     <musician inst="drums">Willie Jones III</musician>
     <comments lang="en">Directions in Music with Herbie Hancock, Michael Brecker, and Roy Hargrove</comments>
     <comments lang="fr" translation="auto" of="4b314e5b9cc2">Directions in Music avec Herbie Hancock, Michael Brecker et Roy Hargrove</comments>
+    <image derived="blurred" from="Herbie Hancock, Michael Brecker &amp; Roy Hargrove (side).jpg">Herbie Hancock, Michael Brecker &amp; Roy Hargrove (blurred).jpg</image>
     <image derived="side" from="Herbie Hancock.jpg, Michael Brecker.jpg, Roy Hargrove.jpg">Herbie Hancock, Michael Brecker &amp; Roy Hargrove (side).jpg</image>
     <image kind="commons" credit="Steve Jurvetson from Los Altos, USA, CC BY 2.0" url="https://commons.wikimedia.org/wiki/File:Herbie_Hancock_2009_(4294756162).jpg">Herbie Hancock.jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/80950">Michael Brecker.jpg</image>
@@ -4441,6 +4457,7 @@
     <musician inst="organ" main="true">Eddy Louiss</musician>
     <musician inst="accordion" main="true">Richard Galliano</musician>
     <comments/>
+    <image derived="blurred" from="Eddy Louiss &amp; Richard Galliano (side).jpg">Eddy Louiss &amp; Richard Galliano (blurred).jpg</image>
     <image derived="side" from="Eddy Louiss.jpg, Richard Galliano.jpg">Eddy Louiss &amp; Richard Galliano (side).jpg</image>
     <image kind="theaudiodb" credit="TheAudioDB" url="https://www.theaudiodb.com/artist/135529">Eddy Louiss.jpg</image>
     <image kind="theaudiodb" credit="TheAudioDB" url="https://www.theaudiodb.com/artist/149437">Richard Galliano.jpg</image>
@@ -4544,6 +4561,7 @@
     <musician inst="bass">Heiri Känzig</musician>
     <musician inst="drums">Marcel Papaux</musician>
     <comments/>
+    <image derived="blurred" from="Thierry Lang &amp; Paolo Fresu (side).jpg">Thierry Lang &amp; Paolo Fresu (blurred).jpg</image>
     <image derived="side" from="Thierry Lang.jpg, Paolo Fresu.jpg">Thierry Lang &amp; Paolo Fresu (side).jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/215050">Thierry Lang.jpg</image>
     <image kind="commons" credit="Svíčková, CC BY-SA 3.0" url="https://commons.wikimedia.org/wiki/File:Paolo_Fresu_Ibk.JPG">Paolo Fresu.jpg</image>
@@ -4871,6 +4889,7 @@
     <musician inst="bass">Bill Stewart</musician>
     <musician inst="drums">Steve Swallow</musician>
     <comments/>
+    <image derived="blurred" from="John Scofield &amp; Pat Metheny Quartet (side).jpg">John Scofield &amp; Pat Metheny Quartet (blurred).jpg</image>
     <image derived="side" from="John Scofield.jpg, Pat Metheny.jpg">John Scofield &amp; Pat Metheny Quartet (side).jpg</image>
     <image kind="commons" credit="Dirk Neven, CC BY 2.0" url="https://commons.wikimedia.org/wiki/File:John_Scofield_%27Combo_66%27,_12_mei_2019_LantarenVenster_Rotterdam_-_John_Scofield_(51500195188).jpg">John Scofield.jpg</image>
     <image kind="deezer" credit="Deezer" url="https://www.deezer.com/artist/12358">Pat Metheny.jpg</image>
