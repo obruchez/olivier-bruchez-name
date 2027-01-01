@@ -265,8 +265,8 @@
     <series url="https://en.wikipedia.org/wiki/Blackadder_II" type="series">2</series>
     <episodes>6</episodes>
     <minutes>180</minutes>
-    <comments lang="en">Now I'm pretty sure I saw this season on French television a long time ago (on FR3 / France 3?). Stephen Fry and Hugh Laurie have recurring roles.</comments>
-    <comments lang="fr" translation="auto" of="9704353e8a73">Maintenant, je suis à peu près sûr d'avoir vu cette saison à la télévision française il y a longtemps (sur FR3 / France 3 ?). Stephen Fry et Hugh Laurie ont des rôles récurrents.</comments>
+    <comments lang="en">Now I'm pretty sure I saw this season on television a long time ago: Arte showed <i>Blackadder</i> on Saturday evenings in 1995. Stephen Fry and Hugh Laurie have recurring roles.</comments>
+    <comments lang="fr" translation="auto" of="b75dc82fe834">Maintenant, je suis à peu près sûr d'avoir vu cette saison à la télévision il y a longtemps : Arte diffusait <i>Blackadder</i> le samedi soir en 1995. Stephen Fry et Hugh Laurie ont des rôles récurrents.</comments>
     <image>Blackadder2.jpg</image>
   </show>
   <show>
@@ -2840,6 +2840,7 @@
     <series url="https://en.wikipedia.org/wiki/Blackadder_Goes_Forth" type="series">4</series>
     <episodes>6</episodes>
     <minutes>180</minutes>
+    <image>Blackadder4.jpg</image>
   </show>
   <show>
     <date>1988-06-01</date>
