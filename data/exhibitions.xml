@@ -53,6 +53,11 @@
         <image>Isao Takahata.jpg</image>
     </exhibition>
     <exhibition>
+        <date>2026-03-14</date>
+        <name>Permanent exhibition</name>
+        <museum>Muséum d'histoire naturelle, Neuchâtel, Switzerland</museum>
+    </exhibition>
+    <exhibition>
         <date>2026-01-18</date>
         <name>Yayoi Kusama</name>
         <museum>Fondation Beyeler, Riehen, Switzerland</museum>
@@ -93,6 +98,11 @@
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720331239895/"/>
     </exhibition>
     <exhibition>
+        <date>2025-12-06</date>
+        <name>Permanent exhibition</name>
+        <museum>Musée Bolo, EPFL, Lausanne, Switzerland</museum>
+    </exhibition>
+    <exhibition>
         <date>2025-11-30</date>
         <name>The legend of the Titanic - The immersive exhibition</name>
         <museum>Lichthalle MAAG, Zürich, Switzerland</museum>
@@ -113,6 +123,26 @@
          <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720330935352/"/>
     </exhibition>
     <exhibition>
+        <date>2025-10-26</date>
+        <name>Permanent exhibition</name>
+        <museum>Musée romain de Lausanne-Vidy, Lausanne, Switzerland</museum>
+    </exhibition>
+    <exhibition>
+        <date>2025-10-16</date>
+        <name>Permanent exhibition</name>
+        <museum>Museo del Novecento, Milan, Italy</museum>
+    </exhibition>
+    <exhibition>
+        <date>2025-10-16</date>
+        <name>Permanent exhibition</name>
+        <museum>Pinacoteca di Brera, Milan, Italy</museum>
+    </exhibition>
+    <exhibition>
+        <date>2025-10-15</date>
+        <name>Permanent exhibition</name>
+        <museum>Museo Teatrale alla Scala, Milan, Italy</museum>
+    </exhibition>
+    <exhibition>
         <date>2025-09-27</date>
         <name>De Rembrandt à Van Gogh - Collection Armand Hammer, Los Angeles</name>
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
@@ -123,6 +153,16 @@
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720329488053/"/>
     </exhibition>
     <exhibition>
+        <date>2025-07-11</date>
+        <name>Québec autrement dit / temporary exhibitions</name>
+        <museum>Musée de la civilisation, Québec, QC, Canada</museum>
+    </exhibition>
+    <exhibition>
+        <date>2025-07-01</date>
+        <name>Permanent exhibition</name>
+        <museum>Centre des sciences de Montréal, Montréal, QC, Canada</museum>
+    </exhibition>
+    <exhibition>
         <date>2025-05-17</date>
         <name>Trésors du Petit Palais de Genève</name>
         <museum>Fondation de l'Hermitage, Lausanne, Switzerland</museum>
@@ -131,6 +171,26 @@
         <comments lang="fr" translation="auto" of="0c2f82a8ed79">Il y avait quelques tableaux de Manet et de Renoir, mais aussi des tableaux de Gustave Caillebotte, auquel une exposition avait été consacrée en 2021 à la Fondation Pierre Gianadda. Une grande section était consacrée à Théophile-Alexandre Steinlen, avec son impressionnante <i>Apothéose des chats</i>.</comments>
         <image>Trésors du Petit Palais de Genève.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720326988958/"/>
+    </exhibition>
+    <exhibition>
+        <date>2025-04-25</date>
+        <name>Picasso lo straniero</name>
+        <museum>Museo del Corso - Palazzo Cipolla, Rome, Italy</museum>
+    </exhibition>
+    <exhibition>
+        <date>2025-04-25</date>
+        <name>Permanent exhibition</name>
+        <museum>Galleria Colonna, Rome, Italy</museum>
+    </exhibition>
+    <exhibition>
+        <date>2025-04-24</date>
+        <name>Permanent exhibition</name>
+        <museum>Musei Vaticani, Vatican City</museum>
+    </exhibition>
+    <exhibition>
+        <date>2025-04-23</date>
+        <name>Permanent exhibition</name>
+        <museum>Galleria Borghese, Rome, Italy</museum>
     </exhibition>
 	<exhibition>
         <date>2025-01-19</date>
@@ -316,6 +376,31 @@
         <image>Vuillard et l’art du Japon.jpg</image>
     </exhibition>
     <exhibition>
+        <date>2023-08-09</date>
+        <name>Permanent exhibition</name>
+        <museum>The Story Museum, Oxford, UK</museum>
+    </exhibition>
+    <exhibition>
+        <date>2023-08-08</date>
+        <name>Alphabet Alive!</name>
+        <museum>Weston Library, Oxford, UK</museum>
+    </exhibition>
+    <exhibition>
+        <date>2023-08-08</date>
+        <name>Permanent exhibition</name>
+        <museum>Oxford University Museum of Natural History, Oxford, UK</museum>
+    </exhibition>
+    <exhibition>
+        <date>2023-08-02</date>
+        <name>Permanent exhibition</name>
+        <museum>Mary Rose Museum, Portsmouth, UK</museum>
+    </exhibition>
+    <exhibition>
+        <date>2023-08-01</date>
+        <name>Permanent exhibition</name>
+        <museum>Royal Navy Submarine Museum, Gosport, UK</museum>
+    </exhibition>
+    <exhibition>
         <date>2023-07-20</date>
         <name>Dove Allouche - Tableau Périodique</name>
         <museum>Musée de Bagnes, Le Châble, Switzerland</museum>
@@ -429,6 +514,16 @@
         <comments lang="fr" translation="auto" of="5c472cc70746">Nous avions déjà visité Les Machines de l'Île et le Grand Éléphant à Nantes en 2020. C'était déjà une expérience fantastique. Le Minotaure est lui aussi à couper le souffle et nous avons eu l'occasion de voir le Cheval-Dragon avant qu'il ne reparte en Chine. C'était une expérience incroyable.</comments>
         <image>Halle de la Machine.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72177720302889492"/>
+    </exhibition>
+    <exhibition>
+        <date>2022-07-14</date>
+        <name>Permanent exhibition</name>
+        <museum>Museo di Castelvecchio, Verona, Italy</museum>
+    </exhibition>
+    <exhibition>
+        <date>2022-07-10</date>
+        <name>Permanent exhibition</name>
+        <museum>Museo Egizio, Turin, Italy</museum>
     </exhibition>
     <exhibition>
         <date>2022-05-27</date>
@@ -838,6 +933,11 @@
         <pictures url="https://www.flickr.com/photos/bruchez/sets/72157664950970718/"/>
     </exhibition>
     <exhibition>
+        <date>2017-10-09</date>
+        <name>Architecture exhibition</name>
+        <museum>Chicago Cultural Center, Chicago, USA</museum>
+    </exhibition>
+    <exhibition>
         <date>2017-10-05</date>
         <name>Chefs-d'oeuvre de la collection Bührle - Manet, Cézanne, Monet, Van Gogh...</name>
         <museum>Fondation de l'Hermitage, Lausanne, Switzerland</museum>
@@ -876,6 +976,11 @@
         <comments lang="fr" translation="auto" of="7ebe3d2abe60">Un très beau musée, pour les enfants et les adultes. L'omniprésence des statues de cire donne au lieu une touche particulière. Elles sont parfois presque dérangeantes, surtout quand on ne se rend pas compte tout de suite que ce ne sont pas des visiteurs. Il y a un bon équilibre entre les textes à lire, les films à regarder et les décors de films à visiter. Le Manoir de Ban est aussi intéressant. La salle de bain avec Einstein devant le miroir est une expérience amusante. C'est un symbole de tout le musée/manoir, en quelque sorte.</comments>
         <image>Chaplin's World.jpg</image>
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157685129030654"/>
+    </exhibition>
+    <exhibition>
+        <date>2017-07-15</date>
+        <name>Permanent exhibition</name>
+        <museum>Musée de l'Hospice du Grand-Saint-Bernard, Bourg-Saint-Pierre, Switzerland</museum>
     </exhibition>
     <exhibition>
         <date>2017-06-10</date>
@@ -1061,6 +1166,11 @@
         <rating>5.0</rating>
     </exhibition>
     <exhibition>
+        <date>2016-01-02</date>
+        <name>Permanent exhibition</name>
+        <museum>Barryland - Musée et Chiens du Saint Bernard, Martigny, Switzerland</museum>
+    </exhibition>
+    <exhibition>
         <date>2015-11-07</date>
         <name>Permanent exhibition</name>
         <museum>Barryland - Musée et Chiens du Saint Bernard, Martigny, Switzerland</museum>
@@ -1089,6 +1199,11 @@
         <name>Permanent exhibition</name>
         <museum>Haida Gwaii Museum, Skidegate, BC, Canada</museum>
         <rating>5.0</rating>
+    </exhibition>
+    <exhibition>
+        <date>2015-07-20</date>
+        <name>Permanent exhibition</name>
+        <museum>The Walt Disney Family Museum, San Francisco, USA</museum>
     </exhibition>
     <exhibition>
         <date>2014-10-26</date>
@@ -1125,6 +1240,11 @@
         <name>Image x Image / Haïti In Extremis / Pierre Gauvreau. J'espérais vous voir ici / Les maîtres de l'Olympe / Permanent exhibition</name>
         <museum>Musée de la civilisation, Québec, QC, Canada</museum>
         <rating>4.75</rating>
+    </exhibition>
+    <exhibition>
+        <date>2013-12-28</date>
+        <name>Permanent exhibition</name>
+        <museum>Barryland - Musée et Chiens du Saint Bernard, Martigny, Switzerland</museum>
     </exhibition>
     <exhibition>
         <date>2013-10-20</date>
@@ -1170,6 +1290,11 @@
         <rating>4.75</rating>
     </exhibition>
     <exhibition>
+        <date>2012-10-26</date>
+        <name>Permanent exhibition</name>
+        <museum>Museo de Bellas Artes, Seville, Spain</museum>
+    </exhibition>
+    <exhibition>
         <date>2012-09-02</date>
         <name>Christian Lutz - Aux dépens du réel</name>
         <museum>Musée de Bagnes, Le Châble, Switzerland</museum>
@@ -1198,6 +1323,16 @@
         <image>Collection de l'Art Brut.jpg</image>
     </exhibition>
     <exhibition>
+        <date>2011-08-12</date>
+        <name>Permanent exhibition</name>
+        <museum>National Gallery of Ireland, Dublin, Ireland</museum>
+    </exhibition>
+    <exhibition>
+        <date>2011-08-12</date>
+        <name>Book of Kells / Long Room</name>
+        <museum>Trinity College, Dublin, Ireland</museum>
+    </exhibition>
+    <exhibition>
         <date>2011-05-14</date>
         <name>De Renoir à Szafran - Parcours d'un collectionneur</name>
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
@@ -1210,11 +1345,136 @@
         <rating>4.5</rating>
     </exhibition>
     <exhibition>
+        <date>2010-09-19</date>
+        <name>Permanent exhibition</name>
+        <museum>Neues Museum, Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2010-09-18</date>
+        <name>Permanent exhibition</name>
+        <museum>Museum für Kommunikation, Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2010-08-14</date>
+        <name>Permanent exhibition</name>
+        <museum>Parque-Museo La Venta, Villahermosa, Mexico</museum>
+    </exhibition>
+    <exhibition>
+        <date>2010-08-13</date>
+        <name>Permanent exhibition</name>
+        <museum>Site museum, Palenque, Mexico</museum>
+    </exhibition>
+    <exhibition>
+        <date>2010-08-11</date>
+        <name>Permanent exhibition</name>
+        <museum>Museo Amparo, Puebla, Mexico</museum>
+    </exhibition>
+    <exhibition>
+        <date>2010-08-10</date>
+        <name>Permanent exhibition</name>
+        <museum>Site museum, Teotihuacán, Mexico</museum>
+    </exhibition>
+    <exhibition>
+        <date>2010-08-08</date>
+        <name>Permanent exhibition</name>
+        <museum>Museo Nacional de Antropología, Mexico City, Mexico</museum>
+    </exhibition>
+    <exhibition>
+        <date>2010-08-08</date>
+        <name>Permanent exhibition</name>
+        <museum>Museo Nacional de Historia (Castillo de Chapultepec), Mexico City, Mexico</museum>
+    </exhibition>
+    <exhibition>
         <date>2010-08-05</date>
         <name>Birth of Impressionism</name>
         <museum>de Young Museum, San Francisco, US</museum>
         <rating>4.5</rating>
         <image>Birth of Impressionism.jpg</image>
+    </exhibition>
+    <exhibition>
+        <date>2010-07-20</date>
+        <name>Permanent exhibition</name>
+        <museum>Van Gogh Museum, Amsterdam, Netherlands</museum>
+    </exhibition>
+    <exhibition>
+        <date>2010-07-18</date>
+        <name>Permanent exhibition</name>
+        <museum>Museum Amstelkring (Ons' Lieve Heer op Solder), Amsterdam, Netherlands</museum>
+    </exhibition>
+    <exhibition>
+        <date>2010-07-18</date>
+        <name>Permanent exhibition</name>
+        <museum>Sexmuseum Venustempel, Amsterdam, Netherlands</museum>
+    </exhibition>
+    <exhibition>
+        <date>2010-07-17</date>
+        <name>Permanent exhibition</name>
+        <museum>Rijksmuseum, Amsterdam, Netherlands</museum>
+    </exhibition>
+    <exhibition>
+        <date>2010-07-04</date>
+        <name>Permanent exhibition / Maurice Tornay au Tibet</name>
+        <museum>Musée de l'Hospice du Grand-Saint-Bernard, Bourg-Saint-Pierre, Switzerland</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-12-23</date>
+        <name>Miles Davis</name>
+        <museum>Cité de la musique, Paris, France</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-12-23</date>
+        <name>Permanent exhibition / Astérix</name>
+        <museum>Musée de Cluny, Paris, France</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-12-22</date>
+        <name>Permanent exhibition</name>
+        <museum>Musée d'Orsay, Paris, France</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-12-21</date>
+        <name>Permanent exhibition</name>
+        <museum>Musée national des arts asiatiques - Guimet, Paris, France</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-11-21</date>
+        <name>De Courbet à Picasso</name>
+        <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-10-12</date>
+        <name>Permanent exhibition</name>
+        <museum>Altes Museum, Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-10-11</date>
+        <name>Permanent exhibition</name>
+        <museum>Gemäldegalerie, Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-09-20</date>
+        <name>Permanent exhibition</name>
+        <museum>Barryland - Musée et Chiens du Saint Bernard, Martigny, Switzerland</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-08-12</date>
+        <name>Permanent exhibition</name>
+        <museum>Fundació Joan Miró, Barcelona, Spain</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-07-21</date>
+        <name>Permanent exhibition</name>
+        <museum>Östasiatiska museet, Stockholm, Sweden</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-07-21</date>
+        <name>Permanent exhibition</name>
+        <museum>Moderna Museet, Stockholm, Sweden</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-07-21</date>
+        <name>Permanent exhibition</name>
+        <museum>Vasamuseet, Stockholm, Sweden</museum>
     </exhibition>
     <exhibition>
         <date>2009-07-18</date>
@@ -1224,10 +1484,190 @@
         <image>Alte Nationalgalerie.jpg</image>
     </exhibition>
     <exhibition>
+        <date>2009-06-17</date>
+        <name>Boris Vian</name>
+        <museum>Bibliothèque municipale, Lausanne, Switzerland</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-04-19</date>
+        <name>Permanent exhibition</name>
+        <museum>Dalí - Die Ausstellung am Potsdamer Platz, Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-04-18</date>
+        <name>Tödliche Medizin / Permanent exhibition</name>
+        <museum>Jüdisches Museum, Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-03-24</date>
+        <name>Permanent exhibition</name>
+        <museum>Museum Ludwig, Cologne, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-03-22</date>
+        <name>Permanent exhibition</name>
+        <museum>Römisch-Germanisches Museum, Cologne, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-03-15</date>
+        <name>Rodin érotique</name>
+        <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
+    </exhibition>
+    <exhibition>
+        <date>2009-02-09</date>
+        <name>Permanent exhibition</name>
+        <museum>Pergamonmuseum, Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2008-11-18</date>
+        <name>Permanent exhibition</name>
+        <museum>The Story of Berlin, Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2008-11-18</date>
+        <name>Permanent exhibition</name>
+        <museum>Berggruen Museum, Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2008-10-18</date>
+        <name>Andy Warhol / Permanent exhibition</name>
+        <museum>Hamburger Bahnhof, Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2008-09-27</date>
+        <name>Permanent exhibition</name>
+        <museum>San Francisco Museum of Modern Art (SFMOMA), San Francisco, USA</museum>
+    </exhibition>
+    <exhibition>
+        <date>2008-09-20</date>
+        <name>Bodies... The Exhibition</name>
+        <museum>Luxor, Las Vegas, USA</museum>
+    </exhibition>
+    <exhibition>
+        <date>2008-07-17</date>
+        <name>Permanent exhibition</name>
+        <museum>Verkehrshaus, Lucerne, Switzerland</museum>
+    </exhibition>
+    <exhibition>
+        <date>2008-07-08</date>
+        <name>Mauvoisin et Verbier</name>
+        <museum>Musée de Bagnes, Le Châble, Switzerland</museum>
+    </exhibition>
+    <exhibition>
+        <date>2008-03-08</date>
+        <name>Permanent exhibition</name>
+        <museum>Gletschergarten, Lucerne, Switzerland</museum>
+    </exhibition>
+    <exhibition>
+        <date>2008-02-21</date>
+        <name>Permanent exhibition</name>
+        <museum>Musée Olympique, Lausanne, Switzerland</museum>
+    </exhibition>
+    <exhibition>
+        <date>2008-02-14</date>
+        <name>Permanent exhibition / Arcimboldo</name>
+        <museum>Kunsthistorisches Museum, Vienna, Austria</museum>
+    </exhibition>
+    <exhibition>
+        <date>2008-02-13</date>
+        <name>Monet to Picasso - The Batliner Collection / Permanent exhibition</name>
+        <museum>Albertina, Vienna, Austria</museum>
+    </exhibition>
+    <exhibition>
+        <date>2008-02-13</date>
+        <name>Permanent exhibition (Silberkammer, Sisi Museum, Kaiserappartements)</name>
+        <museum>Hofburg, Vienna, Austria</museum>
+    </exhibition>
+    <exhibition>
+        <date>2007-11-10</date>
+        <name>Chagall</name>
+        <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
+    </exhibition>
+    <exhibition>
+        <date>2007-10-24</date>
+        <name>Chapelles et églises de Bagnes</name>
+        <museum>Musée de Bagnes, Le Châble, Switzerland</museum>
+    </exhibition>
+    <exhibition>
+        <date>2007-09-13</date>
+        <name>Permanent exhibition</name>
+        <museum>National Gallery, London, UK</museum>
+    </exhibition>
+    <exhibition>
+        <date>2007-08-03</date>
+        <name>Permanent exhibition</name>
+        <museum>Museum für Film und Fernsehen, Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2007-08-03</date>
+        <name>Permanent exhibition</name>
+        <museum>Mauermuseum - Museum Haus am Checkpoint Charlie, Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2007-08-02</date>
+        <name>Permanent exhibition</name>
+        <museum>Altes Museum, Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2007-08-02</date>
+        <name>Permanent exhibition</name>
+        <museum>Schinkel-Museum (Friedrichswerdersche Kirche), Berlin, Germany</museum>
+    </exhibition>
+    <exhibition>
+        <date>2007-02-20</date>
+        <name>Permanent exhibition</name>
+        <museum>Maison de Victor Hugo, Paris, France</museum>
+    </exhibition>
+    <exhibition>
+        <date>2007-02-19</date>
+        <name>Hergé</name>
+        <museum>Centre Pompidou, Paris, France</museum>
+    </exhibition>
+    <exhibition>
+        <date>2006-08-19</date>
+        <name>Les Babibouchettes</name>
+        <museum>Espace Arlaud, Lausanne, Switzerland</museum>
+    </exhibition>
+    <exhibition>
         <date>2006-08-01</date>
         <name>The Metropolitan Museum of Art, New York - Chefs-d'œuvre de la peinture européenne</name>
         <museum>Fondation Pierre Gianadda, Martigny, Switzerland</museum>
         <image>The Metropolitan Museum of Art, New York - Chefs-d'œuvre de la peinture européenne.jpg</image>
+    </exhibition>
+    <exhibition>
+        <date>2006-06-23</date>
+        <name>Permanent exhibition</name>
+        <museum>Van Gogh Museum, Amsterdam, Netherlands</museum>
+    </exhibition>
+    <exhibition>
+        <date>2006-06-20</date>
+        <name>Permanent exhibition</name>
+        <museum>Museo del Prado, Madrid, Spain</museum>
+    </exhibition>
+    <exhibition>
+        <date>2005-09-17</date>
+        <name>Permanent exhibition</name>
+        <museum>Musée du Louvre, Paris, France</museum>
+    </exhibition>
+    <exhibition>
+        <date>2004-11-07</date>
+        <name>Degas</name>
+        <museum>Complesso del Vittoriano, Rome, Italy</museum>
+    </exhibition>
+    <exhibition>
+        <date>2004-11-06</date>
+        <name>Permanent exhibition</name>
+        <museum>Musei Vaticani, Vatican City</museum>
+    </exhibition>
+    <exhibition>
+        <date>2004-07-19</date>
+        <name>Mémoires / Astérix</name>
+        <museum>Musée de la civilisation, Québec, QC, Canada</museum>
+    </exhibition>
+    <exhibition>
+        <date>2003-06-08</date>
+        <name>Permanent exhibition</name>
+        <museum>Musée de l'Hospice du Grand-Saint-Bernard, Bourg-Saint-Pierre, Switzerland</museum>
     </exhibition>
     <exhibition>
         <date>2002-10-18</date>
@@ -1237,11 +1677,56 @@
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157594285353220"/>
     </exhibition>
     <exhibition>
+        <date>2002-07-23</date>
+        <name>Permanent exhibition</name>
+        <museum>Vasamuseet, Stockholm, Sweden</museum>
+    </exhibition>
+    <exhibition>
         <date>2002-04-27</date>
         <name>Miles Davis</name>
         <museum>Café de la Grenette, Sion, Switzerland</museum>
         <comments lang="en">3 original paintings and 8 lithographs.</comments>
         <comments lang="fr" translation="auto" of="d921d371a7eb">3 peintures originales et 8 lithographies.</comments>
+    </exhibition>
+    <exhibition>
+        <date>2001-09-04</date>
+        <name>Permanent exhibition</name>
+        <museum>West Point Museum, West Point, NY, USA</museum>
+    </exhibition>
+    <exhibition>
+        <date>2001-09-03</date>
+        <name>Permanent exhibition</name>
+        <museum>Corning Museum of Glass, Corning, NY, USA</museum>
+    </exhibition>
+    <exhibition>
+        <date>2001-08-22</date>
+        <name>Permanent exhibition</name>
+        <museum>Kennedy Space Center Visitor Complex, Merritt Island, USA</museum>
+    </exhibition>
+    <exhibition>
+        <date>2001-08-18</date>
+        <name>Permanent exhibition</name>
+        <museum>Miami Museum of Science, Miami, USA</museum>
+    </exhibition>
+    <exhibition>
+        <date>1995-04-19</date>
+        <name>Permanent exhibition</name>
+        <museum>Musée du Louvre, Paris, France</museum>
+    </exhibition>
+    <exhibition>
+        <date>1995-04-19</date>
+        <name>Permanent exhibition</name>
+        <museum>Musée national de la Marine, Paris, France</museum>
+    </exhibition>
+    <exhibition>
+        <date>1995-04-19</date>
+        <name>Permanent exhibition</name>
+        <museum>Musée de l'Homme, Paris, France</museum>
+    </exhibition>
+    <exhibition>
+        <date>1995-04-18</date>
+        <name>Permanent exhibition</name>
+        <museum>Musée de l'Armée, Paris, France</museum>
     </exhibition>
     <!--
     <exhibition>
