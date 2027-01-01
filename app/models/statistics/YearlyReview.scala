@@ -319,7 +319,8 @@ object YearlyReview {
       (companies ++ Option(unknown).filter(_ > 0).map(Ui.count("review.company.unknown", _)))
         .mkString(", ")
     )
-      .filter(_ => companies.nonEmpty)
+      // A year where the company of most movies is not known (the older years) says nothing
+      .filter(_ => companies.nonEmpty && known.size * 2 >= movies.size)
   }
 
   // "Cully Jazz Festival (4), Geneva (3)": the festival when there is one, the city otherwise
