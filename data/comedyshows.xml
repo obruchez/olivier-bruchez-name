@@ -18,6 +18,9 @@
     <comments lang="fr">Nous y sommes allés surtout pour notre fils de 8 ans, en ce moment très intéressé par la magie. Nous étions malheureusement au dernier rang. Pas idéal pour certains tours. Je classe ce spectacle de magie dans cette liste, comme il y avait une grande composante humoristique.</comments>
     <comments lang="en" translation="auto" of="54ce9251d6cb">We went mainly for our 8-year-old son, who is very interested in magic at the moment. Unfortunately, we were in the last row. Not ideal for some tricks. I put this magic show in this list, as there was a big comedy component.</comments>
     <image>Stand Up Magic.jpg</image>
+    <image kind="portrait" url="https://www.nicolasribs.fr/">Stand Up Magic 2.jpg</image>
+    <image kind="stage-photo" url="https://www.nicolasribs.fr/">Stand Up Magic 3.jpg</image>
+    <image kind="stage-photo" production="other" url="https://www.nicolasribs.fr/">Stand Up Magic 4.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2026-06-05</date>
@@ -130,7 +133,8 @@
     <comedian>Vincent Kucholl</comedian>
     <comedian>Vincent Veillon</comedian>
     <rating></rating>
-    <image>52 Minutes.jpg</image>
+    <image kind="poster" url="https://www.rts.ch/play/tv/emission/52-minutes?id=11511172">52 Minutes (2024).jpg</image>
+    <image>52 Minutes (2024) 2.jpg</image>
   </comedyshow>
   <comedyshow>
     <date>2023-04-22</date>

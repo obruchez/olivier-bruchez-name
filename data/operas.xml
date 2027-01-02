@@ -26,7 +26,12 @@
     <musician inst="choir director">Guillaume Rault</musician>
     <rating></rating>
     <comments lang="fr"></comments>
+    <image derived="blurred" from="Pelléas et Mélisande.jpg">Pelléas et Mélisande (blurred).jpg</image>
     <image>Pelléas et Mélisande.jpg</image>
+    <image kind="stage-photo" credit="Jef Rabillon pour Angers Nantes Opéra" url="https://www.opera-lausanne.ch/show/pelleas-et-melisande/">Pelléas et Mélisande 2.jpg</image>
+    <image kind="stage-photo" credit="Jef Rabillon pour Angers Nantes Opéra" url="https://www.opera-lausanne.ch/show/pelleas-et-melisande/">Pelléas et Mélisande 3.jpg</image>
+    <image kind="programme" url="https://www.opera-lausanne.ch/show/pelleas-et-melisande/">Pelléas et Mélisande 4.jpg</image>
+    <image kind="stage-photo" url="https://www.classiquenews.com/angers-nantes-opera-nouveau-pelleas-et-melisande-par-emmanuelle-bastet/">Pelléas et Mélisande 5.jpg</image>
     <!--
 	Scénographie et costumes : Tim Northam | Lumières : François Thouret
 	Rôles : Jonathan McGovern (Pelléas), Tamara Bounazou (Mélisande), Damien Pass (Golaud), Patrick Bolleire (Arkel), Marie-Laure Garnier (Geneviève), Brenda Poupard (Yniold), Olivier Gourdy (Le Docteur).
@@ -50,7 +55,9 @@
     <musician inst="choir director">Jacopo Facchini</musician>
     <rating></rating>
     <comments lang="fr"></comments>
+    <image derived="blurred" from="Les Capulet et les Montaigu.jpg">Les Capulet et les Montaigu (blurred).jpg</image>
     <image>Les Capulet et les Montaigu.jpg</image>
+    <image kind="programme" url="https://www.opera-lausanne.ch/show/les-capulet-et-les-montaigu/">Les Capulet et les Montaigu 2.jpg</image>
     <!--
 	Titre original : I Capuleti e i Montecchi.
 	Décors et costumes : Rosanna Vize | Lumières : James Farncombe
@@ -76,7 +83,11 @@
     <musician inst="conductor">Anthony Fournier</musician>
     <rating></rating>
     <comments lang="fr"></comments>
-    <image>Le Cochon enchanté.jpg</image>
+    <image derived="blurred" from="Le Cochon enchanté.jpg">Le Cochon enchanté (blurred).jpg</image>
+    <image kind="programme" url="https://www.opera-lausanne.ch/show/le-cochon-enchante/">Le Cochon enchanté.jpg</image>
+    <image kind="programme" credit="GTG / Ronald Curchod" url="https://www.gtg.ch/saison-26-27/le-cochon-enchante/">Le Cochon enchanté 2.jpg</image>
+    <image kind="programme" credit="GTG / Ronald Curchod" url="https://www.gtg.ch/saison-26-27/le-cochon-enchante/">Le Cochon enchanté 3.jpg</image>
+    <image>Le Cochon enchanté 4.jpg</image>
     <!--
 	Opéra jeune public, pour la première fois en français. Livret d'Alasdair Middleton, d'après le conte roumain « Le Cochon enchanté » et le conte irlandais « L'Ours brun de Norvège ».
 	Scénographie : Cristian Taraborrelli | Costumes : Séverine Besson | Lumières : Luc Gendroz | Vidéo : Brian Tornay
