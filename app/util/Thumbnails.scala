@@ -27,7 +27,12 @@ import scala.util.{Failure, Success, Try}
   * A thumbnail is made the first time it is needed, then kept in memory and, when a directory is
   * configured (thumbnails.directory), on disk: a restart then finds it again instead of fetching
   * and resizing the original once more. Each thumbnail found on disk is checked against its
-  * original once per run, in the background, so that a replaced image ends up replaced here too.
+  * original once per run, in the background, so that a replaced image ends up replaced here too. It
+  * is checked again when the images of its entry change in the list (see [[refresh]]).
+  *
+  * A browser keeps a thumbnail for a month, and a replaced image often keeps its file name. So the
+  * address of a thumbnail carries a signature of the state of its original (see [[signature]]): a
+  * new image has a new address.
   */
 object Thumbnails extends Logging {
 
@@ -78,6 +83,10 @@ object Thumbnails extends Logging {
   private val memory = new ConcurrentHashMap[String, Array[Byte]]()
   // Thumbnails known to match their original, as far as this run is concerned
   private val checked = ConcurrentHashMap.newKeySet[String]()
+  // By thumbnail: the state of the original it was made from
+  private val madeFrom = new ConcurrentHashMap[String, String]()
+  // By original: its newest known state
+  private val newest = new ConcurrentHashMap[String, String]()
 
   private def executionContext(name: String, queue: BlockingQueue[Runnable]): ExecutionContext =
     ExecutionContext.fromExecutor(
@@ -126,6 +135,59 @@ object Thumbnails extends Logging {
   // One original can have several thumbnails (its cover, its picture for the viewer)
   private def id(key: String, kind: Kind): String = s"$key|${kind.width}"
 
+  /** The newest known state of the original of an image, short enough for an address: None until
+    * one of its thumbnails has been made or read. Does not block.
+    */
+  def signature(kind: Kind, path: String): Option[String] = Option(newest.get(key(kind, path)))
+
+  /** Whether the thumbnail served now was made from the original in that state. */
+  def madeFrom(key: String, kind: Kind, signature: String): Boolean =
+    signature == madeFrom.get(id(key, kind))
+
+  /** Checks these images against their originals again: their entry has changed in its list, so one
+    * of them may have been replaced under the same name.
+    */
+  def refresh(paths: Seq[String]): Unit =
+    for {
+      path <- paths.distinct
+      kind <- Seq(Covers, Pictures)
+    } backgroundContext.execute { () =>
+      val key = this.key(kind, path)
+
+      // A picture that was never asked for is simply made when it is
+      if (kind.inMemory || directory.exists(path => Files.exists(thumbnailFile(path, key, kind))))
+        update(key, kind)
+      ()
+    }
+
+  private def signatureOf(version: String): String =
+    MessageDigest
+      .getInstance("SHA-1")
+      .digest(version.getBytes(UTF_8))
+      .take(4)
+      .map("%02x".format(_))
+      .mkString
+
+  // A thumbnail read from the disk: its original may have changed since
+  private def found(key: String, kind: Kind): Unit =
+    if (!madeFrom.containsKey(id(key, kind)))
+      versionOnDisk(key, kind).map(signatureOf).foreach { signature =>
+        madeFrom.putIfAbsent(id(key, kind), signature)
+        newest.putIfAbsent(key, signature)
+      }
+
+  // A thumbnail known to match its original in this state
+  private def matches(key: String, kind: Kind, version: Option[String]): Unit =
+    version.map(signatureOf) match {
+      case Some(signature) =>
+        madeFrom.put(id(key, kind), signature)
+        newest.put(key, signature)
+      case None =>
+        // The source does not tell one state of the original from the next
+        madeFrom.remove(id(key, kind))
+        newest.remove(key)
+    }
+
   /** The thumbnail if it is in memory: does not block. */
   def cached(key: String, kind: Kind): Option[Array[Byte]] = Option(memory.get(id(key, kind)))
 
@@ -135,6 +197,7 @@ object Thumbnails extends Logging {
       fromDisk(key, kind) match {
         case Some(bytes) =>
           remember(key, kind, bytes)
+          found(key, kind)
           if (checked.add(id(key, kind)))
             backgroundContext.execute(() => { update(key, kind); () })
           Some(bytes)
@@ -148,7 +211,10 @@ object Thumbnails extends Logging {
     keys.distinct.filterNot(key => checked.contains(id(key, kind))).foreach { key =>
       backgroundContext.execute { () =>
         if (checked.add(id(key, kind))) {
-          fromDisk(key, kind).foreach(remember(key, kind, _))
+          fromDisk(key, kind).foreach { bytes =>
+            remember(key, kind, bytes)
+            found(key, kind)
+          }
           update(key, kind)
           ()
         }
@@ -174,9 +240,11 @@ object Thumbnails extends Logging {
         toDisk(key, kind, bytes, version)
         memory.remove(id(key, kind))
         remember(key, kind, bytes)
+        matches(key, kind, version)
         checked.add(id(key, kind))
         Some(bytes)
       case Success(None) =>
+        matches(key, kind, currentVersion)
         checked.add(id(key, kind))
         current
       case Failure(throwable) =>

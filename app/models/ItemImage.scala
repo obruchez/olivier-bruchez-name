@@ -28,7 +28,7 @@ object ItemImage {
     play.api.libs.json.Json.stringify(
       play.api.libs.json.Json.toJson(
         images.map { image =>
-          Map("src" -> controllers.routes.CoversController.picture(image.path).url) ++
+          Map("src" -> controllers.CoversController.pictureUrl(image.path)) ++
             image.credit.map("credit" -> _) ++
             image.source.map("source" -> _)
         }

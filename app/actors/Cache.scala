@@ -43,6 +43,16 @@ class Cache extends Actor with Logging {
     case SetCache(fetchable, cacheable) =>
       logger.info(s"SetCache(${fetchable.name})")
 
+      // An entry whose images have changed may have had one of them replaced under the same name
+      cachedValues.get(fetchable).foreach { previous =>
+        val before = previous.cacheable.listItems.map(_.images).toSet
+        val changed = cacheable.listItems.map(_.images).filterNot(before.contains).flatten
+        if (changed.nonEmpty) {
+          logger.info(s"Checking ${changed.size} images again (${fetchable.name})")
+          util.Thumbnails.refresh(changed.map(_.path))
+        }
+      }
+
       cachedValues(fetchable) = CachedValue(cacheable, cachingTime = new DateTime())
       subscribers(fetchable).foreach(_ ! CacheResult(fetchable, cacheable))
       subscribers(fetchable) = Seq()
