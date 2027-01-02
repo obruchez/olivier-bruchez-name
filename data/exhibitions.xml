@@ -2643,6 +2643,32 @@
         <pictures url="https://www.flickr.com/photos/bruchez/albums/72157594285340144"/>
     </exhibition>
     <exhibition>
+        <date>2000-08-05</date>
+        <name>Permanent exhibition</name>
+        <museum>Nubian Museum, Aswan, Egypt</museum>
+        <comments lang="en">Modern and well organized, with beautiful grounds. I was not in the right mood to enjoy it.</comments>
+        <comments lang="fr" translation="auto" of="fb716c3469a5">Moderne et bien organisé, avec de beaux jardins. Je n'étais pas dans le bon état d'esprit pour en profiter.</comments>
+    </exhibition>
+    <exhibition>
+        <date>2000-08-01</date>
+        <name>Permanent exhibition</name>
+        <museum>Luxor Museum, Luxor, Egypt</museum>
+        <comments lang="en">A small museum. No guide this time, so we could see what we wanted at our own pace.</comments>
+        <comments lang="fr" translation="auto" of="a1c890685ff3">Un petit musée. Pas de guide cette fois, donc nous avons pu voir ce que nous voulions à notre rythme.</comments>
+    </exhibition>
+    <exhibition>
+        <date>2000-07-29</date>
+        <name>Permanent exhibition</name>
+        <museum>Solar Boat Museum, Giza, Egypt</museum>
+    </exhibition>
+    <exhibition>
+        <date>2000-07-27</date>
+        <name>Permanent exhibition</name>
+        <museum>Egyptian Museum, Cairo, Egypt</museum>
+        <comments lang="en">Guided visit, too fast to see everything. What I remember best is the Tutankhamun section.</comments>
+        <comments lang="fr" translation="auto" of="fe1d87525345">Visite guidée, trop rapide pour tout voir. Ce dont je me souviens le mieux, c'est la section consacrée à Toutankhamon.</comments>
+    </exhibition>
+    <exhibition>
         <date>1995-04-19</date>
         <name>Permanent exhibition</name>
         <museum>Musée du Louvre, Paris, France</museum>
